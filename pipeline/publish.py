@@ -16,6 +16,7 @@ salida/
   flujo_diario.csv    suscripciones netas diarias por tipo (ARS M), último año
   fx.csv              A3500, MEP, CCL diarios
   serie/<clase_id>.csv  historia por clase: fecha, vcp, aum, suscripciones_netas, rend_diario (moneda de la clase), aum_ars, susc_ars (A3500 diario)
+  serie_fondo/<fondo_id>.csv  historia del fondo completo (todas sus clases): aum_ars, susc_ars, aum_usd y susc_usd (clases USD), n_clases
 """
 import os, sys, json, glob, shutil
 import numpy as np, pandas as pd, duckdb
@@ -40,6 +41,43 @@ def fuente_fondos(base_dir):
     if i.get('ok'):
         return f"CNV planilla diaria de cuotapartes (últimas {i['planillas']} fechas, directo) + historia {hist}"
     return f"{hist} (CNV no disponible: {i.get('error', 's/d')})"
+
+
+def serie_fondos(allr, mon, cmeta, out, arrastre=5):
+    """serie_fondo/<fondo_id>.csv: el fondo completo (todas sus clases) por día.
+    aum_ars: suma de clases (USD al A3500 del día); una clase sin dato arrastra su último AUM hasta `arrastre` ruedas
+    (mismo criterio que la foto al corte). aum_usd / susc_usd: sólo clases USD, en USD. n_clases: clases con AUM > 0."""
+    sd = os.path.join(out, 'serie_fondo'); shutil.rmtree(sd, ignore_errors=True); os.makedirs(sd)
+    x = allr[['clase_id', 'fecha', 'aum', 'flujo', 'aum_ars', 'susc_ars']].copy()
+    x['fondo_id'] = x.clase_id.map(cmeta.fondo_id)
+    x = x[x.fondo_id.notna()]
+    x['usd'] = x.clase_id.map(mon).eq('USD')
+    def panel(col, q):
+        p = x[q].pivot_table(index='fecha', columns='clase_id', values=col, aggfunc='last')
+        return p.reindex(cal).ffill(limit=arrastre)
+    cal = pd.DatetimeIndex(sorted(x.fecha.unique()))
+    f_cls = x.drop_duplicates('clase_id').set_index('clase_id').fondo_id
+    A = panel('aum_ars', x.aum.notna())
+    U = panel('aum', x.aum.notna() & x.usd)
+    aum = A.T.groupby(f_cls.reindex(A.columns).values).sum(min_count=1).T
+    ncl = (A > 0).T.groupby(f_cls.reindex(A.columns).values).sum().T
+    usd = U.T.groupby(f_cls.reindex(U.columns).values).sum(min_count=1).T
+    sus = x.groupby(['fecha', 'fondo_id']).susc_ars.sum(min_count=1).unstack()
+    suu = x[x.usd].groupby(['fecha', 'fondo_id']).flujo.sum(min_count=1).unstack()
+    n = 0
+    for f in aum.columns:
+        g = pd.DataFrame({'aum_ars': aum[f], 'susc_ars': sus[f] if f in sus else np.nan,
+                          'aum_usd': usd[f] if f in usd else np.nan, 'susc_usd': suu[f] if f in suu else np.nan,
+                          'n_clases': ncl[f]}, index=cal)
+        g = g[g.aum_ars.notna() | g.susc_ars.notna()]
+        if g.empty or not (g.aum_ars > 0).any():
+            continue
+        g = g.loc[g.index[(g.aum_ars > 0).values.argmax()]:]          # desde el primer día con AUM
+        g.index.name = 'fecha'
+        g.reset_index().round({'aum_ars': 2, 'susc_ars': 2, 'aum_usd': 2, 'susc_usd': 2}).to_csv(
+            os.path.join(sd, f'{f}.csv'), index=False, date_format='%Y-%m-%d')
+        n += 1
+    return n
 
 
 def publish(base_dir, out, T=None):
@@ -88,7 +126,8 @@ def publish(base_dir, out, T=None):
               [f'susc_{h}_m' for h in HZ] + ['n_clases_fondo', 'ref_origen', 'codigo_cnv'] + \
               [f'aum0_{h}_m' for h in HZ] + [f'susc_{h}_pct' for h in HZ] + \
               ['aum_clase_usd_m', 'aum_fondo_usd_m'] + \
-              [f'susc_usd_{h}_m' for h in HZ] + [f'aum0_usd_{h}_m' for h in HZ] + [f'susc_usd_{h}_pct' for h in HZ]   # nuevas al final
+              [f'susc_usd_{h}_m' for h in HZ] + [f'aum0_usd_{h}_m' for h in HZ] + [f'susc_usd_{h}_pct' for h in HZ] + \
+              ['fondo_id']   # nuevas al final
     for h in HZ:
         RK[f'susc_{h}_m'] = RK[f'ffondo_{h}'] / 1e6   # suscripciones netas del fondo (todas las clases)
         RK[f'aum0_{h}_m'] = RK[f'aum0fondo_{h}'] / 1e6  # AUM del fondo en la fecha base del plazo (ARS al tipo de cambio de esa fecha)
@@ -118,6 +157,12 @@ def publish(base_dir, out, T=None):
     cat['aum_fondo_usd_m'] = usd.where(usd > 0).values           # clases USD del fondo, en USD (sin tipo de cambio)
     cat['n_clases_fondo'] = sn.groupby('fondo_id').aum.transform('size').values
     cat['pct_clase_fondo'] = (sn.aum_ars / sn.groupby('fondo_id').aum_ars.transform('sum')).values
+    # identificador del fondo y condiciones de la clase (para la hoja Ficha), al final
+    cmeta = pd.read_parquet(os.path.join(base_dir, 'maestro.parquet')).drop_duplicates('clase_id').set_index('clase_id')   # fondo_id = código CNV del fondo (mismo que ranking y carteras)
+    cat['fondo_id'] = fid.values
+    for c in ['codigo_cnv', 'depositaria', 'horizonte', 'plazo_liq', 'inversion_min', 'benchmark',
+              'hon_gerente', 'hon_depositaria', 'gastos', 'com_ingreso', 'com_egreso']:
+        cat[c] = cat.clase_id.map(cmeta[c]).values if c in cmeta.columns else np.nan
     cat = cat.drop(columns=['aum_ars']).sort_values('aum_ars_m', ascending=False).round(
         {'aum': 2, 'aum_ars_m': 2, 'aum_m_clase': 4, 'aum_fondo_ars_m': 2, 'aum_fondo_usd_m': 4, 'pct_clase_fondo': 6,
          'hon_gd': 4, 'vol_90d': 6, 'rend_vol': 4, **{f'r_{h}': 8 for h in HZ}})
@@ -146,7 +191,8 @@ def publish(base_dir, out, T=None):
         g = g.drop(columns='clase_id').rename(columns={'flujo': 'suscripciones_netas', 'rend': 'rend_diario'})
         g = g.round({'vcp': 6, 'aum': 2, 'suscripciones_netas': 2, 'rend_diario': 8, 'aum_ars': 2, 'susc_ars': 2})
         g.to_csv(os.path.join(sd, f'{cid}.csv'), index=False, date_format='%Y-%m-%d')
-    print('publicado', out, '| fecha corte', T.date(), '| series:', len(act))
+    nf = serie_fondos(allr, mon, cmeta, out)
+    print('publicado', out, '| fecha corte', T.date(), '| series:', len(act), '| series de fondos:', nf)
     return r
 
 
