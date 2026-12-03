@@ -1,0 +1,70 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Pionero Patrimonio I,,,,,,,,
+m,gerente,Macro Fondos S.G.F.C.I.S.A.,,,,,,,,
+m,depositaria,Banco Macro S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,RF ARS Lecap,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-20,,,,,,,,
+m,dias,13,,,,,,,,
+m,fecha_anterior,2026-11-05,,,,,,,,
+m,pn,112249879704,,,,,,,,
+m,aum_planilla,112249879704,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-02 18:34,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/85646,,,,,,,,
+m,n_especies,14,,,,,,,,
+m,activos_pn,100.34,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0,,,,,,,,
+m,top1,28.57,,,,,,,,
+m,top5,83.39,,,,,,,,
+m,top10,95.81,,,,,,,,
+m,hhi_especies,1949.0043,,,,,,,,
+m,n_emisores,5,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,74.34,,,,,,,,
+m,hhi_emisores,5580.2177,,,,,,,,
+m,sin_emisor_pct,13.24,,,,,,,,
+t,Soberano,74.34,3,,,,,,,
+t,Pagaré,13.24,7,,,,,,,
+t,Plazo fijo,9.05,2,,,,,,,
+t,FCI,3.7,2,,,,,,,
+c,ARS,96.63,,,,,,,,
+c,sin dato,3.7,,,,,,,,
+r,Disponibilidades,,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,87.59,,,,,,,,
+r,Operaciones a Plazo en Peso Argentina,9.05,,,,,,,,
+r,Certificados de Participacion Argentina,3.7,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.34,,,,,,,,
+e,Lecap S29E7,Soberano,Tesoro Nacional,ARS,28.57,32069790631,29.56,-0.99,Titulos de Deuda en Peso Argentina,133
+e,Lecap S26F7,Soberano,Tesoro Nacional,ARS,24.47,27467545563,15.75,8.72,Titulos de Deuda en Peso Argentina,91
+e,Bono del Tesoro Nacional T15E7,Soberano,Tesoro Nacional,ARS,21.3,23909224377,29.51,-8.21,Titulos de Deuda en Peso Argentina,136
+e,Pzo Fi $ Bco Santander Ri,Plazo fijo,Banco Santander Ri,ARS,4.53,5084919551,4.02,0.51,Operaciones a Plazo en Peso Argentina,59
+e,Pzo Fi $ Bco Patagonia,Plazo fijo,Banco Patagonia,ARS,4.52,5073694563,4.01,0.51,Operaciones a Plazo en Peso Argentina,52
+e,FCI Fima Premium Clase B,FCI,Fima Premium,,3.58,4018545693,2.89,0.69,Certificados de Participacion Argentina,79
+e,Pagare #MAV241160083,Pagaré,,ARS,2.22,2491947329,1.97,0.25,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV241160081,Pagaré,,ARS,2.22,2491947329,1.97,0.25,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV101260119,Pagaré,,ARS,2.2,2469497353,,2.2,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV101260122,Pagaré,,ARS,2.2,2469497353,,2.2,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV031260090,Pagaré,,ARS,1.76,1975597883,1.56,0.2,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV031260089,Pagaré,,ARS,1.76,1975597883,1.56,0.2,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV021260044,Pagaré,,ARS,0.88,987798941,0.78,0.1,Titulos de Deuda en Peso Argentina,1
+e,FCI Balanz Capital Money Market Clase C,FCI,Balanz Capital Money Market,,0.12,134699856,0.11,0.01,Certificados de Participacion Argentina,54
+b,Lecap S30N6,2.77,Soberano,,,,,,,
+b,Pagare #MAV111160070,1.98,Pagaré,,,,,,,
+b,Pagare #MAV111160074,1.98,Pagaré,,,,,,,
+p,Alpha Renta Fija Serie 6,ICBC,T+1,71.8793,0.86,3,,,,
+p,Champaquí Renta Plus,Bancor,RF ARS Lecap,71.1204,0.8457,3,,,,
+p,Alpha Renta Crecimiento,ICBC,T+1,63.078,0.7775,3,,,,
+p,Allaria Capital,Allaria,RM y Otros ARS,57.9982,0.7095,3,,,,
+p,SBS Tavelli Mix,SBS,T+1,53.8774,0.7233,3,,,,
+p,Pionero Renta Pesos,Macro,RF ARS Lecap,53.6405,0.6963,4,,,,
+p,Adcap Balanceado XVI,Adcap,RF ARS Lecap,53.2827,0.7733,3,,,,
+p,ConoSur Ahorro,Cono Sur,T+1,50.6271,0.6845,3,,,,

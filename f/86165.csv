@@ -1,0 +1,82 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,BAVSA Pesos Plus,,,,,,,,
+m,gerente,BAVSA Fondos S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,T+1,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-20,,,,,,,,
+m,dias,13,,,,,,,,
+m,fecha_anterior,2026-11-05,,,,,,,,
+m,pn,30432320887,,,,,,,,
+m,aum_planilla,30432320887,,,,,,,,
+m,dif_pn_aum,-0,,,,,,,,
+m,relevado,2026-12-02 19:36,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/86165,,,,,,,,
+m,n_especies,23,,,,,,,,
+m,activos_pn,99.85,,,,,,,,
+m,pasivos_cnv,0.15,,,,,,,,
+m,liquidez,0.04,,,,,,,,
+m,top1,17.42,,,,,,,,
+m,top5,65,,,,,,,,
+m,top10,90.07,,,,,,,,
+m,hhi_especies,1039.7632,,,,,,,,
+m,n_emisores,3,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,83.62,,,,,,,,
+m,hhi_emisores,6993.0318,,,,,,,,
+m,sin_emisor_pct,15.26,,,,,,,,
+t,Soberano,83.62,8,,,,,,,
+t,Pagaré,10.28,7,,,,,,,
+t,Cheque,4.98,6,,,,,,,
+t,Fideicomiso financiero,0.85,1,,,,,,,
+t,ON,0.07,1,,,,,,,
+c,ARS,98.95,,,,,,,,
+c,sin dato,0.85,,,,,,,,
+r,Disponibilidades,0.04,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,98.96,,,,,,,,
+r,Certificados de Participacion Argentina,0.85,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,0.15,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),-0.15,,,,,,,,
+e,Letra Tamar TEM TMF27,Soberano,Tesoro Nacional,ARS,17.42,5301310299,17.88,-0.46,Titulos de Deuda en Peso Argentina,155
+e,Bono Boncer 2027 TZXM7,Soberano,Tesoro Nacional,ARS,14.24,4333562494,,14.24,Titulos de Deuda en Peso Argentina,176
+e,Letra Tesoro Nac T30A7,Soberano,Tesoro Nacional,ARS,13.18,4010979893,19.2,-6.02,Titulos de Deuda en Peso Argentina,104
+e,Bono del Tesoro Nacional TML27,Soberano,Tesoro Nacional,ARS,10.27,3125399355,20.92,-10.65,Titulos de Deuda en Peso Argentina,132
+e,Letra Tamar TEM M30A7,Soberano,Tesoro Nacional,ARS,9.89,3009756536,,9.89,Titulos de Deuda en Peso Argentina,103
+e,Lecer X29E7,Soberano,Tesoro Nacional,ARS,6.99,2127219230,12.59,-5.6,Titulos de Deuda en Peso Argentina,111
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,6.39,1944625305,,6.39,Titulos de Deuda en Peso Argentina,246
+e,Bono CER TZX27,Soberano,Tesoro Nacional,ARS,5.24,1594653614,5.53,-0.29,Titulos de Deuda en Peso Argentina,37
+e,Pagare #MAV261160104,Pagaré,,ARS,3.27,995136893,3.47,-0.2,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV301260029,Pagaré,,ARS,3.18,967747804,3.38,-0.2,Titulos de Deuda en Peso Argentina,1
+e,Cheque #MAV120170049,Cheque,,ARS,3.16,961661340,,3.16,Titulos de Deuda en Peso Argentina,1
+e,Cheque POTE151200312,Cheque,,ARS,1.61,489960366,1.71,-0.1,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV151260052,Pagaré,,ARS,1.61,489960366,1.71,-0.1,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV050170080,Pagaré,,ARS,1.59,483873902,1.68,-0.09,Titulos de Deuda en Peso Argentina,1
+e,FF AMFAyS S52 Clase A,Fideicomiso financiero,AMFAyS,,0.85,258674728,1.06,-0.21,Certificados de Participacion Argentina,3
+e,Pagare #MAV301240030,Pagaré,,ARS,0.21,63907874,0.22,-0.01,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV140150033,Pagaré,,ARS,0.21,63907874,0.22,-0.01,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV250350086,Pagaré,,ARS,0.21,63907874,0.22,-0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *POT231100086,Cheque,,ARS,0.13,39562017,0.14,-0.01,Titulos de Deuda en Peso Argentina,1
+e,ON Arcor C3,ON,Arcor,ARS,0.07,21302625,0.07,0,Titulos de Deuda en Peso Argentina,35
+e,Cheque E *NOV191200045,Cheque,,ARS,0.03,9129696,0.04,-0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *NOV180100051,Cheque,,ARS,0.03,9129696,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *NOV191100044,Cheque,,ARS,0.02,6086464,0.03,-0.01,Titulos de Deuda en Peso Argentina,1
+b,Bono del Tesoro Nacional T15E7,6.09,Soberano,,,,,,,
+b,Bono del Tesoro Nacional TMG27,3.5,Soberano,,,,,,,
+b,Pagare #MAV101160028,3.5,Pagaré,,,,,,,
+b,Pagare #MAV101160035,1.75,Pagaré,,,,,,,
+b,FCI Allaria Ahorro - Clase C,0.21,FCI,,,,,,,
+b,Cheque E *POT161100111,0.12,Cheque,,,,,,,
+p,Argenfunds Ahorro Pesos,Argenfunds,T+1,49.4717,0.6341,5,,,,
+p,Alpha Retorno Total,ICBC,RM y Otros ARS,48.341,0.6029,6,,,,
+p,Novus Gestion II,Novus,T+1,47.152,0.6728,5,,,,
+p,Alpha Renta Fija Serie 7,ICBC,RF ARS Disc,46.5014,0.6471,5,,,,
+p,Blacktoro Total Return,BlackToro,RF ARS Disc,46.2078,0.5543,5,,,,
+p,MEGAQM Estrategia 7,MegaQM,RF ARS Disc,45.946,0.5961,5,,,,
+p,Adcap Balance Multiactivo,Adcap,RF ARS Disc,45.8782,0.6302,5,,,,
+p,Blacktoro Gestion Calificado I,BlackToro,RF ARS Disc,43.9838,0.5711,4,,,,

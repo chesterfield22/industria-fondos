@@ -1,0 +1,74 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,MEGAQM Gestión Dólares I,,,,,,,,
+m,gerente,MEGA QM S.A.,,,,,,,,
+m,depositaria,Banco Comafi S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF USD GL Inc ARG,,,,,,,,
+m,moneda_fondo,Dolar Estadounidense,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-20,,,,,,,,
+m,dias,13,,,,,,,,
+m,fecha_anterior,2026-11-05,,,,,,,,
+m,pn,29833634,,,,,,,,
+m,aum_planilla,29833634,,,,,,,,
+m,dif_pn_aum,-0,,,,,,,,
+m,relevado,2026-12-02 19:36,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63924,,,,,,,,
+m,n_especies,16,,,,,,,,
+m,activos_pn,100.02,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.4,,,,,,,,
+m,top1,14.33,,,,,,,,
+m,top5,50.36,,,,,,,,
+m,top10,80.09,,,,,,,,
+m,hhi_especies,780.7871,,,,,,,,
+m,n_emisores,13,,,,,,,,
+m,emisor_top,Pampa Energia,,,,,,,,
+m,emisor_top_pct,16.03,,,,,,,,
+m,hhi_emisores,1002.3759,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,ON,50.71,8,,,,,,,
+t,ETF,17.86,2,,,,,,,
+t,Otro título de deuda,9.25,1,,,,,,,
+t,Soberano exterior,7.48,1,,,,,,,
+t,Corporativo exterior,6.51,2,,,,,,,
+t,Acción,4.43,1,,,,,,,
+t,FCI,0.05,1,,,,,,,
+c,USD,74,,,,,,,,
+c,sin dato,22.29,,,,,,,,
+r,Disponibilidades,0.4,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,73.96,,,,,,,,
+r,Participaciones Accionarias Chile,4.43,,,,,,,,
+r,Certificados de Participacion Estados Unidos,17.86,,,,,,,,
+r,Certificados de Participacion Argentina,0.05,,,,,,,,
+r,Otros Activos,3.32,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.02,,,,,,,,
+e,ETF SPDR Bloomberg Barclays,ETF,ETF SPDR Bloomberg Barclays,,14.33,4275160,14.14,0.19,Certificados de Participacion Estados Unidos,1
+e,ON Pampa Energia C21,ON,Pampa Energia,USD,11.96,3568103,11.77,0.19,Titulos de Deuda en Dolar Estadounidense,35
+e,Bono Corporativo 3.625% 010827,Otro título de deuda,Bono Corporativo,USD,9.25,2759611,9.13,0.12,Titulos de Deuda en Dolar Estadounidense,23
+e,US Treasury Bill 241126,Soberano exterior,Tesoro EE.UU.,USD,7.48,2231556,7.38,0.1,Titulos de Deuda en Dolar Estadounidense,2
+e,ON Pluspetrol 8.5% 2032 (REGS),ON,Pluspetrol,USD,7.34,2189789,7.56,-0.22,Titulos de Deuda en Dolar Estadounidense,34
+e,ON Tecpetrol C10,ON,Tecpetrol,USD,6.7,1998853,6.75,-0.05,Titulos de Deuda en Dolar Estadounidense,37
+e,ON YPF Clase 31,ON,YPF,USD,6.66,1986920,6.69,-0.03,Titulos de Deuda en Dolar Estadounidense,49
+e,ON Pluspetrol Clase 5,ON,Pluspetrol,USD,5.98,1784051,6.44,-0.46,Titulos de Deuda en Dolar Estadounidense,38
+e,ON Vista Gas y Oil Arg C29,ON,Vista Gas y Oil Arg,USD,5.28,1575216,5.41,-0.13,Titulos de Deuda en Dolar Estadounidense,58
+e,BC Banco Santander Chile 201130,Corporativo exterior,Banco Santander Chile,USD,5.11,1524499,5.18,-0.07,Titulos de Deuda en Dolar Estadounidense,6
+e,Banco de Chile,Acción,Banco de Chile,,4.43,1321630,4.39,0.04,Participaciones Accionarias Chile,10
+e,ON Pampa Energia C26,ON,Pampa Energia,USD,4.07,1214229,4.35,-0.28,Titulos de Deuda en Dolar Estadounidense,38
+e,ETF Vanguard Short-Term Treasury,ETF,ETF Vanguard Short-Term Treasury,,3.53,1053127,3.49,0.04,Certificados de Participacion Estados Unidos,1
+e,ON Tecpetrol C12,ON,Tecpetrol,USD,2.72,811474.8494,2.74,-0.02,Titulos de Deuda en Dolar Estadounidense,59
+e,BC Cel Arauco 110227,Corporativo exterior,Cel Arauco,USD,1.4,417670.8784,1.38,0.02,Titulos de Deuda en Dolar Estadounidense,7
+e,FCI Adcap Ahorro Dólares - Clase E,FCI,Adcap Ahorro Dólares,USD,0.05,14916.8171,0.05,0,Certificados de Participacion Argentina,38
+b,Caucion Colocadora U$S Cable,2.82,Caución,,,,,,,
+p,Axis Rosental USD Strategic Income,Axis,RM y Otros USD,28.508,0.4094,7,,,,
+p,Consultatio Infraestructura,Consultatio,INFRA,26.4212,0.3989,4,,,,
+p,Consultatio Multimercado III,Consultatio,RF USD corp loc,24.0715,0.2947,6,,,,
+p,Balanz Ahorro en Dólares,Balanz,RF USD corp loc,22.1741,0.3265,7,,,,
+p,Balanz Capital Estrategia V USD,Balanz,RF USD corp loc,21.8837,0.2434,5,,,,
+p,Max Renta Fija Latam,Max Capital,RF USD GL Ex ARG,18.496,0.1784,3,,,,
+p,Pionero Ahorro Dólares,Macro,RF USD corp loc,16.9279,0.1576,4,,,,
+p,Balanz Capital Estrategia II USD,Balanz,RF USD Disc,16.5424,0.1634,3,,,,

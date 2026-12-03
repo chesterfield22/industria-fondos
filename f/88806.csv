@@ -1,0 +1,70 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Puente Renta Fija Pesos IV,,,,,,,,
+m,gerente,Puente Asset Management S.A.,,,,,,,,
+m,depositaria,Banco Comafi S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF ARS Disc,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-20,,,,,,,,
+m,dias,13,,,,,,,,
+m,fecha_anterior,2026-11-05,,,,,,,,
+m,pn,15461531537,,,,,,,,
+m,aum_planilla,15461531537,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-02 20:06,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/88806,,,,,,,,
+m,n_especies,14,,,,,,,,
+m,activos_pn,99.99,,,,,,,,
+m,pasivos_cnv,0.01,,,,,,,,
+m,liquidez,4.88,,,,,,,,
+m,top1,23.94,,,,,,,,
+m,top5,81.82,,,,,,,,
+m,top10,96.78,,,,,,,,
+m,hhi_especies,1687.8656,,,,,,,,
+m,n_emisores,11,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,51.92,,,,,,,,
+m,hhi_emisores,3367.2674,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,51.92,4,,,,,,,
+t,Subsoberano,30.8,3,,,,,,,
+t,Acción,8.19,5,,,,,,,
+t,Caución,4.85,1,,,,,,,
+t,ON,4.2,1,,,,,,,
+c,ARS,99.96,,,,,,,,
+r,Disponibilidades,0.03,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,86.92,,,,,,,,
+r,Operaciones a Plazo en Peso Argentina,4.85,,,,,,,,
+r,Participaciones Accionarias Argentina,8.19,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,0.01,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),-0.01,,,,,,,,
+e,Bono Prov de Buenos Aires TZV28,Subsoberano,Prov. Buenos Aires,ARS,23.94,3701490650,,23.94,Titulos de Deuda en Peso Argentina,46
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,23.74,3670567587,23.25,0.49,Titulos de Deuda en Peso Argentina,246
+e,Letra Tesoro Nac D15E7,Soberano,Tesoro Nacional,ARS,19.76,3055198632,,19.76,Titulos de Deuda en Peso Argentina,93
+e,Bono Bonar 2029 AO29,Soberano,Tesoro Nacional,ARS,7.87,1216822532,9.03,-1.16,Titulos de Deuda en Peso Argentina,38
+e,Letra Prov Chubut S124 C1,Subsoberano,Prov. Chubut,ARS,6.51,1006545703,,6.51,Titulos de Deuda en Peso Argentina,16
+e,Caucion Colocadora $ Merval,Caución,Caución Merval,ARS,4.85,749884280,19.04,-14.19,Operaciones a Plazo en Peso Argentina,146
+e,ON MSU C14,ON,MSU,ARS,4.2,649384325,4.55,-0.35,Titulos de Deuda en Peso Argentina,5
+e,Transportadora Gas del Sur S.A.,Acción,Transportadora Gas del Sur,ARS,2.44,377261370,2.93,-0.49,Participaciones Accionarias Argentina,102
+e,Pampa Energia S.A.,Acción,Pampa Energia,ARS,1.76,272122955,1.99,-0.23,Participaciones Accionarias Argentina,126
+e,Central Puerto S.A.,Acción,Central Puerto,ARS,1.71,264392189,1.86,-0.15,Participaciones Accionarias Argentina,101
+e,YPF S.A.,Acción,YPF,ARS,1.47,227284514,1.88,-0.41,Participaciones Accionarias Argentina,125
+e,Transportadora de Gas del Norte S.A.,Acción,Transportadora de Gas del Norte,ARS,0.81,125238405,1,-0.19,Participaciones Accionarias Argentina,73
+e,Lecer X29E7,Soberano,Tesoro Nacional,ARS,0.55,85038423,6.77,-6.22,Titulos de Deuda en Peso Argentina,111
+e,Bono Prov San Juan SJO35,Subsoberano,Prov. San Juan,ARS,0.35,54115360,0.4,-0.05,Titulos de Deuda en Peso Argentina,35
+b,Lecap S13N6,11.18,Soberano,,,,,,,
+b,Bono Boncer TZXD6,9.41,Soberano,,,,,,,
+b,Lecap S30N6,6.69,Soberano,,,,,,,
+p,Wise Capital Hedge,Wise,RM y Otros ARS,59.1539,0.8238,4,,,,
+p,Delta Moneda,Delta,RF USD Linked,53.8996,0.8051,3,,,,
+p,First Renta Mixta VII,First Cap Mkts,RF MULT Disc,47.6991,0.6634,2,,,,
+p,First Renta Mixta III,First Cap Mkts,RF USD Linked,46.9878,0.658,3,,,,
+p,Consultatio Renta Fija Argentina F.C.I.,Consultatio,RF USD Linked,46.8682,0.7527,3,,,,
+p,Novus Valor,Novus,RF USD Linked,45.4249,0.6811,2,,,,
+p,Galileo Argentina,Delta,RM y Otros ARS,43.7175,0.606,2,,,,
+p,Adcap Moneda,Adcap,RF USD Linked,42.9881,0.6383,3,,,,

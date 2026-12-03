@@ -1,0 +1,85 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Ciclo Nova Multiestrategia V,,,,,,,,
+m,gerente,Ciclo Nova Asset Management S.A.,,,,,,,,
+m,depositaria,Banco Comafi S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,RF ARS Disc,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-20,,,,,,,,
+m,dias,13,,,,,,,,
+m,fecha_anterior,2026-11-05,,,,,,,,
+m,pn,39262754128,,,,,,,,
+m,aum_planilla,39262754128,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-02 19:36,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/85385,,,,,,,,
+m,n_especies,21,,,,,,,,
+m,activos_pn,113.07,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.01,,,,,,,,
+m,top1,13.83,,,,,,,,
+m,top5,60.82,,,,,,,,
+m,top10,90.28,,,,,,,,
+m,hhi_especies,998.0037,,,,,,,,
+m,n_emisores,8,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,64.72,,,,,,,,
+m,hhi_emisores,4417.2477,,,,,,,,
+m,sin_emisor_pct,19.36,,,,,,,,
+t,Soberano,64.72,7,,,,,,,
+t,Plazo fijo,18.11,2,,,,,,,
+t,Pagaré,12.65,5,,,,,,,
+t,ON,7.35,3,,,,,,,
+t,Cheque,6.71,2,,,,,,,
+t,Subsoberano,3.39,1,,,,,,,
+t,FCI,0.14,1,,,,,,,
+c,ARS,110.35,,,,,,,,
+c,USD,2.58,,,,,,,,
+c,sin dato,0.14,,,,,,,,
+r,Disponibilidades,0.01,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,92.22,,,,,,,,
+r,Operaciones a Plazo en Peso Argentina,18.11,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,2.59,,,,,,,,
+r,Certificados de Participacion Argentina,0.14,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),13.07,,,,,,,,
+e,Bono del Tesoro Nacional TMG28,Soberano,Tesoro Nacional,ARS,13.83,5430038896,11.82,2.01,Titulos de Deuda en Peso Argentina,55
+e,Pzo Fi $ Bco BBVA,Plazo fijo,Banco BBVA,ARS,12.94,5080600384,10.96,1.98,Operaciones a Plazo en Peso Argentina,42
+e,Bono del Tesoro Nacional TZXO7,Soberano,Tesoro Nacional,ARS,12.07,4739014423,12.46,-0.39,Titulos de Deuda en Peso Argentina,97
+e,Bono Boncer TZXD7,Soberano,Tesoro Nacional,ARS,11.85,4652636364,,11.85,Titulos de Deuda en Peso Argentina,168
+e,Bono Boncer TZXS7,Soberano,Tesoro Nacional,ARS,10.13,3977316993,11.32,-1.19,Titulos de Deuda en Peso Argentina,152
+e,Letra Tamar TEM TMF27,Soberano,Tesoro Nacional,ARS,7.53,2956485386,,7.53,Titulos de Deuda en Peso Argentina,155
+e,Bono Boncer TXMJ9,Soberano,Tesoro Nacional,ARS,6.85,2689498658,,6.85,Titulos de Deuda en Peso Argentina,47
+e,Pzo Fi $ Bco Bibank,Plazo fijo,Banco Bibank,ARS,5.17,2029884388,4.38,0.79,Operaciones a Plazo en Peso Argentina,16
+e,Pagare #MAV151260070,Pagaré,,ARS,5.01,1967063982,4.24,0.77,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV130170021,Pagaré,,ARS,4.9,1923874952,4.15,0.75,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV110101341,Cheque,,ARS,4.9,1923874952,,4.9,Titulos de Deuda en Peso Argentina,1
+e,ON Toyota Clase 40,ON,Toyota,ARS,4.23,1660814500,3.58,0.65,Titulos de Deuda en Peso Argentina,5
+e,Letra Prov Rio Negro S1 031226,Subsoberano,Prov. Rio Negro,ARS,3.39,1331007365,2.86,0.53,Titulos de Deuda en Peso Argentina,14
+e,Bono del Tesoro 2.5% 2031,Soberano,Tesoro Nacional,ARS,2.46,965863752,2.11,0.35,Titulos de Deuda en Peso Argentina,24
+e,ON Rombo Cia Fciera S68,ON,Rombo Cia Fciera,ARS,1.81,710655850,1.53,0.28,Titulos de Deuda en Peso Argentina,3
+e,Cheque E *MAV301102935,Cheque,,ARS,1.81,710655850,1.53,0.28,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UMV290170025,Pagaré,,USD,1.38,541826007,,1.38,Titulos de Deuda en Dolar Estadounidense,1
+e,ON Pyme Urbano Express Argentina S1,ON,Pyme Urbano Express Argentina,ARS,1.31,514342079,1.11,0.2,Titulos de Deuda en Peso Argentina,19
+e,Pagare #UMV301160114,Pagaré,,USD,1.2,471153050,1,0.2,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare *MAV221201481,Pagaré,,ARS,0.16,62820407,0.14,0.02,Titulos de Deuda en Peso Argentina,1
+e,FCI Argenfunds Liquidez - Clase B,FCI,Argenfunds Liquidez,,0.14,54967856,0.26,-0.12,Certificados de Participacion Argentina,61
+b,Bono Dual TTD26,7.66,Soberano,,,,,,,
+b,Bono Dual TXMD9,5.78,Soberano,,,,,,,
+b,Bono Disc ARS Ley AR DICP,5.35,Soberano,,,,,,,
+b,Pagare #MAV121160051,4.33,Pagaré,,,,,,,
+b,Pagare #MAV121160029,2.6,Pagaré,,,,,,,
+b,Lecap S13N6,0.95,Soberano,,,,,,,
+p,Fundcorp Long Performance,CMF,RF ARS CER,36.5241,0.5697,6,,,,
+p,Valiant Renta Fija,Valiant,T+1,31.5362,0.3907,3,,,,
+p,MEGAQM Retorno Absoluto,MegaQM,RF ARS CER,31.518,0.4821,4,,,,
+p,Pellegrini Crecimiento,Pellegrini,RF ARS CER,31.4006,0.4008,5,,,,
+p,Allaria Patrimonio V,Allaria,RF ARS Disc,31.0482,0.5294,4,,,,
+p,Mills M1000 Balanceado Pesos,Mills Capital,RM y Otros ARS,31.0424,0.3996,5,,,,
+p,Balanz Excalibur Regisseur,Balanz,RM y Otros ARS,30.4558,0.4569,4,,,,
+p,Consultatio Global,Consultatio,RF MULT Disc,30.2379,0.5604,4,,,,

@@ -1,0 +1,76 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Ciclo Nova Renta Fija,,,,,,,,
+m,gerente,Ciclo Nova Asset Management S.A.,,,,,,,,
+m,depositaria,Banco Comafi S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF USD Linked,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-20,,,,,,,,
+m,dias,13,,,,,,,,
+m,fecha_anterior,2026-11-05,,,,,,,,
+m,pn,11767591648,,,,,,,,
+m,aum_planilla,11767591648,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-02 20:06,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/81183,,,,,,,,
+m,n_especies,17,,,,,,,,
+m,activos_pn,87.64,,,,,,,,
+m,pasivos_cnv,12.36,,,,,,,,
+m,liquidez,0.05,,,,,,,,
+m,top1,14.14,,,,,,,,
+m,top5,51.37,,,,,,,,
+m,top10,77.16,,,,,,,,
+m,hhi_especies,716.0609,,,,,,,,
+m,n_emisores,9,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,49.24,,,,,,,,
+m,hhi_emisores,2732.0021,,,,,,,,
+m,sin_emisor_pct,2.68,,,,,,,,
+t,Soberano,49.24,6,,,,,,,
+t,ON,17.69,7,,,,,,,
+t,Subsoberano,14.14,1,,,,,,,
+t,Pagaré,2.68,1,,,,,,,
+t,FCI,2.29,1,,,,,,,
+t,Fideicomiso financiero,1.55,1,,,,,,,
+c,ARS,81.07,,,,,,,,
+c,sin dato,3.84,,,,,,,,
+c,USD,2.68,,,,,,,,
+r,Disponibilidades,0.05,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,81.07,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,2.68,,,,,,,,
+r,Certificados de Participacion Argentina,3.84,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,12.36,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),-12.36,,,,,,,,
+e,Bono Prov de Buenos Aires TZV28,Subsoberano,Prov. Buenos Aires,ARS,14.14,1663937459,,14.14,Titulos de Deuda en Peso Argentina,46
+e,Letra Tamar TEM TMF27,Soberano,Tesoro Nacional,ARS,10.94,1287374526,,10.94,Titulos de Deuda en Peso Argentina,155
+e,Bono del Tesoro Nacional TMG28,Soberano,Tesoro Nacional,ARS,10.16,1195587311,8.28,1.88,Titulos de Deuda en Peso Argentina,55
+e,Bono del Tesoro 2.5% 2031,Soberano,Tesoro Nacional,ARS,8.08,950821405,6.61,1.47,Titulos de Deuda en Peso Argentina,24
+e,Bono del Tesoro Nacional TZV27,Soberano,Tesoro Nacional,ARS,8.05,947291128,7.94,0.11,Titulos de Deuda en Peso Argentina,23
+e,Lelink D29E7,Soberano,Tesoro Nacional,ARS,6.66,783721604,,6.66,Titulos de Deuda en Peso Argentina,72
+e,ON GEMSA y CTR C43,ON,GEMSA y CTR,ARS,6.07,714292813,4.83,1.24,Titulos de Deuda en Peso Argentina,52
+e,Letra Tesoro Nac D15E7,Soberano,Tesoro Nacional,ARS,5.35,629566153,,5.35,Titulos de Deuda en Peso Argentina,93
+e,ON P. Aconcagua Energia C19,ON,P. Aconcagua Energia,ARS,4.53,533071902,3.6,0.93,Titulos de Deuda en Peso Argentina,53
+e,ON Generacion Litoral C1,ON,Generacion Litoral,ARS,3.18,374209414,2.58,0.6,Titulos de Deuda en Peso Argentina,12
+e,ON P. Aconcagua Energia C21,ON,P. Aconcagua Energia,ARS,2.68,315371456,2.13,0.55,Titulos de Deuda en Peso Argentina,63
+e,Pagare #UMV301160088,Pagaré,,USD,2.68,315371456,2.12,0.56,Titulos de Deuda en Dolar Estadounidense,1
+e,FCI Argenfunds Liquidez - Clase B,FCI,Argenfunds Liquidez,,2.29,269477849,1.93,0.36,Certificados de Participacion Argentina,61
+e,FF Proyecto VIDA CP,Fideicomiso financiero,Proyecto VIDA CP,,1.55,182397671,1.23,0.32,Certificados de Participacion Argentina,9
+e,ON Red Surcos S10 Clase A,ON,Red Surcos,ARS,0.71,83549901,0.58,0.13,Titulos de Deuda en Peso Argentina,7
+e,ON Celulosa Argentina C21,ON,Celulosa Argentina,ARS,0.35,41186571,0.28,0.07,Titulos de Deuda en Peso Argentina,5
+e,ON Red Surcos S12 Clase A,ON,Red Surcos,ARS,0.17,20004906,0.14,0.03,Titulos de Deuda en Peso Argentina,6
+b,Bono del Tesoro Nacional TZVD8,38.68,Soberano,,,,,,,
+b,Bono del Tesoro Nacional TZXO7,7.07,Soberano,,,,,,,
+b,Bono Disc ARS Ley AR DICP,2.72,Soberano,,,,,,,
+p,Super Bonos,Santander,RF USD Linked,33.1062,0.4938,6,,,,
+p,Galileo Argentina,Delta,RM y Otros ARS,31.4419,0.5972,3,,,,
+p,MEGAQM Cobertura,MegaQM,RF USD Linked,31.0676,0.5015,4,,,,
+p,Balanz Soja,Balanz,RV ARG Rofex 20,29.855,0.5057,3,,,,
+p,Superfondo Renta Mixta,Santander,RF MULT Disc,28.9003,0.4892,7,,,,
+p,Optimum Global Investment Grade,SAM Arg,RM y Otros ARS,26.2217,0.4756,5,,,,
+p,Balanz Capital Renta Fija,Balanz,RF USD Linked,25.3651,0.3771,4,,,,
+p,Novus Valor,Novus,RF USD Linked,24.2887,0.3697,3,,,,

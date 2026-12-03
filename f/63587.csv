@@ -1,0 +1,90 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,MAF Renta,,,,,,,,
+m,gerente,Mariva Asset Management S.A.U.S.G.F.C.I.,,,,,,,,
+m,depositaria,Banco Mariva S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RM y Otros ARS,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-20,,,,,,,,
+m,dias,13,,,,,,,,
+m,fecha_anterior,2026-11-05,,,,,,,,
+m,pn,14089376283,,,,,,,,
+m,aum_planilla,14089376913,,,,,,,,
+m,dif_pn_aum,-0,,,,,,,,
+m,relevado,2026-12-02 20:06,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63587,,,,,,,,
+m,n_especies,31,,,,,,,,
+m,activos_pn,100.13,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0,,,,,,,,
+m,top1,9.91,,,,,,,,
+m,top5,37.6,,,,,,,,
+m,top10,67.81,,,,,,,,
+m,hhi_especies,567.8423,,,,,,,,
+m,n_emisores,16,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,57.15,,,,,,,,
+m,hhi_emisores,3455.2433,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,57.15,13,,,,,,,
+t,ON,16.14,9,,,,,,,
+t,FCI,13.42,2,,,,,,,
+t,Acción,8.16,3,,,,,,,
+t,Subsoberano,3.81,2,,,,,,,
+t,Cedear,1.45,2,,,,,,,
+c,ARS,81.71,,,,,,,,
+c,sin dato,13.42,,,,,,,,
+c,USD,5,,,,,,,,
+r,Disponibilidades,,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,72.1,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,5,,,,,,,,
+r,Participaciones Accionarias Argentina,9.61,,,,,,,,
+r,Certificados de Participacion Argentina,13.42,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.13,,,,,,,,
+e,Letra Tesoro Nac T30A7,Soberano,Tesoro Nacional,ARS,9.91,1396257190,9.97,-0.06,Titulos de Deuda en Peso Argentina,104
+e,Bonos Rep Argentina GD41,Soberano,Tesoro Nacional,ARS,7.45,1049658533,7.3,0.15,Titulos de Deuda en Peso Argentina,38
+e,FCI IAM Ahorro Pesos C B,FCI,IAM Ahorro Pesos C B,,7.11,1001754654,,7.11,Certificados de Participacion Argentina,9
+e,Bono Boncer TXMJ9,Soberano,Tesoro Nacional,ARS,6.62,932716710,6.8,-0.18,Titulos de Deuda en Peso Argentina,47
+e,Bono Boncer 2027 TZXM7,Soberano,Tesoro Nacional,ARS,6.51,917218396,6.52,-0.01,Titulos de Deuda en Peso Argentina,176
+e,Bono Boncer TZX28,Soberano,Tesoro Nacional,ARS,6.43,905946895,6.57,-0.14,Titulos de Deuda en Peso Argentina,127
+e,FCI Toronto T Ahorro B,FCI,Toronto T Ahorro B,,6.31,889039643,,6.31,Certificados de Participacion Argentina,13
+e,Bono Dual TXMD8,Soberano,Tesoro Nacional,ARS,6.1,859451953,6.16,-0.06,Titulos de Deuda en Peso Argentina,65
+e,Bonos Rep Argentina GD35,Soberano,Tesoro Nacional,ARS,5.73,807321261,5.61,0.12,Titulos de Deuda en Peso Argentina,54
+e,Pampa Energia S.A.,Acción,Pampa Energia,ARS,5.64,794640822,5.58,0.06,Participaciones Accionarias Argentina,126
+e,Letra Tesoro Nac D15E7,Soberano,Tesoro Nacional,ARS,5.58,786187197,5.51,0.07,Titulos de Deuda en Peso Argentina,93
+e,ON Tarj Naranja C66 S1,ON,Tarj Naranja,ARS,3.8,535396299,3.8,0,Titulos de Deuda en Peso Argentina,17
+e,ON CGC C 39,ON,CGC,ARS,3.42,481856669,3.38,0.04,Titulos de Deuda en Peso Argentina,34
+e,ON Vista Gas y Oil Arg C18,ON,Vista Gas y Oil Arg,ARS,3.08,433952790,3.05,0.03,Titulos de Deuda en Peso Argentina,42
+e,ON Edenor C11,ON,Edenor,USD,2.27,319828842,2.21,0.06,Titulos de Deuda en Dolar Estadounidense,32
+e,Banco Macro S.A.,Acción,Banco Macro,ARS,2.23,314193091,2.46,-0.23,Participaciones Accionarias Argentina,91
+e,Lecap S30N6,Soberano,Tesoro Nacional,ARS,2.2,309966278,2.2,0,Titulos de Deuda en Peso Argentina,172
+e,Bono Prov Cordoba 030235,Subsoberano,Prov. Cordoba,ARS,2.08,293059027,1.98,0.1,Titulos de Deuda en Peso Argentina,29
+e,Bono Prov Cordoba 2032,Subsoberano,Prov. Cordoba,ARS,1.73,243746210,1.64,0.09,Titulos de Deuda en Peso Argentina,16
+e,ON Central Dock Sud C1,ON,Central Dock Sud,USD,1.52,214158519,1.42,0.1,Titulos de Deuda en Dolar Estadounidense,12
+e,ON Pan American C33,ON,Pan American,ARS,1.1,154983139,1.09,0.01,Titulos de Deuda en Peso Argentina,36
+e,Cedear Micron Technology,Cedear,Micron Technology,ARS,0.83,116941823,0.88,-0.05,Participaciones Accionarias Argentina,9
+e,ON Edesa Clase 4,ON,Edesa,USD,0.62,87354133,0.58,0.04,Titulos de Deuda en Dolar Estadounidense,10
+e,Cedear Microsoft,Cedear,Microsoft,ARS,0.62,87354133,0.64,-0.02,Participaciones Accionarias Argentina,11
+e,Bonos Rep Argentina 2030,Soberano,Tesoro Nacional,USD,0.4,56357505,0.41,-0.01,Titulos de Deuda en Dolar Estadounidense,73
+e,Central Puerto S.A.,Acción,Central Puerto,ARS,0.29,40859191,0.28,0.01,Participaciones Accionarias Argentina,101
+e,ON Vista Gas y Oil Arg C19,ON,Vista Gas y Oil Arg,ARS,0.21,29587690,0.21,0,Titulos de Deuda en Peso Argentina,10
+e,Bono del Tesoro Nacional AO28,Soberano,Tesoro Nacional,USD,0.19,26769815,0.19,0,Titulos de Deuda en Dolar Estadounidense,72
+e,ON Pan American C26,ON,Pan American,ARS,0.12,16907252,0.12,0,Titulos de Deuda en Peso Argentina,39
+e,Bonos Rep Argentina GD38,Soberano,Tesoro Nacional,ARS,0.02,2817875,0.02,0,Titulos de Deuda en Peso Argentina,38
+e,Bonos Rep Argentina GD30,Soberano,Tesoro Nacional,ARS,0.01,1408938,0.01,0,Titulos de Deuda en Peso Argentina,37
+b,Lecap S13N6,10.97,Soberano,,,,,,,
+b,FCI Schroder Liquidez - Clase B,2.48,FCI,,,,,,,
+p,Balanz Performance XI,Balanz,RF ARS Disc,33.9322,0.4558,6,,,,
+p,Alpha Renta Fija Serie 7,ICBC,RF ARS Disc,29.4317,0.486,4,,,,
+p,SBS Balanceado,SBS,RM y Otros ARS,28.1121,0.3826,5,,,,
+p,Pellegrini Renta Fija Ahorro,Pellegrini,RF ARS Disc,27.2268,0.3428,6,,,,
+p,Schroder Renta Global Dos,Schroder,RF MULT Disc,24.8394,0.3779,7,,,,
+p,Pellegrini Renta Fija III,Pellegrini,T+1,24.426,0.3225,6,,,,
+p,Pellegrini Crecimiento,Pellegrini,RF ARS CER,23.8801,0.3541,4,,,,
+p,MAF Renta Balanceada,Mariva,RM y Otros ARS,22.5261,0.2607,8,,,,

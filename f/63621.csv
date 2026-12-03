@@ -1,0 +1,68 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Adcap Moneda,,,,,,,,
+m,gerente,Adcap Asset Management S.G.F.C.I.S.A.,,,,,,,,
+m,depositaria,Banco Comafi S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF USD Linked,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-20,,,,,,,,
+m,dias,13,,,,,,,,
+m,fecha_anterior,2026-11-05,,,,,,,,
+m,pn,23621808766,,,,,,,,
+m,aum_planilla,23621808766,,,,,,,,
+m,dif_pn_aum,-0,,,,,,,,
+m,relevado,2026-12-02 19:36,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63621,,,,,,,,
+m,n_especies,15,,,,,,,,
+m,activos_pn,100.35,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.03,,,,,,,,
+m,top1,22.22,,,,,,,,
+m,top5,76.1,,,,,,,,
+m,top10,99.94,,,,,,,,
+m,hhi_especies,1414.7635,,,,,,,,
+m,n_emisores,6,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,87.68,,,,,,,,
+m,hhi_emisores,7808.9371,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,87.68,9,,,,,,,
+t,Subsoberano,10.92,1,,,,,,,
+t,ON,1.52,4,,,,,,,
+t,FCI,0.21,1,,,,,,,
+c,ARS,100.12,,,,,,,,
+c,sin dato,0.21,,,,,,,,
+r,Disponibilidades,0.03,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,100.11,,,,,,,,
+r,Certificados de Participacion Argentina,0.21,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.35,,,,,,,,
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,22.22,5248765908,15.32,6.9,Titulos de Deuda en Peso Argentina,246
+e,Lecap S29E7,Soberano,Tesoro Nacional,ARS,16.84,3977912596,12.94,3.9,Titulos de Deuda en Peso Argentina,133
+e,Lecap S26F7,Soberano,Tesoro Nacional,ARS,16.13,3810197754,,16.13,Titulos de Deuda en Peso Argentina,91
+e,Bono Prov de Buenos Aires TZV28,Subsoberano,Prov. Buenos Aires,ARS,10.92,2579501517,,10.92,Titulos de Deuda en Peso Argentina,46
+e,Letra Tesoro Nac D15E7,Soberano,Tesoro Nacional,ARS,9.99,2359818696,11.66,-1.67,Titulos de Deuda en Peso Argentina,93
+e,Bono del Tesoro Nacional T15E7,Soberano,Tesoro Nacional,ARS,9.61,2270055822,11.95,-2.34,Titulos de Deuda en Peso Argentina,136
+e,Letra Tesoro Nac D31M7,Soberano,Tesoro Nacional,ARS,6.68,1577936826,,6.68,Titulos de Deuda en Peso Argentina,34
+e,Lecap S30N6,Soberano,Tesoro Nacional,ARS,3.4,803141498,13.38,-9.98,Titulos de Deuda en Peso Argentina,172
+e,Lelink D29E7,Soberano,Tesoro Nacional,ARS,2.79,659048465,,2.79,Titulos de Deuda en Peso Argentina,72
+e,ON GEMSA y CTR C43,ON,GEMSA y CTR,ARS,1.36,321256599,5.42,-4.06,Titulos de Deuda en Peso Argentina,52
+e,FCI SBS Ahorro Pesos Cl B,FCI,SBS Ahorro Pesos Cl B,,0.21,49605798,4.56,-4.35,Certificados de Participacion Argentina,43
+e,ON Red Surcos S9 Clase A,ON,Red Surcos,ARS,0.11,25983990,0.43,-0.32,Titulos de Deuda en Peso Argentina,9
+e,ON P. Aconcagua Energia C19,ON,P. Aconcagua Energia,ARS,0.03,7086543,0.12,-0.09,Titulos de Deuda en Peso Argentina,53
+e,ON P. Aconcagua Energia C21,ON,P. Aconcagua Energia,ARS,0.02,4724362,0.08,-0.06,Titulos de Deuda en Peso Argentina,63
+e,Lelink D30N6,Soberano,Tesoro Nacional,ARS,0.02,4724362,11.06,-11.04,Titulos de Deuda en Peso Argentina,100
+b,Lecap S13N6,12.9,Soberano,,,,,,,
+p,Alpha Renta Fija Serie 6,ICBC,T+1,45.8288,0.6304,4,,,,
+p,Champaquí Renta Plus,Bancor,RF ARS Lecap,45.8288,0.6116,4,,,,
+p,Balanz Lecaps,Balanz,RF ARS Lecap,43.8082,0.4998,4,,,,
+p,SBS Patrimonio X,SBS,RM y Otros ARS,43.7116,0.5465,4,,,,
+p,Valiant Renta Fija Balanceado VI,Valiant,RF ARS Lecap,43.4166,0.5841,3,,,,
+p,Alpha Renta Crecimiento,ICBC,T+1,43.4069,0.558,4,,,,
+p,Puente Renta Fija Pesos IV,Puente,RF ARS Disc,42.9881,0.6383,3,,,,
+p,Pionero Patrimonio I,Macro,RF ARS Lecap,42.4399,0.6507,3,,,,

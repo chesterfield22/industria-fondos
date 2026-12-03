@@ -1,0 +1,69 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Novus Renta Mixta,,,,,,,,
+m,gerente,Novus Asset Management S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,RM y Otros ARS,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-20,,,,,,,,
+m,dias,13,,,,,,,,
+m,fecha_anterior,2026-11-05,,,,,,,,
+m,pn,13334580358,,,,,,,,
+m,aum_planilla,13334580358,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-02 20:06,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/85873,,,,,,,,
+m,n_especies,15,,,,,,,,
+m,activos_pn,100.05,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.1,,,,,,,,
+m,top1,24.03,,,,,,,,
+m,top5,71.5,,,,,,,,
+m,top10,93.83,,,,,,,,
+m,hhi_especies,1301.4173,,,,,,,,
+m,n_emisores,14,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,33.77,,,,,,,,
+m,hhi_emisores,1769.5217,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Acción,51.49,8,,,,,,,
+t,Soberano,33.77,2,,,,,,,
+t,Cedear,14.67,4,,,,,,,
+t,FCI,0.02,1,,,,,,,
+c,ARS,99.93,,,,,,,,
+c,sin dato,0.02,,,,,,,,
+r,Disponibilidades,0.1,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,33.77,,,,,,,,
+r,Participaciones Accionarias Argentina,65.74,,,,,,,,
+r,Participaciones Accionarias Brasil,0.42,,,,,,,,
+r,Certificados de Participacion Argentina,0.02,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.05,,,,,,,,
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,24.03,3204299660,22.71,1.32,Titulos de Deuda en Peso Argentina,246
+e,Grupo Financiero Galicia S.A.,Acción,Grupo Financiero Galicia,ARS,15.66,2088195284,16.59,-0.93,Participaciones Accionarias Argentina,117
+e,Banco Macro S.A.,Acción,Banco Macro,ARS,14.09,1878842372,14.85,-0.76,Participaciones Accionarias Argentina,91
+e,Bono Boncer TZXD7,Soberano,Tesoro Nacional,ARS,9.74,1298788127,9.39,0.35,Titulos de Deuda en Peso Argentina,168
+e,Central Puerto S.A.,Acción,Central Puerto,ARS,7.98,1064099513,7.27,0.71,Participaciones Accionarias Argentina,101
+e,Cedear Mercado Libre,Cedear,Mercado Libre,ARS,6.6,880082304,6.71,-0.11,Participaciones Accionarias Argentina,46
+e,Cedear NU Holdings Ltd,Cedear,NU Holdings Ltd,ARS,5.56,741402668,5.18,0.38,Participaciones Accionarias Argentina,33
+e,Edenor S.A.,Acción,Edenor,ARS,4.18,557385459,4.58,-0.4,Participaciones Accionarias Argentina,47
+e,BBVA Argentina S.A.,Acción,BBVA Argentina,ARS,3.56,474711061,3.91,-0.35,Participaciones Accionarias Argentina,83
+e,Grupo Supervielle S.A.,Acción,Grupo Supervielle,ARS,2.43,324030303,2.75,-0.32,Participaciones Accionarias Argentina,60
+e,Cedear Banco Bradesco,Cedear,Banco Bradesco,ARS,2.09,278692729,2.12,-0.03,Participaciones Accionarias Argentina,10
+e,Pampa Energia S.A.,Acción,Pampa Energia,ARS,2.07,276025813,1.97,0.1,Participaciones Accionarias Argentina,126
+e,Distribuidora de Gas del Centro S.A.,Acción,Distribuidora de Gas del Centro,ARS,1.52,202685621,1.48,0.04,Participaciones Accionarias Argentina,77
+e,Cedear XP Inc.,Cedear,XP Inc.,ARS,0.42,56005238,0.42,0,Participaciones Accionarias Brasil,3
+e,FCI Fima Premium Clase B,FCI,Fima Premium,,0.02,2666916,0.06,-0.04,Certificados de Participacion Argentina,79
+p,IAM Renta Variable,BIND,RV ARG Rofex 20,53.8444,0.7588,9,,,,
+p,MAF Acciones Argentina,Mariva,RV ARG Merval,45.4658,0.4784,8,,,,
+p,Chimpay Retorno Total,Chimpay,RM y Otros ARS,44.7421,0.6833,6,,,,
+p,Puente Acciones Argentinas,Puente,RV ARG Merval,44.6172,0.4483,8,,,,
+p,Novus Renta Variable,Novus,RV ARG Merval,44.1449,0.4631,9,,,,
+p,Axis S&C Argentina Absolute Return,Axis,RM y Otros ARS,43.8105,0.7101,7,,,,
+p,Balanz Acciones,Balanz,RV ARG Merval,42.7495,0.4508,7,,,,
+p,gForce MSCI MERVAL FCIA ETF,Galicia,RV ARG Merval,42.7339,0.4444,8,,,,

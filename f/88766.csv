@@ -1,0 +1,85 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Puente Renta Fija Pesos I,,,,,,,,
+m,gerente,Puente Asset Management S.A.,,,,,,,,
+m,depositaria,Banco Comafi S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF ARS Disc,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-20,,,,,,,,
+m,dias,13,,,,,,,,
+m,fecha_anterior,2026-11-05,,,,,,,,
+m,pn,57527416319,,,,,,,,
+m,aum_planilla,57527416319,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-02 19:36,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/88766,,,,,,,,
+m,n_especies,27,,,,,,,,
+m,activos_pn,100.18,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,5.33,,,,,,,,
+m,top1,17.74,,,,,,,,
+m,top5,43,,,,,,,,
+m,top10,65.58,,,,,,,,
+m,hhi_especies,678.0528,,,,,,,,
+m,n_emisores,18,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,28.4,,,,,,,,
+m,hhi_emisores,1381.0988,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Subsoberano,42.03,11,,,,,,,
+t,Soberano,28.4,6,,,,,,,
+t,ON,19.44,6,,,,,,,
+t,Pase,5.25,1,,,,,,,
+t,Otro título de deuda,3.49,1,,,,,,,
+t,Fideicomiso financiero,1.47,1,,,,,,,
+t,Caución,0.08,1,,,,,,,
+c,ARS,98.69,,,,,,,,
+c,sin dato,1.47,,,,,,,,
+r,Disponibilidades,,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,93.38,,,,,,,,
+r,Operaciones a Plazo en Peso Argentina,5.33,,,,,,,,
+r,Certificados de Participacion Argentina,1.47,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.18,,,,,,,,
+e,Letra Prov Chaco BLE27,Subsoberano,Prov. Chaco,ARS,17.74,10205363655,17.77,-0.03,Titulos de Deuda en Peso Argentina,4
+e,Bono del Tesoro Nacional TMG28,Soberano,Tesoro Nacional,ARS,7.56,4349072674,7.65,-0.09,Titulos de Deuda en Peso Argentina,55
+e,ON NBD Chaco Clase 1,ON,NBD Chaco,ARS,6.5,3739282061,6.48,0.02,Titulos de Deuda en Peso Argentina,12
+e,Bono Prov Cordoba 030235,Subsoberano,Prov. Cordoba,ARS,5.95,3422881271,5.63,0.32,Titulos de Deuda en Peso Argentina,29
+e,Pase Colocador ARS BYMA,Pase,Pase BYMA,ARS,5.25,3020189357,,5.25,Operaciones a Plazo en Peso Argentina,14
+e,Bono del Tesoro Nacional T31Y7,Soberano,Tesoro Nacional,ARS,4.55,2617497443,4.59,-0.04,Titulos de Deuda en Peso Argentina,73
+e,Bono Boncer 2028 TZXM8,Soberano,Tesoro Nacional,ARS,4.53,2605991959,4.6,-0.07,Titulos de Deuda en Peso Argentina,77
+e,ON CNH Arg. C12,ON,CNH Arg,ARS,4.52,2600239218,4.24,0.28,Titulos de Deuda en Peso Argentina,9
+e,Bono Dual TXMD9,Soberano,Tesoro Nacional,ARS,4.52,2600239218,4.62,-0.1,Titulos de Deuda en Peso Argentina,57
+e,Bono Boncer TXMJ9,Soberano,Tesoro Nacional,ARS,4.46,2565722768,4.58,-0.12,Titulos de Deuda en Peso Argentina,47
+e,Letra Prov Rio Negro S1 240927,Subsoberano,Prov. Rio Negro,ARS,4.45,2559970026,4.53,-0.08,Titulos de Deuda en Peso Argentina,9
+e,ON Banco Prov Clase 7,ON,Banco Provincia,ARS,3.98,2289591169,4.55,-0.57,Titulos de Deuda en Peso Argentina,16
+e,Bono Banco Prov T Fuego S1,Otro título de deuda,Bono Banco Prov T Fuego,ARS,3.49,2007706830,,3.49,Titulos de Deuda en Peso Argentina,9
+e,Letra Prov Chubut S121 C1,Subsoberano,Prov. Chubut,ARS,3.35,1927168447,3.34,0.01,Titulos de Deuda en Peso Argentina,7
+e,Letra Prov Bs As PBA28,Subsoberano,Prov. Buenos Aires,ARS,3.21,1846630064,3.25,-0.04,Titulos de Deuda en Peso Argentina,28
+e,Lecap S29E7,Soberano,Tesoro Nacional,ARS,2.78,1599262174,2.79,-0.01,Titulos de Deuda en Peso Argentina,133
+e,Bono Muni Guaymallen S1,Subsoberano,Muni. Guaymallen,ARS,2.53,1455443633,,2.53,Titulos de Deuda en Peso Argentina,10
+e,Letra Muni Cordoba S53,Subsoberano,Muni. Cordoba,ARS,2.06,1185064776,2.09,-0.03,Titulos de Deuda en Peso Argentina,17
+e,ON Grupo ST C18,ON,Grupo ST,ARS,1.77,1018235269,1.77,0,Titulos de Deuda en Peso Argentina,14
+e,ON Central Puerto Clase F,ON,Central Puerto,ARS,1.75,1006729786,1.64,0.11,Titulos de Deuda en Peso Argentina,16
+e,FF Infraestructura Elec 14,Fideicomiso financiero,Infraestructura Elec,,1.47,845653020,1.61,-0.14,Certificados de Participacion Argentina,9
+e,ON Mirgor Clase 7,ON,Mirgor,ARS,0.92,529252230,0.92,0,Titulos de Deuda en Peso Argentina,7
+e,Letra Prov Chaco BL2D6,Subsoberano,Prov. Chaco,ARS,0.91,523499489,0.91,0,Titulos de Deuda en Peso Argentina,7
+e,Bono Muni Cordoba S1 26032027,Subsoberano,Muni. Cordoba,ARS,0.81,465972072,1.59,-0.78,Titulos de Deuda en Peso Argentina,20
+e,Letra Prov Chubut S123 C1,Subsoberano,Prov. Chubut,ARS,0.69,396939173,0.69,0,Titulos de Deuda en Peso Argentina,13
+e,Letra Prov Chubut S122 C1,Subsoberano,Prov. Chubut,ARS,0.33,189840474,0.33,0,Titulos de Deuda en Peso Argentina,11
+e,Caucion Colocadora $ Merval,Caución,Caución Merval,ARS,0.08,46021933,2.86,-2.78,Operaciones a Plazo en Peso Argentina,146
+b,Lecap S13N6,1.92,Soberano,,,,,,,
+b,Letra Prov Chaco BLN26,0.4,Subsoberano,,,,,,,
+p,CYC Pesos Renta Fija,CYC,RF ARS Disc,22.5736,0.2292,6,,,,
+p,Galileo Multimercado VII,Delta,RF ARS Disc,18.4622,0.1926,4,,,,
+p,Pellegrini Renta Fija III,Pellegrini,T+1,18.1616,0.185,4,,,,
+p,GMC Retorno Total III,GMC,RM y Otros ARS,16.0334,0.1736,6,,,,
+p,Pellegrini Crecimiento,Pellegrini,RF ARS CER,15.6876,0.1123,4,,,,
+p,Pellegrini Renta Fija Plus,Pellegrini,RF MULT Disc,15.641,0.1442,4,,,,
+p,Valiant Renta Fija,Valiant,T+1,15.5551,0.1451,3,,,,
+p,Mills M1000 Balanceado Pesos,Mills Capital,RM y Otros ARS,15.25,0.1539,3,,,,

@@ -1,0 +1,58 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,MEGAQM Pesos,,,,,,,,
+m,gerente,MEGA QM S.A.,,,,,,,,
+m,depositaria,Banco de Servicios y Transacciones S.A. (BST),,,,,,,,
+m,clasificacion,Plazo Fijo,,,,,,,,
+m,subtipo,MM ARS Clásico,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-20,,,,,,,,
+m,dias,13,,,,,,,,
+m,fecha_anterior,2026-11-05,,,,,,,,
+m,pn,580733790692,,,,,,,,
+m,aum_planilla,580733790692,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-02 19:36,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63693,,,,,,,,
+m,n_especies,10,,,,,,,,
+m,activos_pn,99.94,,,,,,,,
+m,pasivos_cnv,0.06,,,,,,,,
+m,liquidez,33.05,,,,,,,,
+m,top1,22,,,,,,,,
+m,top5,66.95,,,,,,,,
+m,top10,85.32,,,,,,,,
+m,hhi_especies,1088.0146,,,,,,,,
+m,n_emisores,10,,,,,,,,
+m,emisor_top,Banco Nacion,,,,,,,,
+m,emisor_top_pct,22,,,,,,,,
+m,hhi_emisores,1088.0146,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Plazo fijo,66.89,8,,,,,,,
+t,Caución,18.43,2,,,,,,,
+c,ARS,85.32,,,,,,,,
+r,Disponibilidades,14.62,,,,,,,,
+r,Operaciones a Plazo en Peso Argentina,85.32,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,0.06,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),-0.06,,,,,,,,
+e,Pzo Fi $ Bco Nacion,Plazo fijo,Banco Nacion,ARS,22,127761433952,23.48,-1.48,Operaciones a Plazo en Peso Argentina,76
+e,Caucion Colocadora $ BYMA,Caución,Caución BYMA,ARS,14.64,85019426957,8.63,6.01,Operaciones a Plazo en Peso Argentina,49
+e,Pzo Fi $ Bco BBVA,Plazo fijo,Banco BBVA,ARS,10.65,61848148709,9.91,0.74,Operaciones a Plazo en Peso Argentina,42
+e,Pzo Fi $ Bco Galicia,Plazo fijo,Banco Galicia,ARS,10.11,58712186239,11.41,-1.3,Operaciones a Plazo en Peso Argentina,60
+e,Pzo Fi $ ICBC,Plazo fijo,ICBC,ARS,9.55,55460077011,21.55,-12,Operaciones a Plazo en Peso Argentina,30
+e,Pzo Fi $ Bco Cordoba,Plazo fijo,Banco Cordoba,ARS,5.72,33217972828,1.72,4,Operaciones a Plazo en Peso Argentina,43
+e,Pzo Fi $ Bco Santander Ri,Plazo fijo,Banco Santander Ri,ARS,5.23,30372377253,5.4,-0.17,Operaciones a Plazo en Peso Argentina,59
+e,Caucion Colocadora $ MAE,Caución,Caución MAE,ARS,3.79,22009810667,,3.79,Operaciones a Plazo en Peso Argentina,12
+e,Pzo Fi $ Bco Patagonia,Plazo fijo,Banco Patagonia,ARS,2.77,16086326002,,2.77,Operaciones a Plazo en Peso Argentina,52
+e,Pzo Fi $ Nvo Bco Chaco,Plazo fijo,Nvo Bco Chaco,ARS,0.86,4994310600,1.08,-0.22,Operaciones a Plazo en Peso Argentina,13
+p,Pionero Pesos Plus,Macro,MM ARS Clásico,71.1998,0.858,8,,,,
+p,IAM Ahorro Pesos,BIND,MM ARS Clásico,64.4902,0.8506,7,,,,
+p,Fima Premium,Galicia,MM ARS Clásico,58.2906,0.7517,7,,,,
+p,Stonex Pesos,StoneX,MM ARS Clásico,57.7066,0.7922,4,,,,
+p,Unico Liquidez Pesos,Comafi,MM ARS Clásico,54.3104,0.6291,6,,,,
+p,Toronto Trust Ahorro,Investis,MM ARS Clásico,54.2561,0.6219,6,,,,
+p,Lombard Renta en Pesos,Patagonia,MM ARS Clásico,53.8268,0.6879,9,,,,
+p,Super Ahorro $,Santander,MM ARS Clásico,52.6502,0.7113,6,,,,

@@ -1,0 +1,88 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Chaco Abierto Ahorro,,,,,,,,
+m,gerente,Nuevo Chaco Fondos S.A.S.G.F.C.I.,,,,,,,,
+m,depositaria,Nuevo Banco del Chaco S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,T+1,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-20,,,,,,,,
+m,dias,13,,,,,,,,
+m,fecha_anterior,2026-11-05,,,,,,,,
+m,pn,25188908405,,,,,,,,
+m,aum_planilla,25188908405,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-02 20:06,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63927,,,,,,,,
+m,n_especies,32,,,,,,,,
+m,activos_pn,99.24,,,,,,,,
+m,pasivos_cnv,0.76,,,,,,,,
+m,liquidez,0.62,,,,,,,,
+m,top1,19.64,,,,,,,,
+m,top5,50.81,,,,,,,,
+m,top10,74.43,,,,,,,,
+m,hhi_especies,799.1533,,,,,,,,
+m,n_emisores,21,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,77.72,,,,,,,,
+m,hhi_emisores,6083.3295,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,77.72,11,,,,,,,
+t,ON,16.01,18,,,,,,,
+t,Subsoberano,2.42,1,,,,,,,
+t,Fideicomiso financiero,1.29,1,,,,,,,
+t,Otro título de deuda,1.19,1,,,,,,,
+c,ARS,97.34,,,,,,,,
+c,sin dato,1.29,,,,,,,,
+r,Disponibilidades,0.62,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,97.33,,,,,,,,
+r,Certificados de Participacion Argentina,1.29,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,0.76,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),-0.76,,,,,,,,
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,19.64,4947101611,20.53,-0.89,Titulos de Deuda en Peso Argentina,246
+e,Letra Tesoro Nac T30A7,Soberano,Tesoro Nacional,ARS,8.87,2234256175,9.44,-0.57,Titulos de Deuda en Peso Argentina,104
+e,Bono Boncer TZXS7,Soberano,Tesoro Nacional,ARS,8.05,2027707127,8.55,-0.5,Titulos de Deuda en Peso Argentina,152
+e,Bono del Tesoro Nacional TMG27,Soberano,Tesoro Nacional,ARS,7.35,1851384768,7.78,-0.43,Titulos de Deuda en Peso Argentina,67
+e,Bono Boncer TZX28,Soberano,Tesoro Nacional,ARS,6.9,1738034680,7.47,-0.57,Titulos de Deuda en Peso Argentina,127
+e,Bono del Tesoro Nacional T31Y7,Soberano,Tesoro Nacional,ARS,6.24,1571787884,,6.24,Titulos de Deuda en Peso Argentina,73
+e,Bono del Tesoro Nacional T15E7,Soberano,Tesoro Nacional,ARS,4.94,1244332075,5.23,-0.29,Titulos de Deuda en Peso Argentina,136
+e,ON NBD Chaco Clase 1,ON,NBD Chaco,ARS,4.19,1055415262,4.43,-0.24,Titulos de Deuda en Peso Argentina,12
+e,Bono Boncer TZXD7,Soberano,Tesoro Nacional,ARS,4.16,1047858590,4.45,-0.29,Titulos de Deuda en Peso Argentina,168
+e,Letra Tamar TEM TMF27,Soberano,Tesoro Nacional,ARS,4.09,1030226354,4.34,-0.25,Titulos de Deuda en Peso Argentina,155
+e,Bono Dual TTD26,Soberano,Tesoro Nacional,ARS,3.89,979848537,4.12,-0.23,Titulos de Deuda en Peso Argentina,81
+e,Letra Tamar TEM M30A7,Soberano,Tesoro Nacional,ARS,3.59,904281812,,3.59,Titulos de Deuda en Peso Argentina,103
+e,Letra Prov Chaco BLE27,Subsoberano,Prov. Chaco,ARS,2.42,609571583,2.56,-0.14,Titulos de Deuda en Peso Argentina,4
+e,ON Mercado Pago C7,ON,Mercado Pago,ARS,2.13,536523749,2.25,-0.12,Titulos de Deuda en Peso Argentina,17
+e,ON Banco Nacion Argentina Clase 1,ON,Banco Nacion Argentina,ARS,2,503778168,2.12,-0.12,Titulos de Deuda en Peso Argentina,61
+e,ON Bco Serv Transac C27,ON,Banco Serv Transac,ARS,1.63,410579207,1.73,-0.1,Titulos de Deuda en Peso Argentina,12
+e,ON Credito Directo C31,ON,Credito Directo,ARS,1.33,335012482,1.41,-0.08,Titulos de Deuda en Peso Argentina,14
+e,FF Infraestructura Elec 14,Fideicomiso financiero,Infraestructura Elec,,1.29,324936918,1.48,-0.19,Certificados de Participacion Argentina,9
+e,Bono Banco Prov T Fuego S1,Otro título de deuda,Bono Banco Prov T Fuego,ARS,1.19,299748010,,1.19,Titulos de Deuda en Peso Argentina,9
+e,ON GEMSA 18,ON,GEMSA,ARS,1.07,269521320,1.14,-0.07,Titulos de Deuda en Peso Argentina,9
+e,ON P. Aconcagua Energia C20,ON,P. Aconcagua Energia,ARS,0.95,239294630,1,-0.05,Titulos de Deuda en Peso Argentina,9
+e,ON Rombo Cia Fciera S67,ON,Rombo Cia Fciera,ARS,0.82,206549049,0.86,-0.04,Titulos de Deuda en Peso Argentina,11
+e,ON Angel Estrada C18,ON,Angel Estrada,ARS,0.63,158690123,0.67,-0.04,Titulos de Deuda en Peso Argentina,10
+e,ON GEMSA y CTR C43,ON,GEMSA y CTR,ARS,0.47,118387870,0.51,-0.04,Titulos de Deuda en Peso Argentina,52
+e,ON Club Atletico River Plate S1,ON,Club Atletico River Plate,ARS,0.23,57934489,0.24,-0.01,Titulos de Deuda en Peso Argentina,16
+e,ON Red Surcos S12 Clase C,ON,Red Surcos,ARS,0.21,52896708,0.22,-0.01,Titulos de Deuda en Peso Argentina,5
+e,ON Sanatorio Chaco S1 CA,ON,Sanatorio Chaco,ARS,0.12,30226690,0.13,-0.01,Titulos de Deuda en Peso Argentina,3
+e,ON Pyme Gar. Gualok S1 CB,ON,Pyme Gar. Gualok,ARS,0.07,17632236,0.08,-0.01,Titulos de Deuda en Peso Argentina,2
+e,ON Sanatorio Chaco S1 CB,ON,Sanatorio Chaco,ARS,0.06,15113345,0.07,-0.01,Titulos de Deuda en Peso Argentina,2
+e,ON CRE-NOR S1,ON,CRE-NOR,ARS,0.05,12594454,0.05,0,Titulos de Deuda en Peso Argentina,4
+e,ON PyME CNV GAR Biamaq S1 CA,ON,PyME CNV GAR Biamaq,ARS,0.03,7556673,0.03,0,Titulos de Deuda en Peso Argentina,4
+e,ON Los Nogales S1 CA,ON,Los Nogales,ARS,0.02,5037782,0.04,-0.02,Titulos de Deuda en Peso Argentina,6
+b,Pase Colocador ARS MAE,3.39,Pase,,,,,,,
+b,Letra Prov Chaco BLN26,2.27,Subsoberano,,,,,,,
+b,ON BACS Clase 19,0.9,ON,,,,,,,
+p,SBS Patrimonio VIII,SBS,RF ARS Disc,49.6332,0.7909,6,,,,
+p,Bull Market Ahorro Balanceado II,Bull Market,RF MULT Disc,47.5048,0.669,6,,,,
+p,CMA Estrategia Pesos,Capital Mark..,RF MULT Disc,44.9491,0.6703,6,,,,
+p,Toronto Trust Estrategico,Investis,RF ARS Disc,43.6555,0.5929,6,,,,
+p,Valiant Renta Fija,Valiant,T+1,42.9396,0.7044,7,,,,
+p,Balanz Performance XI,Balanz,RF ARS Disc,41.4563,0.6038,7,,,,
+p,Valiant Renta Fija Balanceado VI,Valiant,RF ARS Lecap,40.5353,0.6988,4,,,,
+p,Galileo Estrategia,Delta,RF ARS Disc,40.0913,0.6442,6,,,,

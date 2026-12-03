@@ -1,0 +1,66 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,MEGAQM Renta Dólares,,,,,,,,
+m,gerente,MEGA QM S.A.,,,,,,,,
+m,depositaria,Banco Comafi S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF USD CP,,,,,,,,
+m,moneda_fondo,Dolar Estadounidense,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-20,,,,,,,,
+m,dias,13,,,,,,,,
+m,fecha_anterior,2026-11-05,,,,,,,,
+m,pn,14381227,,,,,,,,
+m,aum_planilla,14381227,,,,,,,,
+m,dif_pn_aum,-0,,,,,,,,
+m,relevado,2026-12-02 20:06,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/80500,,,,,,,,
+m,n_especies,14,,,,,,,,
+m,activos_pn,99.93,,,,,,,,
+m,pasivos_cnv,0.07,,,,,,,,
+m,liquidez,20.88,,,,,,,,
+m,top1,29.06,,,,,,,,
+m,top5,83.35,,,,,,,,
+m,top10,96.57,,,,,,,,
+m,hhi_especies,1697.1615,,,,,,,,
+m,n_emisores,14,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,29.06,,,,,,,,
+m,hhi_emisores,1697.1615,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,ON,48.01,10,,,,,,,
+t,Soberano,29.06,1,,,,,,,
+t,Caución,20.87,1,,,,,,,
+t,FCI,1.99,2,,,,,,,
+c,USD,99.93,,,,,,,,
+r,Disponibilidades,0.01,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,77.06,,,,,,,,
+r,Operaciones a Plazo en Dolar Estadounidense,20.87,,,,,,,,
+r,Certificados de Participacion Argentina,1.99,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,0.07,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),-0.07,,,,,,,,
+e,Bono del Tesoro Nacional AO27,Soberano,Tesoro Nacional,USD,29.06,4179184,29.58,-0.52,Titulos de Deuda en Dolar Estadounidense,86
+e,Caucion Colocadora U$S BYMA,Caución,Caución BYMA,USD,20.87,3001362,20.98,-0.11,Operaciones a Plazo en Dolar Estadounidense,31
+e,ON YPF Clase 38,ON,YPF,USD,12.14,1745881,12.19,-0.05,Titulos de Deuda en Dolar Estadounidense,28
+e,ON BBVA Frances Cl 45,ON,BBVA Frances,USD,10.79,1551734,10.84,-0.05,Titulos de Deuda en Dolar Estadounidense,11
+e,ON Tarj Naranja C67 S2,ON,Tarj Naranja,USD,10.49,1508591,10.67,-0.18,Titulos de Deuda en Dolar Estadounidense,22
+e,ON Arcor Clase 26,ON,Arcor,USD,4.23,608325.8873,4.25,-0.02,Titulos de Deuda en Dolar Estadounidense,19
+e,ON Banco de Valores C4,ON,Banco de Valores,USD,2.83,406988.7142,2.84,-0.01,Titulos de Deuda en Dolar Estadounidense,12
+e,ON Banco Comafi C21,ON,Banco Comafi,USD,2.79,401236.2235,2.8,-0.01,Titulos de Deuda en Dolar Estadounidense,14
+e,FCI IAM Liquidez en Dólares - Clase B,FCI,IAM Liquidez en Dólares,USD,1.93,277557.6743,1.7,0.23,Certificados de Participacion Argentina,12
+e,ON Telecom C25,ON,Telecom,USD,1.44,207089.6638,1.44,0,Titulos de Deuda en Dolar Estadounidense,15
+e,ON ICBC Clase 6 220527,ON,ICBC,USD,1.4,201337.1731,1.42,-0.02,Titulos de Deuda en Dolar Estadounidense,19
+e,ON Pan American C42,ON,Pan American,USD,1.06,152441.0025,1.07,-0.01,Titulos de Deuda en Dolar Estadounidense,16
+e,ON Diesel Lange S1,ON,Diesel Lange,USD,0.84,120802.3039,0.85,-0.01,Titulos de Deuda en Dolar Estadounidense,10
+e,FCI Adcap Ahorro Dólares - Clase E,FCI,Adcap Ahorro Dólares,USD,0.06,8628.736,1.52,-1.46,Certificados de Participacion Argentina,38
+p,Pionero Dólar Gestión,Macro,RF USD Disc,40.4413,0.6878,3,,,,
+p,Argenfunds Renta Crecimiento,Argenfunds,RF USD Disc,37.9856,0.6026,5,,,,
+p,MAF Mix I,Mariva,RF USD Disc,35.1546,0.5537,3,,,,
+p,Novus Ahorro Dólares,Novus,RF USD Disc,30.4813,0.4504,2,,,,
+p,Pionero Renta Dólar Estrategia,Macro,RF USD GL Inc ARG,30.3143,0.4889,3,,,,
+p,Alpha Renta Capital Dólar,ICBC,RF USD Disc,29.0804,0.5464,1,,,,
+p,FBA Renta Fija Dólar Plus I,BBVA,RF USD Disc,29.0804,0.485,1,,,,
+p,Wise Capital Global Markets,Wise,RF USD GL Inc ARG,29.0804,0.4147,1,,,,

@@ -1,0 +1,68 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Allaria Unicred Cobertura,,,,,,,,
+m,gerente,Allaria Fondos Administrados S.G.F.C.I.S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF MULT Disc,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-20,,,,,,,,
+m,dias,13,,,,,,,,
+m,fecha_anterior,2026-11-05,,,,,,,,
+m,pn,1211892898,,,,,,,,
+m,aum_planilla,1211892898,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-02 20:35,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/83622,,,,,,,,
+m,n_especies,16,,,,,,,,
+m,activos_pn,101.26,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.04,,,,,,,,
+m,top1,26.89,,,,,,,,
+m,top5,79.8,,,,,,,,
+m,top10,98.3,,,,,,,,
+m,hhi_especies,1553.7068,,,,,,,,
+m,n_emisores,5,,,,,,,,
+m,emisor_top,Schroder Liquidez,,,,,,,,
+m,emisor_top_pct,0.41,,,,,,,,
+m,hhi_emisores,0.1701,,,,,,,,
+m,sin_emisor_pct,100.73,,,,,,,,
+t,Pagaré,73.84,10,,,,,,,
+t,Cheque,26.89,1,,,,,,,
+t,FCI,0.49,5,,,,,,,
+c,ARS,100.73,,,,,,,,
+c,sin dato,0.49,,,,,,,,
+r,Disponibilidades,0.04,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,100.73,,,,,,,,
+r,Certificados de Participacion Argentina,0.49,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),1.26,,,,,,,,
+e,Cheque #UCE280870001,Cheque,,ARS,26.89,325878000,,26.89,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UMV080770012,Pagaré,,ARS,15.38,186389128,32.4,-17.02,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UMV110170002,Pagaré,,ARS,15.15,183601774,31.93,-16.78,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UMV110470001,Pagaré,,ARS,15.15,183601774,31.93,-16.78,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UMV300470031,Pagaré,,ARS,7.23,87619856,,7.23,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UMV060470028,Pagaré,,ARS,5.74,69562652,,5.74,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UMV240470003,Pagaré,,ARS,4.68,56716588,,4.68,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UMV090470025,Pagaré,,ARS,2.93,35508462,,2.93,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UMV100770007,Pagaré,,ARS,2.6,31509215,5.48,-2.88,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UMV020470004,Pagaré,,ARS,2.55,30903269,,2.55,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UMV250370030,Pagaré,,ARS,2.43,29448997,,2.43,Titulos de Deuda en Peso Argentina,1
+e,FCI Schroder Liquidez - Clase B,FCI,Schroder Liquidez,,0.41,4968761,,0.41,Certificados de Participacion Argentina,52
+e,FCI ST Zero - Clase B,FCI,ST Zero,,0.03,363567.8693,0.42,-0.39,Certificados de Participacion Argentina,16
+e,FCI MEGAQM Pesos - Clase B,FCI,MEGAQM Pesos,,0.03,363567.8693,0.06,-0.03,Certificados de Participacion Argentina,96
+e,FCI SBS Ahorro Pesos Cl B,FCI,SBS Ahorro Pesos Cl B,,0.01,121189.2898,0.02,-0.01,Certificados de Participacion Argentina,43
+e,FCI Cocos Ahorro - Clase C,FCI,Cocos Ahorro,,0.01,121189.2898,0.03,-0.02,Certificados de Participacion Argentina,37
+b,FCI Adcap Ahorro Pesos - Clase C,0.12,FCI,,,,,,,
+p,SBS Desarrollo Infraestructura,SBS,INFRA,0.4347,0.0012,2,,,,
+p,MAF Ahorro Plus,Mariva,RF ARS Lecap,0.4347,0.0011,2,,,,
+p,Super Bonos,Santander,RF USD Linked,0.4347,0.0002,2,,,,
+p,Superfondo Renta Fija,Santander,RF ARS CER,0.4347,0.0002,2,,,,
+p,Fima Ahorro Pesos,Galicia,T+1,0.4347,0.0002,2,,,,
+p,Adcap Balanceado VII,Adcap,RF ARS Disc,0.4248,0.0029,3,,,,
+p,MAF Abierto Pymes,Mariva,PYME,0.415,0.0037,2,,,,
+p,SBS Gestion Renta Fija,SBS,T+1,0.4149,0.0006,2,,,,

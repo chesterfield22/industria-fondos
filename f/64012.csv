@@ -1,0 +1,83 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,FBA Renta Fija Dólar I,,,,,,,,
+m,gerente,BBVA Asset Management Argentina S.A.U.S.G.F.C.I.,,,,,,,,
+m,depositaria,BBVA Argentina S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF USD GL Inc ARG,,,,,,,,
+m,moneda_fondo,Dolar Estadounidense,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-20,,,,,,,,
+m,dias,13,,,,,,,,
+m,fecha_anterior,2026-11-05,,,,,,,,
+m,pn,301242356,,,,,,,,
+m,aum_planilla,301242356,,,,,,,,
+m,dif_pn_aum,-0,,,,,,,,
+m,relevado,2026-12-02 19:36,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/64012,,,,,,,,
+m,n_especies,30,,,,,,,,
+m,activos_pn,99.35,,,,,,,,
+m,pasivos_cnv,0.65,,,,,,,,
+m,liquidez,46.04,,,,,,,,
+m,top1,18.26,,,,,,,,
+m,top5,40.14,,,,,,,,
+m,top10,55.96,,,,,,,,
+m,hhi_especies,528.2184,,,,,,,,
+m,n_emisores,18,,,,,,,,
+m,emisor_top,Caución Merval,,,,,,,,
+m,emisor_top_pct,18.26,,,,,,,,
+m,hhi_emisores,759.9036,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,ON,32.18,25,,,,,,,
+t,Caución,18.26,1,,,,,,,
+t,Soberano exterior,15.33,3,,,,,,,
+t,Plazo fijo,5.81,1,,,,,,,
+c,USD,71.58,,,,,,,,
+r,Disponibilidades,27.78,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,47.5,,,,,,,,
+r,Operaciones a Plazo en Dolar Estadounidense,24.07,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,0.65,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),-0.65,,,,,,,,
+e,Caucion Colocadora U$S Merval,Caución,Caución Merval,USD,18.26,55006854,18.44,-0.18,Operaciones a Plazo en Dolar Estadounidense,49
+e,US Treasury Bill 210127,Soberano exterior,Tesoro EE.UU.,USD,6.76,20363983,6.82,-0.06,Titulos de Deuda en Dolar Estadounidense,5
+e,Pzo Fi U$S Bco Nacion,Plazo fijo,Banco Nacion,USD,5.81,17502181,10.06,-4.25,Operaciones a Plazo en Dolar Estadounidense,41
+e,ON Banco de Galicia 33 BYZ1O,ON,Banco de Galicia,USD,5,15062118,5.08,-0.08,Titulos de Deuda en Dolar Estadounidense,18
+e,US Treasury Bill 271126,Soberano exterior,Tesoro EE.UU.,USD,4.31,12983546,4.35,-0.04,Titulos de Deuda en Dolar Estadounidense,7
+e,US Treasury Bill 110327,Soberano exterior,Tesoro EE.UU.,USD,4.26,12832924,4.3,-0.04,Titulos de Deuda en Dolar Estadounidense,1
+e,ON YPF 210727,ON,YPF,USD,4.14,12471434,4.21,-0.07,Titulos de Deuda en Dolar Estadounidense,13
+e,ON YPF Clase 38,ON,YPF,USD,2.94,8856525,2.96,-0.02,Titulos de Deuda en Dolar Estadounidense,28
+e,ON ICBC Clase 9 280827,ON,ICBC,USD,2.68,8073295,2.72,-0.04,Titulos de Deuda en Dolar Estadounidense,13
+e,ON ICBC Clase 6 220527,ON,ICBC,USD,1.8,5422362,1.84,-0.04,Titulos de Deuda en Dolar Estadounidense,19
+e,ON Banco de Galicia 32 BYY2O,ON,Banco de Galicia,USD,1.69,5090996,1.71,-0.02,Titulos de Deuda en Dolar Estadounidense,13
+e,ON Tarj Naranja C67 S2,ON,Tarj Naranja,USD,1.66,5000623,1.7,-0.04,Titulos de Deuda en Dolar Estadounidense,22
+e,ON YPF Clase 32,ON,YPF,USD,1.5,4518635,1.52,-0.02,Titulos de Deuda en Dolar Estadounidense,16
+e,ON Banco Comafi C18,ON,Banco Comafi,USD,1.49,4488511,1.5,-0.01,Titulos de Deuda en Dolar Estadounidense,12
+e,ON Bco Patagonia Cl 5,ON,Banco Patagonia,USD,1.32,3976399,1.34,-0.02,Titulos de Deuda en Dolar Estadounidense,13
+e,ON Banco Hipotecario C15,ON,Banco Hipotecario,USD,1.2,3614908,1.22,-0.02,Titulos de Deuda en Dolar Estadounidense,18
+e,ON Pan American C42,ON,Pan American,USD,1.1,3313666,1.12,-0.02,Titulos de Deuda en Dolar Estadounidense,16
+e,ON Telecom C29,ON,Telecom,USD,0.88,2650933,0.9,-0.02,Titulos de Deuda en Dolar Estadounidense,7
+e,ON Banco Hipotecario C14,ON,Banco Hipotecario,USD,0.68,2048448,0.68,0,Titulos de Deuda en Dolar Estadounidense,19
+e,ON Banco Comafi C21,ON,Banco Comafi,USD,0.6,1807454,0.61,-0.01,Titulos de Deuda en Dolar Estadounidense,14
+e,ON Bco Provincia Cl 5 PVC5O,ON,Banco Provincia,USD,0.54,1626709,0.55,-0.01,Titulos de Deuda en Dolar Estadounidense,17
+e,ON Telecom C25,ON,Telecom,USD,0.51,1536336,0.52,-0.01,Titulos de Deuda en Dolar Estadounidense,15
+e,ON Bco CMF Serie 20,ON,Banco CMF,USD,0.36,1084472,0.37,-0.01,Titulos de Deuda en Dolar Estadounidense,12
+e,ON Banco Comafi C26,ON,Banco Comafi,USD,0.35,1054348,0.36,-0.01,Titulos de Deuda en Dolar Estadounidense,11
+e,ON Cresud Clase 52,ON,Cresud,USD,0.34,1024224,0.34,0,Titulos de Deuda en Dolar Estadounidense,13
+e,ON Arcor Clase 26,ON,Arcor,USD,0.34,1024224,0.34,0,Titulos de Deuda en Dolar Estadounidense,19
+e,ON YPF Luz C17,ON,YPF Luz,USD,0.34,1024224,0.34,0,Titulos de Deuda en Dolar Estadounidense,4
+e,ON Supervielle Clase X,ON,Supervielle,USD,0.33,994099.7742,0.34,-0.01,Titulos de Deuda en Dolar Estadounidense,18
+e,ON Banco Comafi C24,ON,Banco Comafi,USD,0.22,662733.1828,0.22,0,Titulos de Deuda en Dolar Estadounidense,9
+e,ON Supervielle Clase V,ON,Supervielle,USD,0.17,512112.0049,0.17,0,Titulos de Deuda en Dolar Estadounidense,12
+b,ON Banco de Galicia 30 BYCXD,1.38,ON,,,,,,,
+b,ON Pan Amer. Energy C 12,0.06,ON,,,,,,,
+p,Balanz Capital Estrategia I USD,Balanz,RF USD CP,37.4112,0.6642,24,,,,
+p,SBS Liquidez USD,SBS,MM USD Clásico,33.6267,0.7731,2,,,,
+p,Alpha Dólar,ICBC,MM USD Clásico,33.6267,0.7133,2,,,,
+p,Consultatio Liquidez Dólar,Consultatio,MM USD Clásico,33.6267,0.6854,2,,,,
+p,Novus Dólar MM,Novus,MM USD Clásico,33.6267,0.6463,2,,,,
+p,Ciclo Nova Corto Plazo Dólar,Ciclo Nova,MM USD Clásico,33.6267,0.6431,2,,,,
+p,Superfondo Ahorro en Dólares,Santander,MM USD Clásico,33.6267,0.6394,2,,,,
+p,Puente Liquidez Dólares,Puente,MM USD Clásico,33.6267,0.627,2,,,,

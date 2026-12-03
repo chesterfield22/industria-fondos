@@ -1,0 +1,80 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Delta Ahorro Plus,,,,,,,,
+m,gerente,Delta Asset Management S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,T+1,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-20,,,,,,,,
+m,dias,13,,,,,,,,
+m,fecha_anterior,2026-11-05,,,,,,,,
+m,pn,67911615588,,,,,,,,
+m,aum_planilla,67911615587,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-02 19:36,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63558,,,,,,,,
+m,n_especies,23,,,,,,,,
+m,activos_pn,100.2,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.03,,,,,,,,
+m,top1,21.26,,,,,,,,
+m,top5,65.99,,,,,,,,
+m,top10,89.78,,,,,,,,
+m,hhi_especies,1117.8038,,,,,,,,
+m,n_emisores,11,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,76.64,,,,,,,,
+m,hhi_emisores,6050.9052,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,76.64,9,,,,,,,
+t,Subsoberano,16.41,5,,,,,,,
+t,ON,4.98,8,,,,,,,
+t,FCI,2.15,1,,,,,,,
+c,ARS,98.03,,,,,,,,
+c,sin dato,2.15,,,,,,,,
+r,Disponibilidades,0.03,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,98.02,,,,,,,,
+r,Certificados de Participacion Argentina,2.15,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.2,,,,,,,,
+e,Bono Boncer TZXD7,Soberano,Tesoro Nacional,ARS,21.26,14438009474,21.53,-0.27,Titulos de Deuda en Peso Argentina,168
+e,Bono del Tesoro Nacional TML27,Soberano,Tesoro Nacional,ARS,15.07,10234280469,12.08,2.99,Titulos de Deuda en Peso Argentina,132
+e,Bono del Tesoro Nacional TZXO7,Soberano,Tesoro Nacional,ARS,11.05,7504233522,1.57,9.48,Titulos de Deuda en Peso Argentina,97
+e,Boncer TZXY7,Soberano,Tesoro Nacional,ARS,9.89,6716458782,10.11,-0.22,Titulos de Deuda en Peso Argentina,70
+e,Letra Tamar TEM M30A7,Soberano,Tesoro Nacional,ARS,8.72,5921892879,,8.72,Titulos de Deuda en Peso Argentina,103
+e,Bono Prov Cordoba Clase 4,Subsoberano,Prov. Cordoba,ARS,6.7,4550078244,5.62,1.08,Titulos de Deuda en Peso Argentina,39
+e,Bono Dual TXMD8,Soberano,Tesoro Nacional,ARS,6.67,4529704760,6.94,-0.27,Titulos de Deuda en Peso Argentina,65
+e,Bono Prov Cordoba Clase 5,Subsoberano,Prov. Cordoba,ARS,4.95,3361624972,5.08,-0.13,Titulos de Deuda en Peso Argentina,19
+e,Bono Muni Cordoba S1 01102027,Subsoberano,Muni. Cordoba,ARS,3.02,2050930791,3.1,-0.08,Titulos de Deuda en Peso Argentina,7
+e,ON Banco Nacion Argentina Clase 3,ON,Banco Nacion Argentina,ARS,2.45,1663834582,,2.45,Titulos de Deuda en Peso Argentina,29
+e,FCI Pionero Pesos Plus - Clase B,FCI,Pionero Pesos Plus,,2.15,1460099735,1.4,0.75,Certificados de Participacion Argentina,42
+e,Boncer Mendoza C1,Soberano,Tesoro Nacional,ARS,2.01,1365023473,2.1,-0.09,Titulos de Deuda en Peso Argentina,49
+e,Letra Tamar TEM TMF28,Soberano,Tesoro Nacional,ARS,1.43,971136103,1.45,-0.02,Titulos de Deuda en Peso Argentina,15
+e,Bono Prov de Buenos Aires TZV28,Subsoberano,Prov. Buenos Aires,ARS,0.95,645160348,0.96,-0.01,Titulos de Deuda en Peso Argentina,46
+e,ON Rombo Cia Fciera S60,ON,Rombo Cia Fciera,ARS,0.8,543292925,0.83,-0.03,Titulos de Deuda en Peso Argentina,3
+e,Bono Prov Cordoba 2027 COY27,Subsoberano,Prov. Cordoba,ARS,0.79,536501763,1.1,-0.31,Titulos de Deuda en Peso Argentina,28
+e,Bono del Tesoro Nacional TMG27,Soberano,Tesoro Nacional,ARS,0.54,366722724,3.36,-2.82,Titulos de Deuda en Peso Argentina,67
+e,ON PSA Serie 34,ON,PSA,ARS,0.5,339558078,0.51,-0.01,Titulos de Deuda en Peso Argentina,7
+e,ON Rombo Cia Fciera S66,ON,Rombo Cia Fciera,ARS,0.34,230899493,0.35,-0.01,Titulos de Deuda en Peso Argentina,15
+e,ON FCA Comp. Finac CL 20 S1,ON,FCA Comp. Finac,ARS,0.31,210526008,0.32,-0.01,Titulos de Deuda en Peso Argentina,7
+e,ON PyME Sion Serie 13 UVA,ON,PyME Sion,ARS,0.28,190152524,0.29,-0.01,Titulos de Deuda en Peso Argentina,8
+e,ON P. Aconcagua Energia C19,ON,P. Aconcagua Energia,ARS,0.19,129032070,0.19,0,Titulos de Deuda en Peso Argentina,53
+e,ON P. Aconcagua Energia C21,ON,P. Aconcagua Energia,ARS,0.11,74702777,0.11,0,Titulos de Deuda en Peso Argentina,63
+b,Bono Dual TXMD9,2.87,Soberano,,,,,,,
+b,Bono del Tesoro Nacional TMVE8,2.24,Soberano,,,,,,,
+b,Letra Tamar TEM TMF27,1.95,Soberano,,,,,,,
+b,Bono CER TZX27,1.28,Soberano,,,,,,,
+b,Bono Boncer TZXS7,1.21,Soberano,,,,,,,
+p,Galileo Ahorro Plus,Delta,T+1,51.4222,0.6535,7,,,,
+p,Delta Retorno Real,Delta,RF ARS CER,51.3964,0.7499,10,,,,
+p,Galileo Multimercado II,Delta,RF ARS CER,47.5818,0.6341,5,,,,
+p,Delta Gestion III,Delta,RF MULT Disc,42.1794,0.595,8,,,,
+p,Allaria Patrimonio V,Allaria,RF ARS Disc,41.7558,0.7405,5,,,,
+p,Pellegrini Renta Fija II,Pellegrini,T+1,41.0267,0.5909,6,,,,
+p,Pellegrini Renta Fija Ahorro,Pellegrini,RF ARS Disc,39.2593,0.5878,4,,,,
+p,Consultatio Estrategico,Consultatio,RF MULT Disc,38.9842,0.6665,6,,,,

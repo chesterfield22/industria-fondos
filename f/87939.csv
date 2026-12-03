@@ -1,0 +1,77 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Cocos Crecimiento,,,,,,,,
+m,gerente,Cocos Asset Management S.A.,,,,,,,,
+m,depositaria,Banco Comafi S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,T+1,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-20,,,,,,,,
+m,dias,13,,,,,,,,
+m,fecha_anterior,2026-11-05,,,,,,,,
+m,pn,8636553592,,,,,,,,
+m,aum_planilla,8636553592,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-02 20:06,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/87939,,,,,,,,
+m,n_especies,19,,,,,,,,
+m,activos_pn,100.15,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,11.22,,,,,,,,
+m,top1,22.31,,,,,,,,
+m,top5,76.16,,,,,,,,
+m,top10,98.65,,,,,,,,
+m,hhi_especies,1405.0302,,,,,,,,
+m,n_emisores,3,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,84.88,,,,,,,,
+m,hhi_emisores,7331.2084,,,,,,,,
+m,sin_emisor_pct,3.24,,,,,,,,
+t,Soberano,84.88,7,,,,,,,
+t,Caución,11.22,1,,,,,,,
+t,Cheque,3.06,7,,,,,,,
+t,FCI,0.84,1,,,,,,,
+t,Pagaré,0.18,3,,,,,,,
+c,ARS,99.34,,,,,,,,
+c,sin dato,0.84,,,,,,,,
+r,Disponibilidades,,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,88.09,,,,,,,,
+r,Operaciones a Plazo en Peso Argentina,11.22,,,,,,,,
+r,Certificados de Participacion Argentina,0.84,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.15,,,,,,,,
+e,Bono del Tesoro Nacional T15E7,Soberano,Tesoro Nacional,ARS,22.31,1926815106,21.84,0.47,Titulos de Deuda en Peso Argentina,136
+e,Bono Boncer 2027 TZXM7,Soberano,Tesoro Nacional,ARS,15.44,1333483875,15.08,0.36,Titulos de Deuda en Peso Argentina,176
+e,Bono del Tesoro Nacional TML27,Soberano,Tesoro Nacional,ARS,14.49,1251436615,14.21,0.28,Titulos de Deuda en Peso Argentina,132
+e,Lecap S30N6,Soberano,Tesoro Nacional,ARS,11.99,1035522776,14.64,-2.65,Titulos de Deuda en Peso Argentina,172
+e,Letra Tamar TEM TMF27,Soberano,Tesoro Nacional,ARS,11.93,1030340844,11.68,0.25,Titulos de Deuda en Peso Argentina,155
+e,Caucion Colocadora $ Merval,Caución,Caución Merval,ARS,11.22,969021313,6.05,5.17,Operaciones a Plazo en Peso Argentina,146
+e,Lecap S26F7,Soberano,Tesoro Nacional,ARS,5.87,506965696,,5.87,Titulos de Deuda en Peso Argentina,91
+e,Bono del Tesoro Nacional TMG27,Soberano,Tesoro Nacional,ARS,2.85,246141777,,2.85,Titulos de Deuda en Peso Argentina,67
+e,Cheque E *MAV201201861,Cheque,,ARS,1.7,146821411,1.65,0.05,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FDE201100044,Cheque,,ARS,0.85,73410706,0.83,0.02,Titulos de Deuda en Peso Argentina,1
+e,FCI Allaria Ahorro - Clase C,FCI,Allaria Ahorro,,0.84,72547050,0.11,0.73,Certificados de Participacion Argentina,107
+e,Cheque E *FDE231100022,Cheque,,ARS,0.17,14682141,0.17,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *NOV111200041,Cheque,,ARS,0.1,8636554,0.1,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *NOV041200035,Cheque,,ARS,0.09,7772898,0.08,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *NOV271100041,Cheque,,ARS,0.09,7772898,0.09,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare *FDE281200009,Pagaré,,ARS,0.06,5181932,0.05,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *NOV111200040,Cheque,,ARS,0.06,5181932,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare *FDE251200011,Pagaré,,ARS,0.06,5181932,0.05,0.01,Titulos de Deuda en Peso Argentina,1
+e,Pagare *FDE261100023,Pagaré,,ARS,0.06,5181932,0.06,0,Titulos de Deuda en Peso Argentina,1
+b,Lecap S13N6,13.87,Soberano,,,,,,,
+b,Cheque E *FDE161100024,0.17,Cheque,,,,,,,
+b,Cheque E *FDE091100012,0.17,Cheque,,,,,,,
+b,Cheque E *FDE051100029,0.09,Cheque,,,,,,,
+p,Adcap Cima Renta Fija Nacional,Adcap,RF ARS Disc,48.7023,0.6657,3,,,,
+p,Allaria Dinámico,Allaria,RM y Otros ARS,46.7716,0.68,8,,,,
+p,SBS Pesos Plus,SBS,RF ARS Lecap,45.3894,0.5846,3,,,,
+p,MEGAQM Estrategia 2,MegaQM,RF MULT Disc,43.7423,0.5058,4,,,,
+p,BM Smart Corto Plazo,Bull Market,RF ARS Lecap,42.7393,0.5315,4,,,,
+p,Toronto Trust Estrategico,Investis,RF ARS Disc,41.8576,0.4563,5,,,,
+p,Galileo Renta,Delta,RM y Otros ARS,41.8203,0.4851,5,,,,
+p,Alpha Renta Crecimiento,ICBC,T+1,40.9363,0.5456,4,,,,

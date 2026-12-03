@@ -1,0 +1,72 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Alpha Retorno Total,,,,,,,,
+m,gerente,ICBC Investments Argentina S.A.U.S.G.F.C.I.,,,,,,,,
+m,depositaria,ICBC (Arg) S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,RM y Otros ARS,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-20,,,,,,,,
+m,dias,13,,,,,,,,
+m,fecha_anterior,2026-11-05,,,,,,,,
+m,pn,15685218256,,,,,,,,
+m,aum_planilla,15684283271,,,,,,,,
+m,dif_pn_aum,0.0001,,,,,,,,
+m,relevado,2026-12-02 20:06,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63339,,,,,,,,
+m,n_especies,18,,,,,,,,
+m,activos_pn,100.34,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.53,,,,,,,,
+m,top1,22.2,,,,,,,,
+m,top5,61.27,,,,,,,,
+m,top10,89.36,,,,,,,,
+m,hhi_especies,1109.9057,,,,,,,,
+m,n_emisores,10,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,83.61,,,,,,,,
+m,hhi_emisores,7046.4773,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,83.61,9,,,,,,,
+t,Cedear,5.75,1,,,,,,,
+t,Acción,5.71,6,,,,,,,
+t,ETF,3.92,1,,,,,,,
+t,FCI,0.8,1,,,,,,,
+c,ARS,95.07,,,,,,,,
+c,sin dato,4.72,,,,,,,,
+r,Disponibilidades,0.53,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,83.63,,,,,,,,
+r,Participaciones Accionarias Argentina,15.38,,,,,,,,
+r,Certificados de Participacion Argentina,0.8,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.34,,,,,,,,
+e,Bono del Tesoro Nacional AO27,Soberano,Tesoro Nacional,ARS,22.2,3482118453,20.65,1.55,Titulos de Deuda en Peso Argentina,86
+e,Letra Tamar TEM TMF27,Soberano,Tesoro Nacional,ARS,16.09,2523751617,20.14,-4.05,Titulos de Deuda en Peso Argentina,155
+e,Bono Boncer 2027 TZXM7,Soberano,Tesoro Nacional,ARS,7.99,1253248939,7.8,0.19,Titulos de Deuda en Peso Argentina,176
+e,Bono CER TZX27,Soberano,Tesoro Nacional,ARS,7.56,1185802500,7.33,0.23,Titulos de Deuda en Peso Argentina,37
+e,Letra Tesoro Nac T30A7,Soberano,Tesoro Nacional,ARS,7.43,1165411716,5.62,1.81,Titulos de Deuda en Peso Argentina,104
+e,Bono del Tesoro Nacional TML27,Soberano,Tesoro Nacional,ARS,6.52,1022676230,6.39,0.13,Titulos de Deuda en Peso Argentina,132
+e,Cedear Amazon,Cedear,Amazon,ARS,5.75,901900050,5.56,0.19,Participaciones Accionarias Argentina,17
+e,Bono del Tesoro 2.5% 2031,Soberano,Tesoro Nacional,ARS,5.6,878372222,5.55,0.05,Titulos de Deuda en Peso Argentina,24
+e,Bono Boncer 2028 TZXM8,Soberano,Tesoro Nacional,ARS,5.25,823473958,5.21,0.04,Titulos de Deuda en Peso Argentina,77
+e,Letra Tamar TEM M30A7,Soberano,Tesoro Nacional,ARS,4.97,779555347,,4.97,Titulos de Deuda en Peso Argentina,103
+e,Cedear Shares MSCI Brazil ETF,ETF,Cedear Shares MSCI Brazil ETF,,3.92,614860556,8.56,-4.64,Participaciones Accionarias Argentina,19
+e,Transportadora Gas del Sur S.A.,Acción,Transportadora Gas del Sur,ARS,1.65,258806101,1.69,-0.04,Participaciones Accionarias Argentina,102
+e,Transener S.A.,Acción,Transener,ARS,1.42,222730099,1.34,0.08,Participaciones Accionarias Argentina,84
+e,Distribuidora de Gas del Centro S.A.,Acción,Distribuidora de Gas del Centro,ARS,0.97,152146617,0.96,0.01,Participaciones Accionarias Argentina,77
+e,Edenor S.A.,Acción,Edenor,ARS,0.89,139598442,0.99,-0.1,Participaciones Accionarias Argentina,47
+e,FCI Pionero Pesos Plus - Clase B,FCI,Pionero Pesos Plus,,0.8,125481746,0.34,0.46,Certificados de Participacion Argentina,42
+e,Metrogas S.A.,Acción,Metrogas,ARS,0.4,62740873,0.47,-0.07,Participaciones Accionarias Argentina,54
+e,BBVA Argentina S.A.,Acción,BBVA Argentina,ARS,0.38,59603829,0.43,-0.05,Participaciones Accionarias Argentina,83
+p,BAVSA Pesos Plus,BAVSA,T+1,48.341,0.6029,6,,,,
+p,MEGAQM Estrategia 2,MegaQM,RF MULT Disc,44.7617,0.6834,4,,,,
+p,Novus Gestion II,Novus,T+1,42.5375,0.5464,5,,,,
+p,Adcap Gestión Estratégica III,Adcap,RF MULT Disc,38.3726,0.6546,4,,,,
+p,Alpha Renta Fija Serie 7,ICBC,RF ARS Disc,35.4879,0.4155,6,,,,
+p,Gainvest Renta Fija,StoneX,T+1,31.5763,0.4195,3,,,,
+p,Adcap Pesos Plus,Adcap,T+1,30.813,0.393,6,,,,
+p,Argenfunds Ahorro Pesos,Argenfunds,T+1,30.2283,0.3644,4,,,,

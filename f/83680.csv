@@ -1,0 +1,65 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Consultatio Multimercado V,,,,,,,,
+m,gerente,Consultatio Asset Management S.G.F.C.I.S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF USD Disc,,,,,,,,
+m,moneda_fondo,Dolar Estadounidense Billete,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-20,,,,,,,,
+m,dias,13,,,,,,,,
+m,fecha_anterior,2026-11-05,,,,,,,,
+m,pn,13333885,,,,,,,,
+m,aum_planilla,13333885,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-02 20:06,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/83680,,,,,,,,
+m,n_especies,13,,,,,,,,
+m,activos_pn,101.15,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,3.07,,,,,,,,
+m,top1,28.37,,,,,,,,
+m,top5,74.14,,,,,,,,
+m,top10,96.46,,,,,,,,
+m,hhi_especies,1487.7452,,,,,,,,
+m,n_emisores,10,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,66.89,,,,,,,,
+m,hhi_emisores,4641.0486,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,66.89,4,,,,,,,
+t,Subsoberano,18.16,3,,,,,,,
+t,ON,12.64,4,,,,,,,
+t,FCI,0.39,2,,,,,,,
+c,USD,97.69,,,,,,,,
+c,sin dato,0.39,,,,,,,,
+r,Disponibilidades,3.07,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,97.69,,,,,,,,
+r,Certificados de Participacion Argentina,0.39,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),1.15,,,,,,,,
+e,Bono del Tesoro Nacional AO27,Soberano,Tesoro Nacional,USD,28.37,3782823,27.18,1.19,Titulos de Deuda en Dolar Estadounidense,86
+e,Bonos Rep Argentina AE38,Soberano,Tesoro Nacional,USD,16.54,2205425,16.72,-0.18,Titulos de Deuda en Dolar Estadounidense,65
+e,Bonos Rep Argentina GD35,Soberano,Tesoro Nacional,USD,11.69,1558731,11.62,0.07,Titulos de Deuda en Dolar Estadounidense,54
+e,Bonos Rep Argentina 2030,Soberano,Tesoro Nacional,USD,10.29,1372057,10.59,-0.3,Titulos de Deuda en Dolar Estadounidense,73
+e,Bono Prov San Juan SJO35,Subsoberano,Prov. San Juan,USD,7.25,966706.6407,7.14,0.11,Titulos de Deuda en Dolar Estadounidense,35
+e,ON Telecom C24,ON,Telecom,USD,5.98,797366.3051,5.77,0.21,Titulos de Deuda en Dolar Estadounidense,33
+e,Bono Entre Rios 9.55% 040333,Subsoberano,Prov. Entre Rios,USD,5.52,736030.4354,5.23,0.29,Titulos de Deuda en Dolar Estadounidense,11
+e,Bono Prov Cordoba 030235,Subsoberano,Prov. Cordoba,USD,5.39,718696.3853,5.18,0.21,Titulos de Deuda en Dolar Estadounidense,29
+e,ON Tecpetrol C10,ON,Tecpetrol,USD,3.84,512021.1725,3.67,0.17,Titulos de Deuda en Dolar Estadounidense,37
+e,ON Vista Gas y Oil Arg C29,ON,Vista Gas y Oil Arg,USD,1.59,212008.7667,1.54,0.05,Titulos de Deuda en Dolar Estadounidense,58
+e,ON Edenor C10 DNCAO,ON,Edenor,USD,1.23,164006.7818,1.32,-0.09,Titulos de Deuda en Dolar Estadounidense,26
+e,FCI MEGAQM Pesos - Clase A,FCI,MEGAQM Pesos,,0.38,50668.7619,0.37,0.01,Certificados de Participacion Argentina,8
+e,FCI Argenfunds Liquidez - Clase B,FCI,Argenfunds Liquidez,,0.01,1333.3885,0.01,0,Certificados de Participacion Argentina,61
+p,Ualintec Cobertura,Ualá,RF USD Linked,54.1009,0.7183,3,,,,
+p,Delta Renta Dolares,Delta,RF USD Disc,45.9924,0.5842,4,,,,
+p,Alpha Renta Capital Dólar,ICBC,RF USD Disc,45.9203,0.6979,3,,,,
+p,FBA Renta Fija Dólar Plus I,BBVA,RF USD Disc,41.9322,0.5855,3,,,,
+p,Fima Mix Dólares,Galicia,RF USD Disc,39.2741,0.4643,3,,,,
+p,Crecer Renta Dólares,Ciudad,RF USD Disc,35.9197,0.5095,3,,,,
+p,1822 Raices Dólares Plus,Provinfondos,RF USD Disc,33.5859,0.6415,4,,,,
+p,Novus Capital,Novus,RM y Otros USD,30.7485,0.5799,3,,,,

@@ -1,0 +1,79 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,SBS Balanceado,,,,,,,,
+m,gerente,SBS Asset Management S.A.S.G.F.C.I.,,,,,,,,
+m,depositaria,Banco Comafi S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,RM y Otros ARS,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-20,,,,,,,,
+m,dias,13,,,,,,,,
+m,fecha_anterior,2026-11-05,,,,,,,,
+m,pn,39329301764,,,,,,,,
+m,aum_planilla,39329301763,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-02 19:36,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63560,,,,,,,,
+m,n_especies,22,,,,,,,,
+m,activos_pn,100.19,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,1.69,,,,,,,,
+m,top1,14.36,,,,,,,,
+m,top5,41.73,,,,,,,,
+m,top10,68.35,,,,,,,,
+m,hhi_especies,634.2013,,,,,,,,
+m,n_emisores,13,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,62.69,,,,,,,,
+m,hhi_emisores,4076.4355,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,62.69,9,,,,,,,
+t,Acción,13.91,5,,,,,,,
+t,Subsoberano,8.92,3,,,,,,,
+t,Cedear,5.67,2,,,,,,,
+t,FCI,4.37,2,,,,,,,
+t,ON,2.95,1,,,,,,,
+c,ARS,94.14,,,,,,,,
+c,USD,4.03,,,,,,,,
+c,sin dato,0.34,,,,,,,,
+r,Disponibilidades,1.69,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,74.55,,,,,,,,
+r,Participaciones Accionarias Argentina,19.58,,,,,,,,
+r,Certificados de Participacion Argentina,4.37,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.19,,,,,,,,
+e,Bonos Rep Argentina GD35,Soberano,Tesoro Nacional,ARS,14.36,5647687733,13.95,0.41,Titulos de Deuda en Peso Argentina,54
+e,Bono Boncer TZXS8,Soberano,Tesoro Nacional,ARS,7.46,2933965912,7.48,-0.02,Titulos de Deuda en Peso Argentina,75
+e,Bono del Tesoro Nacional TZVD8,Soberano,Tesoro Nacional,ARS,7.37,2898569540,7.2,0.17,Titulos de Deuda en Peso Argentina,60
+e,Bono Boncer TZX28,Soberano,Tesoro Nacional,ARS,6.82,2682258380,6.84,-0.02,Titulos de Deuda en Peso Argentina,127
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,5.72,2249636061,5.55,0.17,Titulos de Deuda en Peso Argentina,246
+e,Bonos Rep Argentina GD41,Soberano,Tesoro Nacional,ARS,5.59,2198507969,5.51,0.08,Titulos de Deuda en Peso Argentina,38
+e,Pampa Energia S.A.,Acción,Pampa Energia,ARS,5.42,2131648156,5.27,0.15,Participaciones Accionarias Argentina,126
+e,Bono Disc ARS Ley AR DICP,Soberano,Tesoro Nacional,ARS,5.4,2123782295,5.42,-0.02,Titulos de Deuda en Peso Argentina,55
+e,Bono Dual TXMJ8,Soberano,Tesoro Nacional,ARS,5.25,2064788343,5.21,0.04,Titulos de Deuda en Peso Argentina,45
+e,Bono Prov Cordoba Clase 4,Subsoberano,Prov. Cordoba,ARS,4.96,1950733367,4.86,0.1,Titulos de Deuda en Peso Argentina,39
+e,Bono Boncer TXMJ9,Soberano,Tesoro Nacional,ARS,4.72,1856343043,4.74,-0.02,Titulos de Deuda en Peso Argentina,47
+e,Cedear Petroleo Brasilero,Cedear,Petroleo Brasilero,ARS,4.35,1710824627,4.67,-0.32,Participaciones Accionarias Argentina,8
+e,FCI Cocos Dólar Money Market - Clase C,FCI,Cocos Dólar Money Market,USD,4.03,1584970861,3.91,0.12,Certificados de Participacion Argentina,15
+e,Transportadora Gas del Sur S.A.,Acción,Transportadora Gas del Sur,ARS,3.47,1364726771,3.59,-0.12,Participaciones Accionarias Argentina,102
+e,ON Rombo Cia Fciera S66,ON,Rombo Cia Fciera,ARS,2.95,1160214402,2.87,0.08,Titulos de Deuda en Peso Argentina,15
+e,Letra Prov Bs As PBA28,Subsoberano,Prov. Buenos Aires,ARS,2.16,849512918,2.15,0.01,Titulos de Deuda en Peso Argentina,28
+e,YPF S.A.,Acción,YPF,ARS,1.99,782653105,2.19,-0.2,Participaciones Accionarias Argentina,125
+e,Ternium Argentina S.A.,Acción,Ternium Argentina,ARS,1.93,759055524,1.91,0.02,Participaciones Accionarias Argentina,83
+e,Bono Prov Cordoba Clase 6,Subsoberano,Prov. Cordoba,ARS,1.8,707927432,1.76,0.04,Titulos de Deuda en Peso Argentina,36
+e,Cedear Itau Unibanco Holdings,Cedear,Itau Unibanco Holdings,ARS,1.32,519146783,1.36,-0.04,Participaciones Accionarias Argentina,9
+e,Transportadora de Gas del Norte S.A.,Acción,Transportadora de Gas del Norte,ARS,1.1,432622319,1.17,-0.07,Participaciones Accionarias Argentina,73
+e,FCI Parakeet Pesos - Clase B,FCI,Parakeet Pesos,,0.34,133719626,0.8,-0.46,Certificados de Participacion Argentina,6
+b,Caucion Colocadora $ Merval,0.13,Caución,,,,,,,
+p,SBS Renta Pesos,SBS,RF ARS Disc,32.2543,0.3389,8,,,,
+p,Pionero Renta Mixta I,Macro,RM y Otros ARS,29.9332,0.3514,6,,,,
+p,Schroder Capital Renta Fija,Schroder,RF MULT Disc,29.4618,0.511,5,,,,
+p,Optimum FAE (Fondo de Aplicaciones Especiales),SAM Arg,RF MULT Disc,28.964,0.2792,5,,,,
+p,SBS Multiactivos,SBS,RF MULT Disc,28.2362,0.4353,3,,,,
+p,MAF Renta,Mariva,RM y Otros ARS,28.1121,0.3826,5,,,,
+p,Parakeet Dinámico III,Parakeet,RF MULT Disc,27.6727,0.3115,6,,,,
+p,Alpha Renta Balanceada Global,ICBC,RM y Otros ARS,27.652,0.5161,3,,,,

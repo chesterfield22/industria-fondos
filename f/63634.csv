@@ -1,0 +1,71 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Stonex Renta Fija Proteccion Plus,,,,,,,,
+m,gerente,StoneX Asset Management S.A.,,,,,,,,
+m,depositaria,Banco Comafi S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF USD Linked,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-20,,,,,,,,
+m,dias,13,,,,,,,,
+m,fecha_anterior,2026-11-05,,,,,,,,
+m,pn,35223337036,,,,,,,,
+m,aum_planilla,35223337036,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-02 19:36,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63634,,,,,,,,
+m,n_especies,14,,,,,,,,
+m,activos_pn,100.16,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,13.4,,,,,,,,
+m,top1,24.78,,,,,,,,
+m,top5,84.45,,,,,,,,
+m,top10,94.65,,,,,,,,
+m,hhi_especies,1767.275,,,,,,,,
+m,n_emisores,5,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,69.02,,,,,,,,
+m,hhi_emisores,4925.1223,,,,,,,,
+m,sin_emisor_pct,9.19,,,,,,,,
+t,Soberano,69.02,3,,,,,,,
+t,Caución,11.36,1,,,,,,,
+t,Pagaré,9.19,7,,,,,,,
+t,ON,4.07,1,,,,,,,
+t,FCI,3.93,1,,,,,,,
+t,Fideicomiso financiero,0.55,1,,,,,,,
+c,ARS,97.57,,,,,,,,
+c,sin dato,0.55,,,,,,,,
+r,Disponibilidades,2.04,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,82.28,,,,,,,,
+r,Operaciones a Plazo en Peso Argentina,11.36,,,,,,,,
+r,Certificados de Participacion Argentina,4.48,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.16,,,,,,,,
+e,Lelink D30N6,Soberano,Tesoro Nacional,ARS,24.78,8728342918,25.43,-0.65,Titulos de Deuda en Peso Argentina,100
+e,Letra Tesoro Nac D15E7,Soberano,Tesoro Nacional,ARS,22.37,7879460495,23.02,-0.65,Titulos de Deuda en Peso Argentina,93
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,21.87,7703343810,22.53,-0.66,Titulos de Deuda en Peso Argentina,246
+e,Caucion Colocadora $ BYMA,Caución,Caución BYMA,ARS,11.36,4001371087,,11.36,Operaciones a Plazo en Peso Argentina,49
+e,ON San Miguel Serie 13 CA,ON,San Miguel,ARS,4.07,1433589817,4.28,-0.21,Titulos de Deuda en Peso Argentina,19
+e,FCI Delta $ - Clase B,FCI,Delta $,ARS,3.93,1384277146,4.37,-0.44,Certificados de Participacion Argentina,5
+e,Pagare #UMV160670010,Pagaré,,ARS,1.92,676288071,1.97,-0.05,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UMV240370006,Pagaré,,ARS,1.65,581185061,1.69,-0.04,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UMV020670010,Pagaré,,ARS,1.45,510738387,1.49,-0.04,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UMV120370004,Pagaré,,ARS,1.25,440291713,1.29,-0.04,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UMV190370004,Pagaré,,ARS,1.25,440291713,1.28,-0.03,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UMV260370012,Pagaré,,ARS,1.08,380412040,1.11,-0.03,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UMV300370008,Pagaré,,ARS,0.59,207817689,0.61,-0.02,Titulos de Deuda en Peso Argentina,1
+e,FF Metalcred 15A,Fideicomiso financiero,Metalcred,,0.55,193728354,0.61,-0.06,Certificados de Participacion Argentina,10
+b,Caucion Colocadora $ Merval,6.87,Caución,,,,,,,
+b,ON MSU S11,1.39,ON,,,,,,,
+p,BAVSA Cobertura,BAVSA,RF USD Linked,68.1667,0.8918,3,,,,
+p,Pionero Renta Ahorro Plus,Macro,RF USD Linked,65.7874,0.8961,3,,,,
+p,Delta Gestion XI,Delta,RF MULT Corp,59.6311,0.7431,3,,,,
+p,First Renta Mixta VI,First Cap Mkts,RF MULT Disc,58.5924,0.8426,3,,,,
+p,Pionero Soja,Macro,RM y Otros ARS,58.2912,0.8663,3,,,,
+p,Premier Renta Mixta,Supervielle,RF USD Linked,57.4336,0.8158,3,,,,
+p,First Renta Mixta III,First Cap Mkts,RF USD Linked,57.1312,0.7702,3,,,,
+p,Pellegrini Proteccion,Pellegrini,RF USD Linked,51.9225,0.8301,4,,,,

@@ -1,0 +1,44 @@
+s,a,b,c
+m,fondo,Superfondo Renta Balance III,
+m,gerente,Santander Asset Management G.F.C.I.S.A.,
+m,depositaria,Banco Santander Argentina S.A.,
+m,clasificacion,Renta Mixta,
+m,subtipo,RM y Otros ARS,
+m,moneda_fondo,Peso Argentina,
+m,region,Argentina,
+m,horizonte,Mediano Plazo,
+m,cartera_al,2026-11-20,
+m,dias,13,
+m,fecha_anterior,2026-11-05,
+m,pn,10.95,
+m,aum_planilla,10.95,
+m,dif_pn_aum,0,
+m,relevado,2026-12-02 20:06,
+m,estado,atipica,
+m,aviso,"Datos atípicos: activos 15.467.144,93% del patrimonio. Se muestra como lo informa la CNV.  ·  Sin especies informadas (solo rubros).",
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/88056,
+m,n_especies,0,
+m,activos_pn,15467145,
+m,pasivos_cnv,,
+m,liquidez,15467145,
+m,top1,0,
+m,top5,0,
+m,top10,0,
+m,hhi_especies,,
+m,n_emisores,0,
+m,emisor_top,,
+m,emisor_top_pct,,
+m,hhi_emisores,,
+m,sin_emisor_pct,0,
+r,Disponibilidades,15467145,
+r,Otros Activos,,
+r,Pasivos,,
+r,Activos − 100% (financiamiento / pasivos netos),15467045,
+b,Bono del Tesoro Nacional T31Y7,25.46,Soberano
+b,Caucion Colocadora $ Merval,21.23,Caución
+b,Bono Dual TXMD8,13.45,Soberano
+b,Bono Boncer TZXD6,13.15,Soberano
+b,Lecer X29E7,10.2,Soberano
+b,Bono Prov de Buenos Aires TZV28,8.19,Subsoberano
+b,Lecer X30N6,7.97,Soberano
+b,FCI MEGAQM Pesos - Clase B,0.34,FCI

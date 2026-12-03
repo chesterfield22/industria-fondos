@@ -1,0 +1,67 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Compass Renta Mixta VII,,,,,,,,
+m,gerente,Investis Asset Management S.A.S.G.F.C.I.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,RM y Otros ARS,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Latinoamerica,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-20,,,,,,,,
+m,dias,13,,,,,,,,
+m,fecha_anterior,2026-11-05,,,,,,,,
+m,pn,3402582047,,,,,,,,
+m,aum_planilla,3402582047,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-02 20:06,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/88032,,,,,,,,
+m,n_especies,15,,,,,,,,
+m,activos_pn,99.23,,,,,,,,
+m,pasivos_cnv,0.77,,,,,,,,
+m,liquidez,0.43,,,,,,,,
+m,top1,15.25,,,,,,,,
+m,top5,60.19,,,,,,,,
+m,top10,90.12,,,,,,,,
+m,hhi_especies,948.8869,,,,,,,,
+m,n_emisores,5,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,21.1,,,,,,,,
+m,hhi_emisores,852.288,,,,,,,,
+m,sin_emisor_pct,44.39,,,,,,,,
+t,Cheque,44.39,6,,,,,,,
+t,ON,32.99,3,,,,,,,
+t,Soberano,21.1,5,,,,,,,
+t,FCI,0.33,1,,,,,,,
+c,ARS,98.48,,,,,,,,
+c,sin dato,0.33,,,,,,,,
+r,Disponibilidades,0.43,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,98.47,,,,,,,,
+r,Certificados de Participacion Argentina,0.33,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,0.77,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),-0.77,,,,,,,,
+e,ON Banco Prov Clase 7,ON,Banco Provincia,ARS,15.25,518893762,15.3,-0.05,Titulos de Deuda en Peso Argentina,16
+e,Bono del Tesoro Nacional TML27,Soberano,Tesoro Nacional,ARS,12.14,413073460,12.23,-0.09,Titulos de Deuda en Peso Argentina,132
+e,ON Tarj Naranja C67 S1,ON,Tarj Naranja,ARS,11.79,401164423,12.67,-0.88,Titulos de Deuda en Peso Argentina,40
+e,Cheque #MAV050770011,Cheque,,ARS,11.64,396060550,11.68,-0.04,Titulos de Deuda en Peso Argentina,1
+e,Cheque #MAV080580003,Cheque,,ARS,9.37,318821938,9.42,-0.05,Titulos de Deuda en Peso Argentina,1
+e,Cheque #MAV290970010,Cheque,,ARS,7.2,244985907,7.23,-0.03,Titulos de Deuda en Peso Argentina,1
+e,Cheque #MAV101170004,Cheque,,ARS,6.94,236139194,6.97,-0.03,Titulos de Deuda en Peso Argentina,1
+e,ON Banco Nacion Argentina Clase 1,ON,Banco Nacion Argentina,ARS,5.95,202453632,5.97,-0.02,Titulos de Deuda en Peso Argentina,61
+e,Cheque #MAV080580002,Cheque,,ARS,5.23,177955041,5.25,-0.02,Titulos de Deuda en Peso Argentina,1
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,4.61,156859032,4.56,0.05,Titulos de Deuda en Peso Argentina,246
+e,Cheque #MAV200180007,Cheque,,ARS,4.01,136443540,4.03,-0.02,Titulos de Deuda en Peso Argentina,1
+e,Bono del Tesoro Nacional T15E7,Soberano,Tesoro Nacional,ARS,1.64,55802346,1.65,-0.01,Titulos de Deuda en Peso Argentina,136
+e,Bono del Tesoro Nacional TMG28,Soberano,Tesoro Nacional,ARS,1.57,53420538,1.59,-0.02,Titulos de Deuda en Peso Argentina,55
+e,Lecap S30N6,Soberano,Tesoro Nacional,ARS,1.14,38789435,1.14,0,Titulos de Deuda en Peso Argentina,172
+e,FCI Parakeet Pesos - Clase B,FCI,Parakeet Pesos,,0.33,11228521,0.33,0,Certificados de Participacion Argentina,6
+p,GMC Retorno Total VI,GMC,RM y Otros ARS,31.036,0.4457,7,,,,
+p,Adcap Balanceado X,Adcap,RF ARS Disc,21.9758,0.3312,6,,,,
+p,GSS II,Grupo SS,RF ARS Disc,20.6653,0.2919,4,,,,
+p,Argenfunds Renta Dinamica,Argenfunds,RF MULT Disc,20.2933,0.2576,4,,,,
+p,Valiant Renta Fija Balanceado VI,Valiant,RF ARS Lecap,18.6115,0.2304,3,,,,
+p,SBS Desarrollo Infraestructura II,SBS,INFRA,18.6115,0.1836,3,,,,
+p,Toronto Trust Retorno Total,Investis,RF ARS CER,18.5406,0.3451,3,,,,
+p,Bull Market Ahorro Balanceado III,Bull Market,RF ARS CER,18.5406,0.3015,3,,,,

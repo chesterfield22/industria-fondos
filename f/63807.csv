@@ -1,0 +1,74 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Fima Retorno Total,,,,,,,,
+m,gerente,Galicia Asset Management S.A.U.,,,,,,,,
+m,depositaria,Banco de Galicia y Buenos Aires S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF ARS Disc,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-20,,,,,,,,
+m,dias,13,,,,,,,,
+m,fecha_anterior,2026-11-05,,,,,,,,
+m,pn,116652296477,,,,,,,,
+m,aum_planilla,116652296477,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-02 19:36,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63807,,,,,,,,
+m,n_especies,20,,,,,,,,
+m,activos_pn,100,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.01,,,,,,,,
+m,top1,21.64,,,,,,,,
+m,top5,70.14,,,,,,,,
+m,top10,89.17,,,,,,,,
+m,hhi_especies,1252.9873,,,,,,,,
+m,n_emisores,8,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,90.27,,,,,,,,
+m,hhi_emisores,8169.9554,,,,,,,,
+m,sin_emisor_pct,1.69,,,,,,,,
+t,Soberano,90.27,11,,,,,,,
+t,ON,5,7,,,,,,,
+t,FCI,3.03,1,,,,,,,
+t,Pagaré,1.69,1,,,,,,,
+c,ARS,96.96,,,,,,,,
+c,sin dato,3.03,,,,,,,,
+r,Disponibilidades,0.01,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,96.96,,,,,,,,
+r,Certificados de Participacion Argentina,3.03,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0,,,,,,,,
+e,Bono Boncer TZXD6,Soberano,Tesoro Nacional,ARS,21.64,25243556958,21.6,0.04,Titulos de Deuda en Peso Argentina,161
+e,Bono Boncer 2027 TZXM7,Soberano,Tesoro Nacional,ARS,20.42,23820398941,20.46,-0.04,Titulos de Deuda en Peso Argentina,176
+e,Bono del Tesoro Nacional TML27,Soberano,Tesoro Nacional,ARS,10.84,12645108938,10.89,-0.05,Titulos de Deuda en Peso Argentina,132
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,10.31,12026851767,10.17,0.14,Titulos de Deuda en Peso Argentina,246
+e,Bono del Tesoro Nacional TMG27,Soberano,Tesoro Nacional,ARS,6.93,8084004146,6.96,-0.03,Titulos de Deuda en Peso Argentina,67
+e,Lecer X30N6,Soberano,Tesoro Nacional,ARS,4.5,5249353341,,4.5,Titulos de Deuda en Peso Argentina,92
+e,Bono del Tesoro Nacional T15E7,Soberano,Tesoro Nacional,ARS,4,4666091859,4,0,Titulos de Deuda en Peso Argentina,136
+e,Letra Tamar TEM TMF27,Soberano,Tesoro Nacional,ARS,3.86,4502778644,3.87,-0.01,Titulos de Deuda en Peso Argentina,155
+e,Lecer X29E7,Soberano,Tesoro Nacional,ARS,3.64,4246143592,3.64,0,Titulos de Deuda en Peso Argentina,111
+e,FCI Pionero Pesos - Clase A,FCI,Pionero Pesos,,3.03,3534564583,2.03,1,Certificados de Participacion Argentina,13
+e,Bono Boncer TZXS7,Soberano,Tesoro Nacional,ARS,2.93,3417912287,2.94,-0.01,Titulos de Deuda en Peso Argentina,152
+e,ON BBVA Frances Cl 47,ON,BBVA Frances,ARS,2.9,3382916598,2.9,0,Titulos de Deuda en Peso Argentina,45
+e,Pagare #MAV101260106,Pagaré,,ARS,1.69,1971423810,1.69,0,Titulos de Deuda en Peso Argentina,1
+e,Letra Tesoro Nac T30A7,Soberano,Tesoro Nacional,ARS,1.2,1399827558,1.2,0,Titulos de Deuda en Peso Argentina,104
+e,ON Tarj Naranja C67 S1,ON,Tarj Naranja,ARS,0.69,804900846,0.74,-0.05,Titulos de Deuda en Peso Argentina,40
+e,ON BBVA Frances Cl 41,ON,BBVA Frances,ARS,0.46,536600564,0.46,0,Titulos de Deuda en Peso Argentina,18
+e,ON ICBC Clase 5 110327,ON,ICBC,ARS,0.45,524935334,0.45,0,Titulos de Deuda en Peso Argentina,36
+e,ON Toyota Clase 38,ON,Toyota,ARS,0.34,396617808,0.34,0,Titulos de Deuda en Peso Argentina,9
+e,ON Petroqui C Rivadavia PQCOO,ON,Petroqui C Rivadavia PQCOO,ARS,0.13,151647985,0.13,0,Titulos de Deuda en Peso Argentina,14
+e,ON Pan American C33,ON,Pan American,ARS,0.03,34995689,0.03,0,Titulos de Deuda en Peso Argentina,36
+b,Lecap S13N6,3.79,Soberano,,,,,,,
+b,Pagare MAVE171160113,1.71,Pagaré,,,,,,,
+p,GSS Retorno Total,Grupo SS,RF MULT Disc,54.6477,0.761,5,,,,
+p,Fima Ahorro Plus,Galicia,T+1,53.6002,0.7302,14,,,,
+p,ACA Valores Retorno Total,Schroder,RF MULT Disc,48.4928,0.7349,3,,,,
+p,GSS Renta Fija Argentina,Grupo SS,RF ARS CER,48.1975,0.6975,4,,,,
+p,Schroder Crecimiento,Schroder,RF ARS Disc,47.8942,0.6982,4,,,,
+p,Toronto Trust Estrategico,Investis,RF ARS Disc,47.1249,0.5725,6,,,,
+p,MAF Ahorro Pesos,Mariva,RF ARS CER,46.8452,0.7037,5,,,,
+p,MEGAQM Acciones Latam,MegaQM,T+1,45.9246,0.7095,3,,,,

@@ -1,0 +1,76 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,GSS I,,,,,,,,
+m,gerente,Grupo SS S.A.S.G.F.C.I.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF ARS Disc,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-20,,,,,,,,
+m,dias,13,,,,,,,,
+m,fecha_anterior,2026-11-05,,,,,,,,
+m,pn,14570461416,,,,,,,,
+m,aum_planilla,14570461416,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-02 20:06,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63450,,,,,,,,
+m,n_especies,17,,,,,,,,
+m,activos_pn,100.14,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,9.13,,,,,,,,
+m,top1,12.76,,,,,,,,
+m,top5,53.87,,,,,,,,
+m,top10,82.83,,,,,,,,
+m,hhi_especies,789.6926,,,,,,,,
+m,n_emisores,12,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,30.69,,,,,,,,
+m,hhi_emisores,1483.917,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,ON,39.9,8,,,,,,,
+t,Soberano,30.69,3,,,,,,,
+t,Plazo fijo,19.32,2,,,,,,,
+t,FCI,1.04,2,,,,,,,
+t,Fideicomiso financiero,0.09,2,,,,,,,
+c,ARS,89.91,,,,,,,,
+c,sin dato,1.13,,,,,,,,
+r,Disponibilidades,9.13,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,70.56,,,,,,,,
+r,Operaciones a Plazo en Peso Argentina,19.32,,,,,,,,
+r,Certificados de Participacion Argentina,1.13,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.14,,,,,,,,
+e,Lecap S30N6,Soberano,Tesoro Nacional,ARS,12.76,1859190877,14.84,-2.08,Titulos de Deuda en Peso Argentina,172
+e,Bono del Tesoro Nacional T15E7,Soberano,Tesoro Nacional,ARS,12.08,1760111739,11.85,0.23,Titulos de Deuda en Peso Argentina,136
+e,Pzo Fi $ Bco Galicia,Plazo fijo,Banco Galicia,ARS,11.45,1668317832,11.22,0.23,Operaciones a Plazo en Peso Argentina,60
+e,ON Banco Nacion Argentina Clase 1,ON,Banco Nacion Argentina,ARS,9.71,1414791804,4.37,5.34,Titulos de Deuda en Peso Argentina,61
+e,Pzo Fi $ Toyota Cia. Fin.,Plazo fijo,Toyota Cia. Fin,ARS,7.87,1146695313,7.71,0.16,Operaciones a Plazo en Peso Argentina,2
+e,ON Banco de Galicia 32 BYY1O,ON,Banco de Galicia,ARS,6.51,948537038,6.38,0.13,Titulos de Deuda en Peso Argentina,43
+e,ON BBVA Frances Cl 46,ON,BBVA Frances,ARS,6.23,907739746,6.1,0.13,Titulos de Deuda en Peso Argentina,34
+e,ON BBVA Frances Cl 47,ON,BBVA Frances,ARS,6.18,900454516,6.06,0.12,Titulos de Deuda en Peso Argentina,45
+e,Lecap S29E7,Soberano,Tesoro Nacional,ARS,5.85,852371993,,5.85,Titulos de Deuda en Peso Argentina,133
+e,ON Santander Rio S 31,ON,Santander Rio,ARS,4.19,610502333,4.1,0.09,Titulos de Deuda en Peso Argentina,40
+e,ON ICBC Clase 5 110327,ON,ICBC,ARS,3.98,579904364,3.9,0.08,Titulos de Deuda en Peso Argentina,36
+e,ON ICBC Clase 7 170627,ON,ICBC,ARS,2.3,335120613,2.25,0.05,Titulos de Deuda en Peso Argentina,23
+e,ON Tarj Naranja C67 S1,ON,Tarj Naranja,ARS,0.8,116563691,0.78,0.02,Titulos de Deuda en Peso Argentina,40
+e,FCI Fima Premium Clase B,FCI,Fima Premium,,0.79,115106645,0.56,0.23,Certificados de Participacion Argentina,79
+e,FCI BM Smart Money Market - Clase B,FCI,BM Smart Money Market,,0.25,36426154,0.24,0.01,Certificados de Participacion Argentina,35
+e,FF Megabono 333 Clase A,Fideicomiso financiero,Megabono,,0.05,7285231,0.05,0,Certificados de Participacion Argentina,14
+e,FF Megabono 337 Clase A,Fideicomiso financiero,Megabono,,0.04,5828185,0.04,0,Certificados de Participacion Argentina,6
+b,ON Banco Hipotecario C11,7.49,ON,,,,,,,
+b,ON Mercado Pago C5,5.03,ON,,,,,,,
+b,Lecap S13N6,3.7,Soberano,,,,,,,
+b,Caucion Colocadora $ Merval,2.04,Caución,,,,,,,
+b,ON BBVA Frances Cl 38,1.44,ON,,,,,,,
+p,GSS II,Grupo SS,RF ARS Disc,60.9836,0.6837,14,,,,
+p,Fima Ahorro Pesos,Galicia,T+1,37.6266,0.5907,9,,,,
+p,Compass Renta Mixta III,Investis,RF ARS Lecap,34.5782,0.5323,4,,,,
+p,Pionero Renta Pesos,Macro,RF ARS Lecap,34.5393,0.5975,4,,,,
+p,Allaria Dinámico III,Allaria,RF ARS Lecap,33.9851,0.5423,4,,,,
+p,Alpha Renta Fija Serie 4,ICBC,RF ARS Lecap,33.7105,0.6146,3,,,,
+p,Alpha Renta Crecimiento,ICBC,T+1,33.7105,0.6036,3,,,,
+p,Champaquí Renta Plus,Bancor,RF ARS Lecap,33.7105,0.5534,3,,,,

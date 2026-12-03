@@ -1,0 +1,68 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Delta Performance,,,,,,,,
+m,gerente,Delta Asset Management S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,T+1,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-20,,,,,,,,
+m,dias,13,,,,,,,,
+m,fecha_anterior,2026-11-05,,,,,,,,
+m,pn,27788739076,,,,,,,,
+m,aum_planilla,27788739076,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-02 19:36,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63712,,,,,,,,
+m,n_especies,14,,,,,,,,
+m,activos_pn,100.2,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.04,,,,,,,,
+m,top1,26.45,,,,,,,,
+m,top5,86.07,,,,,,,,
+m,top10,96.04,,,,,,,,
+m,hhi_especies,1791.7622,,,,,,,,
+m,n_emisores,4,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,79.47,,,,,,,,
+m,hhi_emisores,6501.643,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,79.47,4,,,,,,,
+t,Fideicomiso financiero,11.7,8,,,,,,,
+t,Subsoberano,6.6,1,,,,,,,
+t,FCI,2.39,1,,,,,,,
+c,ARS,86.07,,,,,,,,
+c,sin dato,14.09,,,,,,,,
+r,Disponibilidades,0.04,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,86.07,,,,,,,,
+r,Certificados de Participacion Argentina,14.09,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.2,,,,,,,,
+e,Lecer X30N6,Soberano,Tesoro Nacional,ARS,26.45,7350121486,5.17,21.28,Titulos de Deuda en Peso Argentina,92
+e,Letra Tamar TEM M30A7,Soberano,Tesoro Nacional,ARS,24.24,6735990352,,24.24,Titulos de Deuda en Peso Argentina,103
+e,Boncer TZXY7,Soberano,Tesoro Nacional,ARS,17.74,4929722312,28.23,-10.49,Titulos de Deuda en Peso Argentina,70
+e,Letra Tamar TEM TMF27,Soberano,Tesoro Nacional,ARS,11.04,3067876794,20.4,-9.36,Titulos de Deuda en Peso Argentina,155
+e,Bono Prov Mendoza TAMAR C2,Subsoberano,Prov. Mendoza TAMAR,ARS,6.6,1834056779,6.83,-0.23,Titulos de Deuda en Peso Argentina,24
+e,FCI Pionero Pesos Plus - Clase B,FCI,Pionero Pesos Plus,,2.39,664150864,0.35,2.04,Certificados de Participacion Argentina,42
+e,FF Mercado Credito 54 CA,Fideicomiso financiero,Mercado Credito,,2.12,589121268,2.24,-0.12,Certificados de Participacion Argentina,28
+e,FF Mercado Credito 49 CA,Fideicomiso financiero,Mercado Credito,,1.88,522428295,1.99,-0.11,Certificados de Participacion Argentina,25
+e,FF Mercado Credito 48 CA,Fideicomiso financiero,Mercado Credito,,1.79,497418429,1.9,-0.11,Certificados de Participacion Argentina,27
+e,FF Mercado Credito 53 CA,Fideicomiso financiero,Mercado Credito,,1.79,497418429,1.87,-0.08,Certificados de Participacion Argentina,25
+e,FF Mercado Credito 47 CA,Fideicomiso financiero,Mercado Credito,,1.12,311233878,1.9,-0.78,Certificados de Participacion Argentina,35
+e,FF Mercado Credito 52 CA,Fideicomiso financiero,Mercado Credito,,1.07,297339508,1.13,-0.06,Certificados de Participacion Argentina,21
+e,FF Mercado Credito 55 CA,Fideicomiso financiero,Mercado Credito,,1.07,297339508,1.1,-0.03,Certificados de Participacion Argentina,30
+e,FF Mercado Credito 56 CA,Fideicomiso financiero,Mercado Credito,,0.86,238983156,,0.86,Certificados de Participacion Argentina,49
+b,Lecap S13N6,15.85,Soberano,,,,,,,
+b,Bono CER TZX27,3.14,Soberano,,,,,,,
+p,Galileo Ahorro Plus,Delta,T+1,41.5944,0.5699,4,,,,
+p,Wise Capital Focus II,Wise,RM y Otros ARS,37.4301,0.5932,2,,,,
+p,Argenfunds Financiamiento Pesos,Argenfunds,RF ARS Disc,35.2836,0.4386,3,,,,
+p,Fima Balanceado,Galicia,RF MULT Disc,31.3499,0.3509,3,,,,
+p,Blacktoro Total Return,BlackToro,RF ARS Disc,31.2394,0.4326,5,,,,
+p,Schroder Corto Plazo,Schroder,RF MULT Disc,30.2144,0.4116,2,,,,
+p,Blacktoro Gestion Calificado I,BlackToro,RF ARS Disc,30.1989,0.4016,3,,,,
+p,Stonex Capital II,StoneX,RF ARS Disc,30.051,0.3481,2,,,,

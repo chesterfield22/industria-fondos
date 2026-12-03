@@ -1,0 +1,86 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,MAF Estrategia,,,,,,,,
+m,gerente,Mariva Asset Management S.A.U.S.G.F.C.I.,,,,,,,,
+m,depositaria,Banco Mariva S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RM y Otros ARS,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-20,,,,,,,,
+m,dias,13,,,,,,,,
+m,fecha_anterior,2026-11-05,,,,,,,,
+m,pn,14895437537,,,,,,,,
+m,aum_planilla,14895437537,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-02 20:06,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63806,,,,,,,,
+m,n_especies,22,,,,,,,,
+m,activos_pn,102.29,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0,,,,,,,,
+m,top1,9.27,,,,,,,,
+m,top5,43.13,,,,,,,,
+m,top10,71.11,,,,,,,,
+m,hhi_especies,641.7638,,,,,,,,
+m,n_emisores,7,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,56.19,,,,,,,,
+m,hhi_emisores,3306.187,,,,,,,,
+m,sin_emisor_pct,19.96,,,,,,,,
+t,Soberano,56.19,13,,,,,,,
+t,Pagaré,19.96,3,,,,,,,
+t,Plazo fijo,11.25,2,,,,,,,
+t,Acción,4.93,1,,,,,,,
+t,FCI,4.63,1,,,,,,,
+t,Cedear,3.47,1,,,,,,,
+t,ON,1.45,1,,,,,,,
+c,ARS,90.21,,,,,,,,
+c,sin dato,6.08,,,,,,,,
+c,USD,5.59,,,,,,,,
+r,Disponibilidades,,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,70.53,,,,,,,,
+r,Operaciones a Plazo en Peso Argentina,11.25,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,5.59,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense Cable,1.45,,,,,,,,
+r,Participaciones Accionarias Argentina,8.4,,,,,,,,
+r,Certificados de Participacion Argentina,4.63,,,,,,,,
+r,Otros Activos,0.44,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),2.29,,,,,,,,
+e,Lelink D29E7,Soberano,Tesoro Nacional,ARS,9.27,1380807060,,9.27,Titulos de Deuda en Peso Argentina,72
+e,Lecer X29E7,Soberano,Tesoro Nacional,ARS,9.27,1380807060,9.27,0,Titulos de Deuda en Peso Argentina,111
+e,Pzo Fi $ Bco Santander Ri,Plazo fijo,Banco Santander Ri,ARS,9.21,1371869797,9.22,-0.01,Operaciones a Plazo en Peso Argentina,59
+e,Lecap S30N6,Soberano,Tesoro Nacional,ARS,8.69,1294413522,8.71,-0.02,Titulos de Deuda en Peso Argentina,172
+e,Pagare #MAV241160086,Pagaré,,ARS,6.69,996504771,6.69,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV031260098,Pagaré,,ARS,6.65,990546596,6.65,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV101260090,Pagaré,,ARS,6.62,986077965,6.62,0,Titulos de Deuda en Peso Argentina,1
+e,Bono del Tesoro Nacional AO27,Soberano,Tesoro Nacional,USD,5.15,767115033,4.88,0.27,Titulos de Deuda en Dolar Estadounidense,86
+e,YPF S.A.,Acción,YPF,ARS,4.93,734345071,4.89,0.04,Participaciones Accionarias Argentina,125
+e,FCI MEGAQM Pesos - Clase B,FCI,MEGAQM Pesos,,4.63,689658758,0.01,4.62,Certificados de Participacion Argentina,96
+e,Bono del Tesoro Nacional TZXO7,Soberano,Tesoro Nacional,ARS,4.51,671784233,4.53,-0.02,Titulos de Deuda en Peso Argentina,97
+e,Bono Dual TXMD8,Soberano,Tesoro Nacional,ARS,4.23,630077008,4.29,-0.06,Titulos de Deuda en Peso Argentina,65
+e,Letra Tesoro Nac D15E7,Soberano,Tesoro Nacional,ARS,3.7,551131189,,3.7,Titulos de Deuda en Peso Argentina,93
+e,Bono Boncer TZXD6,Soberano,Tesoro Nacional,ARS,3.66,545173014,3.66,0,Titulos de Deuda en Peso Argentina,161
+e,Cedear Vista Oil Gas,Cedear,Vista Oil Gas,ARS,3.47,516871683,3.76,-0.29,Participaciones Accionarias Argentina,48
+e,Bono Boncer 2027 TZXM7,Soberano,Tesoro Nacional,ARS,3.2,476654001,3.21,-0.01,Titulos de Deuda en Peso Argentina,176
+e,Lecer X30N6,Soberano,Tesoro Nacional,ARS,3.09,460269020,3.09,0,Titulos de Deuda en Peso Argentina,92
+e,Pzo Fi $ Bco Galicia,Plazo fijo,Banco Galicia,ARS,2.04,303866926,2.04,0,Operaciones a Plazo en Peso Argentina,60
+e,ON Edenor C10 DNCAO,ON,Edenor,,1.45,215983844,1.5,-0.05,Titulos de Deuda en Dolar Estadounidense Cable,26
+e,Letra Tesoro Nac T30A7,Soberano,Tesoro Nacional,ARS,0.94,140017113,0.95,-0.01,Titulos de Deuda en Peso Argentina,104
+e,Bono del Tesoro Nacional AO28,Soberano,Tesoro Nacional,USD,0.44,65539925,3.06,-2.62,Titulos de Deuda en Dolar Estadounidense,72
+e,Lelink D30N6,Soberano,Tesoro Nacional,ARS,0.04,5958175,9.18,-9.14,Titulos de Deuda en Peso Argentina,100
+b,Lecap S13N6,1.94,Soberano,,,,,,,
+b,Bonos Rep Argentina 2030,1.25,Soberano,,,,,,,
+b,Pampa Energia S.A.,0.53,Acción,,,,,,,
+b,Transportadora Gas del Sur S.A.,0.09,Acción,,,,,,,
+p,Toronto Trust Renta Fija Plus,Investis,RF MULT Disc,32.2026,0.4619,8,,,,
+p,MEGAQM Estrategia 2,MegaQM,RF MULT Disc,28.6312,0.3697,6,,,,
+p,Pellegrini Agro FCI,Pellegrini,RM y Otros ARS,28.3794,0.4408,7,,,,
+p,Blacktoro Gestion Calificado I,BlackToro,RF ARS Disc,28.3176,0.3687,6,,,,
+p,FBA Renta Fija Pesos II,BBVA,T+1,27.213,0.4033,6,,,,
+p,MAF Renta Argentina,Mariva,RF USD Linked,25.7332,0.3786,7,,,,
+p,Fima Ahorro Plus,Galicia,T+1,25.7314,0.3854,7,,,,
+p,Superfondo Multirenta,Santander,RF MULT Disc,24.3325,0.4896,5,,,,

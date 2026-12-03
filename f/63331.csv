@@ -1,0 +1,80 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Alpha Renta Cobertura,,,,,,,,
+m,gerente,ICBC Investments Argentina S.A.U.S.G.F.C.I.,,,,,,,,
+m,depositaria,ICBC (Arg) S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF USD Linked,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-20,,,,,,,,
+m,dias,13,,,,,,,,
+m,fecha_anterior,2026-11-05,,,,,,,,
+m,pn,30127099716,,,,,,,,
+m,aum_planilla,30126797845,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-02 19:36,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63331,,,,,,,,
+m,n_especies,26,,,,,,,,
+m,activos_pn,100.14,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.47,,,,,,,,
+m,top1,12.06,,,,,,,,
+m,top5,43.59,,,,,,,,
+m,top10,66.61,,,,,,,,
+m,hhi_especies,614.9063,,,,,,,,
+m,n_emisores,16,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,50.25,,,,,,,,
+m,hhi_emisores,2780.8585,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,50.25,9,,,,,,,
+t,ON,37.16,11,,,,,,,
+t,Subsoberano,5.29,1,,,,,,,
+t,FCI,4.62,1,,,,,,,
+t,Fideicomiso financiero,2.35,4,,,,,,,
+c,ARS,92.7,,,,,,,,
+c,sin dato,6.97,,,,,,,,
+r,Disponibilidades,0.47,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,92.7,,,,,,,,
+r,Certificados de Participacion Argentina,6.97,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.14,,,,,,,,
+e,Lelink D30N6,Soberano,Tesoro Nacional,ARS,12.06,3633328226,11.76,0.3,Titulos de Deuda en Peso Argentina,100
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,11.45,3449552918,11.18,0.27,Titulos de Deuda en Peso Argentina,246
+e,Letra Tesoro Nac D15E7,Soberano,Tesoro Nacional,ARS,8.74,2633108515,5.23,3.51,Titulos de Deuda en Peso Argentina,93
+e,Bonos Rep Argentina 2029,Soberano,Tesoro Nacional,ARS,6.05,1822689533,5.92,0.13,Titulos de Deuda en Peso Argentina,24
+e,Bono Prov de Buenos Aires TZV28,Subsoberano,Prov. Buenos Aires,ARS,5.29,1593723575,15.25,-9.96,Titulos de Deuda en Peso Argentina,46
+e,ON Cresud S30 C46,ON,Cresud,ARS,5.2,1566609185,5.08,0.12,Titulos de Deuda en Peso Argentina,7
+e,ON Aluar Serie 6,ON,Aluar,ARS,4.95,1491291436,4.84,0.11,Titulos de Deuda en Peso Argentina,29
+e,FCI Pionero Pesos Plus - Clase B,FCI,Pionero Pesos Plus,,4.62,1391872007,4.95,-0.33,Certificados de Participacion Argentina,42
+e,ON P. Aconcagua Energia C19,ON,P. Aconcagua Energia,ARS,4.21,1268350898,4.17,0.04,Titulos de Deuda en Peso Argentina,53
+e,ON Pan Amer. Energy C 17,ON,Pan Amer. Energy,ARS,4.04,1217134829,4,0.04,Titulos de Deuda en Peso Argentina,15
+e,ON P. Aconcagua Energia C21,ON,P. Aconcagua Energia,ARS,3.88,1168931469,3.84,0.04,Titulos de Deuda en Peso Argentina,63
+e,ON Pan Amer. Energy C 13,ON,Pan Amer. Energy,ARS,3.49,1051435780,,3.49,Titulos de Deuda en Peso Argentina,12
+e,Letra Tesoro Nac D31M7,Soberano,Tesoro Nacional,ARS,3.33,1003232421,,3.33,Titulos de Deuda en Peso Argentina,34
+e,ON Vista Gas y Oil Arg C19,ON,Vista Gas y Oil Arg,ARS,3.29,991181581,,3.29,Titulos de Deuda en Peso Argentina,10
+e,Lecap S30N6,Soberano,Tesoro Nacional,ARS,2.75,828495242,2.72,0.03,Titulos de Deuda en Peso Argentina,172
+e,ON FCA Comp. Finac CL 22 S3,ON,FCA Comp. Finac,ARS,2.67,804393562,2.64,0.03,Titulos de Deuda en Peso Argentina,12
+e,ON Aeropuertos 2000 C5,ON,Aeropuertos,ARS,2.61,786317303,2.57,0.04,Titulos de Deuda en Peso Argentina,3
+e,ON Pan American C26,ON,Pan American,ARS,2.48,747152073,2.44,0.04,Titulos de Deuda en Peso Argentina,39
+e,Bono Boncer 2027 TZXM7,Soberano,Tesoro Nacional,ARS,2.33,701961423,2.31,0.02,Titulos de Deuda en Peso Argentina,176
+e,Bono Boncer TZXS7,Soberano,Tesoro Nacional,ARS,1.99,599529284,1.97,0.02,Titulos de Deuda en Peso Argentina,152
+e,Bono del Tesoro Nacional TML27,Soberano,Tesoro Nacional,ARS,1.55,466970046,1.54,0.01,Titulos de Deuda en Peso Argentina,132
+e,FF Megabono 345 Clase A,Fideicomiso financiero,Megabono,,1.11,334410807,1.1,0.01,Certificados de Participacion Argentina,14
+e,FF AMFAyS S51 Clase A,Fideicomiso financiero,AMFAyS,,0.42,126533819,0.52,-0.1,Certificados de Participacion Argentina,10
+e,FF Mercado Credito 45 CA,Fideicomiso financiero,Mercado Credito,,0.42,126533819,0.9,-0.48,Certificados de Participacion Argentina,25
+e,FF San Cristobal S1 CA,Fideicomiso financiero,San Cristobal,,0.4,120508399,0.54,-0.14,Certificados de Participacion Argentina,5
+e,ON Refi Pampa S3 B,ON,Refi Pampa,ARS,0.34,102432139,0.34,0,Titulos de Deuda en Peso Argentina,11
+b,Caucion Colocadora $ Merval,3.98,Caución,,,,,,,
+p,First Renta Mixta III,First Cap Mkts,RF USD Linked,37.6643,0.637,4,,,,
+p,Pellegrini Proteccion,Pellegrini,RF USD Linked,35.6597,0.6593,6,,,,
+p,DXA Multicobertura,Dracma,RM y Otros ARS,34.8265,0.5819,4,,,,
+p,Dracma Multiestrategia,Dracma,RM y Otros ARS,34.136,0.5871,4,,,,
+p,Toronto Trust Global Capital,Investis,RF USD Linked,32.7581,0.6013,4,,,,
+p,Stonex Renta Fija Proteccion Plus,StoneX,RF USD Linked,32.3568,0.7144,3,,,,
+p,BAVSA Cobertura,BAVSA,RF USD Linked,32.3568,0.6997,3,,,,
+p,Pionero Renta Ahorro Plus,Macro,RF USD Linked,32.3568,0.6989,3,,,,

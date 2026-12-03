@@ -1,0 +1,79 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,SBS Renta Mixta V,,,,,,,,
+m,gerente,SBS Asset Management S.A.S.G.F.C.I.,,,,,,,,
+m,depositaria,Banco Comafi S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,RF USD Disc,,,,,,,,
+m,moneda_fondo,Dolar Estadounidense,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-20,,,,,,,,
+m,dias,13,,,,,,,,
+m,fecha_anterior,2026-11-05,,,,,,,,
+m,pn,20154006,,,,,,,,
+m,aum_planilla,20154006,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-02 19:36,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/86776,,,,,,,,
+m,n_especies,27,,,,,,,,
+m,activos_pn,100.08,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.81,,,,,,,,
+m,top1,9.6,,,,,,,,
+m,top5,33.85,,,,,,,,
+m,top10,58.64,,,,,,,,
+m,hhi_especies,490.0785,,,,,,,,
+m,n_emisores,19,,,,,,,,
+m,emisor_top,Pampa Energia,,,,,,,,
+m,emisor_top_pct,14.02,,,,,,,,
+m,hhi_emisores,706.0371,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,ON,77.24,22,,,,,,,
+t,Subsoberano,14.31,3,,,,,,,
+t,Soberano,7.52,1,,,,,,,
+t,FCI,0.2,1,,,,,,,
+c,USD,99.27,,,,,,,,
+r,Disponibilidades,0.81,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,99.07,,,,,,,,
+r,Certificados de Participacion Argentina,0.2,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.08,,,,,,,,
+e,ON Pampa Energia C25,ON,Pampa Energia,USD,9.6,1934785,9.5,0.1,Titulos de Deuda en Dolar Estadounidense,17
+e,Bono del Tesoro Nacional AO27,Soberano,Tesoro Nacional,USD,7.52,1515581,7.54,-0.02,Titulos de Deuda en Dolar Estadounidense,86
+e,ON Oldelval Clase 6,ON,Oldelval,USD,6.06,1221333,6.04,0.02,Titulos de Deuda en Dolar Estadounidense,41
+e,ON Aluar Serie 7,ON,Aluar,USD,5.56,1120563,5.5,0.06,Titulos de Deuda en Dolar Estadounidense,15
+e,ON Pan American C31,ON,Pan American,USD,5.11,1029870,5.13,-0.02,Titulos de Deuda en Dolar Estadounidense,19
+e,ON Central Puerto Clase C,ON,Central Puerto,USD,5.05,1017777,4.99,0.06,Titulos de Deuda en Dolar Estadounidense,16
+e,ON Telecom C24,ON,Telecom,USD,4.96,999638.6763,5.02,-0.06,Titulos de Deuda en Dolar Estadounidense,33
+e,ON Vista Gas y Oil Arg C29,ON,Vista Gas y Oil Arg,USD,4.96,999638.6763,5.04,-0.08,Titulos de Deuda en Dolar Estadounidense,58
+e,ON YPF Clase 31,ON,YPF,USD,4.95,997623.2757,5.01,-0.06,Titulos de Deuda en Dolar Estadounidense,49
+e,Bono Prov Cordoba 2032,Subsoberano,Prov. Cordoba,USD,4.87,981500.0713,4.91,-0.04,Titulos de Deuda en Dolar Estadounidense,16
+e,Bono Prov Cordoba 2029 CO27D,Subsoberano,Prov. Cordoba,USD,4.81,969407.6679,4.78,0.03,Titulos de Deuda en Dolar Estadounidense,15
+e,Bono Prov Santa Fe 8.1% 111234,Subsoberano,Prov. Santa Fe,USD,4.63,933130.4579,4.72,-0.09,Titulos de Deuda en Dolar Estadounidense,35
+e,ON Pluspetrol Clase 5,ON,Pluspetrol,USD,4.29,864606.839,4.48,-0.19,Titulos de Deuda en Dolar Estadounidense,38
+e,ON YPF Luz C23,ON,YPF Luz,USD,3.34,673143.786,3.31,0.03,Titulos de Deuda en Dolar Estadounidense,15
+e,ON Genneia Clase 48,ON,Genneia,USD,2.64,532065.747,2.61,0.03,Titulos de Deuda en Dolar Estadounidense,14
+e,ON Oldelval Clase 7,ON,Oldelval,USD,2.51,505865.5398,2.52,-0.01,Titulos de Deuda en Dolar Estadounidense,40
+e,ON Banco Prov Clase 8,ON,Banco Provincia,USD,2.51,505865.5398,2.48,0.03,Titulos de Deuda en Dolar Estadounidense,12
+e,ON Capex C13,ON,Capex,USD,2.48,499819.3381,,2.48,Titulos de Deuda en Dolar Estadounidense,12
+e,ON Pampa Energia C28,ON,Pampa Energia,USD,2.43,489742.3354,2.4,0.03,Titulos de Deuda en Dolar Estadounidense,16
+e,ON Arcor C5,ON,Arcor,USD,2.43,489742.3354,2.5,-0.07,Titulos de Deuda en Dolar Estadounidense,12
+e,ON Pampa Energia C29,ON,Pampa Energia,USD,1.99,401064.7108,1.97,0.02,Titulos de Deuda en Dolar Estadounidense,29
+e,ON Pan American C35,ON,Pan American,USD,1.82,366802.9014,1.8,0.02,Titulos de Deuda en Dolar Estadounidense,22
+e,ON Oiltanking S3,ON,Oiltanking,USD,1.54,310371.6858,1.52,0.02,Titulos de Deuda en Dolar Estadounidense,13
+e,ON Central Puerto Clase E,ON,Central Puerto,USD,1.47,296263.8819,1.47,0,Titulos de Deuda en Dolar Estadounidense,31
+e,ON Pluspetrol Clase 6,ON,Pluspetrol,USD,0.78,157201.2434,0.78,0,Titulos de Deuda en Dolar Estadounidense,42
+e,ON Genneia Clase 47,ON,Genneia,USD,0.76,153170.4423,0.75,0.01,Titulos de Deuda en Dolar Estadounidense,21
+e,FCI Megaqm Liquidez Dólar - Clase B,FCI,Megaqm Liquidez Dólar,USD,0.2,40308.0111,0.2,0,Certificados de Participacion Argentina,22
+b,ON Oldelval Clase 5,2.55,ON,,,,,,,
+p,SBS Renta Dólar Argentina,SBS,RF USD corp loc,26.768,0.4484,13,,,,
+p,Consultatio Multimercado III,Consultatio,RF USD corp loc,24.3422,0.3171,7,,,,
+p,Balanz Ahorro en Dólares,Balanz,RF USD corp loc,22.4112,0.2643,11,,,,
+p,Axis Rosental USD Strategic Income,Axis,RM y Otros USD,21.5942,0.2546,9,,,,
+p,Premier Renta Mixta en Dólares,Supervielle,RF USD corp loc,20.3284,0.2694,5,,,,
+p,Schroder Retorno Total,Schroder,RF USD corp loc,20.1419,0.2434,7,,,,
+p,Novus Renta Dólar,Novus,RF USD Disc,19.9794,0.2717,6,,,,
+p,Balanz Capital Estrategia V USD,Balanz,RF USD corp loc,18.6142,0.1774,6,,,,

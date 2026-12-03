@@ -1,0 +1,78 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Delta Gestion VII,,,,,,,,
+m,gerente,Delta Asset Management S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,RM y Otros ARS,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-20,,,,,,,,
+m,dias,13,,,,,,,,
+m,fecha_anterior,2026-11-05,,,,,,,,
+m,pn,36625668060,,,,,,,,
+m,aum_planilla,36625668060,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-02 19:36,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63902,,,,,,,,
+m,n_especies,24,,,,,,,,
+m,activos_pn,100.11,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.32,,,,,,,,
+m,top1,28.67,,,,,,,,
+m,top5,80.95,,,,,,,,
+m,top10,90.85,,,,,,,,
+m,hhi_especies,1698.6609,,,,,,,,
+m,n_emisores,21,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,78.29,,,,,,,,
+m,hhi_emisores,6165.2287,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,78.29,4,,,,,,,
+t,Acción,18.8,17,,,,,,,
+t,FCI,1.37,1,,,,,,,
+t,Cedear,1.33,2,,,,,,,
+c,ARS,98.42,,,,,,,,
+c,sin dato,1.37,,,,,,,,
+r,Disponibilidades,0.32,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,78.29,,,,,,,,
+r,Participaciones Accionarias Argentina,20.13,,,,,,,,
+r,Certificados de Participacion Argentina,1.37,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.11,,,,,,,,
+e,Bono Boncer TZX28,Soberano,Tesoro Nacional,ARS,28.67,10500579033,31.93,-3.26,Titulos de Deuda en Peso Argentina,127
+e,Bono Boncer TZXD7,Soberano,Tesoro Nacional,ARS,19.57,7167643239,23.19,-3.62,Titulos de Deuda en Peso Argentina,168
+e,Bono Boncer 2028 TZXM8,Soberano,Tesoro Nacional,ARS,16.8,6153112234,,16.8,Titulos de Deuda en Peso Argentina,77
+e,Bono del Tesoro Nacional TZXO7,Soberano,Tesoro Nacional,ARS,13.25,4852901018,10.77,2.48,Titulos de Deuda en Peso Argentina,97
+e,Grupo Financiero Galicia S.A.,Acción,Grupo Financiero Galicia,ARS,2.66,974242770,2.87,-0.21,Participaciones Accionarias Argentina,117
+e,YPF S.A.,Acción,YPF,ARS,2.62,959592503,2.87,-0.25,Participaciones Accionarias Argentina,125
+e,Pampa Energia S.A.,Acción,Pampa Energia,ARS,2.59,948604803,2.51,0.08,Participaciones Accionarias Argentina,126
+e,Banco Macro S.A.,Acción,Banco Macro,ARS,1.82,666587159,1.95,-0.13,Participaciones Accionarias Argentina,91
+e,Central Puerto S.A.,Acción,Central Puerto,ARS,1.5,549385021,1.39,0.11,Participaciones Accionarias Argentina,101
+e,FCI Pionero Pesos Plus - Clase B,FCI,Pionero Pesos Plus,,1.37,501771652,8.02,-6.65,Certificados de Participacion Argentina,42
+e,Transportadora Gas del Sur S.A.,Acción,Transportadora Gas del Sur,ARS,1.31,479796252,1.34,-0.03,Participaciones Accionarias Argentina,102
+e,Ternium Argentina S.A.,Acción,Ternium Argentina,ARS,1.3,476133685,1.28,0.02,Participaciones Accionarias Argentina,83
+e,BBVA Argentina S.A.,Acción,BBVA Argentina,ARS,1.08,395557215,1.21,-0.13,Participaciones Accionarias Argentina,83
+e,Telecom Argentina S.A.,Acción,Telecom Argentina,ARS,0.92,336956146,0.89,0.03,Participaciones Accionarias Argentina,42
+e,Cedear Vista Oil Gas,Cedear,Vista Oil Gas,ARS,0.76,278355077,0.8,-0.04,Participaciones Accionarias Argentina,48
+e,Bolsas y Mercados Argentinos S.A.,Acción,Bolsas y Mercados Argentinos,ARS,0.76,278355077,0.74,0.02,Participaciones Accionarias Argentina,74
+e,Loma Negra S.A.,Acción,Loma Negra,ARS,0.65,238066842,0.66,-0.01,Participaciones Accionarias Argentina,81
+e,Cedear Golar LNG Limited,Cedear,Golar LNG Limited,ARS,0.57,208766308,0.57,0,Participaciones Accionarias Argentina,2
+e,Grupo Supervielle S.A.,Acción,Grupo Supervielle,ARS,0.42,153827806,0.49,-0.07,Participaciones Accionarias Argentina,60
+e,Transportadora de Gas del Norte S.A.,Acción,Transportadora de Gas del Norte,ARS,0.34,124527271,0.35,-0.01,Participaciones Accionarias Argentina,73
+e,Inversiones y Representaciones S.A. (IRSA),Acción,Inversiones y Representaciones S.A. (IRSA),ARS,0.33,120864705,0.34,-0.01,Participaciones Accionarias Argentina,38
+e,Transener S.A.,Acción,Transener,ARS,0.22,80576470,0.21,0.01,Participaciones Accionarias Argentina,84
+e,Metrogas S.A.,Acción,Metrogas,ARS,0.2,73251336,0.24,-0.04,Participaciones Accionarias Argentina,54
+e,Cresud S.A.,Acción,Cresud,ARS,0.08,29300534,0.09,-0.01,Participaciones Accionarias Argentina,38
+b,Bono Boncer TZXS8,5.06,Soberano,,,,,,,
+p,Balanz Institucional,Balanz,RF ARS CER,64.2808,0.8855,4,,,,
+p,Galileo Multimercado II,Delta,RF ARS CER,61.6123,0.8623,5,,,,
+p,Pellegrini Retorno Total,Pellegrini,RF MULT Disc,61.2142,0.8238,3,,,,
+p,Chaco Fondos Renta Fija I,Chaco,RF ARS Disc,57.4683,0.7755,3,,,,
+p,1810 Ahorros Activos,Proahorro,RF ARS CER,56.0255,0.7537,3,,,,
+p,Premier Capital,Supervielle,RF ARS CER,54.8359,0.792,3,,,,
+p,Consultatio One Ahorro,Consultatio,RF ARS CER,50.642,0.6583,3,,,,
+p,Delta Gestion X,Delta,RF ARS Disc,49.8801,0.7257,4,,,,

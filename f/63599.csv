@@ -1,0 +1,61 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,SBS Retorno Total,,,,,,,,
+m,gerente,SBS Asset Management S.A.S.G.F.C.I.,,,,,,,,
+m,depositaria,Banco Comafi S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,MM ARS Clásico,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-20,,,,,,,,
+m,dias,13,,,,,,,,
+m,fecha_anterior,2026-11-05,,,,,,,,
+m,pn,5697917997,,,,,,,,
+m,aum_planilla,5697917996,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-02 20:06,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63599,,,,,,,,
+m,n_especies,10,,,,,,,,
+m,activos_pn,99.39,,,,,,,,
+m,pasivos_cnv,0.61,,,,,,,,
+m,liquidez,1.54,,,,,,,,
+m,top1,20.42,,,,,,,,
+m,top5,80.7,,,,,,,,
+m,top10,97.86,,,,,,,,
+m,hhi_especies,1453.7108,,,,,,,,
+m,n_emisores,6,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,65.51,,,,,,,,
+m,hhi_emisores,4697.7392,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,65.51,5,,,,,,,
+t,ON,31.96,4,,,,,,,
+t,FCI,0.39,1,,,,,,,
+c,ARS,97.47,,,,,,,,
+c,sin dato,0.39,,,,,,,,
+r,Disponibilidades,1.54,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,97.46,,,,,,,,
+r,Certificados de Participacion Argentina,0.39,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,0.61,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),-0.61,,,,,,,,
+e,Bonos Rep Argentina GD35,Soberano,Tesoro Nacional,ARS,20.42,1163514855,27.62,-7.2,Titulos de Deuda en Peso Argentina,54
+e,Bonos Rep Argentina GD41,Soberano,Tesoro Nacional,ARS,18.72,1066650249,19.31,-0.59,Titulos de Deuda en Peso Argentina,38
+e,ON YPF Clase 34,ON,YPF,ARS,16.25,925911674,16.4,-0.15,Titulos de Deuda en Peso Argentina,45
+e,Bonos Rep Argentina GD38,Soberano,Tesoro Nacional,ARS,14.37,818790816,14.62,-0.25,Titulos de Deuda en Peso Argentina,38
+e,ON Pampa Energia C21,ON,Pampa Energia,ARS,10.94,623352229,10.57,0.37,Titulos de Deuda en Peso Argentina,35
+e,Letra Tesoro Nac D15E7,Soberano,Tesoro Nacional,ARS,6.9,393156342,,6.9,Titulos de Deuda en Peso Argentina,93
+e,Bonos Rep Argentina 2030,Soberano,Tesoro Nacional,ARS,5.1,290593818,5.31,-0.21,Titulos de Deuda en Peso Argentina,73
+e,ON Transp Gas Sur Cl 3,ON,Transp Gas Sur,ARS,4.72,268941729,4.66,0.06,Titulos de Deuda en Peso Argentina,43
+e,FCI Allaria Ahorro - Clase C,FCI,Allaria Ahorro,,0.39,22221880,0.39,0,Certificados de Participacion Argentina,107
+e,ON Impsa Clase 7 2036,ON,Impsa,ARS,0.05,2848959,0.05,0,Titulos de Deuda en Peso Argentina,15
+p,Compass Ahorro en Dolares,Investis,RF USD Disc,55.0151,0.7355,4,,,,
+p,Pionero Renta Fija Dólares,Macro,RF USD Disc,54.6802,0.8038,3,,,,
+p,Toronto Trust Crecimiento,Investis,RF USD Disc,54.6802,0.6881,3,,,,
+p,MEGAQM Gestión Balanceada Dólares,MegaQM,RF USD Disc,41.9163,0.5612,3,,,,
+p,Alpha Renta Capital Dólar,ICBC,RF USD Disc,35.5685,0.3721,4,,,,
+p,Consultatio Gestion XI Dolar,Consultatio,RF USD Disc,35.0489,0.6155,4,,,,
+p,Balanz Capital Renta Fija en Dólares,Balanz,RF USD Disc,32.9999,0.3777,3,,,,
+p,Crecer Renta Dólares,Ciudad,RF USD Disc,31.0419,0.4044,3,,,,

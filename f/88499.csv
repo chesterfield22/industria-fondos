@@ -1,0 +1,67 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Tango Ahorro Plus,,,,,,,,
+m,gerente,Tango Asset Management S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,T+1,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-20,,,,,,,,
+m,dias,13,,,,,,,,
+m,fecha_anterior,2026-11-05,,,,,,,,
+m,pn,15362838718,,,,,,,,
+m,aum_planilla,15362838718,,,,,,,,
+m,dif_pn_aum,-0,,,,,,,,
+m,relevado,2026-12-02 20:06,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/88499,,,,,,,,
+m,n_especies,11,,,,,,,,
+m,activos_pn,100.1,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0,,,,,,,,
+m,top1,29.53,,,,,,,,
+m,top5,86.35,,,,,,,,
+m,top10,99.42,,,,,,,,
+m,hhi_especies,1893.2409,,,,,,,,
+m,n_emisores,4,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,71.99,,,,,,,,
+m,hhi_emisores,5376.5967,,,,,,,,
+m,sin_emisor_pct,9.66,,,,,,,,
+t,Soberano,71.99,5,,,,,,,
+t,Plazo fijo,13.11,1,,,,,,,
+t,Pagaré,9.66,3,,,,,,,
+t,FCI,5.33,2,,,,,,,
+c,ARS,94.76,,,,,,,,
+c,sin dato,5.33,,,,,,,,
+r,Disponibilidades,,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,81.66,,,,,,,,
+r,Operaciones a Plazo en Peso Argentina,13.11,,,,,,,,
+r,Certificados de Participacion Argentina,5.33,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.1,,,,,,,,
+e,Bono Boncer TZXD6,Soberano,Tesoro Nacional,ARS,29.53,4536646274,,29.53,Titulos de Deuda en Peso Argentina,161
+e,Lecap S26F7,Soberano,Tesoro Nacional,ARS,24.41,3750068931,26.22,-1.81,Titulos de Deuda en Peso Argentina,91
+e,Pzo Fi $ Bco Santander Ri,Plazo fijo,Banco Santander Ri,ARS,13.11,2014068156,,13.11,Operaciones a Plazo en Peso Argentina,59
+e,Bono Capitalizable T30J7,Soberano,Tesoro Nacional,ARS,12.88,1978733627,,12.88,Titulos de Deuda en Peso Argentina,26
+e,Pagare #MAV101260086,Pagaré,,ARS,6.42,986294246,18.82,-12.4,Titulos de Deuda en Peso Argentina,1
+e,FCI Ciclo Nova Ahorro - Clase E,FCI,Ciclo Nova Ahorro,,4.66,715908284,4.04,0.62,Certificados de Participacion Argentina,38
+e,Bono del Tesoro Nacional T31Y7,Soberano,Tesoro Nacional,ARS,4.26,654456929,12.64,-8.38,Titulos de Deuda en Peso Argentina,73
+e,Pagare #MAV241160072,Pagaré,,ARS,1.62,248877987,4.76,-3.14,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV241160071,Pagaré,,ARS,1.62,248877987,4.76,-3.14,Titulos de Deuda en Peso Argentina,1
+e,Letra Tesoro Nac T30A7,Soberano,Tesoro Nacional,ARS,0.91,139801832,2.68,-1.77,Titulos de Deuda en Peso Argentina,104
+e,FCI Unico Liquidez Pesos - Clase B,FCI,Unico Liquidez Pesos,,0.67,102931019,1.96,-1.29,Certificados de Participacion Argentina,7
+b,Bono del Tesoro Nacional T15E7,14.87,Soberano,,,,,,,
+b,Lecap S30N6,7.41,Soberano,,,,,,,
+b,Pagare #MAV171160082,1.91,Pagaré,,,,,,,
+p,MEGAQM Estrategia 4,MegaQM,RM y Otros ARS,53.8915,0.7351,2,,,,
+p,Max Dinamico II,Max Capital,RF ARS Lecap,39.4782,0.696,3,,,,
+p,Balanz Performance XII,Balanz,T+1,39.06,0.6206,5,,,,
+p,Schroder Multiactivos,Schroder,RF MULT Disc,33.1654,0.4938,2,,,,
+p,Quiron Pesos Estrategia,Quiron,RF ARS Disc,32.5442,0.5436,4,,,,
+p,Alpha Renta Balanceada Global,ICBC,RM y Otros ARS,32.2604,0.4785,2,,,,
+p,Stonex Balanceado VI,StoneX,RF ARS Disc,32.1378,0.5231,3,,,,
+p,Consultatio Renta Mixta,Consultatio,RF MULT Disc,30.3845,0.5742,2,,,,

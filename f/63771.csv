@@ -1,0 +1,93 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Fima Mix I,,,,,,,,
+m,gerente,Galicia Asset Management S.A.U.,,,,,,,,
+m,depositaria,Banco de Galicia y Buenos Aires S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,RM y Otros ARS,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-20,,,,,,,,
+m,dias,13,,,,,,,,
+m,fecha_anterior,2026-11-05,,,,,,,,
+m,pn,24049072444,,,,,,,,
+m,aum_planilla,24049072427,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-02 19:36,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63771,,,,,,,,
+m,n_especies,39,,,,,,,,
+m,activos_pn,104.54,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.31,,,,,,,,
+m,top1,11.63,,,,,,,,
+m,top5,49.13,,,,,,,,
+m,top10,72.86,,,,,,,,
+m,hhi_especies,662.439,,,,,,,,
+m,n_emisores,25,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,74.78,,,,,,,,
+m,hhi_emisores,5687.6788,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,74.78,14,,,,,,,
+t,Cedear,13.86,19,,,,,,,
+t,ON,10.89,5,,,,,,,
+t,FCI,0.35,1,,,,,,,
+c,ARS,99.53,,,,,,,,
+c,sin dato,0.35,,,,,,,,
+r,Disponibilidades,0.31,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,85.66,,,,,,,,
+r,Participaciones Accionarias Argentina,13.86,,,,,,,,
+r,Certificados de Participacion Argentina,0.35,,,,,,,,
+r,Otros Activos,4.36,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),4.54,,,,,,,,
+e,Bono Boncer TZXD7,Soberano,Tesoro Nacional,ARS,11.63,2796907125,11.61,0.02,Titulos de Deuda en Peso Argentina,168
+e,Bono Boncer TZXS7,Soberano,Tesoro Nacional,ARS,11.61,2792097311,11.58,0.03,Titulos de Deuda en Peso Argentina,152
+e,Letra Tesoro Nac D31M7,Soberano,Tesoro Nacional,ARS,8.91,2142772355,8.7,0.21,Titulos de Deuda en Peso Argentina,34
+e,Bono del Tesoro Nacional TZV27,Soberano,Tesoro Nacional,ARS,8.87,2133152726,8.65,0.22,Titulos de Deuda en Peso Argentina,23
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,8.11,1950379775,7.95,0.16,Titulos de Deuda en Peso Argentina,246
+e,Letra Tesoro Nac D15E7,Soberano,Tesoro Nacional,ARS,6.54,1572809338,3.21,3.33,Titulos de Deuda en Peso Argentina,93
+e,ON Vista Gas y Oil Arg C18,ON,Vista Gas y Oil Arg,ARS,4.9,1178404550,4.81,0.09,Titulos de Deuda en Peso Argentina,42
+e,Cedear Barrick Gold,Cedear,Barrick Gold,ARS,4.2,1010061043,5.03,-0.83,Participaciones Accionarias Argentina,4
+e,Boncer TZXY7,Soberano,Tesoro Nacional,ARS,4.05,973987434,5.93,-1.88,Titulos de Deuda en Peso Argentina,70
+e,Bono del Tesoro Nacional TMG27,Soberano,Tesoro Nacional,ARS,4.04,971582527,4.03,0.01,Titulos de Deuda en Peso Argentina,67
+e,Lelink D30N6,Soberano,Tesoro Nacional,ARS,3.95,949938362,3.87,0.08,Titulos de Deuda en Peso Argentina,100
+e,ON Vista Gas y Oil Arg C21,ON,Vista Gas y Oil Arg,ARS,3.28,788809576,3.17,0.11,Titulos de Deuda en Peso Argentina,28
+e,Bono del Tesoro Nacional TML27,Soberano,Tesoro Nacional,ARS,3.07,738306524,3.07,0,Titulos de Deuda en Peso Argentina,132
+e,Cedear Amazon,Cedear,Amazon,ARS,1.64,394404788,1.61,0.03,Participaciones Accionarias Argentina,17
+e,Bono del Tesoro Nacional T15E7,Soberano,Tesoro Nacional,ARS,1.62,389594974,1.61,0.01,Titulos de Deuda en Peso Argentina,136
+e,Cedear Chevron,Cedear,Chevron,ARS,1.16,278969240,1.11,0.05,Participaciones Accionarias Argentina,5
+e,Cedear The Coca Cola,Cedear,The Coca Cola,ARS,1.09,262134890,1.01,0.08,Participaciones Accionarias Argentina,12
+e,ON Pampa Energia C13,ON,Pampa Energia,ARS,1.01,242895632,0.99,0.02,Titulos de Deuda en Peso Argentina,30
+e,ON Pan American C33,ON,Pan American,ARS,0.96,230871095,0.95,0.01,Titulos de Deuda en Peso Argentina,36
+e,Cedear Visa,Cedear,Visa,ARS,0.9,216441652,0.88,0.02,Participaciones Accionarias Argentina,6
+e,Bono Boncer 2028 TZXM8,Soberano,Tesoro Nacional,ARS,0.87,209226930,0.88,-0.01,Titulos de Deuda en Peso Argentina,77
+e,Bono del Tesoro Nacional TZXO7,Soberano,Tesoro Nacional,ARS,0.86,206822023,,0.86,Titulos de Deuda en Peso Argentina,97
+e,Cedear Exxon,Cedear,Exxon,ARS,0.83,199607301,0.81,0.02,Participaciones Accionarias Argentina,4
+e,Cedear Netflix,Cedear,Netflix,ARS,0.79,189987672,0.86,-0.07,Participaciones Accionarias Argentina,4
+e,ON Aluar Serie 6,ON,Aluar,ARS,0.74,177963136,0.73,0.01,Titulos de Deuda en Peso Argentina,29
+e,Bono Boncer TZXS8,Soberano,Tesoro Nacional,ARS,0.65,156318971,0.66,-0.01,Titulos de Deuda en Peso Argentina,75
+e,Cedear Wal Mart,Cedear,Wal Mart,ARS,0.51,122650269,0.47,0.04,Participaciones Accionarias Argentina,3
+e,Cedear Intel Corp,Cedear,Intel Corp,ARS,0.46,110625733,0.44,0.02,Participaciones Accionarias Argentina,2
+e,Cedear Pfizer,Cedear,Pfizer,ARS,0.4,96196290,0.4,0,Participaciones Accionarias Argentina,2
+e,Cedear Tesla,Cedear,Tesla,ARS,0.39,93791383,0.36,0.03,Participaciones Accionarias Argentina,5
+e,FCI Pionero Pesos - Clase A,FCI,Pionero Pesos,,0.35,84171754,1.08,-0.73,Certificados de Participacion Argentina,13
+e,Cedear JP Morgan,Cedear,JP Morgan,ARS,0.34,81766846,0.35,-0.01,Participaciones Accionarias Argentina,9
+e,Cedear Halliburton Co,Cedear,Halliburton Co,ARS,0.26,62527588,0.26,0,Participaciones Accionarias Argentina,1
+e,Cedear IBM Corp,Cedear,IBM Corp,ARS,0.25,60122681,0.26,-0.01,Participaciones Accionarias Argentina,2
+e,Cedear Goldman Sachs Group,Cedear,Goldman Sachs Group,ARS,0.16,38478516,0.16,0,Participaciones Accionarias Argentina,2
+e,Cedear Citigroup,Cedear,Citigroup,ARS,0.16,38478516,0.16,0,Participaciones Accionarias Argentina,4
+e,Cedear AT y T,Cedear,AT y T,ARS,0.16,38478516,0.14,0.02,Participaciones Accionarias Argentina,1
+e,Cedear Mercado Libre,Cedear,Mercado Libre,ARS,0.1,24049072,0.1,0,Participaciones Accionarias Argentina,46
+e,Cedear Baidu,Cedear,Baidu,ARS,0.06,14429443,0.07,-0.01,Participaciones Accionarias Argentina,1
+b,Bono Prov de Buenos Aires TZV28,2.61,Subsoberano,,,,,,,
+p,Fima Capital Plus,Galicia,RF USD Linked,69.5503,0.8874,18,,,,
+p,Fima Mix II,Galicia,RM y Otros ARS,65.2618,0.8813,12,,,,
+p,Ciclo Nova Multiestrategia II,Ciclo Nova,RF MULT Disc,45.8044,0.6472,9,,,,
+p,Fima Balanceado,Galicia,RF MULT Disc,39.6946,0.4666,8,,,,
+p,Bull Market Ahorro Balanceado II,Bull Market,RF MULT Disc,38.2188,0.5658,6,,,,
+p,Pellegrini Renta Fija II,Pellegrini,T+1,37.7512,0.5794,7,,,,
+p,Valiant Renta Fija,Valiant,T+1,37.7284,0.5696,6,,,,
+p,Superfondo Renta $,Santander,RF ARS Disc,36.7468,0.6114,6,,,,

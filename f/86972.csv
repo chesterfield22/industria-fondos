@@ -1,0 +1,67 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Champaquí Fondo Liquidez Dólar,,,,,,,,
+m,gerente,Bancor Fondos S.G.F.C.I.S.A.U.,,,,,,,,
+m,depositaria,Banco de Cordoba S.A.,,,,,,,,
+m,clasificacion,Plazo Fijo,,,,,,,,
+m,subtipo,MM USD Clásico,,,,,,,,
+m,moneda_fondo,Dolar Estadounidense,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-20,,,,,,,,
+m,dias,13,,,,,,,,
+m,fecha_anterior,2026-11-05,,,,,,,,
+m,pn,11224336,,,,,,,,
+m,aum_planilla,11224336,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-02 20:06,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/86972,,,,,,,,
+m,n_especies,16,,,,,,,,
+m,activos_pn,84.76,,,,,,,,
+m,pasivos_cnv,15.24,,,,,,,,
+m,liquidez,37.37,,,,,,,,
+m,top1,18.27,,,,,,,,
+m,top5,40.53,,,,,,,,
+m,top10,57.17,,,,,,,,
+m,hhi_especies,533.644,,,,,,,,
+m,n_emisores,15,,,,,,,,
+m,emisor_top,Caución Merval,,,,,,,,
+m,emisor_top_pct,18.27,,,,,,,,
+m,hhi_emisores,589.5362,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Plazo fijo,30.33,10,,,,,,,
+t,Caución,18.27,1,,,,,,,
+t,ON,17.06,5,,,,,,,
+c,USD,65.66,,,,,,,,
+r,Disponibilidades,19.1,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,17.06,,,,,,,,
+r,Operaciones a Plazo en Dolar Estadounidense,48.6,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,15.24,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),-15.24,,,,,,,,
+e,Caucion Colocadora U$S Merval,Caución,Caución Merval,USD,18.27,2050686,19.24,-0.97,Operaciones a Plazo en Dolar Estadounidense,49
+e,Plazo Fi U$S Bco BACS,Plazo fijo,Banco BACS,USD,7.14,801417.5818,7.7,-0.56,Operaciones a Plazo en Dolar Estadounidense,6
+e,Pzo Fi U$S Bco Comafi,Plazo fijo,Banco Comafi,USD,5.81,652133.9146,6.26,-0.45,Operaciones a Plazo en Dolar Estadounidense,9
+e,ON Banco Comafi C18,ON,Banco Comafi,USD,4.81,539890.5558,5.18,-0.37,Titulos de Deuda en Dolar Estadounidense,12
+e,ON Bco Serv Transac C26,ON,Banco Serv Transac,USD,4.5,505095.1146,4.85,-0.35,Titulos de Deuda en Dolar Estadounidense,9
+e,ON Banco Hipotecario C14,ON,Banco Hipotecario,USD,4.08,457952.9039,4.4,-0.32,Titulos de Deuda en Dolar Estadounidense,19
+e,Pzo Fi U$S Bco Supervielle,Plazo fijo,Banco Supervielle,USD,4.01,450095.8688,4.33,-0.32,Operaciones a Plazo en Dolar Estadounidense,30
+e,Pzo Fi U$S Bco CMF,Plazo fijo,Banco CMF,USD,3.57,400708.7909,5.78,-2.21,Operaciones a Plazo en Dolar Estadounidense,11
+e,ON Banco de Valores C1,ON,Banco de Valores,USD,2.75,308669.2367,,2.75,Titulos de Deuda en Dolar Estadounidense,16
+e,Pzo Fi U$S Nvo Bco Indus,Plazo fijo,Nvo Bco Indus,USD,2.23,250302.6901,2.41,-0.18,Operaciones a Plazo en Dolar Estadounidense,17
+e,Pzo Fi U$S Bco Patagonia,Plazo fijo,Banco Patagonia,USD,1.78,199793.1787,1.92,-0.14,Operaciones a Plazo en Dolar Estadounidense,24
+e,Pzo Fi U$S Bco Nacion,Plazo fijo,Banco Nacion,USD,1.78,199793.1787,1.92,-0.14,Operaciones a Plazo en Dolar Estadounidense,41
+e,Pzo Fi U$S Banco de Serv y Transacciones (BST),Plazo fijo,Banco de Serv y Transacciones (BST),USD,1.78,199793.1787,1.92,-0.14,Operaciones a Plazo en Dolar Estadounidense,17
+e,Pzo Fi U$S Bco BBVA,Plazo fijo,Banco BBVA,USD,1.78,199793.1787,1.93,-0.15,Operaciones a Plazo en Dolar Estadounidense,13
+e,ON Banco Prov Clase 3,ON,Banco Provincia,USD,0.92,103263.8901,0.99,-0.07,Titulos de Deuda en Dolar Estadounidense,5
+e,Pzo Fi U$S Bco Bibank,Plazo fijo,Banco Bibank,USD,0.45,50509.5115,0.48,-0.03,Operaciones a Plazo en Dolar Estadounidense,3
+b,ON Banco Hipotecario C12,0.99,ON,,,,,,,
+p,Alpha Dólar,ICBC,MM USD Clásico,49.9246,0.7581,7,,,,
+p,Max Money Market Dólares,Max Capital,MM USD Clásico,49.7707,0.7024,7,,,,
+p,Puente Liquidez Dólares,Puente,MM USD Clásico,46.8322,0.6232,5,,,,
+p,SBS Liquidez USD,SBS,MM USD Clásico,45.9867,0.747,6,,,,
+p,Crecer Liquidez Dolares,Ciudad,MM USD Clásico,44.0756,0.6614,5,,,,
+p,Superfondo Ahorro en Dólares,Santander,MM USD Clásico,44.0373,0.5926,7,,,,
+p,Bull Market Liquidez Dólar,Bull Market,MM USD Clásico,43.5892,0.5999,6,,,,
+p,Ciclo Nova Corto Plazo Dólar,Ciclo Nova,MM USD Clásico,41.8195,0.6268,5,,,,

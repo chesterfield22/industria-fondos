@@ -1,0 +1,67 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Julio A. Roca Ahorro Pesos,,,,,,,,
+m,gerente,Tutelar Inversora S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF MULT Disc,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-20,,,,,,,,
+m,dias,13,,,,,,,,
+m,fecha_anterior,2026-11-05,,,,,,,,
+m,pn,652615939,,,,,,,,
+m,aum_planilla,652615939,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-02 20:35,,,,,,,,
+m,estado,atipica,,,,,,,,
+m,aviso,"Datos atípicos: activos 261,18% del patrimonio. Se muestra como lo informa la CNV.",,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63987,,,,,,,,
+m,n_especies,14,,,,,,,,
+m,activos_pn,261.18,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,1.39,,,,,,,,
+m,top1,175.24,,,,,,,,
+m,top5,241.27,,,,,,,,
+m,top10,259.92,,,,,,,,
+m,hhi_especies,31902.0743,,,,,,,,
+m,n_emisores,5,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,237.53,,,,,,,,
+m,hhi_emisores,56694.5227,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,237.53,10,,,,,,,
+t,Cedear,22.24,2,,,,,,,
+t,Caución,1.39,1,,,,,,,
+t,BCRA,0.01,1,,,,,,,
+c,ARS,261.17,,,,,,,,
+r,Disponibilidades,,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,237.55,,,,,,,,
+r,Operaciones a Plazo en Peso Argentina,1.39,,,,,,,,
+r,Participaciones Accionarias Argentina,22.24,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),161.18,,,,,,,,
+e,Bonos Rep Argentina GD38,Soberano,Tesoro Nacional,ARS,175.24,1143644172,830.58,-655.34,Titulos de Deuda en Peso Argentina,38
+e,Bonos Rep Argentina AL35,Soberano,Tesoro Nacional,ARS,17.44,113816220,18.55,-1.11,Titulos de Deuda en Peso Argentina,31
+e,Bonos Rep Argentina GD35,Soberano,Tesoro Nacional,ARS,17.37,113359389,16.91,0.46,Titulos de Deuda en Peso Argentina,54
+e,Bonos Rep Argentina AE38,Soberano,Tesoro Nacional,ARS,16.58,108203723,16.42,0.16,Titulos de Deuda en Peso Argentina,65
+e,Cedear Facebook,Cedear,Facebook,ARS,14.64,95542973,14.58,0.06,Participaciones Accionarias Argentina,17
+e,Cedear Google,Cedear,Google,ARS,7.6,49598811,7.53,0.07,Participaciones Accionarias Argentina,29
+e,Bono del Tesoro Nacional AN29,Soberano,Tesoro Nacional,ARS,4.94,32239227,4.84,0.1,Titulos de Deuda en Peso Argentina,24
+e,Bono Par ARS Ley AR PARP,Soberano,Tesoro Nacional,ARS,3.27,21340541,3.39,-0.12,Titulos de Deuda en Peso Argentina,18
+e,Bono del Tesoro 2.5% 2031,Soberano,Tesoro Nacional,ARS,1.45,9462931,1.46,-0.01,Titulos de Deuda en Peso Argentina,24
+e,Caucion Colocadora $ BYMA,Caución,Caución BYMA,ARS,1.39,9071362,,1.39,Operaciones a Plazo en Peso Argentina,49
+e,Bono Boncer TX28,Soberano,Tesoro Nacional,ARS,1,6526159,1.28,-0.28,Titulos de Deuda en Peso Argentina,38
+e,Lecap S30N6,Soberano,Tesoro Nacional,ARS,0.13,848400.7208,0.13,0,Titulos de Deuda en Peso Argentina,172
+e,Bono del Tesoro Nacional TZV27,Soberano,Tesoro Nacional,ARS,0.11,717877.533,0.11,0,Titulos de Deuda en Peso Argentina,23
+e,Bono Bopreal 2027 Serie 1 Clase D BPOD7,BCRA,BCRA,ARS,0.01,65261.5939,,0.01,Titulos de Deuda en Peso Argentina,22
+b,Bono Boncer TX26,0.51,Soberano,,,,,,,
+p,Compass Ahorro en Dolares,Investis,RF USD Disc,36.5955,0.6253,3,,,,
+p,Pionero Renta Fija Dólares,Macro,RF USD Disc,35.8368,0.6038,2,,,,
+p,Toronto Trust Crecimiento,Investis,RF USD Disc,28.3595,0.5329,2,,,,
+p,MEGAQM Ahorro Dólares,MegaQM,RF USD Disc,24.9808,0.4885,3,,,,
+p,SBS Retorno Total,SBS,MM ARS Clásico,21.3351,0.4219,2,,,,
+p,Fima Mix Dólares,Galicia,RF USD Disc,20.764,0.1653,4,,,,
+p,MEGAQM Gestión Balanceada Dólares,MegaQM,RF USD Disc,19.6768,0.1354,3,,,,
+p,Alpha Renta Capital Dólar,ICBC,RF USD Disc,18.0172,0.2848,2,,,,

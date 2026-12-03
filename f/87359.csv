@@ -1,0 +1,81 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,MP Ahorro,,,,,,,,
+m,gerente,Mercado Pago Asset Managemet S.A.,,,,,,,,
+m,depositaria,Banco Industrial S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,T+1,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-20,,,,,,,,
+m,dias,13,,,,,,,,
+m,fecha_anterior,2026-11-05,,,,,,,,
+m,pn,385429188926,,,,,,,,
+m,aum_planilla,385429345592,,,,,,,,
+m,dif_pn_aum,-0,,,,,,,,
+m,relevado,2026-12-02 19:36,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/87359,,,,,,,,
+m,n_especies,24,,,,,,,,
+m,activos_pn,102.87,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,1.56,,,,,,,,
+m,top1,24.99,,,,,,,,
+m,top5,69.29,,,,,,,,
+m,top10,87.79,,,,,,,,
+m,hhi_especies,1341.0239,,,,,,,,
+m,n_emisores,15,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,77.95,,,,,,,,
+m,hhi_emisores,6150.9547,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,77.95,10,,,,,,,
+t,Plazo fijo,17.23,6,,,,,,,
+t,ON,5.04,6,,,,,,,
+t,Caución,1.56,1,,,,,,,
+t,FCI,1.09,1,,,,,,,
+c,ARS,101.78,,,,,,,,
+c,sin dato,1.09,,,,,,,,
+r,Disponibilidades,,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,82.99,,,,,,,,
+r,Operaciones a Plazo en Peso Argentina,18.79,,,,,,,,
+r,Certificados de Participacion Argentina,1.09,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),2.87,,,,,,,,
+e,Bono del Tesoro Nacional T15E7,Soberano,Tesoro Nacional,ARS,24.99,96318754313,20.2,4.79,Titulos de Deuda en Peso Argentina,136
+e,Bono Dual TTD26,Soberano,Tesoro Nacional,ARS,20.79,80130728378,21.93,-1.14,Titulos de Deuda en Peso Argentina,81
+e,Lecap S26F7,Soberano,Tesoro Nacional,ARS,9.74,37540803001,9.07,0.67,Titulos de Deuda en Peso Argentina,91
+e,Lecap S29E7,Soberano,Tesoro Nacional,ARS,8.17,31489564735,,8.17,Titulos de Deuda en Peso Argentina,133
+e,Pzo Fi $ Bco Santander Ri,Plazo fijo,Banco Santander Ri,ARS,5.6,21584034580,6.93,-1.33,Operaciones a Plazo en Peso Argentina,59
+e,Pzo Fi $ Bco Patagonia,Plazo fijo,Banco Patagonia,ARS,4.56,17575571015,3.39,1.17,Operaciones a Plazo en Peso Argentina,52
+e,Letra Tamar TEM M30A7,Soberano,Tesoro Nacional,ARS,4.15,15995311340,,4.15,Titulos de Deuda en Peso Argentina,103
+e,Letra Tesoro Nac T30A7,Soberano,Tesoro Nacional,ARS,4,15417167557,3.42,0.58,Titulos de Deuda en Peso Argentina,104
+e,Lecer X30N6,Soberano,Tesoro Nacional,ARS,3.2,12333734046,3.37,-0.17,Titulos de Deuda en Peso Argentina,92
+e,Pzo Fi $ Bco Nacion,Plazo fijo,Banco Nacion,ARS,2.59,9982615993,4.65,-2.06,Operaciones a Plazo en Peso Argentina,76
+e,Letra Tamar TEM TMF27,Soberano,Tesoro Nacional,ARS,2,7708583779,,2,Titulos de Deuda en Peso Argentina,155
+e,Pzo Fi $ Bco BACS,Plazo fijo,Banco BACS,ARS,1.86,7168982914,1.96,-0.1,Operaciones a Plazo en Peso Argentina,17
+e,Pzo Fi $ Bco BBVA,Plazo fijo,Banco BBVA,ARS,1.58,6089781185,1.65,-0.07,Operaciones a Plazo en Peso Argentina,42
+e,Caucion Colocadora $ Merval,Caución,Caución Merval,ARS,1.56,6012695347,1.36,0.2,Operaciones a Plazo en Peso Argentina,146
+e,ON Tarj Naranja C68 S1,ON,Tarj Naranja,ARS,1.31,5049122375,1.38,-0.07,Titulos de Deuda en Peso Argentina,17
+e,ON Banco Prov Clase 7,ON,Banco Provincia,ARS,1.21,4663693186,1.28,-0.07,Titulos de Deuda en Peso Argentina,16
+e,FCI Allaria Ahorro - Clase C,FCI,Allaria Ahorro,,1.09,4201178159,0.49,0.6,Certificados de Participacion Argentina,107
+e,ON Banco Nacion Argentina Clase 4,ON,Banco Nacion Argentina,ARS,1.05,4047006484,1.11,-0.06,Titulos de Deuda en Peso Argentina,23
+e,Pzo Fi $ Bco Supervielle,Plazo fijo,Banco Supervielle,ARS,1.04,4008463565,,1.04,Operaciones a Plazo en Peso Argentina,45
+e,ON Rombo Cia Fciera S69,ON,Rombo Cia Fciera,ARS,0.8,3083433511,0.85,-0.05,Titulos de Deuda en Peso Argentina,15
+e,Bono Boncer 2027 TZXM7,Soberano,Tesoro Nacional,ARS,0.62,2389660971,,0.62,Titulos de Deuda en Peso Argentina,176
+e,ON ICBC Clase 8 280827,ON,ICBC,ARS,0.54,2081317620,0.57,-0.03,Titulos de Deuda en Peso Argentina,10
+e,Bono del Tesoro Nacional TML27,Soberano,Tesoro Nacional,ARS,0.29,1117744648,0.31,-0.02,Titulos de Deuda en Peso Argentina,132
+e,ON Santander Rio S 32,ON,Santander Rio,ARS,0.13,501057946,0.14,-0.01,Titulos de Deuda en Peso Argentina,42
+b,Lecap S13N6,12.99,Soberano,,,,,,,
+b,Bono Boncer TZXD6,3.45,Soberano,,,,,,,
+b,Pzo Fi $ Bco Galicia,0.56,Plazo fijo,,,,,,,
+p,BM Smart Corto Plazo,Bull Market,RF ARS Lecap,59.3914,0.8622,6,,,,
+p,Lombard Ahorro Plus II,Patagonia,Sin clasificar,50.6853,0.7276,3,,,,
+p,Pionero Patrimonio I,Macro,RF ARS Lecap,47.5881,0.6495,5,,,,
+p,Consultatio Ahorro Plus Argentina F.C.I.,Consultatio,RF ARS Lecap,46.1845,0.6196,7,,,,
+p,Delta Patrimonio I,Delta,RV Global,44.9237,0.4473,6,,,,
+p,IAM Renta Crecimiento,BIND,T+1,43.638,0.7549,6,,,,
+p,Galileo Renta,Delta,RM y Otros ARS,43.5181,0.6723,7,,,,
+p,Pellegrini Renta Fija Publica,Pellegrini,RF ARS Lecap,43.4883,0.5791,6,,,,

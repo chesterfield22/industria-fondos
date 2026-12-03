@@ -1,0 +1,65 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,ACA Valores Retorno Total,,,,,,,,
+m,gerente,Schroder S.A.S.G.F.C.I.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF MULT Disc,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-20,,,,,,,,
+m,dias,13,,,,,,,,
+m,fecha_anterior,2026-11-05,,,,,,,,
+m,pn,93845268665,,,,,,,,
+m,aum_planilla,93845268665,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-02 19:36,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/85636,,,,,,,,
+m,n_especies,11,,,,,,,,
+m,activos_pn,100.05,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,1.62,,,,,,,,
+m,top1,23.83,,,,,,,,
+m,top5,86.87,,,,,,,,
+m,top10,99.12,,,,,,,,
+m,hhi_especies,1661.5128,,,,,,,,
+m,n_emisores,6,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,89.42,,,,,,,,
+m,hhi_emisores,8029.1444,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,89.42,6,,,,,,,
+t,FCI,4.99,1,,,,,,,
+t,ON,2.77,2,,,,,,,
+t,Caución,1.27,1,,,,,,,
+t,Subsoberano,1.25,1,,,,,,,
+c,ARS,94.71,,,,,,,,
+c,sin dato,4.99,,,,,,,,
+r,Disponibilidades,0.35,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,93.44,,,,,,,,
+r,Operaciones a Plazo en Peso Argentina,1.27,,,,,,,,
+r,Certificados de Participacion Argentina,4.99,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.05,,,,,,,,
+e,Bono Boncer TZXD6,Soberano,Tesoro Nacional,ARS,23.83,22363327523,22.88,0.95,Titulos de Deuda en Peso Argentina,161
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,20.17,18928590690,20.63,-0.46,Titulos de Deuda en Peso Argentina,246
+e,Bono del Tesoro Nacional T31Y7,Soberano,Tesoro Nacional,ARS,16.88,15841081351,16.36,0.52,Titulos de Deuda en Peso Argentina,73
+e,Bono Boncer 2027 TZXM7,Soberano,Tesoro Nacional,ARS,16.49,15475084803,15.84,0.65,Titulos de Deuda en Peso Argentina,176
+e,Bono Dual TTD26,Soberano,Tesoro Nacional,ARS,9.5,8915300523,9.13,0.37,Titulos de Deuda en Peso Argentina,81
+e,FCI Balanz Capital Money Market Clase C,FCI,Balanz Capital Money Market,,4.99,4682878906,4.16,0.83,Certificados de Participacion Argentina,54
+e,Boncer Mendoza C1,Soberano,Tesoro Nacional,ARS,2.55,2393054351,2.44,0.11,Titulos de Deuda en Peso Argentina,49
+e,ON Banco Nacion Argentina Clase 4,ON,Banco Nacion Argentina,ARS,2.19,2055211384,2.11,0.08,Titulos de Deuda en Peso Argentina,23
+e,Caucion Colocadora $ Merval,Caución,Caución Merval,ARS,1.27,1191834912,4.37,-3.1,Operaciones a Plazo en Peso Argentina,146
+e,Bono Prov Cordoba 2027 COY27,Subsoberano,Prov. Cordoba,ARS,1.25,1173065858,1.23,0.02,Titulos de Deuda en Peso Argentina,28
+e,ON BACS Clase 20,ON,BACS,ARS,0.58,544302558,0.55,0.03,Titulos de Deuda en Peso Argentina,18
+p,Schroder Multiactivos,Schroder,RF MULT Disc,65.5375,0.7934,7,,,,
+p,Schroder Crecimiento,Schroder,RF ARS Disc,60.3874,0.7128,6,,,,
+p,Schroder Retorno Absoluto,Schroder,RF ARS Disc,51.3735,0.6027,6,,,,
+p,Fima Retorno Total,Galicia,RF ARS Disc,48.4928,0.7349,3,,,,
+p,Schroder Renta Plus,Schroder,T+1,48.2393,0.5942,6,,,,
+p,Argenfunds Inversión Pesos,Argenfunds,RF ARS Disc,48.1039,0.6517,4,,,,
+p,GSS Retorno Total,Grupo SS,RF MULT Disc,44.977,0.6662,3,,,,
+p,Schroder Renta Global Cinco,Schroder,RM y Otros ARS,44.3515,0.6523,4,,,,

@@ -1,0 +1,76 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Adcap Gestión Estratégica I,,,,,,,,
+m,gerente,Adcap Asset Management S.G.F.C.I.S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,RF ARS Disc,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-20,,,,,,,,
+m,dias,13,,,,,,,,
+m,fecha_anterior,2026-11-05,,,,,,,,
+m,pn,44349793145,,,,,,,,
+m,aum_planilla,44349793145,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-02 19:36,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/86748,,,,,,,,
+m,n_especies,21,,,,,,,,
+m,activos_pn,100.22,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0,,,,,,,,
+m,top1,17.48,,,,,,,,
+m,top5,57.56,,,,,,,,
+m,top10,75.69,,,,,,,,
+m,hhi_especies,893.0488,,,,,,,,
+m,n_emisores,2,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,57.56,,,,,,,,
+m,hhi_emisores,3313.1825,,,,,,,,
+m,sin_emisor_pct,42.51,,,,,,,,
+t,Soberano,57.56,5,,,,,,,
+t,Pagaré,42.51,15,,,,,,,
+t,FCI,0.17,1,,,,,,,
+c,ARS,100.07,,,,,,,,
+c,sin dato,0.17,,,,,,,,
+r,Disponibilidades,,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,100.05,,,,,,,,
+r,Certificados de Participacion Argentina,0.17,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.22,,,,,,,,
+e,Lecap S29E7,Soberano,Tesoro Nacional,ARS,17.48,7752343842,17.49,-0.01,Titulos de Deuda en Peso Argentina,133
+e,Lecap S26F7,Soberano,Tesoro Nacional,ARS,16,7095966903,16.01,-0.01,Titulos de Deuda en Peso Argentina,91
+e,Bono del Tesoro Nacional T15E7,Soberano,Tesoro Nacional,ARS,10.76,4772037742,10.75,0.01,Titulos de Deuda en Peso Argentina,136
+e,Lecer X30N6,Soberano,Tesoro Nacional,ARS,7.2,3193185106,7.18,0.02,Titulos de Deuda en Peso Argentina,92
+e,Bono Boncer TZXD6,Soberano,Tesoro Nacional,ARS,6.12,2714207340,6.1,0.02,Titulos de Deuda en Peso Argentina,161
+e,Pagare #MAV220170021,Pagaré,,ARS,3.89,1725206953,3.88,0.01,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV220170022,Pagaré,,ARS,3.89,1725206953,3.88,0.01,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV220170023,Pagaré,,ARS,3.89,1725206953,3.88,0.01,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV180270028,Pagaré,,ARS,3.23,1432498319,3.22,0.01,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV180270029,Pagaré,,ARS,3.23,1432498319,3.22,0.01,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV180270030,Pagaré,,ARS,3.23,1432498319,3.22,0.01,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV110370019,Pagaré,,ARS,2.35,1042220139,,2.35,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV110370021,Pagaré,,ARS,2.35,1042220139,,2.35,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV110370022,Pagaré,,ARS,2.35,1042220139,,2.35,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV110370024,Pagaré,,ARS,2.35,1042220139,,2.35,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV110370026,Pagaré,,ARS,2.35,1042220139,,2.35,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV110370027,Pagaré,,ARS,2.35,1042220139,,2.35,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV110370028,Pagaré,,ARS,2.35,1042220139,,2.35,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV110370029,Pagaré,,ARS,2.35,1042220139,,2.35,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV110370030,Pagaré,,ARS,2.35,1042220139,,2.35,Titulos de Deuda en Peso Argentina,1
+e,FCI Allaria Ahorro - Clase C,FCI,Allaria Ahorro,,0.17,75394648,0.15,0.02,Certificados de Participacion Argentina,107
+b,Pagare #MAV041260022,6.41,Pagaré,,,,,,,
+b,Pagare #MAV041260021,5.58,Pagaré,,,,,,,
+b,Pagare #MAV041260020,4.86,Pagaré,,,,,,,
+b,Pagare #MAV041260019,4.23,Pagaré,,,,,,,
+p,Consultatio Renta y Capital,Consultatio,RM y Otros ARS,52.1121,0.6664,6,,,,
+p,Adcap Balanceado I,Adcap,RF ARS Disc,52.0256,0.8262,6,,,,
+p,Allaria Capital,Allaria,RM y Otros ARS,45.1646,0.7477,4,,,,
+p,Alpha Renta Fija Serie 6,ICBC,T+1,44.2653,0.7656,4,,,,
+p,Pionero Patrimonio I,Macro,RF ARS Lecap,44.1341,0.849,3,,,,
+p,Champaquí Renta Plus,Bancor,RF ARS Lecap,44.1341,0.7422,3,,,,
+p,Consultatio Renta Nacional,Consultatio,T+1,43.8672,0.6907,5,,,,
+p,Adcap Moneda,Adcap,RF USD Linked,42.3247,0.5835,3,,,,

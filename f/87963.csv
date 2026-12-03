@@ -1,0 +1,90 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,GMC Retorno Total III,,,,,,,,
+m,gerente,GMC Asset Management S.A.U.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,RM y Otros ARS,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-20,,,,,,,,
+m,dias,13,,,,,,,,
+m,fecha_anterior,2026-11-05,,,,,,,,
+m,pn,14724092040,,,,,,,,
+m,aum_planilla,14724092040,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-02 20:06,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/87963,,,,,,,,
+m,n_especies,27,,,,,,,,
+m,activos_pn,100.05,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0,,,,,,,,
+m,top1,5.85,,,,,,,,
+m,top5,26.88,,,,,,,,
+m,top10,43.79,,,,,,,,
+m,hhi_especies,239.6709,,,,,,,,
+m,n_emisores,22,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,18.98,,,,,,,,
+m,hhi_emisores,537.8527,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,ON,25.72,12,,,,,,,
+t,Soberano,18.98,4,,,,,,,
+t,Subsoberano,10.02,3,,,,,,,
+t,Plazo fijo,5.22,1,,,,,,,
+t,FCI,2.2,2,,,,,,,
+t,Cedear,1.77,4,,,,,,,
+t,Fideicomiso financiero,1.06,1,,,,,,,
+c,ARS,60.09,,,,,,,,
+c,sin dato,3.26,,,,,,,,
+c,USD,1.62,,,,,,,,
+r,Disponibilidades,,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,53.07,,,,,,,,
+r,Operaciones a Plazo en Peso Argentina,5.22,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,1.62,,,,,,,,
+r,Participaciones Accionarias Argentina,1.48,,,,,,,,
+r,Participaciones Accionarias Chile,0.29,,,,,,,,
+r,Certificados de Participacion Argentina,3.26,,,,,,,,
+r,Otros Activos,35.11,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.05,,,,,,,,
+e,Letra Tamar TEM TMF28,Soberano,Tesoro Nacional,ARS,5.85,861359384,6.03,-0.18,Titulos de Deuda en Peso Argentina,15
+e,Bono Boncer 2028 TZXM8,Soberano,Tesoro Nacional,ARS,5.6,824549154,5.67,-0.07,Titulos de Deuda en Peso Argentina,77
+e,Letra Prov Chubut S121 C1,Subsoberano,Prov. Chubut,ARS,5.42,798045789,5.39,0.03,Titulos de Deuda en Peso Argentina,7
+e,Pzo Fi $ Bco Bibank,Plazo fijo,Banco Bibank,ARS,5.22,768597604,,5.22,Operaciones a Plazo en Peso Argentina,16
+e,Lecap S29E7,Soberano,Tesoro Nacional,ARS,4.79,705284009,4.78,0.01,Titulos de Deuda en Peso Argentina,133
+e,ON Pyme Urbano Express Argentina S1,ON,Pyme Urbano Express Argentina,ARS,4.21,619884275,3.14,1.07,Titulos de Deuda en Peso Argentina,19
+e,ON Mercado Pago C7,ON,Mercado Pago,ARS,3.63,534484541,3.62,0.01,Titulos de Deuda en Peso Argentina,17
+e,ON Rowing S1,ON,Rowing,ARS,3.48,512398403,3.47,0.01,Titulos de Deuda en Peso Argentina,12
+e,Letra Prov Chubut S122 C1,Subsoberano,Prov. Chubut,ARS,2.85,419636623,2.84,0.01,Titulos de Deuda en Peso Argentina,11
+e,Bonos Rep Argentina GD38,Soberano,Tesoro Nacional,ARS,2.74,403440122,2.69,0.05,Titulos de Deuda en Peso Argentina,38
+e,ON PSA Serie 37,ON,PSA,ARS,2.55,375464347,2.54,0.01,Titulos de Deuda en Peso Argentina,8
+e,ON Banco Prov Clase 7,ON,Banco Provincia,ARS,2.14,315095570,2.13,0.01,Titulos de Deuda en Peso Argentina,16
+e,ON Grupo ST C18,ON,Grupo ST,ARS,2.08,306261114,2.07,0.01,Titulos de Deuda en Peso Argentina,14
+e,FCI Ciclo Nova Ahorro - Clase E,FCI,Ciclo Nova Ahorro,,1.92,282702567,,1.92,Certificados de Participacion Argentina,38
+e,ON Lab. Richmond S8 Clase C,ON,Lab. Richmond,ARS,1.8,265033657,1.77,0.03,Titulos de Deuda en Peso Argentina,2
+e,Letra Prov Bs As PBA27,Subsoberano,Prov. Buenos Aires,ARS,1.75,257671611,,1.75,Titulos de Deuda en Peso Argentina,38
+e,ON Morixe C4,ON,Morixe,ARS,1.73,254726792,1.73,0,Titulos de Deuda en Peso Argentina,10
+e,ON Bco Serv Transac C31,ON,Banco Serv Transac,USD,1.62,238530291,1.59,0.03,Titulos de Deuda en Dolar Estadounidense,20
+e,ON PyMe Colgas C1,ON,PyMe Colgas,ARS,1.41,207609698,1.41,0,Titulos de Deuda en Peso Argentina,15
+e,FF AMFAyS S53 Clase A,Fideicomiso financiero,AMFAyS,,1.06,156075376,1.06,0,Certificados de Participacion Argentina,3
+e,Cedear NU Holdings Ltd,Cedear,NU Holdings Ltd,ARS,0.83,122209964,0.8,0.03,Participaciones Accionarias Argentina,33
+e,ON Banco Prov Clase 6,ON,Banco Provincia,ARS,0.72,106013463,0.72,0,Titulos de Deuda en Peso Argentina,43
+e,Cedear Alibaba Group Holding L.,Cedear,Alibaba Group Holding L.,ARS,0.48,70675642,0.59,-0.11,Participaciones Accionarias Argentina,1
+e,ON GEMSA y CTR C43,ON,GEMSA y CTR,ARS,0.35,51534322,0.34,0.01,Titulos de Deuda en Peso Argentina,52
+e,Cedear Geopark,Cedear,Geopark,ARS,0.29,42699867,0.29,0,Participaciones Accionarias Chile,3
+e,FCI Toronto T Ahorro B,FCI,Toronto T Ahorro B,,0.28,41227458,2.75,-2.47,Certificados de Participacion Argentina,13
+e,Cedear NIO Inc,Cedear,NIO Inc,ARS,0.17,25030956,0.21,-0.04,Participaciones Accionarias Argentina,1
+b,Lecap S13N6,9.61,Soberano,,,,,,,
+b,FCI ST Zero - Clase C,2.73,FCI,,,,,,,
+b,FCI Unico Liquidez Pesos - Clase B,1.78,FCI,,,,,,,
+p,Puente Renta Fija Pesos I,Puente,RF ARS Disc,16.0334,0.1736,6,,,,
+p,SBS Multiactivos,SBS,RF MULT Disc,15.7852,0.2642,2,,,,
+p,Adcap Ahorro Dinámico Fondo de Dinero,Adcap,MM ARS Dinámico,15.4071,0.321,2,,,,
+p,Alpha Renta Plus,ICBC,RF ARS Disc,11.7693,0.2158,5,,,,
+p,CYC Pesos Renta Fija,CYC,RF ARS Disc,11.6633,0.1694,3,,,,
+p,Stonex Global VI,StoneX,RM y Otros ARS,11.59,0.2141,2,,,,
+p,Blacktoro Ahorro,BlackToro,T+1,10.5808,0.1725,3,,,,
+p,Crecer Renta Plus,Ciudad,RF ARS Disc,10.3003,0.1866,2,,,,

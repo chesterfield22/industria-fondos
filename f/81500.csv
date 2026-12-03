@@ -1,0 +1,66 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Fundcorp Liquidez,,,,,,,,
+m,gerente,CMF Asset Management S.A.U.,,,,,,,,
+m,depositaria,Banco C.M.F. S.A.,,,,,,,,
+m,clasificacion,Plazo Fijo,,,,,,,,
+m,subtipo,MM ARS Clásico,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,<Sin Asignar>,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-20,,,,,,,,
+m,dias,13,,,,,,,,
+m,fecha_anterior,2026-11-05,,,,,,,,
+m,pn,197944886616,,,,,,,,
+m,aum_planilla,197944886616,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-02 19:36,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/81500,,,,,,,,
+m,n_especies,17,,,,,,,,
+m,activos_pn,100.03,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,48.06,,,,,,,,
+m,top1,15.79,,,,,,,,
+m,top5,53.65,,,,,,,,
+m,top10,75.58,,,,,,,,
+m,hhi_especies,770.4858,,,,,,,,
+m,n_emisores,17,,,,,,,,
+m,emisor_top,Pase MAE,,,,,,,,
+m,emisor_top_pct,15.79,,,,,,,,
+m,hhi_emisores,770.4858,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Plazo fijo,51.95,14,,,,,,,
+t,Pase,27.24,2,,,,,,,
+t,Caución,12.15,1,,,,,,,
+c,ARS,91.34,,,,,,,,
+r,Disponibilidades,8.67,,,,,,,,
+r,Operaciones a Plazo en Peso Argentina,91.36,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.03,,,,,,,,
+e,Pase Colocador ARS MAE,Pase,Pase MAE,ARS,15.79,31255497597,11.96,3.83,Operaciones a Plazo en Peso Argentina,8
+e,Caucion Colocadora $ Merval,Caución,Caución Merval,ARS,12.15,24050303724,19.65,-7.5,Operaciones a Plazo en Peso Argentina,146
+e,Pase Colocador ARS BYMA,Pase,Pase BYMA,ARS,11.45,22664689517,11.17,0.28,Operaciones a Plazo en Peso Argentina,14
+e,Pzo Fi $ Bco Supervielle,Plazo fijo,Banco Supervielle,ARS,8.15,16132508259,5.66,2.49,Operaciones a Plazo en Peso Argentina,45
+e,Pzo Fi $ Bco Patagonia,Plazo fijo,Banco Patagonia,ARS,6.11,12094432572,2.81,3.3,Operaciones a Plazo en Peso Argentina,52
+e,Pzo Fi $ Bco Cordoba,Plazo fijo,Banco Cordoba,ARS,5.61,11104708139,9.63,-4.02,Operaciones a Plazo en Peso Argentina,43
+e,Pzo Fi $ Bco Wilobank,Plazo fijo,Banco Wilobank,ARS,5.11,10114983706,5.65,-0.54,Operaciones a Plazo en Peso Argentina,9
+e,Pzo Fi $ Bco Sol,Plazo fijo,Banco Sol,ARS,4.11,8135534840,4.52,-0.41,Operaciones a Plazo en Peso Argentina,29
+e,Pzo Fi $ Nvo Bco Indus,Plazo fijo,Nvo Bco Indus,ARS,3.55,7027043475,1.14,2.41,Operaciones a Plazo en Peso Argentina,39
+e,Pzo Fi $ Banco de Serv y Transacciones (BST),Plazo fijo,Banco de Serv y Transacciones (BST),ARS,3.55,7027043475,2.86,0.69,Operaciones a Plazo en Peso Argentina,21
+e,Pzo Fi $ Bco Mariva,Plazo fijo,Banco Mariva,ARS,3.06,6057113530,3.4,-0.34,Operaciones a Plazo en Peso Argentina,29
+e,Pzo Fi $ Bco Santander Ri,Plazo fijo,Banco Santander Ri,ARS,3.04,6017524553,,3.04,Operaciones a Plazo en Peso Argentina,59
+e,Pzo Fi $ Bco Nacion,Plazo fijo,Banco Nacion,ARS,2.55,5047594609,6.26,-3.71,Operaciones a Plazo en Peso Argentina,76
+e,Pzo Fi $ Bco BACS,Plazo fijo,Banco BACS,ARS,2.53,5008005631,2.86,-0.33,Operaciones a Plazo en Peso Argentina,17
+e,Pzo Fi $ Nvo Bco Chaco,Plazo fijo,Nvo Bco Chaco,ARS,2.03,4018281198,1.12,0.91,Operaciones a Plazo en Peso Argentina,13
+e,Pzo Fi $ Bco Bibank,Plazo fijo,Banco Bibank,ARS,1.52,3008762277,0.56,0.96,Operaciones a Plazo en Peso Argentina,16
+e,Pzo Fi $ Bco BBVA,Plazo fijo,Banco BBVA,ARS,1.03,2038832332,1.13,-0.1,Operaciones a Plazo en Peso Argentina,42
+p,Chaco FCI Money Market,Chaco,MM ARS Clásico,58.975,0.7518,11,,,,
+p,Valiant Ahorro,Valiant,MM ARS Clásico,50.8206,0.6958,7,,,,
+p,Crecer Liquidez,Ciudad,MM ARS Clásico,48.3289,0.5595,9,,,,
+p,BAVSA Ahorro,BAVSA,MM ARS Clásico,43.011,0.5122,9,,,,
+p,Ciclo Nova Ahorro,Ciclo Nova,MM ARS Clásico,42.2107,0.5217,9,,,,
+p,Zofingen Pesos Ya,Zofingen Inv.,MM ARS Clásico,41.7874,0.5508,9,,,,
+p,Consultatio Zero,Consultatio,MM ARS Clásico,40.1257,0.5394,7,,,,
+p,BM Smart Money Market,Bull Market,MM ARS Clásico,40.0504,0.4272,8,,,,

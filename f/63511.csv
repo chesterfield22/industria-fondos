@@ -1,0 +1,113 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Compass Renta Fija III,,,,,,,,
+m,gerente,Investis Asset Management S.A.S.G.F.C.I.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF USD Linked,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-20,,,,,,,,
+m,dias,13,,,,,,,,
+m,fecha_anterior,2026-11-05,,,,,,,,
+m,pn,46801873417,,,,,,,,
+m,aum_planilla,46801022540,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-02 19:36,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63511,,,,,,,,
+m,n_especies,53,,,,,,,,
+m,activos_pn,94.63,,,,,,,,
+m,pasivos_cnv,5.37,,,,,,,,
+m,liquidez,13.34,,,,,,,,
+m,top1,12.55,,,,,,,,
+m,top5,59.46,,,,,,,,
+m,top10,85.19,,,,,,,,
+m,hhi_especies,877.0451,,,,,,,,
+m,n_emisores,14,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,37.28,,,,,,,,
+m,hhi_emisores,1888.3036,,,,,,,,
+m,sin_emisor_pct,3.59,,,,,,,,
+t,ON,39.75,10,,,,,,,
+t,Soberano,37.28,4,,,,,,,
+t,Caución,11.24,1,,,,,,,
+t,Pagaré,2.54,22,,,,,,,
+t,Cheque,1.05,13,,,,,,,
+t,FCI,0.67,2,,,,,,,
+t,Fideicomiso financiero,0.02,1,,,,,,,
+c,ARS,88.27,,,,,,,,
+c,USD,3.59,,,,,,,,
+c,sin dato,0.69,,,,,,,,
+r,Disponibilidades,2.1,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,77.03,,,,,,,,
+r,Operaciones a Plazo en Peso Argentina,11.24,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense MEP,3.07,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense Linked,0.5,,,,,,,,
+r,Certificados de Participacion Argentina,0.69,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,5.37,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),-5.37,,,,,,,,
+e,Bonos Rep Argentina GD38,Soberano,Tesoro Nacional,ARS,12.55,5873635114,12.48,0.07,Titulos de Deuda en Peso Argentina,38
+e,ON Vista Gas y Oil Arg C18,ON,Vista Gas y Oil Arg,ARS,12.18,5700468182,8.82,3.36,Titulos de Deuda en Peso Argentina,42
+e,Bonos Rep Argentina GD41,Soberano,Tesoro Nacional,ARS,11.76,5503900314,11.93,-0.17,Titulos de Deuda en Peso Argentina,38
+e,ON Pan American C33,ON,Pan American,ARS,11.73,5489859752,11.71,0.02,Titulos de Deuda en Peso Argentina,36
+e,Caucion Colocadora $ Merval,Caución,Caución Merval,ARS,11.24,5260530572,7.03,4.21,Operaciones a Plazo en Peso Argentina,146
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,9.61,4497660035,9.58,0.03,Titulos de Deuda en Peso Argentina,246
+e,ON Telecom C14 TLCFO,ON,Telecom,ARS,6.38,2985959524,1.63,4.75,Titulos de Deuda en Peso Argentina,23
+e,Letra Tesoro Nac D15E7,Soberano,Tesoro Nacional,ARS,3.36,1572542947,3.35,0.01,Titulos de Deuda en Peso Argentina,93
+e,ON Capex C10,ON,Capex,ARS,3.3,1544461823,3.29,0.01,Titulos de Deuda en Peso Argentina,17
+e,ON Pampa Energia C13,ON,Pampa Energia,ARS,3.08,1441497701,3.07,0.01,Titulos de Deuda en Peso Argentina,30
+e,ON Telecom C12 TLCDO,ON,Telecom,ARS,1.68,786271473,1.68,0,Titulos de Deuda en Peso Argentina,29
+e,ON MSU C12,ON,MSU,ARS,0.62,290171615,0.6,0.02,Titulos de Deuda en Peso Argentina,8
+e,Pagare #UMV261160008,Pagaré,,USD,0.5,234009367,0.5,0,Titulos de Deuda en Dolar Estadounidense Linked,1
+e,ON GEMSA y CTR C43,ON,GEMSA y CTR,ARS,0.47,219968805,0.47,0,Titulos de Deuda en Peso Argentina,52
+e,FCI Fima Premium - Clase C,FCI,Fima Premium,,0.38,177847119,0.38,0,Certificados de Participacion Argentina,3
+e,FCI Cocos Ahorro - Clase C,FCI,Cocos Ahorro,,0.29,135725433,1.46,-1.17,Certificados de Participacion Argentina,37
+e,ON YPF 2029,ON,YPF,ARS,0.16,74882997,0.16,0,Titulos de Deuda en Peso Argentina,15
+e,ON Pan Amer. Energy C 12,ON,Pan Amer. Energy,ARS,0.15,70202810,0.15,0,Titulos de Deuda en Peso Argentina,33
+e,Pagare #UMV221260003,Pagaré,,USD,0.1,46801873,0.1,0,Titulos de Deuda en Dolar Estadounidense MEP,1
+e,Pagare #UMV100270022,Pagaré,,USD,0.1,46801873,0.1,0,Titulos de Deuda en Dolar Estadounidense MEP,1
+e,Pagare #UMV160170001,Pagaré,,USD,0.1,46801873,0.1,0,Titulos de Deuda en Dolar Estadounidense MEP,1
+e,Pagare #UMV040870002,Pagaré,,USD,0.1,46801873,0.1,0,Titulos de Deuda en Dolar Estadounidense MEP,1
+e,Pagare #UMV271160012,Pagaré,,USD,0.1,46801873,0.1,0,Titulos de Deuda en Dolar Estadounidense MEP,1
+e,Pagare #UMV260470002,Pagaré,,USD,0.1,46801873,0.1,0,Titulos de Deuda en Dolar Estadounidense MEP,1
+e,Pagare #UMV100770013,Pagaré,,USD,0.1,46801873,0.1,0,Titulos de Deuda en Dolar Estadounidense MEP,1
+e,Pagare #UMV050670006,Pagaré,,USD,0.1,46801873,0.1,0,Titulos de Deuda en Dolar Estadounidense MEP,1
+e,Pagare #UMV150670040,Pagaré,,USD,0.1,46801873,0.1,0,Titulos de Deuda en Dolar Estadounidense MEP,1
+e,Pagare #UMV210570003,Pagaré,,USD,0.1,46801873,0.1,0,Titulos de Deuda en Dolar Estadounidense MEP,1
+e,Pagare #UMV250770008,Pagaré,,USD,0.1,46801873,0.1,0,Titulos de Deuda en Dolar Estadounidense MEP,1
+e,Pagare #UMV290870001,Pagaré,,USD,0.1,46801873,0.1,0,Titulos de Deuda en Dolar Estadounidense MEP,1
+e,Pagare #UMV010470003,Pagaré,,USD,0.1,46801873,0.1,0,Titulos de Deuda en Dolar Estadounidense MEP,1
+e,Pagare #UMV070370002,Pagaré,,USD,0.1,46801873,0.1,0,Titulos de Deuda en Dolar Estadounidense MEP,1
+e,Cheque #UMV130370004,Cheque,,USD,0.1,46801873,0.1,0,Titulos de Deuda en Dolar Estadounidense MEP,1
+e,Cheque #UMV190270014,Cheque,,USD,0.1,46801873,0.1,0,Titulos de Deuda en Dolar Estadounidense MEP,1
+e,Pagare #UMV300670008,Pagaré,,USD,0.1,46801873,0.1,0,Titulos de Deuda en Dolar Estadounidense MEP,1
+e,Pagare #UMV010180001,Pagaré,,USD,0.09,42121686,0.09,0,Titulos de Deuda en Dolar Estadounidense MEP,1
+e,Pagare #UMV260180002,Pagaré,,USD,0.09,42121686,0.09,0,Titulos de Deuda en Dolar Estadounidense MEP,1
+e,Pagare #UMV230970003,Pagaré,,USD,0.09,42121686,0.1,-0.01,Titulos de Deuda en Dolar Estadounidense MEP,1
+e,Cheque #UMV020570002,Cheque,,USD,0.09,42121686,0.09,0,Titulos de Deuda en Dolar Estadounidense MEP,1
+e,Cheque #UMV080470017,Cheque,,USD,0.09,42121686,0.09,0,Titulos de Deuda en Dolar Estadounidense MEP,1
+e,Pagare #UMV181070004,Pagaré,,USD,0.09,42121686,0.09,0,Titulos de Deuda en Dolar Estadounidense MEP,1
+e,Pagare #UMV071270004,Pagaré,,USD,0.09,42121686,0.09,0,Titulos de Deuda en Dolar Estadounidense MEP,1
+e,Pagare #UMV121170003,Pagaré,,USD,0.09,42121686,0.09,0,Titulos de Deuda en Dolar Estadounidense MEP,1
+e,Cheque #UMV220470001,Cheque,,USD,0.08,37441499,0.08,0,Titulos de Deuda en Dolar Estadounidense MEP,1
+e,Cheque #UMV280370001,Cheque,,USD,0.08,37441499,0.08,0,Titulos de Deuda en Dolar Estadounidense MEP,1
+e,Cheque #UMV231160002,Cheque,,USD,0.08,37441499,0.08,0,Titulos de Deuda en Dolar Estadounidense MEP,1
+e,Cheque #UMV181260006,Cheque,,USD,0.08,37441499,0.08,0,Titulos de Deuda en Dolar Estadounidense MEP,1
+e,Cheque #UMV190970001,Cheque,,USD,0.07,32761311,0.07,0,Titulos de Deuda en Dolar Estadounidense MEP,1
+e,Cheque #UMV250870007,Cheque,,USD,0.07,32761311,0.07,0,Titulos de Deuda en Dolar Estadounidense MEP,1
+e,Cheque #UMV170570044,Cheque,,USD,0.07,32761311,0.08,-0.01,Titulos de Deuda en Dolar Estadounidense MEP,1
+e,Cheque #UMV310770004,Cheque,,USD,0.07,32761311,0.07,0,Titulos de Deuda en Dolar Estadounidense MEP,1
+e,Cheque #UMV281270001,Cheque,,USD,0.07,32761311,0.07,0,Titulos de Deuda en Dolar Estadounidense MEP,1
+e,FF Vicentin Export S8 A,Fideicomiso financiero,Vicentin Export,,0.02,9360375,0.02,0,Certificados de Participacion Argentina,13
+b,ON Telecom C19 TLCKO,10.71,ON,,,,,,,
+p,SBS Retorno Total,SBS,MM ARS Clásico,29.8974,0.3752,3,,,,
+p,SBS Patrimonio IX,SBS,RF MULT Disc,28.5728,0.3813,5,,,,
+p,Optimum Global Balanced,Santander,RM y Otros ARS,27.6499,0.435,3,,,,
+p,Pionero Infraestructura,Macro,INFRA,26.6774,0.3556,6,,,,
+p,Pionero Renta Fija Dólares,Macro,RF USD Disc,26.2669,0.4626,2,,,,
+p,Compass Ahorro en Dolares,Investis,RF USD Disc,26.2669,0.4552,2,,,,
+p,Toronto Trust Crecimiento,Investis,RF USD Disc,26.2669,0.3831,2,,,,
+p,Galileo Premium,Delta,RF USD Linked,25.1238,0.332,5,,,,
