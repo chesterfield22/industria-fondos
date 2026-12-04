@@ -163,9 +163,28 @@ def publish(base_dir, out, T=None):
     for c in ['codigo_cnv', 'depositaria', 'horizonte', 'plazo_liq', 'inversion_min', 'benchmark',
               'hon_gerente', 'hon_depositaria', 'gastos', 'com_ingreso', 'com_egreso']:
         cat[c] = cat.clase_id.map(cmeta[c]).values if c in cmeta.columns else np.nan
+    # cuotapartes en circulación al fecha_dato de la clase. Patrimonio = cuotapartes × VCP / 1000 (VCP por mil cuotapartes).
+    # Se usan las informadas a la CNV si son de la misma fecha y cierran con patrimonio / VCP × 1000 (±0,5 %);
+    # si no (clase sin dato CNV en la ventana, fecha distinta o dato inconsistente), las calculadas.
+    con0 = duckdb.connect()
+    vu = con0.sql(f"""select clase_id, arg_max(vcp, fecha) vcp_u, max(fecha) f_u from read_parquet('{base_dir}/clases_diario_*.parquet')
+                       where fecha <= '{T.date()}' and vcp > 0 group by clase_id""").df()
+    vu['clase_id'] = vu.clase_id.astype(str); vu = vu.set_index('clase_id')
+    fd = pd.to_datetime(cat.fecha_dato)
+    vcp_u = cat.clase_id.map(vu.vcp_u).where(cat.clase_id.map(vu.f_u).pipe(pd.to_datetime).eq(fd))
+    calc = (cat.aum / vcp_u * 1000).where(vcp_u > 0)
+    if 'cuotapartes_cnv' in cmeta.columns:
+        rep = pd.to_numeric(cat.clase_id.map(cmeta['cuotapartes_cnv']), errors='coerce')
+        frep = pd.to_datetime(cat.clase_id.map(cmeta['fecha_cuotapartes_cnv']), errors='coerce')
+    else:
+        rep = pd.Series(np.nan, index=cat.index); frep = pd.Series(pd.NaT, index=cat.index)
+    ok = (rep > 0) & frep.eq(fd) & ((rep / calc - 1).abs().le(0.005) | calc.isna())
+    cat['cuotapartes'] = np.where(ok, rep, calc)
+    cat['cuotapartes_origen'] = np.select([ok, calc.notna()], ['CNV (informadas)', 'calculadas: patrimonio / VCP × 1000'], '')
+    cat['cuotapartes_fondo'] = pd.Series(cat.cuotapartes.values, index=cat.index).groupby(cat.fondo_id.values).transform('sum').values
     cat = cat.drop(columns=['aum_ars']).sort_values('aum_ars_m', ascending=False).round(
         {'aum': 2, 'aum_ars_m': 2, 'aum_m_clase': 4, 'aum_fondo_ars_m': 2, 'aum_fondo_usd_m': 4, 'pct_clase_fondo': 6,
-         'hon_gd': 4, 'vol_90d': 6, 'rend_vol': 4, **{f'r_{h}': 8 for h in HZ}})
+         'hon_gd': 4, 'vol_90d': 6, 'rend_vol': 4, 'cuotapartes': 4, 'cuotapartes_fondo': 4, **{f'r_{h}': 8 for h in HZ}})
     cat.to_csv(os.path.join(out, 'clases.csv'), index=False, date_format='%Y-%m-%d')
     for k in ('aum_diario', 'flujo_diario'):
         x = r[k].reset_index().rename(columns={'index': 'fecha'})

@@ -178,6 +178,10 @@ def descargar(dias=10, min_clases=1500):
         allf['aum'] = np.where(malo, imp, allf.aum)
         filas = allf.drop_duplicates(['clase_id', 'fecha'], keep='last')[['fecha', 'clase_id', 'vcp', 'aum']]
         meta = allf.drop_duplicates('clase_id', keep='last').drop(columns=['fecha', 'vcp', 'aum', 'cuotapartes', '_orden'])
+        # cuotapartes en circulación informadas: las de la fecha más reciente de cada clase (última versión recibida)
+        ult = allf.sort_values(['fecha', '_orden']).drop_duplicates('clase_id', keep='last').set_index('clase_id')
+        meta['cuotapartes'] = meta.clase_id.map(ult.cuotapartes)
+        meta['fecha_cuotapartes'] = meta.clase_id.map(ult.fecha)
         last = docs.iloc[-1]
         info.update(ok=True, planillas=len(docs), ultima_fecha=str(last.fecha.date()), firma=firma(docs),
                     recibida=str(last.recibido) if last.recibido is not None else None)

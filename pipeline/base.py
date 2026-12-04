@@ -206,13 +206,16 @@ def merge_cnv(parts, filas, meta_cnv):
     reemplazos = nuevas = 0
     for k, g in filas.groupby('clase_id'):
         g = g.drop(columns='clase_id')
+        # cuotapartes informadas a la CNV (se validan contra patrimonio / VCP en publish)
+        cp = {'cuotapartes_cnv': mc.at[k, 'cuotapartes'], 'fecha_cuotapartes_cnv': mc.at[k, 'fecha_cuotapartes']} \
+            if k in mc.index and 'cuotapartes' in mc.columns else {}
         if k in parts:
             m, df = parts[k]
             prev = df.set_index('fecha')
             comun = prev.index.intersection(g.fecha)
             reemplazos += int((~np.isclose(prev.loc[comun, 'vcp'].values, g.set_index('fecha').loc[comun, 'vcp'].values)).sum())
             df = pd.concat([df[~df.fecha.isin(g.fecha)], g], ignore_index=True).sort_values('fecha').reset_index(drop=True)
-            m = {**m, 'fecha_ultima': df.fecha.max(), 'n_obs': len(df)}
+            m = {**m, 'fecha_ultima': df.fecha.max(), 'n_obs': len(df), **cp}
         else:
             r = mc.loc[k]
             cod = r.get('codigo_cnv')
@@ -222,7 +225,7 @@ def merge_cnv(parts, filas, meta_cnv):
                      plazo_liq=r.get('plazo_liq'), inversion_min=r.get('inversion_min'), codigo_cnv=cod,
                      hon_gerente=r.get('hon_gerente'), hon_depositaria=r.get('hon_depositaria'), gastos=r.get('gastos'),
                      com_ingreso=r.get('com_ingreso'), com_egreso=r.get('com_egreso'), fecha_ultima=g.fecha.max(),
-                     n_obs=len(g), moneda=r['moneda'])
+                     n_obs=len(g), moneda=r['moneda'], **cp)
             df = g.sort_values('fecha').reset_index(drop=True)
             nuevas += 1
         parts[k] = (m, df)
