@@ -35,7 +35,7 @@ def load(base_dir):
 
 
 MIN_N, MIN_AUM = 0.95, 0.985          # corte definitivo
-PRE_N, PRE_AUM = 0.85, 0.80           # corte preliminar (como 1816: el resto de las clases arrastra su último dato)
+PRE_N, PRE_AUM = 0.85, 0.75           # corte preliminar (como 1816: el resto de las clases arrastra su último dato)
 MODO_CORTE = os.environ.get('MODO_CORTE', 'preliminar')   # 'preliminar' (más reciente) o 'definitivo'
 
 
@@ -61,7 +61,7 @@ def fecha_corte(base_dir, min_n=MIN_N, min_aum=MIN_AUM, dias=70):
 
 
 def corte(base_dir):
-    """Fecha de corte por defecto y su estado. Preliminar: el día más reciente con >= 85% de las clases y >= 80% del AUM
+    """Fecha de corte por defecto y su estado. Preliminar: el día más reciente con >= 85% de las clases y >= 75% del AUM
     esperado (la planilla de la CNV del día D llega a la noche incompleta; la revisada, al día hábil siguiente, la reemplaza)."""
     ult, completa, n, cov = fecha_corte(base_dir)
     ref = n.rolling(10, min_periods=3).median().shift(1)
