@@ -1,0 +1,65 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Axis Efire Productivo Abierto Pymes,,,,,,,,
+m,gerente,Axis S.G.F.C.I.S.A.,,,,,,,,
+m,depositaria,Banco Comafi S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,PYME,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-20,,,,,,,,
+m,dias,22,,,,,,,,
+m,fecha_anterior,,,,,,,,,
+m,pn,107519568,,,,,,,,
+m,aum_planilla,107519568,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-02 20:35,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/87372,,,,,,,,
+m,n_especies,14,,,,,,,,
+m,activos_pn,100.04,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.49,,,,,,,,
+m,top1,22.24,,,,,,,,
+m,top5,67.73,,,,,,,,
+m,top10,90.59,,,,,,,,
+m,hhi_especies,1195.6466,,,,,,,,
+m,n_emisores,2,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,15.27,,,,,,,,
+m,hhi_emisores,247.0113,,,,,,,,
+m,sin_emisor_pct,80.55,,,,,,,,
+t,Cheque,80.55,11,,,,,,,
+t,Soberano,15.27,2,,,,,,,
+t,FCI,3.72,1,,,,,,,
+c,ARS,95.82,,,,,,,,
+c,sin dato,3.72,,,,,,,,
+r,Disponibilidades,0.49,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,95.83,,,,,,,,
+r,Certificados de Participacion Argentina,3.72,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.04,,,,,,,,
+e,Cheque E *MAV181201987,Cheque,,ARS,22.24,23912352,,,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FID210100036,Cheque,,ARS,17.74,19073971,,,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARP181200388,Cheque,,ARS,9.54,10257367,,,Titulos de Deuda en Peso Argentina,1
+e,Lecap S30N6,Soberano,Tesoro Nacional,ARS,9.33,10031576,,,Titulos de Deuda en Peso Argentina,164
+e,Cheque E *INP190100093,Cheque,,ARS,8.88,9547738,,,Titulos de Deuda en Peso Argentina,1
+e,Bono Boncer TZXD6,Soberano,Tesoro Nacional,ARS,5.94,6386662,,,Titulos de Deuda en Peso Argentina,163
+e,Cheque E *INP210100070,Cheque,,ARS,4.43,4763117,,,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *RES010200011,Cheque,,ARS,4.4,4730861,,,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *INP100200086,Cheque,,ARS,4.37,4698605,,,Titulos de Deuda en Peso Argentina,1
+e,FCI MEGAQM Pesos - Clase B,FCI,MEGAQM Pesos,,3.72,3999728,,,Certificados de Participacion Argentina,97
+e,Cheque E *ACI120200321,Cheque,,ARS,3.49,3752433,,,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ACI120300306,Cheque,,ARS,2.04,2193399,,,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *INP050100055,Cheque,,ARS,1.79,1924600,,,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *RES300100035,Cheque,,ARS,1.63,1752569,,,Titulos de Deuda en Peso Argentina,1
+p,MAF Estrategia,Mariva,RM y Otros ARS,15.8593,0.137,3,,,,
+p,Fima Ahorro Plus,Galicia,T+1,15.5195,0.2116,3,,,,
+p,MAF Pesos Plus,Mariva,T+1,15.3406,0.2732,2,,,,
+p,Consultatio Multimercado II,Consultatio,T+1,15.3406,0.2537,2,,,,
+p,Consultatio Multimercado VI,Consultatio,T+1,15.3406,0.2378,2,,,,
+p,Compass Renta Mixta III,Investis,RF ARS Lecap,15.3406,0.2361,2,,,,
+p,Parakeet Renta Pesos,Parakeet,T+1,15.3406,0.2358,2,,,,
+p,Consultatio Multimercado VII,Consultatio,T+1,15.3406,0.228,2,,,,

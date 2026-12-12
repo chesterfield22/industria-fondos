@@ -1,0 +1,94 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Stonex Crecimiento II,,,,,,,,
+m,gerente,StoneX Asset Management S.A.,,,,,,,,
+m,depositaria,Banco Comafi S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RM y Otros ARS,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-27,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-20,,,,,,,,
+m,pn,61445536107,,,,,,,,
+m,aum_planilla,61445536107,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-12 07:48,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63792,,,,,,,,
+m,n_especies,34,,,,,,,,
+m,activos_pn,100.38,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,3.1,,,,,,,,
+m,top1,14,,,,,,,,
+m,top5,56.69,,,,,,,,
+m,top10,79.07,,,,,,,,
+m,hhi_especies,795.8864,,,,,,,,
+m,n_emisores,16,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,67.79,,,,,,,,
+m,hhi_emisores,4638.1968,,,,,,,,
+m,sin_emisor_pct,10.64,,,,,,,,
+t,Soberano,67.79,8,,,,,,,
+t,Pagaré,10.43,2,,,,,,,
+t,Fideicomiso financiero,8.42,14,,,,,,,
+t,FCI,4.57,4,,,,,,,
+t,Acción,4.35,3,,,,,,,
+t,ON,1.51,2,,,,,,,
+t,Cheque,0.21,1,,,,,,,
+c,ARS,85.93,,,,,,,,
+c,sin dato,11.35,,,,,,,,
+r,Disponibilidades,3.1,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,79.94,,,,,,,,
+r,Participaciones Accionarias Argentina,4.35,,,,,,,,
+r,Certificados de Participacion Argentina,12.99,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.38,,,,,,,,
+e,Bono del Tesoro Nacional T15E7,Soberano,Tesoro Nacional,ARS,14,8602375055,15.25,-1.25,Titulos de Deuda en Peso Argentina,132
+e,Letra Tesoro Nac D15E7,Soberano,Tesoro Nacional,ARS,12.92,7938763265,14.05,-1.13,Titulos de Deuda en Peso Argentina,101
+e,Bono Boncer TZXD6,Soberano,Tesoro Nacional,ARS,11.39,6998646563,12.42,-1.03,Titulos de Deuda en Peso Argentina,163
+e,Lelink D29E7,Soberano,Tesoro Nacional,ARS,10.32,6341179326,,10.32,Titulos de Deuda en Peso Argentina,91
+e,Pagare #MAV101260108,Pagaré,,ARS,8.06,4952510210,8.79,-0.73,Titulos de Deuda en Peso Argentina,1
+e,Bono Boncer 2027 TZXM7,Soberano,Tesoro Nacional,ARS,5.83,3582274755,6.37,-0.54,Titulos de Deuda en Peso Argentina,178
+e,Bono Boncer TZXS7,Soberano,Tesoro Nacional,ARS,5.61,3447094576,6.09,-0.48,Titulos de Deuda en Peso Argentina,155
+e,Lecap S30N6,Soberano,Tesoro Nacional,ARS,4.22,2593001624,4.62,-0.4,Titulos de Deuda en Peso Argentina,164
+e,Bono Boncer TZXD7,Soberano,Tesoro Nacional,ARS,3.5,2150593764,3.82,-0.32,Titulos de Deuda en Peso Argentina,168
+e,FF Mercado Credito 53 CA,Fideicomiso financiero,Mercado Credito,,3.22,1978546263,3.51,-0.29,Certificados de Participacion Argentina,25
+e,Pampa Energia S.A.,Acción,Pampa Energia,ARS,2.44,1499271081,2.6,-0.16,Participaciones Accionarias Argentina,126
+e,Pagare #MAV040170038,Pagaré,,ARS,2.37,1456259206,2.58,-0.21,Titulos de Deuda en Peso Argentina,1
+e,FCI Adcap Ahorro Pesos - Clase I,FCI,Adcap Ahorro Pesos,,2.25,1382524562,2.46,-0.21,Certificados de Participacion Argentina,48
+e,FCI Delta $ - Clase B,FCI,Delta $,ARS,1.64,1007706792,0.01,1.63,Certificados de Participacion Argentina,5
+e,Central Puerto S.A.,Acción,Central Puerto,ARS,1.16,712768219,1.18,-0.02,Participaciones Accionarias Argentina,101
+e,FF Megabono 354 Clase B,Fideicomiso financiero,Megabono,,0.85,522287057,0.92,-0.07,Certificados de Participacion Argentina,2
+e,FF Megabono 343 Clase A,Fideicomiso financiero,Megabono,,0.83,509997950,1.42,-0.59,Certificados de Participacion Argentina,7
+e,ON NewSan Clase 23,ON,NewSan,ARS,0.82,503853396,0.9,-0.08,Titulos de Deuda en Peso Argentina,14
+e,Loma Negra S.A.,Acción,Loma Negra,ARS,0.75,460841521,0.76,-0.01,Participaciones Accionarias Argentina,81
+e,ON Mirgor Clase 7,ON,Mirgor,ARS,0.69,423974199,0.75,-0.06,Titulos de Deuda en Peso Argentina,7
+e,FCI Unico Liquidez Pesos - Clase B,FCI,Unico Liquidez Pesos,,0.67,411685092,0.73,-0.06,Certificados de Participacion Argentina,4
+e,FF Mercado Credito 46 CA,Fideicomiso financiero,Mercado Credito,,0.64,393251431,0.7,-0.06,Certificados de Participacion Argentina,28
+e,FF Megabono 347 Clase A,Fideicomiso financiero,Megabono,,0.54,331805895,0.78,-0.24,Certificados de Participacion Argentina,10
+e,FF Prendo S1 CA,Fideicomiso financiero,Prendo,,0.54,331805895,0.68,-0.14,Certificados de Participacion Argentina,5
+e,FF Megabono 359 Clase B,Fideicomiso financiero,Megabono,,0.52,319516788,0.56,-0.04,Certificados de Participacion Argentina,3
+e,FF Megabono 345 Clase A,Fideicomiso financiero,Megabono,,0.37,227348484,0.59,-0.22,Certificados de Participacion Argentina,14
+e,FF Centrocard Creditos S8,Fideicomiso financiero,Centrocard Creditos,,0.26,159758394,0.34,-0.08,Certificados de Participacion Argentina,11
+e,FF Metalcred 17A,Fideicomiso financiero,Metalcred,,0.23,141324733,0.25,-0.02,Certificados de Participacion Argentina,8
+e,FF Confibono S86 Clase A,Fideicomiso financiero,Confibono,,0.22,135180179,0.23,-0.01,Certificados de Participacion Argentina,9
+e,Cheque E *MAV121201899,Cheque,,ARS,0.21,129035626,0.23,-0.02,Titulos de Deuda en Peso Argentina,1
+e,FF Centrocard Creditos S7,Fideicomiso financiero,Centrocard Creditos,,0.14,86023751,0.24,-0.1,Certificados de Participacion Argentina,4
+e,FF Megabono 324 Clase A,Fideicomiso financiero,Megabono,,0.03,18433661,0.09,-0.06,Certificados de Participacion Argentina,8
+e,FF Megabono 331 Clase A,Fideicomiso financiero,Megabono,,0.03,18433661,0.1,-0.07,Certificados de Participacion Argentina,5
+e,FCI Allaria Ahorro - Clase C,FCI,Allaria Ahorro,,0.01,6144554,0.01,0,Certificados de Participacion Argentina,105
+b,Pagare #MAV241160050,3.56,Pagaré,,,,,,,
+b,Caucion Colocadora $ BYMA,1.78,Caución,,,,,,,
+b,FF Megabono 329 Clase A,0.02,Fideicomiso financiero,,,,,,,
+b,FF Megabono 340 Clase A,0.02,Fideicomiso financiero,,,,,,,
+p,Pellegrini Agro FCI,Pellegrini,RM y Otros ARS,46.6564,0.6551,8,,,,
+p,SBS Patrimonio II,SBS,RF MULT Disc,43.2935,0.7036,7,,,,
+p,Superfondo Multirenta,Santander,RF MULT Disc,42.6192,0.7089,4,,,,
+p,FBA Renta Mixta,BBVA,RM y Otros ARS,36.8173,0.483,8,,,,
+p,FBA Horizonte,BBVA,RF USD Linked,35.9974,0.664,4,,,,
+p,Allaria Patrimonio IV,Allaria,RF MULT Disc,35.6368,0.5743,4,,,,
+p,Schroder Crecimiento,Schroder,RF ARS Disc,33.3193,0.4317,4,,,,
+p,Champaquí Renta Futura,Bancor,RF ARS Disc,33.0435,0.4121,4,,,,

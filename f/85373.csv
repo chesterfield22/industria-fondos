@@ -1,0 +1,65 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Max Estrategico I,,,,,,,,
+m,gerente,Max Capital Asset Management S.A.,,,,,,,,
+m,depositaria,Banco Comafi S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,RM y Otros ARS,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Global,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-20,,,,,,,,
+m,dias,22,,,,,,,,
+m,fecha_anterior,2026-11-05,,,,,,,,
+m,pn,15651752999,,,,,,,,
+m,aum_planilla,15651752999,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-02 20:06,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/85373,,,,,,,,
+m,n_especies,11,,,,,,,,
+m,activos_pn,100.27,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.05,,,,,,,,
+m,top1,36.5,,,,,,,,
+m,top5,78.32,,,,,,,,
+m,top10,98.04,,,,,,,,
+m,hhi_especies,1941.5572,,,,,,,,
+m,n_emisores,8,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,72.91,,,,,,,,
+m,hhi_emisores,5430.51,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,72.91,4,,,,,,,
+t,Acción,17.84,4,,,,,,,
+t,Cedear,3.95,1,,,,,,,
+t,ETF,3.34,1,,,,,,,
+t,FCI,2,1,,,,,,,
+c,ARS,94.7,,,,,,,,
+c,sin dato,5.34,,,,,,,,
+r,Disponibilidades,0.05,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,72.91,,,,,,,,
+r,Participaciones Accionarias Argentina,25.13,,,,,,,,
+r,Certificados de Participacion Argentina,2,,,,,,,,
+r,Otros Activos,0.18,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.27,,,,,,,,
+e,Lelink D30N6,Soberano,Tesoro Nacional,ARS,36.5,5712889844,35.56,0.94,Titulos de Deuda en Peso Argentina,89
+e,Lecap S26F7,Soberano,Tesoro Nacional,ARS,16.19,2534018810,16.07,0.12,Titulos de Deuda en Peso Argentina,92
+e,Letra Tamar TEM TMF27,Soberano,Tesoro Nacional,ARS,13.86,2169332966,13.75,0.11,Titulos de Deuda en Peso Argentina,156
+e,Bono del Tesoro Nacional T31Y7,Soberano,Tesoro Nacional,ARS,6.36,995451491,7.31,-0.95,Titulos de Deuda en Peso Argentina,70
+e,Grupo Financiero Galicia S.A.,Acción,Grupo Financiero Galicia,ARS,5.41,846759837,5.92,-0.51,Participaciones Accionarias Argentina,117
+e,BBVA Argentina S.A.,Acción,BBVA Argentina,ARS,5.34,835803610,6.07,-0.73,Participaciones Accionarias Argentina,83
+e,Banco Macro S.A.,Acción,Banco Macro,ARS,4.24,663634327,4.62,-0.38,Participaciones Accionarias Argentina,91
+e,Cedear NU Holdings Ltd,Cedear,NU Holdings Ltd,ARS,3.95,618244243,3.81,0.14,Participaciones Accionarias Argentina,33
+e,Cedear Shares MSCI Brazil ETF,ETF,Cedear Shares MSCI Brazil ETF,,3.34,522768550,3.47,-0.13,Participaciones Accionarias Argentina,18
+e,Central Puerto S.A.,Acción,Central Puerto,ARS,2.85,446074960,2.68,0.17,Participaciones Accionarias Argentina,101
+e,FCI Balanz Capital Money Market Clase C,FCI,Balanz Capital Money Market,,2,313035060,0.91,1.09,Certificados de Participacion Argentina,52
+p,Pionero Desarrollo,Macro,RF MULT Disc,42.5357,0.637,2,,,,
+p,Pionero Abierto,Macro,RF USD Linked,38.7683,0.5626,2,,,,
+p,Pionero Soja,Macro,RM y Otros ARS,36.4854,0.5823,1,,,,
+p,Pionero Renta Ahorro Plus,Macro,RF USD Linked,36.1475,0.5695,2,,,,
+p,Pionero Moneda,Macro,RF MULT Disc,32.106,0.3788,3,,,,
+p,Max Retorno Total Pesos IV,Max Capital,RF ARS Disc,32.0372,0.4079,3,,,,
+p,Premier Renta Mixta,Supervielle,RF USD Linked,30.4373,0.5891,1,,,,
+p,MEGAQM Performance II,MegaQM,MM ARS Clásico,30.1917,0.5355,1,,,,

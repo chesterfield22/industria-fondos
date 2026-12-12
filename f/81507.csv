@@ -1,0 +1,70 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Delta Gestion IX,,,,,,,,
+m,gerente,Delta Asset Management S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF USD Linked,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-20,,,,,,,,
+m,dias,22,,,,,,,,
+m,fecha_anterior,2026-11-05,,,,,,,,
+m,pn,5868978653,,,,,,,,
+m,aum_planilla,5868978653,,,,,,,,
+m,dif_pn_aum,-0,,,,,,,,
+m,relevado,2026-12-02 20:06,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/81507,,,,,,,,
+m,n_especies,20,,,,,,,,
+m,activos_pn,101.07,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,2.68,,,,,,,,
+m,top1,11.24,,,,,,,,
+m,top5,43.72,,,,,,,,
+m,top10,75.37,,,,,,,,
+m,hhi_especies,672.4923,,,,,,,,
+m,n_emisores,14,,,,,,,,
+m,emisor_top,Vista Gas y Oil Arg,,,,,,,,
+m,emisor_top_pct,15.57,,,,,,,,
+m,hhi_emisores,963.2313,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,ON,95.78,19,,,,,,,
+t,FCI,2.59,1,,,,,,,
+c,ARS,95.78,,,,,,,,
+c,sin dato,2.59,,,,,,,,
+r,Disponibilidades,2.68,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,95.8,,,,,,,,
+r,Certificados de Participacion Argentina,2.59,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),1.07,,,,,,,,
+e,ON Cresud S31 C47,ON,Cresud,ARS,11.24,659673201,11.14,0.1,Titulos de Deuda en Peso Argentina,18
+e,ON Telecom C12 TLCDO,ON,Telecom,ARS,9.9,581028887,9.96,-0.06,Titulos de Deuda en Peso Argentina,29
+e,ON P. Aconcagua Energia C21,ON,P. Aconcagua Energia,ARS,8.3,487125228,8.36,-0.06,Titulos de Deuda en Peso Argentina,63
+e,ON Vista Gas y Oil Arg C28,ON,Vista Gas y Oil Arg,ARS,7.61,446629275,7.27,0.34,Titulos de Deuda en Peso Argentina,21
+e,ON Pan Amer. Energy C 17,ON,Pan Amer. Energy,ARS,6.67,391460876,6.71,-0.04,Titulos de Deuda en Peso Argentina,15
+e,ON Capex C7,ON,Capex,ARS,6.64,389700183,6.67,-0.03,Titulos de Deuda en Peso Argentina,21
+e,ON GEMSA y CTR C36,ON,GEMSA y CTR,ARS,6.6,387352591,6.77,-0.17,Titulos de Deuda en Peso Argentina,5
+e,ON Oldelval Clase 2,ON,Oldelval,ARS,6.33,371506349,6.37,-0.04,Titulos de Deuda en Peso Argentina,19
+e,ON Pan American C26,ON,Pan American,ARS,6.14,360355289,6.18,-0.04,Titulos de Deuda en Peso Argentina,40
+e,ON YPF Clase 33,ON,YPF,ARS,5.94,348617332,5.96,-0.02,Titulos de Deuda en Peso Argentina,13
+e,ON Vista Gas y Oil Arg C25,ON,Vista Gas y Oil Arg,ARS,4.44,260582652,4.47,-0.03,Titulos de Deuda en Peso Argentina,19
+e,ON Pan Amer. Energy C 13,ON,Pan Amer. Energy,ARS,4.29,251779184,4.32,-0.03,Titulos de Deuda en Peso Argentina,12
+e,ON Telecom C14 TLCFO,ON,Telecom,ARS,3.84,225368780,3.87,-0.03,Titulos de Deuda en Peso Argentina,23
+e,FCI Gainvest Pesos - Clase B,FCI,Gainvest Pesos,,2.59,152006547,1.05,1.54,Certificados de Participacion Argentina,35
+e,ON Vista Gas y Oil Arg C21,ON,Vista Gas y Oil Arg,ARS,2.58,151419649,2.56,0.02,Titulos de Deuda en Peso Argentina,28
+e,ON Aluar Serie 6,ON,Aluar,ARS,2.54,149072058,2.55,-0.01,Titulos de Deuda en Peso Argentina,29
+e,ON CGC C 39,ON,CGC,ARS,1.6,93903658,1.61,-0.01,Titulos de Deuda en Peso Argentina,34
+e,ON Vista Gas y Oil Arg C17,ON,Vista Gas y Oil Arg,ARS,0.94,55168399,0.94,0,Titulos de Deuda en Peso Argentina,23
+e,ON Aeropuertos 2000 2027,ON,Aeropuertos,ARS,0.17,9977264,0.16,0.01,Titulos de Deuda en Peso Argentina,4
+e,ON Pan Amer. Energy C 12,ON,Pan Amer. Energy,ARS,0.01,586897.8653,0.01,0,Titulos de Deuda en Peso Argentina,33
+p,Alpha Infraestructura,ICBC,INFRA,29.0392,0.2992,9,,,,
+p,GSS Cobertura,Grupo SS,RF USD Linked,25.3075,0.2373,5,,,,
+p,Delta Crecimiento Infraestructura,Delta,INFRA,25.1856,0.3688,8,,,,
+p,GSS Energia,Grupo SS,RF MULT Corp,24.415,0.3207,6,,,,
+p,Pellegrini Desarrollo Arg. Infraest.,Pellegrini,INFRA,24.0154,0.3922,13,,,,
+p,Chaco FCI Abierto Infraestructura,Chaco,INFRA,20.3984,0.2329,6,,,,
+p,Ciclo Nova Estructurado II,Ciclo Nova,RM y Otros ARS,20.0114,0.2768,6,,,,
+p,Desarrollo Argentino III FCI Abierto para el Fin. de la Infra. y la Econ. Real,Investis,INFRA,19.4859,0.1845,6,,,,

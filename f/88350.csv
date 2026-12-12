@@ -1,0 +1,68 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,GMC Retorno Total V,,,,,,,,
+m,gerente,GMC Asset Management S.A.U.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,RF MULT Disc,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-27,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-20,,,,,,,,
+m,pn,45354666296,,,,,,,,
+m,aum_planilla,45354666296,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-12 07:48,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/88350,,,,,,,,
+m,n_especies,14,,,,,,,,
+m,activos_pn,99.98,,,,,,,,
+m,pasivos_cnv,0.02,,,,,,,,
+m,liquidez,0.26,,,,,,,,
+m,top1,14.33,,,,,,,,
+m,top5,57.52,,,,,,,,
+m,top10,91.66,,,,,,,,
+m,hhi_especies,950.2525,,,,,,,,
+m,n_emisores,6,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,67.42,,,,,,,,
+m,hhi_emisores,4812.4715,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,67.42,9,,,,,,,
+t,ON,17.06,2,,,,,,,
+t,Subsoberano,14.77,2,,,,,,,
+t,FCI,0.46,1,,,,,,,
+c,ARS,99.25,,,,,,,,
+c,sin dato,0.46,,,,,,,,
+r,Disponibilidades,0.26,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,99.26,,,,,,,,
+r,Certificados de Participacion Argentina,0.46,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,0.02,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),-0.02,,,,,,,,
+e,Bono Boncer TZX28,Soberano,Tesoro Nacional,ARS,14.33,6499323680,14.29,0.04,Titulos de Deuda en Peso Argentina,126
+e,Bono Boncer TZXD7,Soberano,Tesoro Nacional,ARS,13.58,6159163683,13.56,0.02,Titulos de Deuda en Peso Argentina,168
+e,Bono Boncer TZXS7,Soberano,Tesoro Nacional,ARS,10.76,4880162093,3.66,7.1,Titulos de Deuda en Peso Argentina,155
+e,Bono Entre Rios 9.55% 040333,Subsoberano,Prov. Entre Rios,ARS,9.8,4444757297,9.84,-0.04,Titulos de Deuda en Peso Argentina,11
+e,ON Vista Gas y Oil Arg C25,ON,Vista Gas y Oil Arg,ARS,9.05,4104597300,8.86,0.19,Titulos de Deuda en Peso Argentina,19
+e,ON Pan American C26,ON,Pan American,ARS,8.01,3632908770,7.81,0.2,Titulos de Deuda en Peso Argentina,40
+e,Bono Dual TXMJ8,Soberano,Tesoro Nacional,ARS,7.57,3433348239,7.59,-0.02,Titulos de Deuda en Peso Argentina,45
+e,Bono del Tesoro Nacional TMG27,Soberano,Tesoro Nacional,ARS,7.02,3183897574,7.05,-0.03,Titulos de Deuda en Peso Argentina,67
+e,Bono Boncer 2028 TZXM8,Soberano,Tesoro Nacional,ARS,6.57,2979801576,6.58,-0.01,Titulos de Deuda en Peso Argentina,72
+e,Bono Buenos Aires 2037,Subsoberano,Prov. Buenos Aires,ARS,4.97,2254126915,4.99,-0.02,Titulos de Deuda en Peso Argentina,13
+e,Bono del Tesoro Nacional TML27,Soberano,Tesoro Nacional,ARS,4.15,1882218651,4.16,-0.01,Titulos de Deuda en Peso Argentina,130
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,3.27,1483097588,3.32,-0.05,Titulos de Deuda en Peso Argentina,246
+e,FCI ST Zero - Clase C,FCI,ST Zero,,0.46,208631465,,0.46,Certificados de Participacion Argentina,22
+e,Bonos Rep Argentina AE38,Soberano,Tesoro Nacional,ARS,0.17,77102933,0.17,0,Titulos de Deuda en Peso Argentina,65
+b,Letra Tesoro Nac T30A7,7.46,Soberano,,,,,,,
+b,FCI Allaria Ahorro - Clase C,0.24,FCI,,,,,,,
+p,Argenfunds Renta Balanceada,Argenfunds,RF ARS CER,49.6592,0.6486,5,,,,
+p,Balanz Institucional,Balanz,RF ARS CER,45.3716,0.7336,4,,,,
+p,1810 Ahorros Activos,Proahorro,RF ARS CER,45.3716,0.698,4,,,,
+p,Axis Estrategia 15,Axis,RF MULT Disc,45.3716,0.6191,4,,,,
+p,Premier Capital,Supervielle,RF ARS CER,44.4687,0.6307,4,,,,
+p,Pellegrini Crecimiento,Pellegrini,RF ARS CER,42.9003,0.5728,4,,,,
+p,Superfondo Renta $,Santander,RF ARS Disc,42.8798,0.6137,6,,,,
+p,Consultatio One Ahorro,Consultatio,RF ARS CER,42.062,0.6222,4,,,,

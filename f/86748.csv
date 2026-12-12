@@ -1,0 +1,72 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Adcap Gestión Estratégica I,,,,,,,,
+m,gerente,Adcap Asset Management S.G.F.C.I.S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,RF ARS Disc,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-27,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-20,,,,,,,,
+m,pn,44533201252,,,,,,,,
+m,aum_planilla,44533201252,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-12 07:48,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/86748,,,,,,,,
+m,n_especies,21,,,,,,,,
+m,activos_pn,100.29,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0,,,,,,,,
+m,top1,17.5,,,,,,,,
+m,top5,57.62,,,,,,,,
+m,top10,75.75,,,,,,,,
+m,hhi_especies,895.1732,,,,,,,,
+m,n_emisores,2,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,57.62,,,,,,,,
+m,hhi_emisores,3320.0933,,,,,,,,
+m,sin_emisor_pct,42.51,,,,,,,,
+t,Soberano,57.62,5,,,,,,,
+t,Pagaré,42.51,15,,,,,,,
+t,FCI,0.17,1,,,,,,,
+c,ARS,100.13,,,,,,,,
+c,sin dato,0.17,,,,,,,,
+r,Disponibilidades,,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,100.12,,,,,,,,
+r,Certificados de Participacion Argentina,0.17,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.29,,,,,,,,
+e,Lecap S29E7,Soberano,Tesoro Nacional,ARS,17.5,7793310219,17.48,0.02,Titulos de Deuda en Peso Argentina,132
+e,Lecap S26F7,Soberano,Tesoro Nacional,ARS,16.04,7143125481,16,0.04,Titulos de Deuda en Peso Argentina,92
+e,Bono del Tesoro Nacional T15E7,Soberano,Tesoro Nacional,ARS,10.78,4800679095,10.76,0.02,Titulos de Deuda en Peso Argentina,132
+e,Lecer X30N6,Soberano,Tesoro Nacional,ARS,7.18,3197483850,7.2,-0.02,Titulos de Deuda en Peso Argentina,86
+e,Bono Boncer TZXD6,Soberano,Tesoro Nacional,ARS,6.12,2725431917,6.12,0,Titulos de Deuda en Peso Argentina,163
+e,Pagare #MAV220170021,Pagaré,,ARS,3.89,1732341529,3.89,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV220170022,Pagaré,,ARS,3.89,1732341529,3.89,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV220170023,Pagaré,,ARS,3.89,1732341529,3.89,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV180270028,Pagaré,,ARS,3.23,1438422400,3.23,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV180270029,Pagaré,,ARS,3.23,1438422400,3.23,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV180270030,Pagaré,,ARS,3.23,1438422400,3.23,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV110370019,Pagaré,,ARS,2.35,1046530229,2.35,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV110370021,Pagaré,,ARS,2.35,1046530229,2.35,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV110370022,Pagaré,,ARS,2.35,1046530229,2.35,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV110370024,Pagaré,,ARS,2.35,1046530229,2.35,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV110370026,Pagaré,,ARS,2.35,1046530229,2.35,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV110370027,Pagaré,,ARS,2.35,1046530229,2.35,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV110370028,Pagaré,,ARS,2.35,1046530229,2.35,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV110370029,Pagaré,,ARS,2.35,1046530229,2.35,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV110370030,Pagaré,,ARS,2.35,1046530229,2.35,0,Titulos de Deuda en Peso Argentina,1
+e,FCI Allaria Ahorro - Clase C,FCI,Allaria Ahorro,,0.17,75706442,0.17,0,Certificados de Participacion Argentina,105
+p,Adcap Balanceado I,Adcap,RF ARS Disc,52.0451,0.8265,6,,,,
+p,Allaria Capital,Allaria,RM y Otros ARS,45.1633,0.7474,4,,,,
+p,Alpha Renta Fija Serie 6,ICBC,T+1,44.3186,0.766,4,,,,
+p,Pionero Patrimonio I,Macro,RF ARS Lecap,44.1874,0.8495,3,,,,
+p,Allaria Dinámico III,Allaria,RF ARS Lecap,44.1874,0.7847,3,,,,
+p,Champaquí Renta Plus,Bancor,RF ARS Lecap,44.1874,0.7426,3,,,,
+p,Consultatio Renta Nacional,Consultatio,T+1,43.8394,0.6907,5,,,,
+p,1822 Raices Ahorro Plus,Provinfondos,RF ARS Lecap,42.0741,0.6884,4,,,,

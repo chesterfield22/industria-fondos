@@ -1,0 +1,75 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Pionero Dólar Gestión,,,,,,,,
+m,gerente,Macro Fondos S.G.F.C.I.S.A.,,,,,,,,
+m,depositaria,Banco Macro S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF USD Disc,,,,,,,,
+m,moneda_fondo,Dolar Estadounidense,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-27,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-20,,,,,,,,
+m,pn,26649105,,,,,,,,
+m,aum_planilla,26649105,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-12 07:48,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/87502,,,,,,,,
+m,n_especies,22,,,,,,,,
+m,activos_pn,99.86,,,,,,,,
+m,pasivos_cnv,0.14,,,,,,,,
+m,liquidez,6.21,,,,,,,,
+m,top1,29.35,,,,,,,,
+m,top5,61.39,,,,,,,,
+m,top10,83.3,,,,,,,,
+m,hhi_especies,1326.5963,,,,,,,,
+m,n_emisores,15,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,29.35,,,,,,,,
+m,hhi_emisores,1433.5139,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,ON,44.64,16,,,,,,,
+t,Soberano,29.35,1,,,,,,,
+t,BCRA,15.45,1,,,,,,,
+t,Caución,6,1,,,,,,,
+t,Plazo fijo,3.76,1,,,,,,,
+t,Soberano exterior,0.47,2,,,,,,,
+c,USD,99.67,,,,,,,,
+r,Disponibilidades,0.21,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,89.89,,,,,,,,
+r,Operaciones a Plazo en Dolar Estadounidense,9.76,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,0.14,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),-0.14,,,,,,,,
+e,Bono del Tesoro Nacional AO27,Soberano,Tesoro Nacional,USD,29.35,7821512,29.31,0.04,Titulos de Deuda en Dolar Estadounidense,90
+e,Bono Bopreal 2027 Serie 1 Clase D BPOD7,BCRA,BCRA,USD,15.45,4117287,15.3,0.15,Titulos de Deuda en Dolar Estadounidense,22
+e,Caucion Colocadora U$S BYMA,Caución,Caución BYMA,USD,6,1598946,5.66,0.34,Operaciones a Plazo en Dolar Estadounidense,29
+e,ON Tarj Naranja C67 S2,ON,Tarj Naranja,USD,5.63,1500345,5.66,-0.03,Titulos de Deuda en Dolar Estadounidense,22
+e,ON Genneia Clase 47,ON,Genneia,USD,4.96,1321796,4.98,-0.02,Titulos de Deuda en Dolar Estadounidense,21
+e,ON YPF Clase 42,ON,YPF,USD,4.93,1313801,4.92,0.01,Titulos de Deuda en Dolar Estadounidense,47
+e,ON Telecom C28,ON,Telecom,USD,4.87,1297811,5,-0.13,Titulos de Deuda en Dolar Estadounidense,21
+e,ON Tecpetrol C11,ON,Tecpetrol,USD,4.58,1220529,4.57,0.01,Titulos de Deuda en Dolar Estadounidense,26
+e,ON Pluspetrol Clase 6,ON,Pluspetrol,USD,3.77,1004671,3.98,-0.21,Titulos de Deuda en Dolar Estadounidense,42
+e,Pzo Fi U$S Bco Comafi,Plazo fijo,Banco Comafi,USD,3.76,1002006,3.78,-0.02,Operaciones a Plazo en Dolar Estadounidense,9
+e,ON Tecpetrol C8,ON,Tecpetrol,USD,3.45,919394.1363,3.47,-0.02,Titulos de Deuda en Dolar Estadounidense,13
+e,ON YPF Clase 40,ON,YPF,USD,2.92,778153.8777,2.96,-0.04,Titulos de Deuda en Dolar Estadounidense,11
+e,ON Camuzzi Gas C1 USD,ON,Camuzzi Gas,USD,2.51,668892.5455,2.52,-0.01,Titulos de Deuda en Dolar Estadounidense,13
+e,ON BBVA Frances Cl 44,ON,BBVA Frances,USD,1.87,498338.271,1.88,-0.01,Titulos de Deuda en Dolar Estadounidense,25
+e,ON Tarj Naranja C68 S2,ON,Tarj Naranja,USD,1.84,490343.5394,1.85,-0.01,Titulos de Deuda en Dolar Estadounidense,11
+e,ON YPF Clase 41,ON,YPF,USD,1.44,383747.1178,1.45,-0.01,Titulos de Deuda en Dolar Estadounidense,7
+e,ON YPF Luz C20,ON,YPF Luz,USD,0.78,207863.0221,0.79,-0.01,Titulos de Deuda en Dolar Estadounidense,19
+e,ON YPF Energia Electrica C21,ON,YPF Energia Electrica,USD,0.4,106596.4216,0.4,0,Titulos de Deuda en Dolar Estadounidense,17
+e,ON YPF Luz C23,ON,YPF Luz,USD,0.35,93271.8689,0.35,0,Titulos de Deuda en Dolar Estadounidense,15
+e,ON Pluspetrol Clase 1,ON,Pluspetrol,USD,0.34,90606.9584,0.34,0,Titulos de Deuda en Dolar Estadounidense,14
+e,US Treasury Bill 070127,Soberano exterior,Tesoro EE.UU.,USD,0.34,90606.9584,0.34,0,Titulos de Deuda en Dolar Estadounidense,7
+e,US Treasury Bill 101226,Soberano exterior,Tesoro EE.UU.,USD,0.13,34643.837,0.13,0,Titulos de Deuda en Dolar Estadounidense,11
+p,Novus Ahorro Dólares,Novus,RF USD Disc,44.9483,0.7258,2,,,,
+p,MEGAQM Renta Dólares,MegaQM,RF USD CP,41.1157,0.7091,3,,,,
+p,IOL Dólar Ahorro Plus,Adcap,RF USD Disc,35.7472,0.8047,3,,,,
+p,MAF Mix I,Mariva,RF USD Disc,33.7083,0.6098,3,,,,
+p,FBA Renta Fija Dólar Plus I,BBVA,RF USD Disc,33.1339,0.5843,2,,,,
+p,Alpha Renta Capital Dólar,ICBC,RF USD Disc,29.4472,0.6121,1,,,,
+p,Consultatio Multimercado V,Consultatio,RF USD Disc,29.4472,0.6015,1,,,,
+p,Wise Capital Global Markets,Wise,RF USD GL Inc ARG,29.4472,0.4738,1,,,,

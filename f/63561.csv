@@ -1,0 +1,63 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,SBS Estrategia,,,,,,,,
+m,gerente,SBS Asset Management S.A.S.G.F.C.I.,,,,,,,,
+m,depositaria,Banco Comafi S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF MULT Corp,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-20,,,,,,,,
+m,dias,22,,,,,,,,
+m,fecha_anterior,2026-11-05,,,,,,,,
+m,pn,3508831491,,,,,,,,
+m,aum_planilla,3508831491,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-02 20:06,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63561,,,,,,,,
+m,n_especies,13,,,,,,,,
+m,activos_pn,99.59,,,,,,,,
+m,pasivos_cnv,0.41,,,,,,,,
+m,liquidez,1.05,,,,,,,,
+m,top1,16.04,,,,,,,,
+m,top5,63.06,,,,,,,,
+m,top10,95.24,,,,,,,,
+m,hhi_especies,1060.6993,,,,,,,,
+m,n_emisores,12,,,,,,,,
+m,emisor_top,FCA Comp. Finac,,,,,,,,
+m,emisor_top_pct,16.04,,,,,,,,
+m,hhi_emisores,1072.6993,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,ON,97.73,12,,,,,,,
+t,FCI,0.8,1,,,,,,,
+c,ARS,97.73,,,,,,,,
+c,sin dato,0.8,,,,,,,,
+r,Disponibilidades,1.05,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,97.74,,,,,,,,
+r,Certificados de Participacion Argentina,0.8,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,0.41,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),-0.41,,,,,,,,
+e,ON FCA Comp. Finac CL 22 S1,ON,FCA Comp. Finac,ARS,16.04,562816571,16.45,-0.41,Titulos de Deuda en Peso Argentina,7
+e,ON Banco Prov Clase 6,ON,Banco Provincia,ARS,15.08,529131789,15.17,-0.09,Titulos de Deuda en Peso Argentina,42
+e,ON Pampa Energia C21,ON,Pampa Energia,ARS,12.69,445270716,12.01,0.68,Titulos de Deuda en Peso Argentina,35
+e,ON Mercado Pago C3,ON,Mercado Pago,ARS,9.99,350532266,10.74,-0.75,Titulos de Deuda en Peso Argentina,21
+e,ON Banco Nacion Argentina Clase 3,ON,Banco Nacion Argentina,ARS,9.26,324917796,9.26,0,Titulos de Deuda en Peso Argentina,29
+e,ON GEMSA y CTR C43,ON,GEMSA y CTR,ARS,8.27,290180364,8.15,0.12,Titulos de Deuda en Peso Argentina,52
+e,ON Mastellone Clase 3,ON,Mastellone,ARS,7.47,262109712,7.51,-0.04,Titulos de Deuda en Peso Argentina,8
+e,ON Santander Rio S 32,ON,Santander Rio,ARS,7.44,261057063,7.49,-0.05,Titulos de Deuda en Peso Argentina,42
+e,ON Rombo Cia Fciera S64,ON,Rombo Cia Fciera,ARS,6,210529889,6.04,-0.04,Titulos de Deuda en Peso Argentina,10
+e,ON P. Aconcagua Energia C19,ON,P. Aconcagua Energia,ARS,3,105264945,2.96,0.04,Titulos de Deuda en Peso Argentina,53
+e,ON P. Aconcagua Energia C21,ON,P. Aconcagua Energia,ARS,2,70176630,1.98,0.02,Titulos de Deuda en Peso Argentina,63
+e,FCI Adcap Ahorro Pesos - Clase I,FCI,Adcap Ahorro Pesos,,0.8,28070652,1.22,-0.42,Certificados de Participacion Argentina,48
+e,ON Agrofina Clase 11,ON,Agrofina,ARS,0.49,17193274,0.5,-0.01,Titulos de Deuda en Peso Argentina,9
+p,Premier Renta Plus en Pesos,Supervielle,RF MULT Corp,16.3512,0.1686,3,,,,
+p,GMC Retorno Total IV,GMC,RM y Otros ARS,15.0818,0.2153,2,,,,
+p,Consultatio Infraestructura,Consultatio,INFRA,14.1497,0.1979,3,,,,
+p,MEGAQM Gestión Dólares I,MegaQM,RF USD GL Inc ARG,12.8793,0.1713,1,,,,
+p,Champaquí Renta Pesos,Bancor,T+1,12.0223,0.1183,2,,,,
+p,Ciclo Nova Renta Fija,Ciclo Nova,RF USD Linked,12.0046,0.0793,3,,,,
+p,SBS Retorno Total,SBS,MM ARS Clásico,11.1792,0.1118,1,,,,
+p,Balanz Performance III,Balanz,RF MULT Corp,10.3135,0.1428,4,,,,

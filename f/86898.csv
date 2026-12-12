@@ -1,0 +1,81 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Pionero Ahorro Dolár Plus,,,,,,,,
+m,gerente,Macro Fondos S.G.F.C.I.S.A.,,,,,,,,
+m,depositaria,Banco Macro S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF USD Disc,,,,,,,,
+m,moneda_fondo,Dolar Estadounidense,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-27,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-20,,,,,,,,
+m,pn,79651451,,,,,,,,
+m,aum_planilla,79651451,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-12 07:48,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/86898,,,,,,,,
+m,n_especies,22,,,,,,,,
+m,activos_pn,101.26,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,24.14,,,,,,,,
+m,top1,23.6,,,,,,,,
+m,top5,57.96,,,,,,,,
+m,top10,68.42,,,,,,,,
+m,hhi_especies,956.725,,,,,,,,
+m,n_emisores,21,,,,,,,,
+m,emisor_top,Banco de Valores,,,,,,,,
+m,emisor_top_pct,14.81,,,,,,,,
+m,hhi_emisores,399.765,,,,,,,,
+m,sin_emisor_pct,23.6,,,,,,,,
+t,Acción,49.77,14,,,,,,,
+t,Pagaré,23.6,1,,,,,,,
+t,Cedear,1.41,4,,,,,,,
+t,Soberano,0.45,1,,,,,,,
+t,ETF,0.35,1,,,,,,,
+t,FCI,0.1,1,,,,,,,
+c,sin dato,28.09,,,,,,,,
+c,USD,24.05,,,,,,,,
+c,ARS,23.54,,,,,,,,
+r,Disponibilidades,24.14,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,24.05,,,,,,,,
+r,Participaciones Accionarias Argentina,23.54,,,,,,,,
+r,Participaciones Accionarias Brasil,13.97,,,,,,,,
+r,Participaciones Accionarias Estados Unidos,13.67,,,,,,,,
+r,Certificados de Participacion Estados Unidos,0.35,,,,,,,,
+r,Certificados de Participacion Argentina,0.1,,,,,,,,
+r,Otros Activos,1.44,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),1.26,,,,,,,,
+e,Pagare #UMV130170001,Pagaré,,USD,23.6,18797742,24.65,-1.05,Titulos de Deuda en Dolar Estadounidense,1
+e,Banco de Valores S.A.,Acción,Banco de Valores,ARS,14.81,11796380,15.13,-0.32,Participaciones Accionarias Argentina,32
+e,PagSeguro Digital Ltd,Acción,PagSeguro Digital Ltd,,10.13,8068692,9.37,0.76,Participaciones Accionarias Brasil,1
+e,ADR Banco Bradesco - Pref,Acción,ADR Banco Bradesco - Pref,,5.18,4125945,4.32,0.86,Participaciones Accionarias Estados Unidos,3
+e,YPF S.A.,Acción,YPF,ARS,4.24,3377222,4.39,-0.15,Participaciones Accionarias Argentina,125
+e,NU Holdings Ltd,Acción,NU Holdings Ltd,,3.84,3058616,3.49,0.35,Participaciones Accionarias Brasil,2
+e,ADR Vale,Acción,ADR Vale,,1.87,1489482,1.8,0.07,Participaciones Accionarias Estados Unidos,3
+e,Advanced Micro Devices Incorporated,Acción,Advanced Micro Devices Incorporated,,1.74,1385935,1.82,-0.08,Participaciones Accionarias Estados Unidos,1
+e,ADR Vista Oil y Gas,Acción,ADR Vista Oil y Gas,,1.61,1282388,1.61,0,Participaciones Accionarias Estados Unidos,3
+e,Loma Negra S.A.,Acción,Loma Negra,ARS,1.4,1115120,1.35,0.05,Participaciones Accionarias Argentina,81
+e,Grupo Financiero Galicia S.A.,Acción,Grupo Financiero Galicia,ARS,1.39,1107155,1.3,0.09,Participaciones Accionarias Argentina,117
+e,BlackRock Fund Advisors,Acción,BlackRock Fund Advisors,,1.29,1027504,1.27,0.02,Participaciones Accionarias Estados Unidos,1
+e,ADR Sid Nacional ON,Acción,ADR Sid Nacional ON,,1.15,915991.682,0.97,0.18,Participaciones Accionarias Estados Unidos,1
+e,Cedear Banco Bradesco,Cedear,Banco Bradesco,ARS,1.04,828375.0863,0.86,0.18,Participaciones Accionarias Argentina,10
+e,ADR Banco Do Brasil,Acción,ADR Banco Do Brasil,,0.83,661107.0401,0.67,0.16,Participaciones Accionarias Estados Unidos,1
+e,Bono del Tesoro Nacional AO27,Soberano,Tesoro Nacional,USD,0.45,358431.5277,0.46,-0.01,Titulos de Deuda en Dolar Estadounidense,90
+e,Ishares MSCI Brasil,ETF,Ishares MSCI Brasil,,0.35,278780.0771,0.31,0.04,Certificados de Participacion Estados Unidos,3
+e,Grupo Supervielle S.A.,Acción,Grupo Supervielle,ARS,0.29,230989.2068,0.27,0.02,Participaciones Accionarias Argentina,59
+e,Cedear Vale R Doce ON ADR,Cedear,Vale R Doce ON ADR,ARS,0.25,199128.6265,0.25,0,Participaciones Accionarias Argentina,12
+e,FCI Fima Premium Clase B,FCI,Fima Premium,,0.1,79651.4506,0.17,-0.07,Certificados de Participacion Argentina,81
+e,Cedear PagSeguro Digital,Cedear,PagSeguro Digital,ARS,0.09,71686.3055,0.08,0.01,Participaciones Accionarias Argentina,2
+e,Cedear Companhia Siderurgica Nacional,Cedear,Companhia Siderurgica Nacional,ARS,0.03,23895.4352,0.02,0.01,Participaciones Accionarias Argentina,1
+p,Pionero Recovery,Macro,RM y Otros ARS,12.4286,0.0967,6,,,,
+p,Max Acciones Argentinas,Max Capital,RV ARG Merval,12.0938,0.1337,5,,,,
+p,Champaquí Renta Variable,Bancor,RV ARG Rofex 20,11.9681,0.1356,5,,,,
+p,Argenfunds Renta Variable,Argenfunds,RV ARG Rofex 20,11.9455,0.1374,5,,,,
+p,Crecer Acciones,Ciudad,RV ARG Merval,11.8189,0.1178,5,,,,
+p,Superfondo Renta Variable,Santander,RV ARG Merval,11.7253,0.1116,5,,,,
+p,MP Empresas Argentinas,Mercado Pago,RV ARG Rofex 20,11.7099,0.1352,5,,,,
+p,gForce MSCI MERVAL FCIA ETF,Galicia,RV ARG Merval,11.6625,0.1143,5,,,,

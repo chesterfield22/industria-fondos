@@ -1,0 +1,71 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,MEGAQM Balanceado,,,,,,,,
+m,gerente,MEGA QM S.A.,,,,,,,,
+m,depositaria,Banco de Servicios y Transacciones S.A. (BST),,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,RF ARS Lecap,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-27,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-20,,,,,,,,
+m,pn,75080735814,,,,,,,,
+m,aum_planilla,75080735814,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-12 07:48,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63735,,,,,,,,
+m,n_especies,16,,,,,,,,
+m,activos_pn,100.13,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.47,,,,,,,,
+m,top1,24.03,,,,,,,,
+m,top5,72.93,,,,,,,,
+m,top10,99.19,,,,,,,,
+m,hhi_especies,1459.7642,,,,,,,,
+m,n_emisores,10,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,66.72,,,,,,,,
+m,hhi_emisores,4579.2094,,,,,,,,
+m,sin_emisor_pct,14.5,,,,,,,,
+t,Soberano,66.72,5,,,,,,,
+t,Plazo fijo,17.97,3,,,,,,,
+t,Pagaré,14.5,2,,,,,,,
+t,FCI,0.47,6,,,,,,,
+c,ARS,99.19,,,,,,,,
+c,sin dato,0.47,,,,,,,,
+r,Disponibilidades,0.47,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,81.22,,,,,,,,
+r,Operaciones a Plazo en Peso Argentina,17.97,,,,,,,,
+r,Certificados de Participacion Argentina,0.47,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.13,,,,,,,,
+e,Lecap S26F7,Soberano,Tesoro Nacional,ARS,24.03,18041900816,20.48,3.55,Titulos de Deuda en Peso Argentina,92
+e,Letra Tamar TEM M30A7,Soberano,Tesoro Nacional,ARS,21.69,16285011598,23.91,-2.22,Titulos de Deuda en Peso Argentina,103
+e,Letra Tesoro Nac T30A7,Soberano,Tesoro Nacional,ARS,9.9,7432992846,3.73,6.17,Titulos de Deuda en Peso Argentina,109
+e,Pzo Fi $ Bco Provincia,Plazo fijo,Banco Provincia,ARS,8.71,6539532089,9.6,-0.89,Operaciones a Plazo en Peso Argentina,34
+e,Letra Tamar TEM TMF27,Soberano,Tesoro Nacional,ARS,8.6,6456943280,,8.6,Titulos de Deuda en Peso Argentina,156
+e,Pagare MAV151260088,Pagaré,,ARS,7.91,5938886203,8.71,-0.8,Titulos de Deuda en Peso Argentina,1
+e,Pzo Fi $ Bco Patagonia,Plazo fijo,Banco Patagonia,ARS,6.72,5045425447,7.41,-0.69,Operaciones a Plazo en Peso Argentina,51
+e,Pagare MAV151260090,Pagaré,,ARS,6.59,4947820490,7.26,-0.67,Titulos de Deuda en Peso Argentina,1
+e,Pzo Fi $ Bco Macro Bansud,Plazo fijo,Banco Macro Bansud,ARS,2.54,1907050690,2.81,-0.27,Operaciones a Plazo en Peso Argentina,24
+e,Bono Dual TTD26,Soberano,Tesoro Nacional,ARS,2.5,1877018395,,2.5,Titulos de Deuda en Peso Argentina,82
+e,FCI MAF Money Market - Clase B,FCI,MAF Money Market,,0.42,315339090,1.12,-0.7,Certificados de Participacion Argentina,55
+e,FCI ST Zero - Clase C,FCI,ST Zero,,0.01,7508074,0.75,-0.74,Certificados de Participacion Argentina,22
+e,FCI Adcap Ahorro Pesos - Clase I,FCI,Adcap Ahorro Pesos,,0.01,7508074,0.01,0,Certificados de Participacion Argentina,48
+e,FCI Balanz Capital Money Market Clase C,FCI,Balanz Capital Money Market,,0.01,7508074,1.48,-1.47,Certificados de Participacion Argentina,52
+e,FCI BAVSA Ahorro - Clase B,FCI,BAVSA Ahorro,,0.01,7508074,1.48,-1.47,Certificados de Participacion Argentina,17
+e,FCI Cocos Ahorro - Clase C,FCI,Cocos Ahorro,,0.01,7508074,0.01,0,Certificados de Participacion Argentina,34
+b,Lecap S30N6,7.63,Soberano,,,,,,,
+b,FCI Allaria Ahorro - Clase C,3.7,FCI,,,,,,,
+p,MEGAQM Estrategia 4,MegaQM,RM y Otros ARS,33.0012,0.4512,4,,,,
+p,ConoSur Ahorro,Cono Sur,T+1,32.7413,0.5211,2,,,,
+p,Blacktoro Total Return,BlackToro,RF ARS Disc,32.505,0.438,4,,,,
+p,Delta Patrimonio I,Delta,RV Global,31.7028,0.3189,4,,,,
+p,Delta Performance,Delta,T+1,30.3933,0.4732,2,,,,
+p,Argenfunds Financiamiento Pesos,Argenfunds,RF ARS Disc,30.3933,0.4141,2,,,,
+p,Argenfunds Ahorro Pesos,Argenfunds,T+1,30.3312,0.3386,4,,,,
+p,Blacktoro Gestion Calificado I,BlackToro,RF ARS Disc,30.185,0.387,3,,,,

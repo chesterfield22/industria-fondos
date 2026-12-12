@@ -1,0 +1,74 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Ciclo Nova Balanceado,,,,,,,,
+m,gerente,Ciclo Nova Asset Management S.A.,,,,,,,,
+m,depositaria,Banco Comafi S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,RM y Otros ARS,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-20,,,,,,,,
+m,dias,22,,,,,,,,
+m,fecha_anterior,2026-11-05,,,,,,,,
+m,pn,7489795619,,,,,,,,
+m,aum_planilla,7489795619,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-02 20:06,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/87300,,,,,,,,
+m,n_especies,18,,,,,,,,
+m,activos_pn,100.07,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.08,,,,,,,,
+m,top1,18.68,,,,,,,,
+m,top5,64.63,,,,,,,,
+m,top10,91.77,,,,,,,,
+m,hhi_especies,1071.8593,,,,,,,,
+m,n_emisores,7,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,87.74,,,,,,,,
+m,hhi_emisores,7699.6356,,,,,,,,
+m,sin_emisor_pct,9.81,,,,,,,,
+t,Soberano,87.74,9,,,,,,,
+t,Pagaré,9.81,3,,,,,,,
+t,Cedear,1.7,3,,,,,,,
+t,Acción,0.47,2,,,,,,,
+t,FCI,0.27,1,,,,,,,
+c,ARS,89.91,,,,,,,,
+c,USD,9.81,,,,,,,,
+c,sin dato,0.27,,,,,,,,
+r,Disponibilidades,0.08,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,87.74,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,9.81,,,,,,,,
+r,Participaciones Accionarias Argentina,2.17,,,,,,,,
+r,Certificados de Participacion Argentina,0.27,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.07,,,,,,,,
+e,Bono del Tesoro Nacional TZXO7,Soberano,Tesoro Nacional,ARS,18.68,1399093822,9.97,8.71,Titulos de Deuda en Peso Argentina,102
+e,Letra Tamar TEM TMF27,Soberano,Tesoro Nacional,ARS,14.62,1095008120,14.57,0.05,Titulos de Deuda en Peso Argentina,156
+e,Bono del Tesoro Nacional TML27,Soberano,Tesoro Nacional,ARS,10.63,796165274,10.62,0.01,Titulos de Deuda en Peso Argentina,130
+e,Bono del Tesoro Nacional T31Y7,Soberano,Tesoro Nacional,ARS,10.49,785679560,10.54,-0.05,Titulos de Deuda en Peso Argentina,70
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,10.21,764708133,10.02,0.19,Titulos de Deuda en Peso Argentina,246
+e,Bono Dual TXMD9,Soberano,Tesoro Nacional,ARS,8.1,606673445,8.34,-0.24,Titulos de Deuda en Peso Argentina,53
+e,Bono del Tesoro 2.5% 2031,Soberano,Tesoro Nacional,ARS,6.84,512302020,6.92,-0.08,Titulos de Deuda en Peso Argentina,21
+e,Bono del Tesoro Nacional TMG28,Soberano,Tesoro Nacional,ARS,4.35,325806109,4.39,-0.04,Titulos de Deuda en Peso Argentina,55
+e,Pagare #UMV150970056,Pagaré,,USD,3.93,294348968,3.84,0.09,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UMV200970005,Pagaré,,USD,3.92,293599988,3.84,0.08,Titulos de Deuda en Dolar Estadounidense,1
+e,Bono Dual TXMD8,Soberano,Tesoro Nacional,ARS,3.82,286110193,3.83,-0.01,Titulos de Deuda en Peso Argentina,63
+e,Pagare #UMV230970004,Pagaré,,USD,1.96,146799994,1.92,0.04,Titulos de Deuda en Dolar Estadounidense,1
+e,Cedear Microsoft,Cedear,Microsoft,ARS,0.89,66659181,0.92,-0.03,Participaciones Accionarias Argentina,11
+e,Cedear Mercado Libre,Cedear,Mercado Libre,ARS,0.44,32955101,0.47,-0.03,Participaciones Accionarias Argentina,46
+e,Cedear Wal Mart,Cedear,Wal Mart,ARS,0.37,27712244,0.35,0.02,Participaciones Accionarias Argentina,3
+e,YPF S.A.,Acción,YPF,ARS,0.34,25465305,0.38,-0.04,Participaciones Accionarias Argentina,125
+e,FCI Tango Money Market Dinámico - Clase B,FCI,Tango Money Market Dinámico,,0.27,20222448,8.94,-8.67,Certificados de Participacion Argentina,14
+e,Pampa Energia S.A.,Acción,Pampa Energia,ARS,0.13,9736734,0.12,0.01,Participaciones Accionarias Argentina,126
+p,Allaria Estrategico,Allaria,RM y Otros ARS,45.9546,0.6743,4,,,,
+p,Stonex Global VIII,StoneX,RM y Otros ARS,40.902,0.6629,4,,,,
+p,BM Active Renta Fija Argentina,Bull Market,RF ARS CER,39.8803,0.6021,4,,,,
+p,Allaria Estructurado,Allaria,RF ARS Disc,39.1111,0.5322,4,,,,
+p,GMC Retorno Total VI,GMC,RM y Otros ARS,38.8887,0.5661,5,,,,
+p,Galileo Ahorro Plus,Delta,T+1,35.569,0.4424,5,,,,
+p,Mills M1000 Balanceado Pesos,Mills Capital,RM y Otros ARS,35.4902,0.5298,5,,,,
+p,Galileo Estrategia,Delta,RF ARS Disc,34.0379,0.4687,5,,,,

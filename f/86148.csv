@@ -1,0 +1,99 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Max Dinamico III,,,,,,,,
+m,gerente,Max Capital Asset Management S.A.,,,,,,,,
+m,depositaria,Banco Comafi S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RM y Otros ARS,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-27,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-20,,,,,,,,
+m,pn,61344948206,,,,,,,,
+m,aum_planilla,61344948206,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-12 07:48,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/86148,,,,,,,,
+m,n_especies,34,,,,,,,,
+m,activos_pn,100.08,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.46,,,,,,,,
+m,top1,17.6,,,,,,,,
+m,top5,57.89,,,,,,,,
+m,top10,80.12,,,,,,,,
+m,hhi_especies,863.0111,,,,,,,,
+m,n_emisores,8,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,51.29,,,,,,,,
+m,hhi_emisores,2902.9144,,,,,,,,
+m,sin_emisor_pct,8.87,,,,,,,,
+t,Soberano,51.29,6,,,,,,,
+t,ON,26.43,4,,,,,,,
+t,Cheque,4.83,18,,,,,,,
+t,Acción,4.1,3,,,,,,,
+t,Pagaré,4.04,2,,,,,,,
+t,FCI,1.52,1,,,,,,,
+c,ARS,90.69,,,,,,,,
+c,sin dato,1.52,,,,,,,,
+r,Disponibilidades,0.46,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,86.61,,,,,,,,
+r,Participaciones Accionarias Argentina,4.1,,,,,,,,
+r,Certificados de Participacion Argentina,1.52,,,,,,,,
+r,Otros Activos,7.39,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.08,,,,,,,,
+e,Lelink D29E7,Soberano,Tesoro Nacional,ARS,17.6,10796710884,,17.6,Titulos de Deuda en Peso Argentina,91
+e,ON TGS C4,ON,TGS,ARS,12.04,7385931764,11.76,0.28,Titulos de Deuda en Peso Argentina,4
+e,ON Minera Exar Clase 1,ON,Minera Exar,ARS,9.84,6036342904,9.75,0.09,Titulos de Deuda en Peso Argentina,9
+e,Lecer X29E7,Soberano,Tesoro Nacional,ARS,9.57,5870711543,9.2,0.37,Titulos de Deuda en Peso Argentina,106
+e,Bono Boncer 2027 TZXM7,Soberano,Tesoro Nacional,ARS,8.84,5422893421,15.62,-6.78,Titulos de Deuda en Peso Argentina,178
+e,Letra Tesoro Nac D15E7,Soberano,Tesoro Nacional,ARS,7.76,4760367981,7.44,0.32,Titulos de Deuda en Peso Argentina,101
+e,Letra Tamar TEM TMF27,Soberano,Tesoro Nacional,ARS,7.04,4318684354,10.83,-3.79,Titulos de Deuda en Peso Argentina,156
+e,ON CGC C 39,ON,CGC,ARS,3.01,1846482941,2.86,0.15,Titulos de Deuda en Peso Argentina,34
+e,Pagare #MAV031260107,Pagaré,,ARS,2.43,1490682241,2.34,0.09,Titulos de Deuda en Peso Argentina,1
+e,Pampa Energia S.A.,Acción,Pampa Energia,ARS,1.99,1220764469,1.86,0.13,Participaciones Accionarias Argentina,126
+e,Transportadora Gas del Sur S.A.,Acción,Transportadora Gas del Sur,ARS,1.85,1134881542,1.69,0.16,Participaciones Accionarias Argentina,102
+e,Pagare #MAV101260084,Pagaré,,ARS,1.61,987653666,1.55,0.06,Titulos de Deuda en Peso Argentina,1
+e,ON CGC C 41,ON,CGC,ARS,1.54,944712202,1.58,-0.04,Titulos de Deuda en Peso Argentina,13
+e,FCI Balanz Capital Money Market Clase C,FCI,Balanz Capital Money Market,,1.52,932443213,0.3,1.22,Certificados de Participacion Argentina,52
+e,Cheque E *MAV031201615,Cheque,,ARS,0.73,447818122,,0.73,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV281101932,Cheque,,ARS,0.6,368069689,0.58,0.02,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV261101833,Cheque,,ARS,0.54,331262720,0.52,0.02,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV271102289,Cheque,,ARS,0.51,312859236,0.49,0.02,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV301103367,Cheque,,ARS,0.48,294455751,0.46,0.02,Titulos de Deuda en Peso Argentina,1
+e,Bono del Tesoro Nacional TZVD8,Soberano,Tesoro Nacional,ARS,0.48,294455751,0.47,0.01,Titulos de Deuda en Peso Argentina,59
+e,Cheque E *MAV271102286,Cheque,,ARS,0.35,214707319,0.34,0.01,Titulos de Deuda en Peso Argentina,1
+e,Loma Negra S.A.,Acción,Loma Negra,ARS,0.26,159496865,0.24,0.02,Participaciones Accionarias Argentina,81
+e,Cheque E *MAV051201848,Cheque,,ARS,0.21,128824391,,0.21,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV051201847,Cheque,,ARS,0.21,128824391,,0.21,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV301103365,Cheque,,ARS,0.14,85882927,0.13,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV031201617,Cheque,,ARS,0.14,85882927,,0.14,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV271102290,Cheque,,ARS,0.14,85882927,0.13,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV261101783,Cheque,,ARS,0.14,85882927,0.13,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV041201976,Cheque,,ARS,0.14,85882927,,0.14,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV261101781,Cheque,,ARS,0.12,73613938,0.12,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV051201846,Cheque,,ARS,0.11,67479443,,0.11,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV041201975,Cheque,,ARS,0.09,55210453,,0.09,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV301103366,Cheque,,ARS,0.09,55210453,0.08,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV031201616,Cheque,,ARS,0.09,55210453,,0.09,Titulos de Deuda en Peso Argentina,1
+b,Lelink D30N6,16.98,Soberano,,,,,,,
+b,Cheque E *MAV191101850,0.52,Cheque,,,,,,,
+b,Cheque E *MAV241101942,0.41,Cheque,,,,,,,
+b,Cheque E *MAV191101848,0.26,Cheque,,,,,,,
+b,Cheque E *MAV251102364,0.24,Cheque,,,,,,,
+b,Cheque E *MAV191101847,0.21,Cheque,,,,,,,
+b,Cheque E *MAV191101849,0.16,Cheque,,,,,,,
+b,Cheque E *MAV251102414,0.15,Cheque,,,,,,,
+b,Cheque E *MAV241102006,0.13,Cheque,,,,,,,
+b,Cheque E *MAV251102413,0.13,Cheque,,,,,,,
+p,Optimum Renta Mixta Flexible Argentina,Santander,RF USD Linked,40.3535,0.6532,4,,,,
+p,MEGAQM Cobertura,MegaQM,RF USD Linked,40.1596,0.562,6,,,,
+p,SBS Patrimonio IV,SBS,RM y Otros ARS,39.0522,0.5516,3,,,,
+p,FBA Horizonte,BBVA,RF USD Linked,38.7796,0.6516,4,,,,
+p,Champaquí Estratégico,Bancor,RF USD Linked,37.0893,0.6532,3,,,,
+p,Max Dinamico V,Max Capital,RF MULT Disc,37.0704,0.695,4,,,,
+p,SBS Patrimonio II,SBS,RF MULT Disc,35.4377,0.6166,3,,,,
+p,Pionero Abierto,Macro,RF USD Linked,35.1372,0.5107,3,,,,

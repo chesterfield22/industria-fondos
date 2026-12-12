@@ -1,0 +1,110 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Parakeet Global,,,,,,,,
+m,gerente,Parakeet S.G.F.C.I.S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF USD GL Inc ARG,,,,,,,,
+m,moneda_fondo,Dolar Estadounidense,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-27,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-20,,,,,,,,
+m,pn,24482758,,,,,,,,
+m,aum_planilla,24482758,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-12 07:48,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/86996,,,,,,,,
+m,n_especies,52,,,,,,,,
+m,activos_pn,98.91,,,,,,,,
+m,pasivos_cnv,1.09,,,,,,,,
+m,liquidez,5.33,,,,,,,,
+m,top1,14.2,,,,,,,,
+m,top5,35.56,,,,,,,,
+m,top10,56.56,,,,,,,,
+m,hhi_especies,473.3139,,,,,,,,
+m,n_emisores,35,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,15.18,,,,,,,,
+m,hhi_emisores,571.0113,,,,,,,,
+m,sin_emisor_pct,1.78,,,,,,,,
+t,Corporativo exterior,32.11,16,,,,,,,
+t,ON,28.36,17,,,,,,,
+t,Soberano,15.18,2,,,,,,,
+t,Soberano exterior,9.93,3,,,,,,,
+t,Caución,5.31,1,,,,,,,
+t,FCI,4.7,1,,,,,,,
+t,Pagaré,1.78,11,,,,,,,
+t,Subsoberano,1.48,1,,,,,,,
+c,USD,97.87,,,,,,,,
+c,ARS,0.98,,,,,,,,
+r,Disponibilidades,0.02,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,87.9,,,,,,,,
+r,Operaciones a Plazo en Dolar Estadounidense,5.31,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,0.98,,,,,,,,
+r,Certificados de Participacion Argentina,4.7,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,1.09,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),-1.09,,,,,,,,
+e,Bono del Tesoro Nacional AO27,Soberano,Tesoro Nacional,USD,14.2,3476552,14.1,0.1,Titulos de Deuda en Dolar Estadounidense,90
+e,BC Pemex 15062035,Corporativo exterior,Pemex,USD,6.47,1584034,6.39,0.08,Titulos de Deuda en Dolar Estadounidense,2
+e,Caucion Colocadora U$S Merval,Caución,Caución Merval,USD,5.31,1300034,7.35,-2.04,Operaciones a Plazo en Dolar Estadounidense,50
+e,BR Rep Brasil 34 8.25%,Soberano exterior,Brasil (soberano),USD,4.88,1194759,4.77,0.11,Titulos de Deuda en Dolar Estadounidense,2
+e,SBS Liquidez USD - Clase B,FCI,Liquidez USD,USD,4.7,1150690,3.91,0.79,Certificados de Participacion Argentina,14
+e,BC Pemex 2027,Corporativo exterior,Pemex,USD,4.39,1074793,4.4,-0.01,Titulos de Deuda en Dolar Estadounidense,1
+e,ON Banco de Galicia 31 BYCXO,ON,Banco de Galicia,USD,4.19,1025828,4.18,0.01,Titulos de Deuda en Dolar Estadounidense,7
+e,BC Satellite Core Allocation S592,Corporativo exterior,Satellite Core Allocation,USD,4.16,1018483,4.33,-0.17,Titulos de Deuda en Dolar Estadounidense,2
+e,ON John Deere Cia. Fin C21,ON,John Deere Cia. Fin,USD,4.13,1011138,4.13,0,Titulos de Deuda en Dolar Estadounidense,7
+e,US Treasury Note 150236,Soberano exterior,Tesoro EE.UU.,USD,4.13,1011138,4.13,0,Titulos de Deuda en Dolar Estadounidense,2
+e,ON Pampa Energia C23 (RegS),ON,Pampa Energia,USD,2.7,661034.4736,2.66,0.04,Titulos de Deuda en Dolar Estadounidense,36
+e,BC Cencosud 5.95%,Corporativo exterior,Cencosud,USD,2.5,612068.957,2.57,-0.07,Titulos de Deuda en Dolar Estadounidense,16
+e,BC Latam Airlines 7.875%,Corporativo exterior,Latam Airlines,USD,2.41,590034.4745,2.4,0.01,Titulos de Deuda en Dolar Estadounidense,15
+e,BC Petrobras 6% 2035,Corporativo exterior,Petrobras,USD,2.33,570448.2679,2.32,0.01,Titulos de Deuda en Dolar Estadounidense,1
+e,ON Pluspetrol 8.5% 2032 (REGS),ON,Pluspetrol,USD,2.14,523931.0272,2.15,-0.01,Titulos de Deuda en Dolar Estadounidense,34
+e,ON Banco Prov Clase 8,ON,Banco Provincia,USD,2.07,506793.0964,2.07,0,Titulos de Deuda en Dolar Estadounidense,12
+e,ON Central Puerto Clase D,ON,Central Puerto,USD,2.01,492103.4414,1.99,0.02,Titulos de Deuda en Dolar Estadounidense,25
+e,BC Centrales Elec. Brasileras 2030,Corporativo exterior,Centrales Elec. Brasileras,USD,1.84,450482.7524,1.84,0,Titulos de Deuda en Dolar Estadounidense,8
+e,ON Arcor C1 7.6%,ON,Arcor,USD,1.73,423551.7182,1.75,-0.02,Titulos de Deuda en Dolar Estadounidense,17
+e,ON Pan American C31,ON,Pan American,USD,1.56,381931.0292,1.55,0.01,Titulos de Deuda en Dolar Estadounidense,19
+e,ON Vista Gas y Oil Arg C29,ON,Vista Gas y Oil Arg,USD,1.55,379482.7533,1.52,0.03,Titulos de Deuda en Dolar Estadounidense,58
+e,Letra Prov Chubut S36,Subsoberano,Prov. Chubut,USD,1.48,362344.8225,1.51,-0.03,Titulos de Deuda en Dolar Estadounidense,9
+e,ON Pampa Energia C21,ON,Pampa Energia,USD,1.45,354999.9951,1.46,-0.01,Titulos de Deuda en Dolar Estadounidense,35
+e,BC Globo 4.875%,Corporativo exterior,Globo,USD,1.35,330517.2368,1.35,0,Titulos de Deuda en Dolar Estadounidense,1
+e,BC JP Morgan 4.125% 2026,Corporativo exterior,JP Morgan,USD,1.32,323172.4093,1.32,0,Titulos de Deuda en Dolar Estadounidense,1
+e,ON AES Argentina Gen 060828,ON,AES Argentina Gen,USD,1.21,296241.3752,1.21,0,Titulos de Deuda en Dolar Estadounidense,23
+e,ON Profertil C3,ON,Profertil,USD,1.19,291344.8235,1.21,-0.02,Titulos de Deuda en Dolar Estadounidense,30
+e,BC Ecopetrol 2030,Corporativo exterior,Ecopetrol,USD,1.08,264413.7894,1.08,0,Titulos de Deuda en Dolar Estadounidense,2
+e,Bono del Tesoro Nacional AO28,Soberano,Tesoro Nacional,ARS,0.98,239931.0311,0.99,-0.01,Titulos de Deuda en Peso Argentina,74
+e,CL Rep Chile 2034,Soberano exterior,Chile (soberano),USD,0.92,225241.3762,0.91,0.01,Titulos de Deuda en Dolar Estadounidense,2
+e,BC Wells Fargo 6.18%,Corporativo exterior,Wells Fargo,USD,0.88,215448.2729,0.88,0,Titulos de Deuda en Dolar Estadounidense,1
+e,BC XP 6.75%,Corporativo exterior,XP,USD,0.88,215448.2729,0.88,0,Titulos de Deuda en Dolar Estadounidense,3
+e,BC Usiminas International,Corporativo exterior,Usiminas International,USD,0.85,208103.4454,0.85,0,Titulos de Deuda en Dolar Estadounidense,8
+e,ON Pan American C36,ON,Pan American,USD,0.74,181172.4113,0.74,0,Titulos de Deuda en Dolar Estadounidense,10
+e,BC Goldman Sachs 6.125%,Corporativo exterior,Goldman Sachs,USD,0.68,166482.7563,0.68,0,Titulos de Deuda en Dolar Estadounidense,1
+e,ON Tecpetrol C10,ON,Tecpetrol,USD,0.58,141999.998,0.57,0.01,Titulos de Deuda en Dolar Estadounidense,37
+e,BC Braskem 7.45% 151129,Corporativo exterior,Braskem,USD,0.57,139551.7222,0.56,0.01,Titulos de Deuda en Dolar Estadounidense,1
+e,ON Pan American C35,ON,Pan American,USD,0.43,105275.8606,0.43,0,Titulos de Deuda en Dolar Estadounidense,22
+e,ON Vista Gas y Oil Arg C27,ON,Vista Gas y Oil Arg,USD,0.41,100379.3089,0.41,0,Titulos de Deuda en Dolar Estadounidense,15
+e,BC CSNABZ 8.875% 051230,Corporativo exterior,CSNABZ,USD,0.4,97931.0331,0.39,0.01,Titulos de Deuda en Dolar Estadounidense,1
+e,ON Transp Gas Sur Cl 3,ON,Transp Gas Sur,USD,0.27,66103.4474,0.26,0.01,Titulos de Deuda en Dolar Estadounidense,43
+e,Pagare #UNE160670001,Pagaré,,USD,0.26,63655.1715,0.26,0,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UNE160570001,Pagaré,,USD,0.26,63655.1715,0.26,0,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UNE161260003,Pagaré,,USD,0.2,48965.5166,0.2,0,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UNE161260002,Pagaré,,USD,0.2,48965.5166,0.2,0,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UNE161260001,Pagaré,,USD,0.2,48965.5166,0.2,0,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UNE290470001,Pagaré,,USD,0.14,34275.8616,0.14,0,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UNE270470001,Pagaré,,USD,0.11,26931.0341,0.11,0,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UNE180570001,Pagaré,,USD,0.11,26931.0341,0.11,0,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UNE071260002,Pagaré,,USD,0.1,24482.7583,0.1,0,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UNE141260002,Pagaré,,USD,0.1,24482.7583,0.1,0,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UNE150370001,Pagaré,,USD,0.1,24482.7583,0.1,0,Titulos de Deuda en Dolar Estadounidense,1
+p,Parakeet Latam,Parakeet,RF USD GL Ex ARG,33.2939,0.4592,10,,,,
+p,SBS Renta Dólar Argentina,SBS,RF USD corp loc,21.1421,0.5238,8,,,,
+p,Allaria Dólar Performance II,Allaria,RF USD Disc,20.7284,0.3387,3,,,,
+p,1822 Raices Dólares Plus,Provinfondos,RF USD Disc,20.3977,0.4515,5,,,,
+p,Novus Ahorro Dólares,Novus,RF USD Disc,19.737,0.4411,2,,,,
+p,Superfondo Renta Fija Dólares,Santander,RF USD GL Inc ARG,19.3389,0.491,4,,,,
+p,Mills Renta Fija Dólares,Mills Capital,RF USD Disc,19.3194,0.4274,5,,,,
+p,Premier Renta Mixta en Dólares,Supervielle,RF USD corp loc,19.1098,0.3663,4,,,,

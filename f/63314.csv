@@ -1,0 +1,69 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Consultatio Deuda Argentina,,,,,,,,
+m,gerente,Consultatio Asset Management S.G.F.C.I.S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF ARS CER,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-27,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-20,,,,,,,,
+m,pn,262181716418,,,,,,,,
+m,aum_planilla,262181716418,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-12 07:48,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63314,,,,,,,,
+m,n_especies,16,,,,,,,,
+m,activos_pn,99.47,,,,,,,,
+m,pasivos_cnv,0.53,,,,,,,,
+m,liquidez,0.08,,,,,,,,
+m,top1,29.42,,,,,,,,
+m,top5,81.54,,,,,,,,
+m,top10,96.67,,,,,,,,
+m,hhi_especies,1693.8757,,,,,,,,
+m,n_emisores,8,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,87.7,,,,,,,,
+m,hhi_emisores,7745.3989,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,87.7,7,,,,,,,
+t,Subsoberano,6.55,3,,,,,,,
+t,ON,5.06,5,,,,,,,
+t,FCI,0.1,1,,,,,,,
+c,ARS,99.31,,,,,,,,
+c,sin dato,0.1,,,,,,,,
+r,Disponibilidades,0.08,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,99.29,,,,,,,,
+r,Certificados de Participacion Argentina,0.1,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,0.53,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),-0.53,,,,,,,,
+e,Bono Boncer TZXD7,Soberano,Tesoro Nacional,ARS,29.42,77133860970,28.04,1.38,Titulos de Deuda en Peso Argentina,168
+e,Bono del Tesoro Nacional TZXO7,Soberano,Tesoro Nacional,ARS,18.25,47848163246,20.08,-1.83,Titulos de Deuda en Peso Argentina,102
+e,Bono Boncer TZX28,Soberano,Tesoro Nacional,ARS,14.93,39143730261,14.81,0.12,Titulos de Deuda en Peso Argentina,126
+e,Bono Boncer TZXS7,Soberano,Tesoro Nacional,ARS,13.65,35787804291,15.99,-2.34,Titulos de Deuda en Peso Argentina,155
+e,Bono Disc ARS Ley AR DICP,Soberano,Tesoro Nacional,ARS,5.29,13869412799,5.28,0.01,Titulos de Deuda en Peso Argentina,56
+e,Boncer Mendoza C1,Soberano,Tesoro Nacional,ARS,5.07,13292613022,5.05,0.02,Titulos de Deuda en Peso Argentina,49
+e,Bono Prov Cordoba Clase 6,Subsoberano,Prov. Cordoba,ARS,4.39,11509777351,4.37,0.02,Titulos de Deuda en Peso Argentina,36
+e,ON Banco Nacion Argentina Clase 3,ON,Banco Nacion Argentina,ARS,2.38,6239924851,2.37,0.01,Titulos de Deuda en Peso Argentina,29
+e,Bono Prov Cordoba Clase 4,Subsoberano,Prov. Cordoba,ARS,1.81,4745489067,1.81,0,Titulos de Deuda en Peso Argentina,39
+e,ON Banco Nacion Argentina Clase 6,ON,Banco Nacion Argentina,ARS,1.48,3880289403,1.47,0.01,Titulos de Deuda en Peso Argentina,13
+e,Boncer TZXY7,Soberano,Tesoro Nacional,ARS,1.09,2857780709,,1.09,Titulos de Deuda en Peso Argentina,84
+e,ON Plaza Logistica C4 ZPC4O,ON,Plaza Logistica,ARS,0.6,1573090299,0.6,0,Titulos de Deuda en Peso Argentina,5
+e,ON Bco Ciudad C23,ON,Banco Ciudad,ARS,0.52,1363344925,0.51,0.01,Titulos de Deuda en Peso Argentina,16
+e,Letra Prov Bs As PBA28,Subsoberano,Prov. Buenos Aires,ARS,0.35,917636007,0.35,0,Titulos de Deuda en Peso Argentina,28
+e,FCI Champaquí Fondo Inmediato - Clase B,FCI,Champaquí Fondo Inmediato,,0.1,262181716,,0.1,Certificados de Participacion Argentina,12
+e,ON Epec C2,ON,Epec,ARS,0.08,209745373,0.08,0,Titulos de Deuda en Peso Argentina,12
+b,FCI Argenfunds Liquidez - Clase B,0.04,FCI,,,,,,,
+p,Consultatio Tactico,Consultatio,RF MULT Disc,73.6096,0.89,5,,,,
+p,Consultatio One Ahorro,Consultatio,RF ARS CER,73.0949,0.8995,5,,,,
+p,Consultatio Global,Consultatio,RF MULT Disc,72.5166,0.9303,6,,,,
+p,Galileo Multimercado II,Delta,RF ARS CER,70.7937,0.9065,6,,,,
+p,Delta Retorno Real,Delta,RF ARS CER,67.9109,0.883,9,,,,
+p,Consultatio Estrategico,Consultatio,RF MULT Disc,64.5552,0.8724,8,,,,
+p,Consultatio Balance Fund,Consultatio,RF MULT Disc,63.633,0.9281,13,,,,
+p,Superfondo Renta $,Santander,RF ARS Disc,62.8839,0.875,4,,,,

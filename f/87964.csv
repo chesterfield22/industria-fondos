@@ -1,0 +1,65 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,GMC Retorno Total IV,,,,,,,,
+m,gerente,GMC Asset Management S.A.U.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,RM y Otros ARS,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-20,,,,,,,,
+m,dias,22,,,,,,,,
+m,fecha_anterior,2026-11-05,,,,,,,,
+m,pn,4521517930,,,,,,,,
+m,aum_planilla,4521517930,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-02 20:06,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/87964,,,,,,,,
+m,n_especies,13,,,,,,,,
+m,activos_pn,72.12,,,,,,,,
+m,pasivos_cnv,27.88,,,,,,,,
+m,liquidez,0,,,,,,,,
+m,top1,10.29,,,,,,,,
+m,top5,43.65,,,,,,,,
+m,top10,65.26,,,,,,,,
+m,hhi_especies,501.5389,,,,,,,,
+m,n_emisores,12,,,,,,,,
+m,emisor_top,Banco Provincia,,,,,,,,
+m,emisor_top_pct,10.29,,,,,,,,
+m,hhi_emisores,526.1729,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,ON,53.99,9,,,,,,,
+t,Subsoberano,7.96,1,,,,,,,
+t,Soberano,7.83,2,,,,,,,
+t,FCI,2.33,1,,,,,,,
+c,ARS,69.78,,,,,,,,
+c,sin dato,2.33,,,,,,,,
+r,Disponibilidades,,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,69.79,,,,,,,,
+r,Certificados de Participacion Argentina,2.33,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,27.88,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),-27.88,,,,,,,,
+e,ON Banco Prov Clase 6,ON,Banco Provincia,ARS,10.29,465264195,10.28,0.01,Titulos de Deuda en Peso Argentina,42
+e,ON Banco de Galicia 32 BYY1O,ON,Banco de Galicia,ARS,9.36,423214078,9.35,0.01,Titulos de Deuda en Peso Argentina,43
+e,ON BBVA Frances Cl 47,ON,BBVA Frances,ARS,9.32,421405471,9.32,0,Titulos de Deuda en Peso Argentina,44
+e,Letra Prov Bs As PBA27,Subsoberano,Prov. Buenos Aires,ARS,7.96,359912827,7.95,0.01,Titulos de Deuda en Peso Argentina,37
+e,ON Banco Nacion Argentina Clase 1,ON,Banco Nacion Argentina,ARS,6.72,303846005,6.72,0,Titulos de Deuda en Peso Argentina,61
+e,Bono Boncer TZXD6,Soberano,Tesoro Nacional,ARS,5.65,255465763,5.64,0.01,Titulos de Deuda en Peso Argentina,163
+e,ON Arcor C3,ON,Arcor,ARS,4.65,210250584,4.65,0,Titulos de Deuda en Peso Argentina,35
+e,ON Santander Rio S 31,ON,Santander Rio,ARS,4.51,203920459,4.51,0,Titulos de Deuda en Peso Argentina,40
+e,ON Pyme Urbano Express Argentina S1,ON,Pyme Urbano Express Argentina,ARS,3.42,154635913,3.42,0,Titulos de Deuda en Peso Argentina,19
+e,ON Grupo ST C18,ON,Grupo ST,ARS,3.38,152827306,3.38,0,Titulos de Deuda en Peso Argentina,14
+e,ON ICBC Clase 5 110327,ON,ICBC,ARS,2.34,105803520,2.34,0,Titulos de Deuda en Peso Argentina,36
+e,FCI Adcap Ahorro Pesos - Clase I,FCI,Adcap Ahorro Pesos,,2.33,105351368,1.87,0.46,Certificados de Participacion Argentina,48
+e,Bono del Tesoro Nacional TMG27,Soberano,Tesoro Nacional,ARS,2.18,98569091,2.19,-0.01,Titulos de Deuda en Peso Argentina,67
+p,Adcap Balanceado XIII,Adcap,RF ARS Disc,32.4535,0.4603,6,,,,
+p,GSS I,Grupo SS,RF ARS Disc,31.1054,0.3369,5,,,,
+p,GSS II,Grupo SS,RF ARS Disc,27.747,0.3732,5,,,,
+p,Cocos Rendimiento,Cocos,T+1,24.8789,0.46,5,,,,
+p,Champaquí Ahorro Pesos,Bancor,T+1,24.5273,0.3803,5,,,,
+p,Consultatio Multiestrategia,Consultatio,RF MULT Corp,21.9345,0.2927,4,,,,
+p,Toronto Trust Balanceado,Investis,RF ARS Disc,21.8975,0.4412,5,,,,
+p,Compass Opportunity,Investis,RF MULT Disc,21.5271,0.2643,5,,,,

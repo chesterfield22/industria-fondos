@@ -1,0 +1,147 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,SBS Gestion Renta Fija,,,,,,,,
+m,gerente,SBS Asset Management S.A.S.G.F.C.I.,,,,,,,,
+m,depositaria,Banco Comafi S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,T+1,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-20,,,,,,,,
+m,dias,22,,,,,,,,
+m,fecha_anterior,2026-11-05,,,,,,,,
+m,pn,95560857020,,,,,,,,
+m,aum_planilla,95560857020,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-02 18:34,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63563,,,,,,,,
+m,n_especies,85,,,,,,,,
+m,activos_pn,101.04,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,1.05,,,,,,,,
+m,top1,14.53,,,,,,,,
+m,top5,30.83,,,,,,,,
+m,top10,42.8,,,,,,,,
+m,hhi_especies,383.3469,,,,,,,,
+m,n_emisores,36,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,32.79,,,,,,,,
+m,hhi_emisores,1415.4138,,,,,,,,
+m,sin_emisor_pct,6.27,,,,,,,,
+t,ON,34.29,34,,,,,,,
+t,Soberano,32.79,6,,,,,,,
+t,Fideicomiso financiero,17.41,23,,,,,,,
+t,FCI,6.34,5,,,,,,,
+t,Cheque,4.2,12,,,,,,,
+t,Subsoberano,2.88,2,,,,,,,
+t,Pagaré,2.07,2,,,,,,,
+t,Caución,1.05,1,,,,,,,
+c,ARS,77.28,,,,,,,,
+c,sin dato,23.75,,,,,,,,
+r,Disponibilidades,,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,76.24,,,,,,,,
+r,Operaciones a Plazo en Peso Argentina,1.05,,,,,,,,
+r,Certificados de Participacion Argentina,23.75,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),1.04,,,,,,,,
+e,Lecap S29E7,Soberano,Tesoro Nacional,ARS,14.53,13884992525,,14.53,Titulos de Deuda en Peso Argentina,132
+e,Bono Boncer TZXD6,Soberano,Tesoro Nacional,ARS,5.02,4797155022,4.96,0.06,Titulos de Deuda en Peso Argentina,163
+e,Lecap S30N6,Soberano,Tesoro Nacional,ARS,4.65,4443579851,4.61,0.04,Titulos de Deuda en Peso Argentina,164
+e,Lecap S26F7,Soberano,Tesoro Nacional,ARS,3.71,3545307795,3.69,0.02,Titulos de Deuda en Peso Argentina,92
+e,ON Arcor C3,ON,Arcor,ARS,2.92,2790377025,2.89,0.03,Titulos de Deuda en Peso Argentina,35
+e,Bono del Tesoro Nacional T15E7,Soberano,Tesoro Nacional,ARS,2.85,2723484425,2.82,0.03,Titulos de Deuda en Peso Argentina,132
+e,FCI Cocos Ahorro - Clase C,FCI,Cocos Ahorro,,2.36,2255236226,1.07,1.29,Certificados de Participacion Argentina,34
+e,Letra Prov Bs As XBM27,Subsoberano,Prov. Buenos Aires,ARS,2.35,2245680140,2.33,0.02,Titulos de Deuda en Peso Argentina,9
+e,ON Banco de Galicia 32 BYY1O,ON,Banco de Galicia,ARS,2.22,2121451026,1.1,1.12,Titulos de Deuda en Peso Argentina,43
+e,ON Santander Rio S 32,ON,Santander Rio,ARS,2.19,2092782769,2.16,0.03,Titulos de Deuda en Peso Argentina,42
+e,ON Arcor C6,ON,Arcor,ARS,2.08,1987665826,2.21,-0.13,Titulos de Deuda en Peso Argentina,31
+e,FF Mercado Credito 49 CA,Fideicomiso financiero,Mercado Credito,,2.08,1987665826,2.1,-0.02,Certificados de Participacion Argentina,25
+e,FF Mercado Credito 50 CA,Fideicomiso financiero,Mercado Credito,,2.08,1987665826,2.1,-0.02,Certificados de Participacion Argentina,30
+e,FF Mercado Credito 51 CA,Fideicomiso financiero,Mercado Credito,,2.07,1978109740,2.09,-0.02,Certificados de Participacion Argentina,34
+e,Cheque E *MAV091201772,Cheque,,ARS,2.06,1968553655,2.04,0.02,Titulos de Deuda en Peso Argentina,1
+e,FF Mercado Credito 52 CA,Fideicomiso financiero,Mercado Credito,,2.06,1968553655,2.08,-0.02,Certificados de Participacion Argentina,21
+e,Boncer TZXY7,Soberano,Tesoro Nacional,ARS,2.03,1939885397,2.01,0.02,Titulos de Deuda en Peso Argentina,84
+e,ON FCA Comp. Finac CL 22 S3,ON,FCA Comp. Finac,ARS,2.01,1920773226,2.14,-0.13,Titulos de Deuda en Peso Argentina,12
+e,FCI Mercadolibre Cerrado De Créditos,FCI,Mercadolibre Cerrado De Créditos,,1.84,1758319769,1.81,0.03,Certificados de Participacion Argentina,5
+e,ON BBVA Frances Cl 47,ON,BBVA Frances,ARS,1.66,1586310227,1.64,0.02,Titulos de Deuda en Peso Argentina,44
+e,ON Mercado Pago C8,ON,Mercado Pago,ARS,1.57,1500305455,1.67,-0.1,Titulos de Deuda en Peso Argentina,17
+e,ON Rombo Cia Fciera S65,ON,Rombo Cia Fciera,ARS,1.42,1356964170,0.7,0.72,Titulos de Deuda en Peso Argentina,14
+e,FF Mercado Credito 54 CA,Fideicomiso financiero,Mercado Credito,,1.34,1280515484,1.35,-0.01,Certificados de Participacion Argentina,28
+e,FF Mercado Credito 47 CA,Fideicomiso financiero,Mercado Credito,,1.3,1242291141,2.11,-0.81,Certificados de Participacion Argentina,35
+e,ON Tarj Naranja C67 S1,ON,Tarj Naranja,ARS,1.13,1079837684,1.12,0.01,Titulos de Deuda en Peso Argentina,40
+e,ON Banco Prov Clase 6,ON,Banco Provincia,ARS,1.11,1060725513,1.1,0.01,Titulos de Deuda en Peso Argentina,42
+e,ON ICBC Clase 7 170627,ON,ICBC,ARS,1.1,1051169427,1.08,0.02,Titulos de Deuda en Peso Argentina,23
+e,ON Payway C1,ON,Payway,ARS,1.1,1051169427,1.09,0.01,Titulos de Deuda en Peso Argentina,20
+e,ON Rombo Cia Fciera S69,ON,Rombo Cia Fciera,ARS,1.1,1051169427,1.08,0.02,Titulos de Deuda en Peso Argentina,15
+e,ON Arcor C8,ON,Arcor,ARS,1.09,1041613342,1.08,0.01,Titulos de Deuda en Peso Argentina,22
+e,ON Santander Rio S 31,ON,Santander Rio,ARS,1.07,1022501170,1.06,0.01,Titulos de Deuda en Peso Argentina,40
+e,FF Cuotas Cencosud S62 VDFA,Fideicomiso financiero,Cuotas Cencosud,,1.05,1003388999,1.04,0.01,Certificados de Participacion Argentina,6
+e,FCI Schroder Liquidez - Clase B,FCI,Schroder Liquidez,,1.05,1003388999,,1.05,Certificados de Participacion Argentina,55
+e,Caucion Colocadora $ Merval,Caución,Caución Merval,ARS,1.05,1003388999,,1.05,Operaciones a Plazo en Peso Argentina,145
+e,FCI Balanz Capital Money Market Clase C,FCI,Balanz Capital Money Market,,1.05,1003388999,2.09,-1.04,Certificados de Participacion Argentina,52
+e,Pagare $MAV261160106,Pagaré,,ARS,1.04,993832913,1.03,0.01,Titulos de Deuda en Peso Argentina,1
+e,FF Mercado Credito 48 CA,Fideicomiso financiero,Mercado Credito,,1.04,993832913,1.05,-0.01,Certificados de Participacion Argentina,27
+e,FF Mercado Credito 53 CA,Fideicomiso financiero,Mercado Credito,,1.03,984276827,1.04,-0.01,Certificados de Participacion Argentina,25
+e,Pagare $MAV101260040,Pagaré,,ARS,1.03,984276827,1.02,0.01,Titulos de Deuda en Peso Argentina,1
+e,FF Mercado Credito 56 CA,Fideicomiso financiero,Mercado Credito,,1,955608570,,1,Certificados de Participacion Argentina,49
+e,ON Mercado Pago C3,ON,Mercado Pago,ARS,0.89,850491627,0.94,-0.05,Titulos de Deuda en Peso Argentina,21
+e,ON ICBC Clase 5 110327,ON,ICBC,ARS,0.88,840935542,0.87,0.01,Titulos de Deuda en Peso Argentina,36
+e,ON Rombo Cia Fciera S64,ON,Rombo Cia Fciera,ARS,0.72,688038171,0.71,0.01,Titulos de Deuda en Peso Argentina,10
+e,ON Volkswagen Financial Services C16,ON,Volkswagen Financial Services,ARS,0.58,554252971,0.57,0.01,Titulos de Deuda en Peso Argentina,7
+e,ON Toyota Clase 40,ON,Toyota,ARS,0.58,554252971,0.57,0.01,Titulos de Deuda en Peso Argentina,5
+e,ON Rombo Cia Fciera S68,ON,Rombo Cia Fciera,ARS,0.57,544696885,0.57,0,Titulos de Deuda en Peso Argentina,3
+e,ON Volkswagen Financial Services C15,ON,Volkswagen Financial Services,ARS,0.55,525584714,0.54,0.01,Titulos de Deuda en Peso Argentina,18
+e,ON Toyota Clase 39,ON,Toyota,ARS,0.55,525584714,0.54,0.01,Titulos de Deuda en Peso Argentina,10
+e,ON Credito Directo C31,ON,Credito Directo,ARS,0.55,525584714,0.55,0,Titulos de Deuda en Peso Argentina,14
+e,ON Banco Prov Clase 7,ON,Banco Provincia,ARS,0.55,525584714,0.55,0,Titulos de Deuda en Peso Argentina,16
+e,ON Bco Serv Transac C27,ON,Banco Serv Transac,ARS,0.54,516028628,0.53,0.01,Titulos de Deuda en Peso Argentina,12
+e,ON Rombo Cia Fciera S67,ON,Rombo Cia Fciera,ARS,0.54,516028628,0.53,0.01,Titulos de Deuda en Peso Argentina,11
+e,ON Gpat Cia. Financ. 39 A,ON,Gpat Cia. Financ,ARS,0.54,516028628,0.54,0,Titulos de Deuda en Peso Argentina,17
+e,ON Tarj Naranja C68 S1,ON,Tarj Naranja,ARS,0.53,506472542,0.53,0,Titulos de Deuda en Peso Argentina,17
+e,Bono Muni Cordoba S2 13022027,Subsoberano,Muni. Cordoba,ARS,0.53,506472542,0.54,-0.01,Titulos de Deuda en Peso Argentina,27
+e,ON Banco Nacion Argentina Clase 1,ON,Banco Nacion Argentina,ARS,0.53,506472542,0.52,0.01,Titulos de Deuda en Peso Argentina,61
+e,FF Mercado Credito 55 CA,Fideicomiso financiero,Mercado Credito,,0.51,487360371,0.51,0,Certificados de Participacion Argentina,30
+e,ON PSA Serie 35,ON,PSA,ARS,0.48,458692114,0.47,0.01,Titulos de Deuda en Peso Argentina,20
+e,FF Provincia Leasing S 7A,Fideicomiso financiero,Provincia Leasing,,0.43,410911685,0.46,-0.03,Certificados de Participacion Argentina,9
+e,Cheque E *MAV100201779,Cheque,,ARS,0.4,382243428,0.4,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV100201780,Cheque,,ARS,0.4,382243428,0.4,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV100201782,Cheque,,ARS,0.4,382243428,0.4,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV100201786,Cheque,,ARS,0.4,382243428,0.4,0,Titulos de Deuda en Peso Argentina,1
+e,FF Creditech S7 CA,Fideicomiso financiero,Creditech,,0.33,315350828,0.4,-0.07,Certificados de Participacion Argentina,10
+e,ON Grupo ST C18,ON,Grupo ST,ARS,0.32,305794742,0.32,0,Titulos de Deuda en Peso Argentina,14
+e,ON Pyme Urbano Express Argentina S1,ON,Pyme Urbano Express Argentina,ARS,0.32,305794742,0.32,0,Titulos de Deuda en Peso Argentina,19
+e,FF Creditech S6 CA,Fideicomiso financiero,Creditech,,0.31,296238657,0.4,-0.09,Certificados de Participacion Argentina,11
+e,ON Mastellone Clase 3,ON,Mastellone,ARS,0.3,286682571,0.3,0,Titulos de Deuda en Peso Argentina,8
+e,FF Mercado Credito 46 CA,Fideicomiso financiero,Mercado Credito,,0.24,229346057,0.38,-0.14,Certificados de Participacion Argentina,28
+e,Cheque E *MAV101202101,Cheque,,ARS,0.12,114673028,0.12,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV101202100,Cheque,,ARS,0.12,114673028,0.12,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV101202099,Cheque,,ARS,0.12,114673028,0.12,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV101202098,Cheque,,ARS,0.12,114673028,0.12,0,Titulos de Deuda en Peso Argentina,1
+e,FF River Plate S1,Fideicomiso financiero,River Plate,,0.12,114673028,0.12,0,Certificados de Participacion Argentina,6
+e,FF Megabono 342 Clase A,Fideicomiso financiero,Megabono,,0.08,76448686,0.08,0,Certificados de Participacion Argentina,6
+e,FF Cuotas Cencosud S58 VDFA,Fideicomiso financiero,Cuotas Cencosud,,0.08,76448686,0.31,-0.23,Certificados de Participacion Argentina,6
+e,FF Mercado Credito 45 CA,Fideicomiso financiero,Mercado Credito,,0.07,66892600,0.14,-0.07,Certificados de Participacion Argentina,25
+e,FF Provincia Leasing S 6A,Fideicomiso financiero,Provincia Leasing,,0.07,66892600,0.08,-0.01,Certificados de Participacion Argentina,13
+e,FF Creditech S5 CA,Fideicomiso financiero,Creditech,,0.06,57336514,0.1,-0.04,Certificados de Participacion Argentina,10
+e,FF Mercado Credito 44 CA,Fideicomiso financiero,Mercado Credito,,0.04,38224343,0.17,-0.13,Certificados de Participacion Argentina,25
+e,FCI Adcap Ahorro Pesos - Clase I,FCI,Adcap Ahorro Pesos,,0.04,38224343,0.07,-0.03,Certificados de Participacion Argentina,48
+e,Cheque E *MAV150201267,Cheque,,ARS,0.03,28668257,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV100201787,Cheque,,ARS,0.02,19112171,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,FF Megabono 322 Clase A,Fideicomiso financiero,Megabono,,0.02,19112171,0.02,0,Certificados de Participacion Argentina,15
+e,Cheque E *MAV141201770,Cheque,,ARS,0.01,9556086,0.01,0,Titulos de Deuda en Peso Argentina,1
+b,Lecap S13N6,13.73,Soberano,,,,,,,
+b,Cheque E *MAV061101201,2.08,Cheque,,,,,,,
+b,Pagare $MAV181160033,1.03,Pagaré,,,,,,,
+b,Pzo Fi $ Bco Nacion,0.53,Plazo fijo,,,,,,,
+b,Cheque E *MAV111101469,0.17,Cheque,,,,,,,
+p,FBA Renta Fija Pesos I,BBVA,T+1,39.4636,0.6112,29,,,,
+p,Crecer Ahorro,Ciudad,RF ARS Disc,36.7826,0.5817,26,,,,
+p,CMA Proteccion,Capital Mark..,T+1,36.4958,0.6028,21,,,,
+p,Alpha Renta Plus,ICBC,RF ARS Disc,35.5049,0.6136,39,,,,
+p,IAM Renta Crecimiento,BIND,T+1,32.0833,0.6142,16,,,,
+p,Consultatio Renta Nacional,Consultatio,T+1,31.974,0.5742,16,,,,
+p,Fima Ahorro Pesos,Galicia,T+1,30.5178,0.5825,26,,,,
+p,1810 Mas Ahorro,Proahorro,RF ARS Lecap,28.9072,0.6544,5,,,,

@@ -1,0 +1,85 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Argenfunds Renta Dinamica,,,,,,,,
+m,gerente,Argenfunds S.A.,,,,,,,,
+m,depositaria,Banco Macro S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF MULT Disc,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-27,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-20,,,,,,,,
+m,pn,93348132798,,,,,,,,
+m,aum_planilla,93348132798,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-12 07:48,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63804,,,,,,,,
+m,n_especies,32,,,,,,,,
+m,activos_pn,98.95,,,,,,,,
+m,pasivos_cnv,1.05,,,,,,,,
+m,liquidez,0,,,,,,,,
+m,top1,12.71,,,,,,,,
+m,top5,41.99,,,,,,,,
+m,top10,66.34,,,,,,,,
+m,hhi_especies,575.8153,,,,,,,,
+m,n_emisores,15,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,68.5,,,,,,,,
+m,hhi_emisores,4788.2909,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,68.5,13,,,,,,,
+t,ON,16.2,12,,,,,,,
+t,Subsoberano,12.86,6,,,,,,,
+t,FCI,1.41,1,,,,,,,
+c,ARS,97.56,,,,,,,,
+c,sin dato,1.41,,,,,,,,
+r,Disponibilidades,,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,97.54,,,,,,,,
+r,Certificados de Participacion Argentina,1.41,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,1.05,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),-1.05,,,,,,,,
+e,Bono del Tesoro Nacional TML27,Soberano,Tesoro Nacional,ARS,12.71,11864547679,12.68,0.03,Titulos de Deuda en Peso Argentina,130
+e,Bono Boncer 2027 TZXM7,Soberano,Tesoro Nacional,ARS,9.21,8597363031,9.19,0.02,Titulos de Deuda en Peso Argentina,178
+e,Bono Boncer TX28,Soberano,Tesoro Nacional,ARS,7.54,7038449213,7.59,-0.05,Titulos de Deuda en Peso Argentina,38
+e,Bono del Tesoro Nacional TZV27,Soberano,Tesoro Nacional,ARS,6.47,6039624192,6.43,0.04,Titulos de Deuda en Peso Argentina,23
+e,Boncer Mendoza C1,Soberano,Tesoro Nacional,ARS,6.06,5656896848,6.09,-0.03,Titulos de Deuda en Peso Argentina,49
+e,Bono del Tesoro Nacional T31Y7,Soberano,Tesoro Nacional,ARS,5.64,5264834690,5.61,0.03,Titulos de Deuda en Peso Argentina,70
+e,Letra Tesoro Nac T30A7,Soberano,Tesoro Nacional,ARS,5.11,4770089586,5.09,0.02,Titulos de Deuda en Peso Argentina,109
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,5.08,4742085146,5.13,-0.05,Titulos de Deuda en Peso Argentina,246
+e,Bono del Tesoro Nacional TMG27,Soberano,Tesoro Nacional,ARS,4.28,3995300084,4.28,0,Titulos de Deuda en Peso Argentina,67
+e,Bono Prov Mendoza TAMAR C2,Subsoberano,Prov. Mendoza TAMAR,ARS,4.24,3957960831,4.22,0.02,Titulos de Deuda en Peso Argentina,24
+e,Letra Prov Bs As PBA28,Subsoberano,Prov. Buenos Aires,ARS,4.18,3901951951,4.2,-0.02,Titulos de Deuda en Peso Argentina,28
+e,Bono Prov Cordoba 2027 COY27,Subsoberano,Prov. Cordoba,ARS,3.37,3145832075,3.37,0,Titulos de Deuda en Peso Argentina,26
+e,ON CGC C 37,ON,CGC,ARS,2.88,2688426225,2.94,-0.06,Titulos de Deuda en Peso Argentina,5
+e,ON P. Aconcagua Energia C21,ON,P. Aconcagua Energia,ARS,2.74,2557738839,2.74,0,Titulos de Deuda en Peso Argentina,63
+e,Bonos Rep Argentina AE38,Soberano,Tesoro Nacional,ARS,2.34,2184346307,2.29,0.05,Titulos de Deuda en Peso Argentina,65
+e,ON Arcor C6,ON,Arcor,ARS,2.23,2081663361,2.22,0.01,Titulos de Deuda en Peso Argentina,31
+e,Bono del Tesoro Nacional T15E7,Soberano,Tesoro Nacional,ARS,1.68,1568248631,1.67,0.01,Titulos de Deuda en Peso Argentina,132
+e,ON Banco Nacion Argentina Clase 1,ON,Banco Nacion Argentina,ARS,1.66,1549579004,1.66,0,Titulos de Deuda en Peso Argentina,61
+e,Letra Tamar TEM TMF27,Soberano,Tesoro Nacional,ARS,1.66,1549579004,1.66,0,Titulos de Deuda en Peso Argentina,156
+e,ON Rizobacter S 8 B,ON,Rizobacter,ARS,1.64,1530909378,1.64,0,Titulos de Deuda en Peso Argentina,2
+e,FCI 1822 Raices Ahorro Pesos,FCI,1822 Raices Ahorro Pesos,,1.41,1316208672,0.02,1.39,Certificados de Participacion Argentina,10
+e,ON Banco Prov Clase 6,ON,Banco Provincia,ARS,1.37,1278869419,1.36,0.01,Titulos de Deuda en Peso Argentina,42
+e,ON P. Aconcagua Energia C19,ON,P. Aconcagua Energia,ARS,1.22,1138847220,1.21,0.01,Titulos de Deuda en Peso Argentina,53
+e,ON Supervielle Clase W,ON,Supervielle,ARS,0.91,849468008,0.92,-0.01,Titulos de Deuda en Peso Argentina,22
+e,Bonos Rep Argentina GD41,Soberano,Tesoro Nacional,ARS,0.72,672106556,0.68,0.04,Titulos de Deuda en Peso Argentina,37
+e,ON CGC C 41,ON,CGC,ARS,0.69,644102116,0.73,-0.04,Titulos de Deuda en Peso Argentina,13
+e,Letra Muni Rosario 42993,Subsoberano,Muni. Rosario,ARS,0.47,438736224,0.47,0,Titulos de Deuda en Peso Argentina,6
+e,ON Supervielle Clase X,ON,Supervielle,ARS,0.42,392062158,0.42,0,Titulos de Deuda en Peso Argentina,18
+e,ON Refi Pampa S3 B,ON,Refi Pampa,ARS,0.35,326718465,0.35,0,Titulos de Deuda en Peso Argentina,11
+e,Bono Prov Cordoba 030235,Subsoberano,Prov. Cordoba,ARS,0.3,280044398,0.29,0.01,Titulos de Deuda en Peso Argentina,30
+e,Bono Prov Cordoba Clase 6,Subsoberano,Prov. Cordoba,ARS,0.3,280044398,0.3,0,Titulos de Deuda en Peso Argentina,36
+e,ON Aluar Serie 6,ON,Aluar,ARS,0.09,84013320,0.09,0,Titulos de Deuda en Peso Argentina,29
+b,Lecer X30N6,1.16,Soberano,,,,,,,
+p,Argenfunds Renta Argentina,Argenfunds,RF MULT Disc,36.1091,0.3712,12,,,,
+p,Allaria Estructurado,Allaria,RF ARS Disc,35.5664,0.6846,6,,,,
+p,Argenfunds Inversión Pesos,Argenfunds,RF ARS Disc,35.2814,0.4145,10,,,,
+p,Bull Market Ahorro Balanceado II,Bull Market,RF MULT Disc,35.2362,0.4484,6,,,,
+p,Adcap Pesos Plus,Adcap,T+1,35.212,0.5576,9,,,,
+p,GMC Retorno Total VI,GMC,RM y Otros ARS,34.9539,0.5465,9,,,,
+p,BM Active Renta Fija Argentina,Bull Market,RF ARS CER,33.9573,0.451,7,,,,
+p,Fima Retorno Total,Galicia,RF ARS Disc,33.7068,0.4672,7,,,,

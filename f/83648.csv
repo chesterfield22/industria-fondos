@@ -1,0 +1,72 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Pellegrini Renta Fija II,,,,,,,,
+m,gerente,Pellegrini S.A.S.G.F.C.I.,,,,,,,,
+m,depositaria,Banco de La Nacion Argentina,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,T+1,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-20,,,,,,,,
+m,dias,22,,,,,,,,
+m,fecha_anterior,2026-11-05,,,,,,,,
+m,pn,266182235005,,,,,,,,
+m,aum_planilla,266182235005,,,,,,,,
+m,dif_pn_aum,-0,,,,,,,,
+m,relevado,2026-12-02 19:05,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/83648,,,,,,,,
+m,n_especies,19,,,,,,,,
+m,activos_pn,100.16,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0,,,,,,,,
+m,top1,18.17,,,,,,,,
+m,top5,63.43,,,,,,,,
+m,top10,87.32,,,,,,,,
+m,hhi_especies,1061.0733,,,,,,,,
+m,n_emisores,5,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,97.33,,,,,,,,
+m,hhi_emisores,9478.0495,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,97.33,15,,,,,,,
+t,FCI,2.8,4,,,,,,,
+c,ARS,97.33,,,,,,,,
+c,sin dato,2.8,,,,,,,,
+r,Disponibilidades,,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,97.36,,,,,,,,
+r,Certificados de Participacion Argentina,2.8,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.16,,,,,,,,
+e,Bono Boncer TZXD7,Soberano,Tesoro Nacional,ARS,18.17,48365312100,18.48,-0.31,Titulos de Deuda en Peso Argentina,168
+e,Bono Boncer 2027 TZXM7,Soberano,Tesoro Nacional,ARS,15.58,41471192214,18.69,-3.11,Titulos de Deuda en Peso Argentina,178
+e,Bono Boncer TZXS7,Soberano,Tesoro Nacional,ARS,15.49,41231628202,15.76,-0.27,Titulos de Deuda en Peso Argentina,155
+e,Bono del Tesoro Nacional TML27,Soberano,Tesoro Nacional,ARS,8.54,22731962869,8.69,-0.15,Titulos de Deuda en Peso Argentina,130
+e,Letra Tamar TEM M30A7,Soberano,Tesoro Nacional,ARS,5.65,15039296278,,5.65,Titulos de Deuda en Peso Argentina,103
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,5.63,14986059831,5.63,0,Titulos de Deuda en Peso Argentina,246
+e,Bono Boncer TXMJ9,Soberano,Tesoro Nacional,ARS,5.31,14134276679,4.71,0.6,Titulos de Deuda en Peso Argentina,49
+e,Boncer TZXY7,Soberano,Tesoro Nacional,ARS,4.88,12989693068,4.92,-0.04,Titulos de Deuda en Peso Argentina,84
+e,Bono Boncer TZX28,Soberano,Tesoro Nacional,ARS,4.81,12803365504,4.99,-0.18,Titulos de Deuda en Peso Argentina,126
+e,Bono Dual TXMD9,Soberano,Tesoro Nacional,ARS,3.26,8677540861,3.38,-0.12,Titulos de Deuda en Peso Argentina,53
+e,Bono Dual TXMD8,Soberano,Tesoro Nacional,ARS,2.6,6920738110,1.83,0.77,Titulos de Deuda en Peso Argentina,63
+e,FCI MEGAQM Pesos - Clase B,FCI,MEGAQM Pesos,,2.19,5829390947,0.23,1.96,Certificados de Participacion Argentina,97
+e,Bono Boncer 2028 TZXM8,Soberano,Tesoro Nacional,ARS,2.15,5722918053,2.22,-0.07,Titulos de Deuda en Peso Argentina,72
+e,Bono del Tesoro Nacional TMG28,Soberano,Tesoro Nacional,ARS,2.04,5430117594,2.1,-0.06,Titulos de Deuda en Peso Argentina,55
+e,Bono Capitalizable T30J7,Soberano,Tesoro Nacional,ARS,1.98,5270408253,2.03,-0.05,Titulos de Deuda en Peso Argentina,27
+e,Bono del Tesoro Nacional TZXO7,Soberano,Tesoro Nacional,ARS,1.24,3300659714,0.59,0.65,Titulos de Deuda en Peso Argentina,102
+e,FCI Allaria Ahorro - Clase C,FCI,Allaria Ahorro,,0.22,585600917,,0.22,Certificados de Participacion Argentina,105
+e,FCI MAF Money Market - Clase B,FCI,MAF Money Market,,0.2,532364470,0.2,0,Certificados de Participacion Argentina,55
+e,FCI Schroder Liquidez - Clase B,FCI,Schroder Liquidez,,0.19,505746247,0.19,0,Certificados de Participacion Argentina,55
+b,Letra Tesoro Nac D15E7,4.14,Soberano,,,,,,,
+b,Bono Boncer TZXD8,0.68,Soberano,,,,,,,
+b,Lecap S13N6,0.58,Soberano,,,,,,,
+p,Pellegrini Crecimiento,Pellegrini,RF ARS CER,65.7955,0.8357,13,,,,
+p,Pionero Renta,Macro,RF ARS CER,55.9266,0.7687,8,,,,
+p,Superfondo Renta Fija,Santander,RF ARS CER,55.0994,0.6705,12,,,,
+p,GSS III,Grupo SS,RF ARS Disc,52.9098,0.7216,7,,,,
+p,Argenfunds Renta Balanceada,Argenfunds,RF ARS CER,51.8698,0.649,6,,,,
+p,Parakeet Multimercado III,Parakeet,RM y Otros ARS,51.7978,0.6899,6,,,,
+p,Toronto Trust Estrategico,Investis,RF ARS Disc,51.3645,0.7223,6,,,,
+p,MEGAQM Retorno Absoluto,MegaQM,RF ARS CER,51.1884,0.682,5,,,,

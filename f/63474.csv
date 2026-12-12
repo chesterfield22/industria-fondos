@@ -1,0 +1,90 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Delta Internacional,,,,,,,,
+m,gerente,Delta Asset Management S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Variable,,,,,,,,
+m,subtipo,RV ARG Rofex 20,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Global,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-20,,,,,,,,
+m,dias,22,,,,,,,,
+m,fecha_anterior,2026-11-05,,,,,,,,
+m,pn,244301525,,,,,,,,
+m,aum_planilla,244301525,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-02 20:35,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63474,,,,,,,,
+m,n_especies,35,,,,,,,,
+m,activos_pn,101.79,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,9.19,,,,,,,,
+m,top1,10.63,,,,,,,,
+m,top5,37.99,,,,,,,,
+m,top10,59.25,,,,,,,,
+m,hhi_especies,470.569,,,,,,,,
+m,n_emisores,32,,,,,,,,
+m,emisor_top,YPF,,,,,,,,
+m,emisor_top_pct,10.63,,,,,,,,
+m,hhi_emisores,471.1046,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Acción,61.2,16,,,,,,,
+t,Cedear,23.15,12,,,,,,,
+t,FCI,4.92,1,,,,,,,
+t,ETF,2.19,1,,,,,,,
+t,Soberano,0.95,3,,,,,,,
+t,BCRA,0.19,2,,,,,,,
+c,ARS,85.49,,,,,,,,
+c,sin dato,7.11,,,,,,,,
+r,Disponibilidades,9.19,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,1.14,,,,,,,,
+r,Participaciones Accionarias Argentina,86.54,,,,,,,,
+r,Certificados de Participacion Argentina,4.92,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),1.79,,,,,,,,
+e,YPF S.A.,Acción,YPF,ARS,10.63,25969252,12.44,-1.81,Participaciones Accionarias Argentina,125
+e,Pampa Energia S.A.,Acción,Pampa Energia,ARS,8.7,21254233,9.01,-0.31,Participaciones Accionarias Argentina,126
+e,Grupo Financiero Galicia S.A.,Acción,Grupo Financiero Galicia,ARS,8.1,19788424,9.37,-1.27,Participaciones Accionarias Argentina,117
+e,Cedear Target Corp,Cedear,Target Corp,ARS,5.64,13778606,5.25,0.39,Participaciones Accionarias Argentina,2
+e,FCI Gainvest Pesos - Clase B,FCI,Gainvest Pesos,,4.92,12019635,,4.92,Certificados de Participacion Argentina,35
+e,Cablevision Holding S.A.,Acción,Cablevision Holding,ARS,4.83,11799764,5.21,-0.38,Participaciones Accionarias Argentina,9
+e,Banco Macro S.A.,Acción,Banco Macro,ARS,4.55,11115719,5.24,-0.69,Participaciones Accionarias Argentina,91
+e,Inversiones y Representaciones S.A. (IRSA),Acción,Inversiones y Representaciones S.A. (IRSA),ARS,4.43,10822558,4.92,-0.49,Participaciones Accionarias Argentina,38
+e,BBVA Argentina S.A.,Acción,BBVA Argentina,ARS,4.04,9869782,4.85,-0.81,Participaciones Accionarias Argentina,83
+e,Transportadora Gas del Sur S.A.,Acción,Transportadora Gas del Sur,ARS,3.41,8330682,3.75,-0.34,Participaciones Accionarias Argentina,102
+e,Bolsas y Mercados Argentinos S.A.,Acción,Bolsas y Mercados Argentinos,ARS,2.85,6962593,2.97,-0.12,Participaciones Accionarias Argentina,74
+e,Cedear Nvidia Corp.,Cedear,Nvidia Corp.,ARS,2.81,6864873,3.97,-1.16,Participaciones Accionarias Argentina,18
+e,Central Puerto S.A.,Acción,Central Puerto,ARS,2.79,6816013,2.77,0.02,Participaciones Accionarias Argentina,101
+e,Cedear Tesla,Cedear,Tesla,ARS,2.6,6351840,2.54,0.06,Participaciones Accionarias Argentina,5
+e,Cedear Mastercard,Cedear,Mastercard,ARS,2.54,6205259,2.62,-0.08,Participaciones Accionarias Argentina,3
+e,Telecom Argentina S.A.,Acción,Telecom Argentina,ARS,2.22,5423494,2.31,-0.09,Participaciones Accionarias Argentina,41
+e,Cedear FCI SPDR Gold Trust,ETF,Cedear FCI SPDR Gold Trust,,2.19,5350203,2.5,-0.31,Participaciones Accionarias Argentina,10
+e,Cedear Barrick Gold,Cedear,Barrick Gold,ARS,2.05,5008181,2.58,-0.53,Participaciones Accionarias Argentina,4
+e,Ternium Argentina S.A.,Acción,Ternium Argentina,ARS,1.91,4666159,2.02,-0.11,Participaciones Accionarias Argentina,83
+e,Cedear Vista Oil Gas,Cedear,Vista Oil Gas,ARS,1.9,4641729,2.14,-0.24,Participaciones Accionarias Argentina,48
+e,Cedear Facebook,Cedear,Facebook,ARS,1.76,4299707,1.86,-0.1,Participaciones Accionarias Argentina,17
+e,Cedear JP Morgan,Cedear,JP Morgan,ARS,1.55,3786674,1.67,-0.12,Participaciones Accionarias Argentina,9
+e,Loma Negra S.A.,Acción,Loma Negra,ARS,1.37,3346931,1.48,-0.11,Participaciones Accionarias Argentina,81
+e,Cedear Goldman Sachs Group,Cedear,Goldman Sachs Group,ARS,1.16,2833898,1.26,-0.1,Participaciones Accionarias Argentina,2
+e,Metrogas S.A.,Acción,Metrogas,ARS,0.71,1734541,0.9,-0.19,Participaciones Accionarias Argentina,54
+e,Cedear Microsoft,Cedear,Microsoft,ARS,0.67,1636820,0.73,-0.06,Participaciones Accionarias Argentina,11
+e,Bonos Rep Argentina GD38,Soberano,Tesoro Nacional,ARS,0.44,1074927,0.45,-0.01,Titulos de Deuda en Peso Argentina,38
+e,Bonos Rep Argentina GD30,Soberano,Tesoro Nacional,ARS,0.43,1050497,0.45,-0.02,Titulos de Deuda en Peso Argentina,37
+e,Cedear Mercado Libre,Cedear,Mercado Libre,ARS,0.38,928345.7943,0.42,-0.04,Participaciones Accionarias Argentina,46
+e,Transportadora de Gas del Norte S.A.,Acción,Transportadora de Gas del Norte,ARS,0.36,879485.4894,0.41,-0.05,Participaciones Accionarias Argentina,73
+e,Distribuidora de Gas del Centro S.A.,Acción,Distribuidora de Gas del Centro,ARS,0.3,732904.5745,0.32,-0.02,Participaciones Accionarias Argentina,77
+e,Bono Bopreal 2027 Serie 1 Clase C BPOC7,BCRA,BCRA,ARS,0.1,244301.5248,0.1,0,Titulos de Deuda en Peso Argentina,38
+e,Bono Bopreal 2027 Serie 1 Clase D BPOD7,BCRA,BCRA,ARS,0.09,219871.3723,0.09,0,Titulos de Deuda en Peso Argentina,22
+e,Cedear Bank Of America,Cedear,Bank Of America,ARS,0.09,219871.3723,0.09,0,Participaciones Accionarias Argentina,4
+e,Bonos Rep Argentina GD35,Soberano,Tesoro Nacional,ARS,0.08,195441.2199,0.08,0,Titulos de Deuda en Peso Argentina,53
+p,Ualintec Renta Variable Pesos,Ualá,RV ARG Rofex 20,58.0841,0.7987,17,,,,
+p,Ciclo Nova Value,Ciclo Nova,RV ARG Rofex 20,56.2231,0.7954,17,,,,
+p,Toronto Trust Multimercado,Investis,RV ARG Otros,56.0409,0.7759,15,,,,
+p,1810 Renta Variable Argentina,Proahorro,RV ARG Merval,55.9787,0.8187,15,,,,
+p,Bull Market Acciones Argentinas,Bull Market,RV ARG Merval,55.7262,0.7963,16,,,,
+p,Alpha Acciones,ICBC,RV ARG Merval,55.5082,0.8072,15,,,,
+p,Superfondo Renta Variable,Santander,RV ARG Merval,55.3632,0.8093,14,,,,
+p,Champaquí Renta Variable,Bancor,RV ARG Rofex 20,55.3365,0.8172,14,,,,

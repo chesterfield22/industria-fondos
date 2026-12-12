@@ -1,0 +1,71 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Intervalores Total Return,,,,,,,,
+m,gerente,Allaria Fondos Administrados S.G.F.C.I.S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,,,,,,,,,
+m,moneda_fondo,Dolar Estadounidense,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-27,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-20,,,,,,,,
+m,pn,14285697,,,,,,,,
+m,aum_planilla,,,,,,,,,
+m,dif_pn_aum,,,,,,,,,
+m,relevado,2026-12-12 07:48,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,No vinculado a la planilla diaria (nombre distinto): sin subtipo ni control de patrimonio.,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63994,,,,,,,,
+m,n_especies,17,,,,,,,,
+m,activos_pn,100.11,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.45,,,,,,,,
+m,top1,28.21,,,,,,,,
+m,top5,78.69,,,,,,,,
+m,top10,93.04,,,,,,,,
+m,hhi_especies,1550.0741,,,,,,,,
+m,n_emisores,10,,,,,,,,
+m,emisor_top,BCRA,,,,,,,,
+m,emisor_top_pct,28.21,,,,,,,,
+m,hhi_emisores,1585.7224,,,,,,,,
+m,sin_emisor_pct,3.35,,,,,,,,
+t,Soberano exterior,31.06,2,,,,,,,
+t,BCRA,28.21,1,,,,,,,
+t,Corporativo exterior,23.05,4,,,,,,,
+t,Soberano,7.82,2,,,,,,,
+t,ON,3.96,2,,,,,,,
+t,Pagaré,3.35,5,,,,,,,
+t,FCI,2.22,1,,,,,,,
+c,USD,99.67,,,,,,,,
+r,Disponibilidades,0.45,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,97.44,,,,,,,,
+r,Certificados de Participacion Argentina,2.22,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.11,,,,,,,,
+e,Bono Bopreal 2027 Serie 1 Clase C BPOC7,BCRA,BCRA,USD,28.21,4029995,28.15,0.06,Titulos de Deuda en Dolar Estadounidense,38
+e,US Treasury Note 310131,Soberano exterior,Tesoro EE.UU.,USD,18.99,2712854,19.42,-0.43,Titulos de Deuda en Dolar Estadounidense,1
+e,BR Brasil 2036,Soberano exterior,Brasil (soberano),USD,12.07,1724284,11.87,0.2,Titulos de Deuda en Dolar Estadounidense,3
+e,BC Banco do Brasil 231031,Corporativo exterior,Banco do Brasil,USD,11.29,1612855,11.37,-0.08,Titulos de Deuda en Dolar Estadounidense,1
+e,BC Petrobras 5.6% 2031,Corporativo exterior,Petrobras,USD,8.13,1161427,8.27,-0.14,Titulos de Deuda en Dolar Estadounidense,3
+e,Bono del Tesoro Nacional AO27,Soberano,Tesoro Nacional,USD,4.9,699999.1574,4.95,-0.05,Titulos de Deuda en Dolar Estadounidense,90
+e,Bonos Rep Argentina AL41,Soberano,Tesoro Nacional,USD,2.92,417142.355,2.78,0.14,Titulos de Deuda en Dolar Estadounidense,16
+e,ON Codelco 080134,ON,Codelco,USD,2.23,318571.0451,2.27,-0.04,Titulos de Deuda en Dolar Estadounidense,1
+e,FCI Adcap Ahorro Dólares - Clase E,FCI,Adcap Ahorro Dólares,USD,2.22,317142.4754,2.18,0.04,Certificados de Participacion Argentina,38
+e,BC Codelco 300929,Corporativo exterior,Codelco,USD,2.08,297142.4995,2.13,-0.05,Titulos de Deuda en Dolar Estadounidense,9
+e,ON Vista Gas y Oil Arg C29,ON,Vista Gas y Oil Arg,USD,1.73,247142.5597,1.75,-0.02,Titulos de Deuda en Dolar Estadounidense,58
+e,BC Vale Overseas Limited 3.75%,Corporativo exterior,Vale Overseas Limited,USD,1.55,221428.3049,1.58,-0.03,Titulos de Deuda en Dolar Estadounidense,6
+e,Pagare #UMV070970011,Pagaré,,USD,0.67,95714.1705,0.68,-0.01,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UMV140970004,Pagaré,,USD,0.67,95714.1705,0.68,-0.01,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UMV210970008,Pagaré,,USD,0.67,95714.1705,0.68,-0.01,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UMV240970006,Pagaré,,USD,0.67,95714.1705,0.68,-0.01,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UMV300970008,Pagaré,,USD,0.67,95714.1705,0.68,-0.01,Titulos de Deuda en Dolar Estadounidense,1
+p,Allaria Dólar Performance II,Allaria,RF USD Disc,35.447,0.5872,3,,,,
+p,Novus Ahorro Dólares,Novus,RF USD Disc,33.2196,0.4902,2,,,,
+p,Parakeet Cobalto Advanced Strategy Fund,Parakeet,RF USD Disc,28.3034,0.6323,1,,,,
+p,Max Estrategico IV,Max Capital,RF USD GL Inc ARG,28.1096,0.4987,2,,,,
+p,Allaria Dólar Retorno Total,Allaria,RM y Otros USD,27.5413,0.4087,2,,,,
+p,Allaria Gestión Dinámica,Allaria,RF MULT Disc,25.3443,0.3585,1,,,,
+p,Tandem Global III,Tandem Capi..,RF USD Disc,22.2989,0.5496,1,,,,
+p,CYC Renta Fija en Dolares,CYC,RF MULT Disc,21.8675,0.399,2,,,,

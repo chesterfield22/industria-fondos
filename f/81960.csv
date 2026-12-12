@@ -1,0 +1,84 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Balanz Performance III,,,,,,,,
+m,gerente,Balanz S.G.F.C.I.S.A.U.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF MULT Corp,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-27,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-20,,,,,,,,
+m,pn,37741253635,,,,,,,,
+m,aum_planilla,37741253635,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-12 07:48,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/81960,,,,,,,,
+m,n_especies,32,,,,,,,,
+m,activos_pn,97.97,,,,,,,,
+m,pasivos_cnv,2.03,,,,,,,,
+m,liquidez,0.05,,,,,,,,
+m,top1,12.89,,,,,,,,
+m,top5,44.97,,,,,,,,
+m,top10,66.01,,,,,,,,
+m,hhi_especies,585.4013,,,,,,,,
+m,n_emisores,21,,,,,,,,
+m,emisor_top,Banco Nacion Argentina,,,,,,,,
+m,emisor_top_pct,19.52,,,,,,,,
+m,hhi_emisores,968.7623,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,ON,93.76,30,,,,,,,
+t,Fideicomiso financiero,2.86,1,,,,,,,
+t,FCI,1.31,1,,,,,,,
+c,ARS,93.76,,,,,,,,
+c,sin dato,4.17,,,,,,,,
+r,Disponibilidades,0.05,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,93.75,,,,,,,,
+r,Certificados de Participacion Argentina,4.17,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,2.03,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),-2.03,,,,,,,,
+e,ON Banco Nacion Argentina Clase 6,ON,Banco Nacion Argentina,ARS,12.89,4864847594,13.2,-0.31,Titulos de Deuda en Peso Argentina,13
+e,ON Telecom C18 TLCJO,ON,Telecom,ARS,10.69,4034540014,11.07,-0.38,Titulos de Deuda en Peso Argentina,11
+e,ON Capex C7,ON,Capex,ARS,7.88,2974010786,7.95,-0.07,Titulos de Deuda en Peso Argentina,21
+e,ON Capex C10,ON,Capex,ARS,6.88,2596598250,6.95,-0.07,Titulos de Deuda en Peso Argentina,18
+e,ON Banco Nacion Argentina Clase 3,ON,Banco Nacion Argentina,ARS,6.63,2502245116,3.77,2.86,Titulos de Deuda en Peso Argentina,29
+e,ON PSA Serie 34,ON,PSA,ARS,6.1,2302216472,6.25,-0.15,Titulos de Deuda en Peso Argentina,7
+e,ON PCR Clase K,ON,PCR,ARS,4.24,1600229154,4.3,-0.06,Titulos de Deuda en Peso Argentina,26
+e,ON Petroqui C Rivadavia Clase Q,ON,Petroqui C Rivadavia,ARS,4.21,1588906778,4.25,-0.04,Titulos de Deuda en Peso Argentina,12
+e,ON Plaza Logistica C13,ON,Plaza Logistica,ARS,3.44,1298299125,3.55,-0.11,Titulos de Deuda en Peso Argentina,3
+e,ON Bco Ciudad C23,ON,Banco Ciudad,ARS,3.05,1151108236,3.16,-0.11,Titulos de Deuda en Peso Argentina,16
+e,ON Rombo Cia Fciera S66,ON,Rombo Cia Fciera,ARS,3.01,1136011734,3.11,-0.1,Titulos de Deuda en Peso Argentina,15
+e,FF Milaires Clase A,Fideicomiso financiero,Milaires,,2.86,1079399854,2.93,-0.07,Certificados de Participacion Argentina,3
+e,ON Edesa Clase 3,ON,Edesa,ARS,2.75,1037884475,2.81,-0.06,Titulos de Deuda en Peso Argentina,21
+e,ON Bco Serv Transac C29,ON,Banco Serv Transac,ARS,2.17,818985204,2.3,-0.13,Titulos de Deuda en Peso Argentina,15
+e,ON Rombo Cia Fciera S65,ON,Rombo Cia Fciera,ARS,1.8,679342565,1.85,-0.05,Titulos de Deuda en Peso Argentina,14
+e,ON PSA Serie 38,ON,PSA,ARS,1.7,641601312,1.74,-0.04,Titulos de Deuda en Peso Argentina,7
+e,ON FCA Comp. Finac CL 22 S1,ON,FCA Comp. Finac,ARS,1.65,622730685,1.71,-0.06,Titulos de Deuda en Peso Argentina,7
+e,ON NewSan Clase 23,ON,NewSan,ARS,1.54,581215306,1.58,-0.04,Titulos de Deuda en Peso Argentina,14
+e,ON Petroqui C Rivadavia PQCOO,ON,Petroqui C Rivadavia PQCOO,ARS,1.54,581215306,1.55,-0.01,Titulos de Deuda en Peso Argentina,14
+e,ON Credito Directo C31,ON,Credito Directo,ARS,1.52,573667055,1.55,-0.03,Titulos de Deuda en Peso Argentina,14
+e,ON Banco Prov Clase 6,ON,Banco Provincia,ARS,1.41,532151676,1.44,-0.03,Titulos de Deuda en Peso Argentina,42
+e,ON FCA Comp. Finac CL 22 S3,ON,FCA Comp. Finac,ARS,1.33,501958673,1.37,-0.04,Titulos de Deuda en Peso Argentina,12
+e,FCI Schroder Liquidez - Clase B,FCI,Schroder Liquidez,,1.31,494410423,,1.31,Certificados de Participacion Argentina,55
+e,ON FCA Comp. Finac CL 20 S1,ON,FCA Comp. Finac,ARS,1.18,445346793,1.85,-0.67,Titulos de Deuda en Peso Argentina,7
+e,ON Volkswagen Financial Services C15,ON,Volkswagen Financial Services,ARS,1.16,437798542,1.19,-0.03,Titulos de Deuda en Peso Argentina,18
+e,ON Capex C4,ON,Capex,ARS,1.05,396283163,1.07,-0.02,Titulos de Deuda en Peso Argentina,9
+e,ON FCA Comp. Finac CL 21 S1,ON,FCA Comp. Finac,ARS,0.91,343445408,1.43,-0.52,Titulos de Deuda en Peso Argentina,2
+e,ON Rombo Cia Fciera S60,ON,Rombo Cia Fciera,ARS,0.89,335897157,0.91,-0.02,Titulos de Deuda en Peso Argentina,3
+e,ON Mirgor Clase 7,ON,Mirgor,ARS,0.7,264188775,0.72,-0.02,Titulos de Deuda en Peso Argentina,7
+e,ON Rombo Cia Fciera S67,ON,Rombo Cia Fciera,ARS,0.52,196254519,0.53,-0.01,Titulos de Deuda en Peso Argentina,11
+e,ON PSA Serie 31,ON,PSA,ARS,0.51,192480394,1.06,-0.55,Titulos de Deuda en Peso Argentina,1
+e,ON GEMSA y CTR C43,ON,GEMSA y CTR,ARS,0.41,154739140,0.42,-0.01,Titulos de Deuda en Peso Argentina,52
+b,FCI Max Money Market - Clase B,1.6,FCI,,,,,,,
+p,IAM Renta Capital,BIND,T+1,24.8326,0.3862,5,,,,
+p,Balanz Infraestructura,Balanz,INFRA,22.0392,0.2657,5,,,,
+p,Stonex Infraestructura FCI Abierto,StoneX,INFRA,12.4733,0.2,2,,,,
+p,GSS Cobertura,Grupo SS,RF USD Linked,12.423,0.1186,3,,,,
+p,1822 Raices Inversion,Provinfondos,RF ARS CER,11.5552,0.1292,6,,,,
+p,Lombard Pesos Plus,Patagonia,RM y Otros ARS,10.7648,0.125,3,,,,
+p,Superfondo Renta Balance,Santander,RF MULT Disc,10.7635,0.1489,3,,,,
+p,SBS Estrategia,SBS,RF MULT Corp,10.3135,0.1428,4,,,,

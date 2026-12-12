@@ -1,0 +1,77 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Ualintec Pesos Plus,,,,,,,,
+m,gerente,Ualá Fondos S.A.U.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF ARS Lecap,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-20,,,,,,,,
+m,dias,22,,,,,,,,
+m,fecha_anterior,2026-11-05,,,,,,,,
+m,pn,12593278309,,,,,,,,
+m,aum_planilla,12593278309,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-02 20:06,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/86939,,,,,,,,
+m,n_especies,21,,,,,,,,
+m,activos_pn,101.33,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0,,,,,,,,
+m,top1,24.69,,,,,,,,
+m,top5,82.63,,,,,,,,
+m,top10,95.71,,,,,,,,
+m,hhi_especies,1589.2975,,,,,,,,
+m,n_emisores,13,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,52.73,,,,,,,,
+m,hhi_emisores,3464.7829,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,52.73,5,,,,,,,
+t,Plazo fijo,35.95,2,,,,,,,
+t,ON,7.92,5,,,,,,,
+t,Fideicomiso financiero,3.27,8,,,,,,,
+t,FCI,1.46,1,,,,,,,
+c,ARS,96.6,,,,,,,,
+c,sin dato,4.73,,,,,,,,
+r,Disponibilidades,,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,60.65,,,,,,,,
+r,Operaciones a Plazo en Peso Argentina,35.95,,,,,,,,
+r,Certificados de Participacion Argentina,4.73,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),1.33,,,,,,,,
+e,Bono del Tesoro Nacional T15E7,Soberano,Tesoro Nacional,ARS,24.69,3109280415,24.32,0.37,Titulos de Deuda en Peso Argentina,132
+e,Pzo Fi $ Bco Sol,Plazo fijo,Banco Sol,ARS,20.07,2527470957,19.72,0.35,Operaciones a Plazo en Peso Argentina,26
+e,Pzo Fi $ Bco Wilobank,Plazo fijo,Banco Wilobank,ARS,15.88,1999812596,19.96,-4.08,Operaciones a Plazo en Peso Argentina,9
+e,Lecap S30N6,Soberano,Tesoro Nacional,ARS,15.21,1915437631,5.05,10.16,Titulos de Deuda en Peso Argentina,164
+e,Lecap S29E7,Soberano,Tesoro Nacional,ARS,6.78,853824269,2.51,4.27,Titulos de Deuda en Peso Argentina,132
+e,Letra Tesoro Nac T30A7,Soberano,Tesoro Nacional,ARS,4.44,559141557,4.39,0.05,Titulos de Deuda en Peso Argentina,109
+e,ON Credicuotas Consumo S22,ON,Credicuotas Consumo,ARS,3.98,501212477,4.21,-0.23,Titulos de Deuda en Peso Argentina,8
+e,Lecap S26F7,Soberano,Tesoro Nacional,ARS,1.61,202751781,1.59,0.02,Titulos de Deuda en Peso Argentina,92
+e,ON Mercado Pago C6,ON,Mercado Pago,ARS,1.59,200233125,1.67,-0.08,Titulos de Deuda en Peso Argentina,19
+e,FCI MEGAQM Pesos - Clase B,FCI,MEGAQM Pesos,,1.46,183861863,0.16,1.3,Certificados de Participacion Argentina,97
+e,FF Mercado Credito 56 CA,Fideicomiso financiero,Mercado Credito,,1.15,144822701,,1.15,Certificados de Participacion Argentina,49
+e,FF Mercado Credito 47 CA,Fideicomiso financiero,Mercado Credito,,0.99,124673455,1.6,-0.61,Certificados de Participacion Argentina,35
+e,ON Volkswagen Financial Services C16,ON,Volkswagen Financial Services,ARS,0.86,108302193,0.85,0.01,Titulos de Deuda en Peso Argentina,7
+e,ON Toyota Clase 40,ON,Toyota,ARS,0.85,107042866,0.84,0.01,Titulos de Deuda en Peso Argentina,5
+e,ON Rombo Cia Fciera S65,ON,Rombo Cia Fciera,ARS,0.64,80596981,0.63,0.01,Titulos de Deuda en Peso Argentina,14
+e,FF Coppel S1 CA,Fideicomiso financiero,Coppel,,0.56,70522359,0.55,0.01,Certificados de Participacion Argentina,8
+e,FF Mercado Credito 46 CA,Fideicomiso financiero,Mercado Credito,,0.31,39039163,0.5,-0.19,Certificados de Participacion Argentina,28
+e,FF Mercado Credito 45 CA,Fideicomiso financiero,Mercado Credito,,0.1,12593278,0.21,-0.11,Certificados de Participacion Argentina,25
+e,FF Cuotas Cencosud S58 VDFA,Fideicomiso financiero,Cuotas Cencosud,,0.08,10074623,0.33,-0.25,Certificados de Participacion Argentina,6
+e,FF Comafi Leasing 18 Cl A,Fideicomiso financiero,Comafi Leasing,,0.05,6296639,0.07,-0.02,Certificados de Participacion Argentina,13
+e,FF Mercado Credito 44 CA,Fideicomiso financiero,Mercado Credito,,0.03,3777983,0.13,-0.1,Certificados de Participacion Argentina,25
+b,Lelink D30N6,24.37,Soberano,,,,,,,
+b,Caucion Colocadora $ MAE,1.18,Caución,,,,,,,
+p,BM Smart Corto Plazo,Bull Market,RF ARS Lecap,50.7395,0.6601,7,,,,
+p,Pionero Renta Pesos,Macro,RF ARS Lecap,47.6562,0.6677,4,,,,
+p,Alpha Renta Crecimiento,ICBC,T+1,47.6562,0.6557,4,,,,
+p,Champaquí Renta Plus,Bancor,RF ARS Lecap,47.6562,0.6091,4,,,,
+p,Allaria Dinámico III,Allaria,RF ARS Lecap,47.6562,0.5903,4,,,,
+p,Adcap Balanceado XI,Adcap,RF ARS Disc,45.0948,0.5697,3,,,,
+p,SBS Pesos Plus,SBS,RF ARS Lecap,45.0617,0.5861,3,,,,
+p,Lombard Ahorro Plus II,Patagonia,Sin clasificar,44.2346,0.5744,3,,,,

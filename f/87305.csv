@@ -1,0 +1,112 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Chaco FCI Renta Fija Dólares,,,,,,,,
+m,gerente,Nuevo Chaco Fondos S.A.S.G.F.C.I.,,,,,,,,
+m,depositaria,Nuevo Banco del Chaco S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF USD corp loc,,,,,,,,
+m,moneda_fondo,Dolar Estadounidense,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-27,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-20,,,,,,,,
+m,pn,22028257,,,,,,,,
+m,aum_planilla,22028257,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-12 07:48,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/87305,,,,,,,,
+m,n_especies,58,,,,,,,,
+m,activos_pn,101,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,12.83,,,,,,,,
+m,top1,11.35,,,,,,,,
+m,top5,24.61,,,,,,,,
+m,top10,38.23,,,,,,,,
+m,hhi_especies,304.6864,,,,,,,,
+m,n_emisores,40,,,,,,,,
+m,emisor_top,Caución Merval,,,,,,,,
+m,emisor_top_pct,11.35,,,,,,,,
+m,hhi_emisores,451.2712,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,ON,83.23,55,,,,,,,
+t,Caución,11.35,1,,,,,,,
+t,Soberano,3.58,1,,,,,,,
+t,Fideicomiso financiero,1.36,1,,,,,,,
+c,USD,98.16,,,,,,,,
+c,sin dato,1.36,,,,,,,,
+r,Disponibilidades,1.48,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,86.81,,,,,,,,
+r,Operaciones a Plazo en Dolar Estadounidense,11.35,,,,,,,,
+r,Certificados de Participacion Argentina,1.36,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),1,,,,,,,,
+e,Caucion Colocadora U$S Merval,Caución,Caución Merval,USD,11.35,2500207,13.35,-2,Operaciones a Plazo en Dolar Estadounidense,50
+e,ON Tarj Naranja C67 S2,ON,Tarj Naranja,USD,3.64,801828.5508,3.6,0.04,Titulos de Deuda en Dolar Estadounidense,22
+e,Bono Bonar 2029 AO29,Soberano,Tesoro Nacional,USD,3.58,788611.5967,3.47,0.11,Titulos de Deuda en Dolar Estadounidense,38
+e,ON Oldelval Clase 6,ON,Oldelval,USD,3.03,667456.1838,2.98,0.05,Titulos de Deuda en Dolar Estadounidense,41
+e,ON Profertil C2,ON,Profertil,USD,3.01,663050.5324,2.95,0.06,Titulos de Deuda en Dolar Estadounidense,20
+e,ON Pampa Energia C27,ON,Pampa Energia,USD,2.97,654239.2296,2.93,0.04,Titulos de Deuda en Dolar Estadounidense,31
+e,ON Pan American C37,ON,Pan American,USD,2.82,621196.8443,2.76,0.06,Titulos de Deuda en Dolar Estadounidense,17
+e,ON BBVA Frances Cl 50,ON,BBVA Frances,USD,2.77,610182.7159,2.71,0.06,Titulos de Deuda en Dolar Estadounidense,29
+e,ON Oldelval Clase 7,ON,Oldelval,USD,2.74,603574.2388,2.72,0.02,Titulos de Deuda en Dolar Estadounidense,40
+e,ON Banco Comafi C19,ON,Banco Comafi,USD,2.32,511055.5598,2.27,0.05,Titulos de Deuda en Dolar Estadounidense,6
+e,ON Crown Point Energy C10,ON,Crown Point Energy,USD,2.32,511055.5598,2.27,0.05,Titulos de Deuda en Dolar Estadounidense,4
+e,ON Bco Provincia Cl 5 PVC5O,ON,Banco Provincia,USD,2.32,511055.5598,2.27,0.05,Titulos de Deuda en Dolar Estadounidense,17
+e,ON Banco Comafi C21,ON,Banco Comafi,USD,2.28,502244.2571,2.23,0.05,Titulos de Deuda en Dolar Estadounidense,14
+e,ON AES Argentina Gen 060828,ON,AES Argentina Gen,USD,2.25,495635.78,2.2,0.05,Titulos de Deuda en Dolar Estadounidense,23
+e,ON Vista Gas y Oil Arg C28,ON,Vista Gas y Oil Arg,USD,2.15,473607.5231,2.12,0.03,Titulos de Deuda en Dolar Estadounidense,21
+e,ON Tecpetrol C8,ON,Tecpetrol,USD,2.08,458187.7433,2.03,0.05,Titulos de Deuda en Dolar Estadounidense,13
+e,ON BBVA Frances Cl 44,ON,BBVA Frances,USD,2.05,451579.2662,2.01,0.04,Titulos de Deuda en Dolar Estadounidense,25
+e,ON YPF Clase 32,ON,YPF,USD,1.95,429551.0094,1.92,0.03,Titulos de Deuda en Dolar Estadounidense,16
+e,ON Banco de Galicia 33 BYZ2O,ON,Banco de Galicia,USD,1.86,409725.5782,1.82,0.04,Titulos de Deuda en Dolar Estadounidense,18
+e,ON Banco Prov Clase 8,ON,Banco Provincia,USD,1.84,405319.9268,1.8,0.04,Titulos de Deuda en Dolar Estadounidense,12
+e,ON Bco Serv Transac C29,ON,Banco Serv Transac,USD,1.83,403117.1011,1.79,0.04,Titulos de Deuda en Dolar Estadounidense,15
+e,ON Telecom C28,ON,Telecom,USD,1.82,400914.2754,1.8,0.02,Titulos de Deuda en Dolar Estadounidense,21
+e,ON YPF Clase 43,ON,YPF,USD,1.78,392102.9726,1.76,0.02,Titulos de Deuda en Dolar Estadounidense,36
+e,ON YPF Clase 42,ON,YPF,USD,1.64,361263.413,1.64,0,Titulos de Deuda en Dolar Estadounidense,47
+e,ON Credicuotas Consumo S23,ON,Credicuotas Consumo,USD,1.59,350249.2846,1.56,0.03,Titulos de Deuda en Dolar Estadounidense,7
+e,ON Pluspetrol Clase 6,ON,Pluspetrol,USD,1.59,350249.2846,1.66,-0.07,Titulos de Deuda en Dolar Estadounidense,42
+e,ON Pan American C41,ON,Pan American,USD,1.49,328221.0277,1.45,0.04,Titulos de Deuda en Dolar Estadounidense,8
+e,ON YPF Clase 38,ON,YPF,USD,1.43,315004.0735,1.37,0.06,Titulos de Deuda en Dolar Estadounidense,28
+e,ON YPF Clase 33,ON,YPF,USD,1.43,315004.0735,1.41,0.02,Titulos de Deuda en Dolar Estadounidense,13
+e,ON Credicuotas Consumo S21,ON,Credicuotas Consumo,USD,1.38,303989.9451,1.38,0,Titulos de Deuda en Dolar Estadounidense,6
+e,ON Banco Mariva S3 060727,ON,Banco Mariva,USD,1.38,303989.9451,1.35,0.03,Titulos de Deuda en Dolar Estadounidense,18
+e,ON Grupo ST C17,ON,Grupo ST,USD,1.37,301787.1194,1.34,0.03,Titulos de Deuda en Dolar Estadounidense,9
+e,ON Central Dock Sud C1,ON,Central Dock Sud,USD,1.37,301787.1194,1.35,0.02,Titulos de Deuda en Dolar Estadounidense,12
+e,FF Telluria S1,Fideicomiso financiero,Telluria,,1.36,299584.2937,,1.36,Certificados de Participacion Argentina,2
+e,ON Tarj Naranja C68 S2,ON,Tarj Naranja,USD,1.23,270947.5597,1.2,0.03,Titulos de Deuda en Dolar Estadounidense,11
+e,ON Central Puerto Clase E,ON,Central Puerto,USD,1.11,244513.6515,1.09,0.02,Titulos de Deuda en Dolar Estadounidense,31
+e,ON Supervielle Clase T,ON,Supervielle,USD,0.95,209268.4405,0.93,0.02,Titulos de Deuda en Dolar Estadounidense,11
+e,ON Minera Exar Clase 1,ON,Minera Exar,USD,0.94,207065.6148,0.92,0.02,Titulos de Deuda en Dolar Estadounidense,9
+e,ON Banco Nacion Argentina Clase 5,ON,Banco Nacion Argentina,USD,0.93,204862.7891,0.91,0.02,Titulos de Deuda en Dolar Estadounidense,25
+e,ON BBVA Frances Cl 40,ON,BBVA Frances,USD,0.93,204862.7891,0.91,0.02,Titulos de Deuda en Dolar Estadounidense,20
+e,ON Oiltanking S3,ON,Oiltanking,USD,0.93,204862.7891,0.91,0.02,Titulos de Deuda en Dolar Estadounidense,13
+e,ON Banco de Cordoba C4,ON,Banco de Cordoba,USD,0.92,202659.9634,0.91,0.01,Titulos de Deuda en Dolar Estadounidense,12
+e,ON Capex C11,ON,Capex,USD,0.92,202659.9634,0.9,0.02,Titulos de Deuda en Dolar Estadounidense,20
+e,ON Supervielle Clase W,ON,Supervielle,USD,0.92,202659.9634,0.9,0.02,Titulos de Deuda en Dolar Estadounidense,22
+e,ON Bco Serv Transac C26,ON,Banco Serv Transac,USD,0.92,202659.9634,0.9,0.02,Titulos de Deuda en Dolar Estadounidense,8
+e,ON Bco Serv Transac C28,ON,Banco Serv Transac,USD,0.91,200457.1377,0.89,0.02,Titulos de Deuda en Dolar Estadounidense,12
+e,ON Farmacity C1,ON,Farmacity,USD,0.91,200457.1377,0.89,0.02,Titulos de Deuda en Dolar Estadounidense,9
+e,ON ICBC Clase 6 220527,ON,ICBC,USD,0.91,200457.1377,0.89,0.02,Titulos de Deuda en Dolar Estadounidense,19
+e,ON Banco Nacion Argentina Clase 7,ON,Banco Nacion Argentina,USD,0.73,160806.2753,0.72,0.01,Titulos de Deuda en Dolar Estadounidense,18
+e,ON Arcor Clase 26,ON,Arcor,USD,0.7,154197.7982,0.68,0.02,Titulos de Deuda en Dolar Estadounidense,17
+e,ON Bco CMF Serie 20,ON,Banco CMF,USD,0.69,151994.9725,0.67,0.02,Titulos de Deuda en Dolar Estadounidense,12
+e,ON Otamerica S6,ON,Otamerica,USD,0.69,151994.9725,0.68,0.01,Titulos de Deuda en Dolar Estadounidense,16
+e,ON Pyme Riboldi S1,ON,Pyme Riboldi,USD,0.52,114546.9358,0.51,0.01,Titulos de Deuda en Dolar Estadounidense,13
+e,ON Banco de Valores C1,ON,Banco de Valores,USD,0.47,103532.8074,0.45,0.02,Titulos de Deuda en Dolar Estadounidense,16
+e,ON Pampa Energia C22,ON,Pampa Energia,USD,0.46,101329.9817,0.45,0.01,Titulos de Deuda en Dolar Estadounidense,19
+e,ON Genneia Clase 47,ON,Genneia,USD,0.45,99127.156,0.45,0,Titulos de Deuda en Dolar Estadounidense,21
+e,ON PCR Clase R,ON,PCR,USD,0.45,99127.156,0.44,0.01,Titulos de Deuda en Dolar Estadounidense,20
+e,ON Vista Gas y Oil Arg C26,ON,Vista Gas y Oil Arg,USD,0.14,30839.5596,0.14,0,Titulos de Deuda en Dolar Estadounidense,6
+b,FF Teluria S1,1.34,Fideicomiso financiero,,,,,,,
+p,1810 Renta Dólar,Proahorro,RF USD corp loc,37.9296,0.6017,26,,,,
+p,Crecer Capital Dolares,Ciudad,RF USD corp loc,35.4752,0.6229,17,,,,
+p,Fima Renta Fija Dólares,Galicia,RF USD corp loc,30.1049,0.2442,30,,,,
+p,Balanz Capital Estrategia I USD,Balanz,RF USD CP,28.5532,0.4855,23,,,,
+p,First Renta Dolares,First Cap Mkts,RF USD Disc,28.5445,0.6643,22,,,,
+p,Alpha Renta Fija Corporativa Dólar,ICBC,RF USD corp loc,27.8118,0.2351,29,,,,
+p,Toronto Trust Renta Dólar,Investis,RF USD corp loc,26.5283,0.2272,26,,,,
+p,BAVSA Renta Dólares,BAVSA,RF USD corp loc,23.8285,0.6266,9,,,,

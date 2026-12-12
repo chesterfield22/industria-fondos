@@ -1,0 +1,83 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Consultatio Infraestructura,,,,,,,,
+m,gerente,Consultatio Asset Management S.G.F.C.I.S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,INFRA,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-20,,,,,,,,
+m,dias,22,,,,,,,,
+m,fecha_anterior,2026-11-05,,,,,,,,
+m,pn,4986788288,,,,,,,,
+m,aum_planilla,4986788288,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-02 20:06,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/81659,,,,,,,,
+m,n_especies,27,,,,,,,,
+m,activos_pn,100.12,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.34,,,,,,,,
+m,top1,13.16,,,,,,,,
+m,top5,42.94,,,,,,,,
+m,top10,67.36,,,,,,,,
+m,hhi_especies,633.0125,,,,,,,,
+m,n_emisores,14,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,18.61,,,,,,,,
+m,hhi_emisores,1190.0077,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,ON,81.18,22,,,,,,,
+t,Soberano,18.61,5,,,,,,,
+c,ARS,97.31,,,,,,,,
+c,USD,2.48,,,,,,,,
+r,Disponibilidades,0.34,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,97.3,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,2.48,,,,,,,,
+r,Certificados de Participacion Argentina,,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.12,,,,,,,,
+e,ON YPF Clase 31,ON,YPF,ARS,13.16,656261339,12.9,0.26,Titulos de Deuda en Peso Argentina,49
+e,ON Pampa Energia C21,ON,Pampa Energia,ARS,12.43,619857784,11.97,0.46,Titulos de Deuda en Peso Argentina,35
+e,ON Genneia Clase 39,ON,Genneia,ARS,5.95,296713903,6.04,-0.09,Titulos de Deuda en Peso Argentina,13
+e,ON Tecpetrol C12,ON,Tecpetrol,ARS,5.75,286740327,5.61,0.14,Titulos de Deuda en Peso Argentina,58
+e,ON Vista Gas y Oil Arg C18,ON,Vista Gas y Oil Arg,ARS,5.65,281753538,5.74,-0.09,Titulos de Deuda en Peso Argentina,42
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,5.21,259811670,5.3,-0.09,Titulos de Deuda en Peso Argentina,246
+e,Lecap S26F7,Soberano,Tesoro Nacional,ARS,5.08,253328845,,5.08,Titulos de Deuda en Peso Argentina,92
+e,Letra Tesoro Nac T30A7,Soberano,Tesoro Nacional,ARS,5.04,251334130,,5.04,Titulos de Deuda en Peso Argentina,109
+e,ON Aeropuertos 2000 Regs 2031,ON,Aeropuertos,ARS,4.84,241360553,4.69,0.15,Titulos de Deuda en Peso Argentina,22
+e,ON Tecpetrol C10,ON,Tecpetrol,ARS,4.25,211938502,4.16,0.09,Titulos de Deuda en Peso Argentina,37
+e,ON Pan Amer. Energy C 13,ON,Pan Amer. Energy,ARS,3.82,190495313,3.89,-0.07,Titulos de Deuda en Peso Argentina,12
+e,ON CGC C 38,ON,CGC,ARS,3.74,186505882,3.67,0.07,Titulos de Deuda en Peso Argentina,21
+e,ON Pan Amer. Energy C 17,ON,Pan Amer. Energy,ARS,3.13,156086473,3.22,-0.09,Titulos de Deuda en Peso Argentina,15
+e,ON Pampa Energia C13,ON,Pampa Energia,ARS,3.04,151598364,3.09,-0.05,Titulos de Deuda en Peso Argentina,30
+e,ON Vista Gas y Oil Arg C25,ON,Vista Gas y Oil Arg,ARS,2.96,147608933,3.01,-0.05,Titulos de Deuda en Peso Argentina,19
+e,Bono del Tesoro Nacional TY30P,Soberano,Tesoro Nacional,ARS,2.58,128659138,,2.58,Titulos de Deuda en Peso Argentina,36
+e,ON Pampa Energia C28,ON,Pampa Energia,USD,2.48,123672350,2.54,-0.06,Titulos de Deuda en Dolar Estadounidense,16
+e,ON Genneia Clase 42,ON,Genneia,ARS,2.09,104223875,3.19,-1.1,Titulos de Deuda en Peso Argentina,14
+e,ON Pan American C43,ON,Pan American,ARS,1.9,94748977,1.84,0.06,Titulos de Deuda en Peso Argentina,9
+e,ON Vaca Muerta C1,ON,Vaca Muerta,ARS,1.68,83778043,1.66,0.02,Titulos de Deuda en Peso Argentina,46
+e,ON San Miguel Serie 13 CA,ON,San Miguel,ARS,1.54,76796540,1.55,-0.01,Titulos de Deuda en Peso Argentina,19
+e,ON P. Aconcagua Energia C19,ON,P. Aconcagua Energia,ARS,1.07,53358635,1.08,-0.01,Titulos de Deuda en Peso Argentina,53
+e,ON Pan Amer. Energy C 12,ON,Pan Amer. Energy,ARS,0.82,40891664,0.79,0.03,Titulos de Deuda en Peso Argentina,33
+e,Bono Boncer TZXD6,Soberano,Tesoro Nacional,ARS,0.7,34907518,0.73,-0.03,Titulos de Deuda en Peso Argentina,163
+e,ON P. Aconcagua Energia C21,ON,P. Aconcagua Energia,ARS,0.62,30918087,0.63,-0.01,Titulos de Deuda en Peso Argentina,63
+e,ON Red Surcos S11,ON,Red Surcos,ARS,0.2,9973577,0.2,0,Titulos de Deuda en Peso Argentina,6
+e,ON Red Surcos S9 Clase A,ON,Red Surcos,ARS,0.06,2992073,0.06,0,Titulos de Deuda en Peso Argentina,9
+b,Lecap S30N6,11.35,Soberano,,,,,,,
+b,FCI Argenfunds Liquidez - Clase B,0.69,FCI,,,,,,,
+b,FCI MEGAQM Pesos - Clase A,0.02,FCI,,,,,,,
+b,FCI MAF Money Market - Clase B,0.01,FCI,,,,,,,
+b,FCI Allaria Ahorro - Clase C,0.01,FCI,,,,,,,
+p,MEGAQM Gestión Dólares I,MegaQM,RF USD GL Inc ARG,27.4555,0.4155,4,,,,
+p,GSS Energia,Grupo SS,RF MULT Corp,23.4841,0.1813,7,,,,
+p,Balanz Crecimiento FCI Ab para Financ Infra y Econ Real,Balanz,INFRA,20.006,0.3154,4,,,,
+p,Axis Rosental USD Strategic Income,Axis,RM y Otros USD,19.2652,0.367,5,,,,
+p,Consultatio ST Fondo Comun De Inversión ASG,Consultatio,ASG,18.9197,0.2807,5,,,,
+p,Balanz Desarrollo FCI Ab para Financ Infra y Econ Real,Balanz,INFRA,18.8596,0.3335,3,,,,
+p,Consultatio Multimercado III,Consultatio,RF USD corp loc,18.7835,0.2877,6,,,,
+p,Galileo Premium,Delta,RF USD Linked,18.6543,0.1962,5,,,,

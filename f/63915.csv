@@ -1,0 +1,74 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Toronto Trust Retorno Total,,,,,,,,
+m,gerente,Investis Asset Management S.A.S.G.F.C.I.,,,,,,,,
+m,depositaria,Banco Credito y Securitizacion S.A. (BACS),,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF ARS CER,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-27,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-20,,,,,,,,
+m,pn,31099529205,,,,,,,,
+m,aum_planilla,31099529205,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-12 07:48,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63915,,,,,,,,
+m,n_especies,18,,,,,,,,
+m,activos_pn,99.89,,,,,,,,
+m,pasivos_cnv,0.11,,,,,,,,
+m,liquidez,0.31,,,,,,,,
+m,top1,25.31,,,,,,,,
+m,top5,59.79,,,,,,,,
+m,top10,83.9,,,,,,,,
+m,hhi_especies,1119.3313,,,,,,,,
+m,n_emisores,5,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,78.95,,,,,,,,
+m,hhi_emisores,6402.7432,,,,,,,,
+m,sin_emisor_pct,4.75,,,,,,,,
+t,Soberano,78.95,13,,,,,,,
+t,FCI,12.86,1,,,,,,,
+t,Cheque,4.75,1,,,,,,,
+t,ON,1.92,2,,,,,,,
+t,Subsoberano,1.11,1,,,,,,,
+c,ARS,86.73,,,,,,,,
+c,sin dato,12.86,,,,,,,,
+r,Disponibilidades,0.31,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,86.72,,,,,,,,
+r,Certificados de Participacion Argentina,12.86,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,0.11,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),-0.11,,,,,,,,
+e,Bono del Tesoro Nacional TML27,Soberano,Tesoro Nacional,ARS,25.31,7871290842,24.36,0.95,Titulos de Deuda en Peso Argentina,130
+e,FCI GMC Money Market - Clase C,FCI,GMC Money Market,,12.86,3999399456,4.26,8.6,Certificados de Participacion Argentina,20
+e,Bono del Tesoro Nacional TZXO7,Soberano,Tesoro Nacional,ARS,8.28,2575041018,6.33,1.95,Titulos de Deuda en Peso Argentina,102
+e,Bono del Tesoro Nacional TMG28,Soberano,Tesoro Nacional,ARS,7.03,2186296903,8.44,-1.41,Titulos de Deuda en Peso Argentina,55
+e,Letra Tesoro Nac T30A7,Soberano,Tesoro Nacional,ARS,6.31,1962380293,6.07,0.24,Titulos de Deuda en Peso Argentina,109
+e,Bono Boncer TZXD7,Soberano,Tesoro Nacional,ARS,5.66,1760233353,7.69,-2.03,Titulos de Deuda en Peso Argentina,168
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,4.78,1486557496,4.66,0.12,Titulos de Deuda en Peso Argentina,246
+e,Bono Boncer TZXS8,Soberano,Tesoro Nacional,ARS,4.76,1480337590,4.57,0.19,Titulos de Deuda en Peso Argentina,71
+e,Cheque E *MAV161201663,Cheque,,ARS,4.75,1477227637,4.57,0.18,Titulos de Deuda en Peso Argentina,1
+e,Boncer TZXY7,Soberano,Tesoro Nacional,ARS,4.16,1293740415,4.03,0.13,Titulos de Deuda en Peso Argentina,84
+e,Bono Boncer TZXS7,Soberano,Tesoro Nacional,ARS,3.69,1147572628,3.54,0.15,Titulos de Deuda en Peso Argentina,155
+e,Bono Boncer TX28,Soberano,Tesoro Nacional,ARS,2.44,758828513,2.37,0.07,Titulos de Deuda en Peso Argentina,38
+e,Boncer Mendoza C1,Soberano,Tesoro Nacional,ARS,2.43,755718560,2.36,0.07,Titulos de Deuda en Peso Argentina,49
+e,Bono del Tesoro Nacional T31Y7,Soberano,Tesoro Nacional,ARS,2.12,659310019,2.03,0.09,Titulos de Deuda en Peso Argentina,70
+e,Bono del Tesoro Nacional TMG27,Soberano,Tesoro Nacional,ARS,1.98,615770678,1.91,0.07,Titulos de Deuda en Peso Argentina,67
+e,ON Banco Nacion Argentina Clase 6,ON,Banco Nacion Argentina,ARS,1.73,538021855,1.68,0.05,Titulos de Deuda en Peso Argentina,13
+e,Letra Prov Bs As PBA28,Subsoberano,Prov. Buenos Aires,ARS,1.11,345204774,1.07,0.04,Titulos de Deuda en Peso Argentina,28
+e,ON GEMSA Clase 30,ON,GEMSA,ARS,0.19,59089105,0.19,0,Titulos de Deuda en Peso Argentina,1
+b,Bono del Tesoro 2.5% 2031,5.57,Soberano,,,,,,,
+b,FCI MAF Money Market - Clase B,1.08,FCI,,,,,,,
+b,Bono Boncer TZX28,0.31,Soberano,,,,,,,
+p,Delta Ahorro Plus,Delta,T+1,43.6707,0.6279,8,,,,
+p,Mills M1000 Balanceado Pesos,Mills Capital,RM y Otros ARS,40.4934,0.584,7,,,,
+p,Dracma Renta Ahorro,Dracma,RF ARS Disc,39.5425,0.6749,6,,,,
+p,Allaria Estructurado,Allaria,RF ARS Disc,38.9354,0.6549,5,,,,
+p,Toronto Trust Renta Fija,Investis,T+1,38.8485,0.6824,10,,,,
+p,Bull Market Ahorro Balanceado II,Bull Market,RF MULT Disc,38.7241,0.4704,9,,,,
+p,Bull Market Ahorro Balanceado III,Bull Market,RF ARS CER,37.2728,0.5577,3,,,,
+p,Adcap Balance Multiactivo,Adcap,RF ARS Disc,37.0075,0.6061,4,,,,

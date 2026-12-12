@@ -1,0 +1,78 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,IAM Renta Balanceada,,,,,,,,
+m,gerente,Industrial Asset Management S.G.F.C.I.S.A.,,,,,,,,
+m,depositaria,Banco Industrial S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF USD Linked,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-27,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-20,,,,,,,,
+m,pn,16767831189,,,,,,,,
+m,aum_planilla,16767831189,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-12 07:48,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/81670,,,,,,,,
+m,n_especies,23,,,,,,,,
+m,activos_pn,100.82,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0,,,,,,,,
+m,top1,31.45,,,,,,,,
+m,top5,70.58,,,,,,,,
+m,top10,88.91,,,,,,,,
+m,hhi_especies,1495.5315,,,,,,,,
+m,n_emisores,12,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,66.81,,,,,,,,
+m,hhi_emisores,4584.2829,,,,,,,,
+m,sin_emisor_pct,3.36,,,,,,,,
+t,Soberano,66.81,5,,,,,,,
+t,ON,25.86,10,,,,,,,
+t,Pagaré,3.36,6,,,,,,,
+t,Fideicomiso financiero,2.84,1,,,,,,,
+t,FCI,1.96,1,,,,,,,
+c,ARS,92.67,,,,,,,,
+c,sin dato,4.8,,,,,,,,
+c,USD,3.36,,,,,,,,
+r,Disponibilidades,,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,92.65,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,3.37,,,,,,,,
+r,Certificados de Participacion Argentina,4.8,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.82,,,,,,,,
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,31.45,5273482909,30.89,0.56,Titulos de Deuda en Peso Argentina,246
+e,Bono Boncer TZX28,Soberano,Tesoro Nacional,ARS,14.14,2370971330,15.76,-1.62,Titulos de Deuda en Peso Argentina,126
+e,Bono Bocon 2029 PR17,Soberano,Tesoro Nacional,ARS,9.83,1648277806,9.56,0.27,Titulos de Deuda en Peso Argentina,15
+e,Bono Boncer 2027 TZXM7,Soberano,Tesoro Nacional,ARS,9.33,1564438650,9.06,0.27,Titulos de Deuda en Peso Argentina,178
+e,ON Oldelval Clase 5,ON,Oldelval,ARS,5.83,977564558,5.76,0.07,Titulos de Deuda en Peso Argentina,33
+e,ON BBVA Frances Cl 44,ON,BBVA Frances,ARS,4.97,833361210,4.9,0.07,Titulos de Deuda en Peso Argentina,25
+e,ON Telecom C12 TLCDO,ON,Telecom,ARS,4.77,799825548,4.56,0.21,Titulos de Deuda en Peso Argentina,29
+e,ON PCR Clase K,ON,PCR,ARS,3.69,618732971,3.54,0.15,Titulos de Deuda en Peso Argentina,26
+e,FF Mercado Credito 56 CA,Fideicomiso financiero,Mercado Credito,,2.84,476206406,2.79,0.05,Certificados de Participacion Argentina,49
+e,Bono Boncer TZXS8,Soberano,Tesoro Nacional,ARS,2.06,345417322,1.99,0.07,Titulos de Deuda en Peso Argentina,71
+e,FCI MAF Money Market - Clase B,FCI,MAF Money Market,,1.96,328649491,4.32,-2.36,Certificados de Participacion Argentina,55
+e,ON Tarj Naranja C68 S2,ON,Tarj Naranja,ARS,1.76,295113829,1.77,-0.01,Titulos de Deuda en Peso Argentina,11
+e,ON Havanna S1,ON,Havanna,ARS,1.48,248163902,1.45,0.03,Titulos de Deuda en Peso Argentina,7
+e,Pagare #UPO220570001,Pagaré,,USD,1.39,233072854,1.33,0.06,Titulos de Deuda en Dolar Estadounidense,1
+e,ON CGC C 39,ON,CGC,ARS,1.26,211274673,1.21,0.05,Titulos de Deuda en Peso Argentina,34
+e,ON Petroqui C Rivadavia PQCOO,ON,Petroqui C Rivadavia PQCOO,ARS,0.99,166001529,0.94,0.05,Titulos de Deuda en Peso Argentina,14
+e,Pagare #UAR271160003,Pagaré,,USD,0.84,140849782,0.81,0.03,Titulos de Deuda en Dolar Estadounidense,1
+e,ON Inversora Juramento C6 JNC6O,ON,Inversora Juramento,ARS,0.66,110667686,0.65,0.01,Titulos de Deuda en Peso Argentina,11
+e,Pagare #UAV100470002,Pagaré,,USD,0.56,93899855,0.54,0.02,Titulos de Deuda en Dolar Estadounidense,1
+e,ON Oldelval Clase 3,ON,Oldelval,ARS,0.45,75455240,0.43,0.02,Titulos de Deuda en Peso Argentina,40
+e,Pagare #UPO120470001,Pagaré,,USD,0.37,62040975,0.36,0.01,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UPO171260001,Pagaré,,USD,0.1,16767831,0.1,0,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UPO150470001,Pagaré,,USD,0.1,16767831,0.1,0,Titulos de Deuda en Dolar Estadounidense,1
+p,Allaria Diversificado,Allaria,RM y Otros ARS,43.3418,0.6936,3,,,,
+p,Consultatio Retorno Total,Consultatio,RM y Otros ARS,42.0474,0.65,2,,,,
+p,Allaria Dinámico IV,Allaria,RM y Otros ARS,39.6017,0.7141,2,,,,
+p,Galileo Estrategia,Delta,RF ARS Disc,39.3428,0.6603,2,,,,
+p,SBS Capital Plus,SBS,RF USD Linked,38.9417,0.6611,3,,,,
+p,Lombard Renta Fija,Patagonia,RF USD Linked,38.771,0.6545,3,,,,
+p,1810 Renta Fija Argentina,Proahorro,RF MULT Disc,38.2893,0.6937,2,,,,
+p,BAVSA Renta Balanceado XI,BAVSA,RV ARG Otros,37.7832,0.5703,2,,,,

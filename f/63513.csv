@@ -1,0 +1,74 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,IAM Renta Variable,,,,,,,,
+m,gerente,Industrial Asset Management S.G.F.C.I.S.A.,,,,,,,,
+m,depositaria,Banco Industrial S.A.,,,,,,,,
+m,clasificacion,Renta Variable,,,,,,,,
+m,subtipo,RV ARG Rofex 20,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-20,,,,,,,,
+m,dias,22,,,,,,,,
+m,fecha_anterior,2026-11-05,,,,,,,,
+m,pn,2522570460,,,,,,,,
+m,aum_planilla,2522570460,,,,,,,,
+m,dif_pn_aum,-0,,,,,,,,
+m,relevado,2026-12-02 20:06,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63513,,,,,,,,
+m,n_especies,22,,,,,,,,
+m,activos_pn,100.51,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.01,,,,,,,,
+m,top1,26.75,,,,,,,,
+m,top5,69.68,,,,,,,,
+m,top10,86.41,,,,,,,,
+m,hhi_especies,1295.567,,,,,,,,
+m,n_emisores,22,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,26.75,,,,,,,,
+m,hhi_emisores,1295.567,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Acción,72.96,20,,,,,,,
+t,Soberano,26.75,1,,,,,,,
+t,FCI,0.79,1,,,,,,,
+c,ARS,99.71,,,,,,,,
+c,sin dato,0.79,,,,,,,,
+r,Disponibilidades,0.01,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,26.75,,,,,,,,
+r,Participaciones Accionarias Argentina,72.96,,,,,,,,
+r,Certificados de Participacion Argentina,0.79,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.51,,,,,,,,
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,26.75,674787598,26.11,0.64,Titulos de Deuda en Peso Argentina,246
+e,YPF S.A.,Acción,YPF,ARS,13.98,352655350,14.83,-0.85,Participaciones Accionarias Argentina,125
+e,Grupo Financiero Galicia S.A.,Acción,Grupo Financiero Galicia,ARS,12.31,310528424,12.91,-0.6,Participaciones Accionarias Argentina,117
+e,Pampa Energia S.A.,Acción,Pampa Energia,ARS,11.26,284041434,10.55,0.71,Participaciones Accionarias Argentina,126
+e,Banco Macro S.A.,Acción,Banco Macro,ARS,5.38,135714291,5.62,-0.24,Participaciones Accionarias Argentina,91
+e,Central Puerto S.A.,Acción,Central Puerto,ARS,4.07,102668618,3.66,0.41,Participaciones Accionarias Argentina,101
+e,Transportadora Gas del Sur S.A.,Acción,Transportadora Gas del Sur,ARS,3.94,99389276,3.93,0.01,Participaciones Accionarias Argentina,102
+e,BBVA Argentina S.A.,Acción,BBVA Argentina,ARS,3.03,76433885,3.3,-0.27,Participaciones Accionarias Argentina,83
+e,Ternium Argentina S.A.,Acción,Ternium Argentina,ARS,2.89,72902286,2.76,0.13,Participaciones Accionarias Argentina,83
+e,Bolsas y Mercados Argentinos S.A.,Acción,Bolsas y Mercados Argentinos,ARS,2.8,70631973,2.65,0.15,Participaciones Accionarias Argentina,74
+e,Loma Negra S.A.,Acción,Loma Negra,ARS,2.22,56001064,2.19,0.03,Participaciones Accionarias Argentina,81
+e,Aluar Aluminio Argentino S.A.I.C.,Acción,Aluar Aluminio Argentino S.A.I.C,ARS,1.82,45910782,1.58,0.24,Participaciones Accionarias Argentina,55
+e,Banco de Valores S.A.,Acción,Banco de Valores,ARS,1.66,41874670,1.6,0.06,Participaciones Accionarias Argentina,32
+e,Grupo Supervielle S.A.,Acción,Grupo Supervielle,ARS,1.47,37081786,1.65,-0.18,Participaciones Accionarias Argentina,59
+e,Telecom Argentina S.A.,Acción,Telecom Argentina,ARS,1.28,32288902,1.2,0.08,Participaciones Accionarias Argentina,41
+e,Transener S.A.,Acción,Transener,ARS,1.22,30775360,1.12,0.1,Participaciones Accionarias Argentina,83
+e,Distribuidora de Gas del Centro S.A.,Acción,Distribuidora de Gas del Centro,ARS,1.12,28252789,1.08,0.04,Participaciones Accionarias Argentina,77
+e,Metrogas S.A.,Acción,Metrogas,ARS,0.89,22450877,1.02,-0.13,Participaciones Accionarias Argentina,54
+e,FCI MAF Money Market - Clase B,FCI,MAF Money Market,,0.79,19928307,1.22,-0.43,Certificados de Participacion Argentina,55
+e,Transportadora de Gas del Norte S.A.,Acción,Transportadora de Gas del Norte,ARS,0.59,14883166,0.61,-0.02,Participaciones Accionarias Argentina,73
+e,Sociedad Comercial del Plata S.A.,Acción,Sociedad Comercial del Plata,ARS,0.54,13621880,0.57,-0.03,Participaciones Accionarias Argentina,28
+e,Edenor S.A.,Acción,Edenor,ARS,0.49,12360595,0.53,-0.04,Participaciones Accionarias Argentina,47
+p,Argenfunds Renta Variable,Argenfunds,RV ARG Rofex 20,72.597,0.6678,20,,,,
+p,Champaquí Renta Variable,Bancor,RV ARG Rofex 20,72.597,0.6668,20,,,,
+p,MP Empresas Argentinas,Mercado Pago,RV ARG Rofex 20,72.597,0.6648,20,,,,
+p,Alpha Acciones,ICBC,RV ARG Merval,72.127,0.6537,20,,,,
+p,MEGAQM Acciones,MegaQM,RV ARG Rofex 20,72.0155,0.6645,21,,,,
+p,Max Acciones Argentinas,Max Capital,RV ARG Merval,71.2749,0.6526,19,,,,
+p,Crecer Acciones,Ciudad,RV ARG Merval,70.7105,0.6395,18,,,,
+p,Allaria Acciones,Allaria,RV ARG Merval,70.6873,0.6653,20,,,,

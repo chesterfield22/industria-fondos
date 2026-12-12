@@ -1,0 +1,76 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,GMC Retorno Total VI,,,,,,,,
+m,gerente,GMC Asset Management S.A.U.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,RM y Otros ARS,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-27,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-20,,,,,,,,
+m,pn,51739202701,,,,,,,,
+m,aum_planilla,51739202701,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-12 07:48,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/88351,,,,,,,,
+m,n_especies,24,,,,,,,,
+m,activos_pn,55.48,,,,,,,,
+m,pasivos_cnv,44.52,,,,,,,,
+m,liquidez,0,,,,,,,,
+m,top1,8.79,,,,,,,,
+m,top5,29.61,,,,,,,,
+m,top10,41.35,,,,,,,,
+m,hhi_especies,248.3565,,,,,,,,
+m,n_emisores,14,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,36.11,,,,,,,,
+m,hhi_emisores,1349.8555,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,36.11,8,,,,,,,
+t,ON,18.58,14,,,,,,,
+t,FCI,0.8,2,,,,,,,
+c,ARS,54.69,,,,,,,,
+c,sin dato,0.8,,,,,,,,
+r,Disponibilidades,,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,54.68,,,,,,,,
+r,Certificados de Participacion Argentina,0.8,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,44.52,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),-44.52,,,,,,,,
+e,Bono del Tesoro Nacional TML27,Soberano,Tesoro Nacional,ARS,8.79,4547875917,8.79,0,Titulos de Deuda en Peso Argentina,130
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,8.67,4485788874,8.78,-0.11,Titulos de Deuda en Peso Argentina,246
+e,Letra Tamar TEM TMF27,Soberano,Tesoro Nacional,ARS,4.71,2436916447,4.7,0.01,Titulos de Deuda en Peso Argentina,156
+e,Bono del Tesoro Nacional T15E7,Soberano,Tesoro Nacional,ARS,4.29,2219611796,4.27,0.02,Titulos de Deuda en Peso Argentina,132
+e,ON Banco Nacion Argentina Clase 1,ON,Banco Nacion Argentina,ARS,3.15,1629784885,3.14,0.01,Titulos de Deuda en Peso Argentina,61
+e,Bono del Tesoro Nacional T31Y7,Soberano,Tesoro Nacional,ARS,2.89,1495262958,2.88,0.01,Titulos de Deuda en Peso Argentina,70
+e,Bono del Tesoro Nacional TMG28,Soberano,Tesoro Nacional,ARS,2.52,1303827908,2.51,0.01,Titulos de Deuda en Peso Argentina,55
+e,Bono del Tesoro Nacional TY30P,Soberano,Tesoro Nacional,ARS,2.25,1164132061,2.57,-0.32,Titulos de Deuda en Peso Argentina,36
+e,ON Payway C1,ON,Payway,ARS,2.09,1081349336,2.09,0,Titulos de Deuda en Peso Argentina,20
+e,Letra Tesoro Nac T30A7,Soberano,Tesoro Nacional,ARS,1.99,1029610134,1.99,0,Titulos de Deuda en Peso Argentina,109
+e,ON Banco Prov Clase 7,ON,Banco Provincia,ARS,1.94,1003740532,1.93,0.01,Titulos de Deuda en Peso Argentina,16
+e,ON Arcor C8,ON,Arcor,ARS,1.82,941653489,1.81,0.01,Titulos de Deuda en Peso Argentina,22
+e,ON Banco Prov Clase 6,ON,Banco Provincia,ARS,1.48,765740200,1.48,0,Titulos de Deuda en Peso Argentina,42
+e,ON ICBC Clase 5 110327,ON,ICBC,ARS,1.03,532913788,1.02,0.01,Titulos de Deuda en Peso Argentina,36
+e,ON Edesa Clase 3,ON,Edesa,ARS,1.01,522565947,1.01,0,Titulos de Deuda en Peso Argentina,21
+e,ON Gpat Cia. Financ. 39 A,ON,Gpat Cia. Financ,ARS,1.01,522565947,1,0.01,Titulos de Deuda en Peso Argentina,17
+e,ON Rombo Cia Fciera S69,ON,Rombo Cia Fciera,ARS,1.01,522565947,1.01,0,Titulos de Deuda en Peso Argentina,15
+e,ON Bco Serv Transac C27,ON,Banco Serv Transac,ARS,1,517392027,1,0,Titulos de Deuda en Peso Argentina,12
+e,ON Arcor C6,ON,Arcor,ARS,0.97,501870266,0.96,0.01,Titulos de Deuda en Peso Argentina,31
+e,ON Tarj Naranja C67 S1,ON,Tarj Naranja,ARS,0.97,501870266,0.96,0.01,Titulos de Deuda en Peso Argentina,40
+e,ON Banco Nacion Argentina Clase 4,ON,Banco Nacion Argentina,ARS,0.8,413913622,0.8,0,Titulos de Deuda en Peso Argentina,23
+e,FCI Zofingen Pesos Ya - Clase A,FCI,Zofingen Pesos Ya,,0.41,212130731,0.29,0.12,Certificados de Participacion Argentina,16
+e,FCI Adcap Ahorro Pesos - Clase I,FCI,Adcap Ahorro Pesos,,0.39,201782891,,0.39,Certificados de Participacion Argentina,48
+e,ON Grupo ST C18,ON,Grupo ST,ARS,0.3,155217608,0.3,0,Titulos de Deuda en Peso Argentina,14
+b,FCI ST Zero - Clase C,0.36,FCI,,,,,,,
+p,Allaria Estrategico,Allaria,RM y Otros ARS,45.1613,0.8033,4,,,,
+p,Allaria Estructurado,Allaria,RF ARS Disc,43.7084,0.7199,4,,,,
+p,Novus Gestion,Novus,RF ARS Disc,40.656,0.8104,4,,,,
+p,Bull Market Ahorro Balanceado III,Bull Market,RF ARS CER,40.0613,0.7142,4,,,,
+p,Ciclo Nova Balanceado,Ciclo Nova,RM y Otros ARS,38.8887,0.5661,5,,,,
+p,Toronto Trust Estrategico,Investis,RF ARS Disc,36.6255,0.5194,3,,,,
+p,Adcap Balanceado X,Adcap,RF ARS Disc,36.377,0.6553,12,,,,
+p,Valiant Renta Fija Balanceado VI,Valiant,RF ARS Lecap,36.1251,0.6111,3,,,,

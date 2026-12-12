@@ -1,0 +1,75 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,IAM Estrategia,,,,,,,,
+m,gerente,Industrial Asset Management S.G.F.C.I.S.A.,,,,,,,,
+m,depositaria,Banco Industrial S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF USD GL Inc ARG,,,,,,,,
+m,moneda_fondo,Dolar Estadounidense,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-27,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-20,,,,,,,,
+m,pn,20810351,,,,,,,,
+m,aum_planilla,20810351,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-12 07:48,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63933,,,,,,,,
+m,n_especies,19,,,,,,,,
+m,activos_pn,87.17,,,,,,,,
+m,pasivos_cnv,12.83,,,,,,,,
+m,liquidez,4.34,,,,,,,,
+m,top1,11.73,,,,,,,,
+m,top5,38.9,,,,,,,,
+m,top10,61.92,,,,,,,,
+m,hhi_especies,529.9734,,,,,,,,
+m,n_emisores,16,,,,,,,,
+m,emisor_top,Chile (soberano),,,,,,,,
+m,emisor_top_pct,13.6,,,,,,,,
+m,hhi_emisores,683.3976,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano exterior,34.87,5,,,,,,,
+t,Corporativo exterior,34.16,8,,,,,,,
+t,Soberano,6.1,1,,,,,,,
+t,ON,4.57,1,,,,,,,
+t,Caución,4.32,1,,,,,,,
+t,FCI,3.12,3,,,,,,,
+c,USD,86.17,,,,,,,,
+c,sin dato,0.97,,,,,,,,
+r,Disponibilidades,0.02,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,79.71,,,,,,,,
+r,Operaciones a Plazo en Dolar Estadounidense,4.32,,,,,,,,
+r,Certificados de Participacion Argentina,3.12,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,12.83,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),-12.83,,,,,,,,
+e,US Treasury Bill 311226,Soberano exterior,Tesoro EE.UU.,USD,11.73,2441054,11.77,-0.04,Titulos de Deuda en Dolar Estadounidense,2
+e,BC Brasil 110630,Soberano exterior,Brasil (soberano),USD,9.54,1985307,9.43,0.11,Titulos de Deuda en Dolar Estadounidense,9
+e,BC Codelco 300929,Corporativo exterior,Codelco,USD,6.75,1404699,6.77,-0.02,Titulos de Deuda en Dolar Estadounidense,9
+e,Bono del Tesoro Nacional T31Y7,Soberano,Tesoro Nacional,USD,6.1,1269431,6.02,0.08,Titulos de Deuda en Dolar Estadounidense,70
+e,BC Cencosud 5.95%,Corporativo exterior,Cencosud,USD,4.78,994734.7639,4.93,-0.15,Titulos de Deuda en Dolar Estadounidense,16
+e,BC Banco Do Brasil 2029,Corporativo exterior,Banco Do Brasil,USD,4.75,988491.6587,4.73,0.02,Titulos de Deuda en Dolar Estadounidense,15
+e,CL Rep Chile 28,Soberano exterior,Chile (soberano),USD,4.75,988491.6587,4.76,-0.01,Titulos de Deuda en Dolar Estadounidense,17
+e,CL Rep Chile 2031,Soberano exterior,Chile (soberano),USD,4.63,963519.2379,4.62,0.01,Titulos de Deuda en Dolar Estadounidense,1
+e,ON Vista Energy 31,ON,Vista Energy,USD,4.57,951033.0274,4.67,-0.1,Titulos de Deuda en Dolar Estadounidense,11
+e,Caucion Colocadora U$S BYMA,Caución,Caución BYMA,USD,4.32,899007.1507,,4.32,Operaciones a Plazo en Dolar Estadounidense,29
+e,BC Falabella 150132,Corporativo exterior,Falabella,USD,4.3,894845.0805,4.29,0.01,Titulos de Deuda en Dolar Estadounidense,8
+e,CL Rep Chile 2032,Soberano exterior,Chile (soberano),USD,4.22,878196.8,4.2,0.02,Titulos de Deuda en Dolar Estadounidense,1
+e,BC De Credito de Inversiones 2.875%,Corporativo exterior,De Credito de Inversiones,USD,4.21,876115.7649,4.25,-0.04,Titulos de Deuda en Dolar Estadounidense,2
+e,BC Falabella 2027,Corporativo exterior,Falabella,USD,3.52,732524.345,3.53,-0.01,Titulos de Deuda en Dolar Estadounidense,4
+e,BC Mercado Libre 2031,Corporativo exterior,Mercado Libre,USD,3.47,722119.1696,3.46,0.01,Titulos de Deuda en Dolar Estadounidense,5
+e,BC Bco Credito e Inv 2027,Corporativo exterior,Banco Credito e Inv,USD,2.38,495286.3469,2.39,-0.01,Titulos de Deuda en Dolar Estadounidense,17
+e,FCI Cocos Ahorro Dólares - Clase B,FCI,Cocos Ahorro Dólares,USD,2.14,445341.5052,2.15,-0.01,Certificados de Participacion Argentina,3
+e,FCI MAF Money Market - Clase B,FCI,MAF Money Market,,0.97,201860.4019,0.88,0.09,Certificados de Participacion Argentina,55
+e,FCI Megaqm Liquidez Dólar - Clase B,FCI,Megaqm Liquidez Dólar,USD,0.01,2081.0351,0.01,0,Certificados de Participacion Argentina,20
+b,US Treasury Bill 271126,12.54,Soberano exterior,,,,,,,
+p,IAM Performance Americas,BIND,RF USD GL Ex ARG,29.4493,0.3271,7,,,,
+p,Consultatio Income Fund,Consultatio,RF USD GL Ex ARG,22.7034,0.1957,7,,,,
+p,1822 Raices Renta Fija Internacional,Provinfondos,RF USD GL Ex ARG,20.8286,0.2687,4,,,,
+p,Stonex Global I,StoneX,RF USD GL Ex ARG,20.7353,0.2965,4,,,,
+p,Superfondo Renta Fija Dólares II,Santander,RF USD GL Ex ARG,17.1111,0.177,4,,,,
+p,Allaria Dólar Latam,Allaria,RF USD GL Ex ARG,15.8811,0.2038,4,,,,
+p,Alamerica Renta Fija Dolar Latam,Allaria,RF USD GL Ex ARG,15.871,0.2611,3,,,,
+p,Lombard Renta Fija en Dolares,Patagonia,RF USD GL Ex ARG,15.2177,0.1189,4,,,,

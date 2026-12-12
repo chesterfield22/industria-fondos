@@ -1,0 +1,80 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Ciclo Nova Renta Fija Dólar 2,,,,,,,,
+m,gerente,Ciclo Nova Asset Management S.A.,,,,,,,,
+m,depositaria,Banco Comafi S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF USD Disc,,,,,,,,
+m,moneda_fondo,Dolar Estadounidense,,,,,,,,
+m,region,Latinoamerica,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-20,,,,,,,,
+m,dias,22,,,,,,,,
+m,fecha_anterior,2026-11-05,,,,,,,,
+m,pn,3248379,,,,,,,,
+m,aum_planilla,3248379,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-02 20:06,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/86194,,,,,,,,
+m,n_especies,25,,,,,,,,
+m,activos_pn,106.46,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,13.45,,,,,,,,
+m,top1,18.47,,,,,,,,
+m,top5,51.99,,,,,,,,
+m,top10,77.82,,,,,,,,
+m,hhi_especies,859.4004,,,,,,,,
+m,n_emisores,12,,,,,,,,
+m,emisor_top,Allaria Dólar Ahorro,,,,,,,,
+m,emisor_top_pct,18.47,,,,,,,,
+m,hhi_emisores,819.5219,,,,,,,,
+m,sin_emisor_pct,20.57,,,,,,,,
+t,ON,53.98,10,,,,,,,
+t,Pagaré,20.57,13,,,,,,,
+t,FCI,18.47,1,,,,,,,
+t,Caución,13.1,1,,,,,,,
+c,USD,106.12,,,,,,,,
+r,Disponibilidades,0.35,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,74.54,,,,,,,,
+r,Operaciones a Plazo en Dolar Estadounidense,13.1,,,,,,,,
+r,Certificados de Participacion Argentina,18.47,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),6.46,,,,,,,,
+e,FCI Allaria Dólar Ahorro - Clase B,FCI,Allaria Dólar Ahorro,USD,18.47,599975.5773,,18.47,Certificados de Participacion Argentina,41
+e,Caucion Colocadora U$S Merval,Caución,Caución Merval,USD,13.1,425537.632,10.83,2.27,Operaciones a Plazo en Dolar Estadounidense,50
+e,ON Bco Serv Transac C26,ON,Banco Serv Transac,USD,7.77,252399.0382,13.27,-5.5,Titulos de Deuda en Dolar Estadounidense,8
+e,ON Camuzzi Gas C1 USD,ON,Camuzzi Gas,USD,6.33,205622.3825,10.82,-4.49,Titulos de Deuda en Dolar Estadounidense,13
+e,ON Edesa Clase 2,ON,Edesa,USD,6.32,205297.5446,10.8,-4.48,Titulos de Deuda en Dolar Estadounidense,4
+e,ON Minas Argentinas C1,ON,Minas Argentinas,USD,6.31,204972.7067,10.79,-4.48,Titulos de Deuda en Dolar Estadounidense,3
+e,ON Credicuotas Consumo S23,ON,Credicuotas Consumo,USD,5.35,173788.2695,,5.35,Titulos de Deuda en Dolar Estadounidense,7
+e,ON Sidersa Clase 1,ON,Sidersa,USD,4.76,154622.8342,8.13,-3.37,Titulos de Deuda en Dolar Estadounidense,4
+e,ON Mirgor Clase 4,ON,Mirgor,USD,4.71,152998.6448,,4.71,Titulos de Deuda en Dolar Estadounidense,9
+e,ON Arcor Clase 26,ON,Arcor,USD,4.7,152673.8069,8,-3.3,Titulos de Deuda en Dolar Estadounidense,17
+e,ON ICBC Clase 6 220527,ON,ICBC,USD,4.62,150075.1038,,4.62,Titulos de Deuda en Dolar Estadounidense,19
+e,ON Endanik S1,ON,Endanik,USD,3.11,101024.5829,5.31,-2.2,Titulos de Deuda en Dolar Estadounidense,2
+e,Pagare #UMV170570074,Pagaré,,USD,3.08,100050.0692,,3.08,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UMV270770026,Pagaré,,USD,2.87,93228.4736,,2.87,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UMO151170001,Pagaré,,USD,2.13,69190.4699,,2.13,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UGC150770003,Pagaré,,USD,2.12,68865.632,,2.12,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UMO311070002,Pagaré,,USD,1.57,50999.5483,,1.57,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UTD100970002,Pagaré,,USD,1.46,47426.3315,2.49,-1.03,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UFD311070002,Pagaré,,USD,1.44,46776.6557,,1.44,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UFD311070001,Pagaré,,USD,1.44,46776.6557,,1.44,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UCM131070001,Pagaré,,USD,1.3,42228.9253,,1.3,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UTD151070001,Pagaré,,USD,1.16,37681.1949,1.98,-0.82,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UMO151170002,Pagaré,,USD,0.71,23063.49,,0.71,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UMO311070001,Pagaré,,USD,0.71,23063.49,,0.71,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UCU290970001,Pagaré,,USD,0.58,18840.5974,0.99,-0.41,Titulos de Deuda en Dolar Estadounidense,1
+b,ON Banco Hipotecario C12,8.14,ON,,,,,,,
+b,FCI Toronto Trust Money Market Dólar - Clase B,5.27,FCI,,,,,,,
+b,Pagare #UIG061160001,2.63,Pagaré,,,,,,,
+p,BAVSA MG Alfa Renta Dolares Balanceado,BAVSA,RM y Otros USD,23.3698,0.4427,2,,,,
+p,Cocos Ahorro Dólares,Cocos,RF USD GL Inc ARG,21.8804,0.4009,3,,,,
+p,Champaquí Fondo Liquidez Dólar,Bancor,MM USD Clásico,18.8098,0.4037,2,,,,
+p,BAVSA Estrategia Dolar,BAVSA,RM y Otros ARS,17.4048,0.4739,1,,,,
+p,Valiant Money Market Dolares,Valiant,MM USD Clásico,16.139,0.2414,2,,,,
+p,BAVSA Renta Dólares,BAVSA,RF USD corp loc,16.0176,0.4504,2,,,,
+p,Chaco FCI Renta Fija Dólares,Chaco,RF USD corp loc,15.5446,0.3358,5,,,,
+p,Superfondo Renta Fija Dólares,Santander,RF USD GL Inc ARG,15.4925,0.3088,3,,,,

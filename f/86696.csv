@@ -1,0 +1,96 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Axis Estrategia 22,,,,,,,,
+m,gerente,Axis S.G.F.C.I.S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,RF ARS Disc,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-27,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-20,,,,,,,,
+m,pn,39371383624,,,,,,,,
+m,aum_planilla,39371383624,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-12 07:48,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/86696,,,,,,,,
+m,n_especies,36,,,,,,,,
+m,activos_pn,100.09,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0,,,,,,,,
+m,top1,15.42,,,,,,,,
+m,top5,60.47,,,,,,,,
+m,top10,80.59,,,,,,,,
+m,hhi_especies,859.1022,,,,,,,,
+m,n_emisores,17,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,55.43,,,,,,,,
+m,hhi_emisores,3084.3379,,,,,,,,
+m,sin_emisor_pct,34.25,,,,,,,,
+t,Soberano,55.43,15,,,,,,,
+t,Pagaré,34.25,3,,,,,,,
+t,ON,6.51,10,,,,,,,
+t,FCI,2.68,2,,,,,,,
+t,Acción,0.49,2,,,,,,,
+t,Fideicomiso financiero,0.47,3,,,,,,,
+t,Subsoberano,0.27,1,,,,,,,
+c,ARS,96.95,,,,,,,,
+c,sin dato,3.15,,,,,,,,
+r,Disponibilidades,,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,96.45,,,,,,,,
+r,Participaciones Accionarias Argentina,0.49,,,,,,,,
+r,Certificados de Participacion Argentina,3.15,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.09,,,,,,,,
+e,Letra Tamar TEM TMF27,Soberano,Tesoro Nacional,ARS,15.42,6071067355,15.45,-0.03,Titulos de Deuda en Peso Argentina,156
+e,Pagare #MAV110170024,Pagaré,,ARS,13.15,5177336947,13.15,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV090370006,Pagaré,,ARS,11.07,4358412167,11.07,0,Titulos de Deuda en Peso Argentina,1
+e,Bono del Tesoro Nacional T15E7,Soberano,Tesoro Nacional,ARS,10.8,4252109431,10.79,0.01,Titulos de Deuda en Peso Argentina,132
+e,Pagare #MAV230470008,Pagaré,,ARS,10.03,3948949778,10.03,0,Titulos de Deuda en Peso Argentina,1
+e,Bono Boncer TZXD6,Soberano,Tesoro Nacional,ARS,5.57,2192986068,5.57,0,Titulos de Deuda en Peso Argentina,163
+e,Boncer TZXY7,Soberano,Tesoro Nacional,ARS,4.44,1748089433,4.48,-0.04,Titulos de Deuda en Peso Argentina,84
+e,Bono Dual TXMD9,Soberano,Tesoro Nacional,ARS,3.8,1496112578,3.72,0.08,Titulos de Deuda en Peso Argentina,53
+e,Letra Tesoro Nac T30A7,Soberano,Tesoro Nacional,ARS,3.48,1370124150,3.48,0,Titulos de Deuda en Peso Argentina,109
+e,Bono Boncer TZXS7,Soberano,Tesoro Nacional,ARS,2.83,1114210157,2.82,0.01,Titulos de Deuda en Peso Argentina,155
+e,Bono Boncer TZXA7,Soberano,Tesoro Nacional,ARS,2.18,858296163,2.19,-0.01,Titulos de Deuda en Peso Argentina,20
+e,Bono Dual TXMD8,Soberano,Tesoro Nacional,ARS,1.88,740182012,1.88,0,Titulos de Deuda en Peso Argentina,63
+e,FCI Mercadolibre Cerrado De Créditos,FCI,Mercadolibre Cerrado De Créditos,,1.49,586633616,1.49,0,Certificados de Participacion Argentina,5
+e,ON Plaza Logistica C1 ZPC1O,ON,Plaza Logistica,ARS,1.48,582696478,1.48,0,Titulos de Deuda en Peso Argentina,9
+e,Bono del Tesoro Nacional TY30P,Soberano,Tesoro Nacional,ARS,1.35,531513679,1.35,0,Titulos de Deuda en Peso Argentina,36
+e,Bono Boncer TXMJ9,Soberano,Tesoro Nacional,ARS,1.22,480330880,1.2,0.02,Titulos de Deuda en Peso Argentina,49
+e,ON Volkswagen Financial Services C12,ON,Volkswagen Financial Services,ARS,1.21,476393742,1.21,0,Titulos de Deuda en Peso Argentina,15
+e,FCI MEGAQM Pesos - Clase B,FCI,MEGAQM Pesos,,1.19,468519465,0.15,1.04,Certificados de Participacion Argentina,97
+e,ON PSA Serie 35,ON,PSA,ARS,0.94,370091006,0.94,0,Titulos de Deuda en Peso Argentina,20
+e,Lecer X29E7,Soberano,Tesoro Nacional,ARS,0.89,350405314,,0.89,Titulos de Deuda en Peso Argentina,106
+e,ON P. Aconcagua Energia C18,ON,P. Aconcagua Energia,ARS,0.85,334656761,0.86,-0.01,Titulos de Deuda en Peso Argentina,8
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,0.68,267725409,0.69,-0.01,Titulos de Deuda en Peso Argentina,246
+e,Lelink D29E7,Soberano,Tesoro Nacional,ARS,0.62,244102578,,0.62,Titulos de Deuda en Peso Argentina,91
+e,ON P. Aconcagua Energia C20,ON,P. Aconcagua Energia,ARS,0.52,204731195,0.52,0,Titulos de Deuda en Peso Argentina,9
+e,ON PSA Serie 34,ON,PSA,ARS,0.51,200794056,0.51,0,Titulos de Deuda en Peso Argentina,7
+e,ON Lancioni S1,ON,Lancioni,ARS,0.4,157485534,0.4,0,Titulos de Deuda en Peso Argentina,16
+e,FF Provincia Leasing S 6A,Fideicomiso financiero,Provincia Leasing,,0.28,110239874,0.28,0,Certificados de Participacion Argentina,13
+e,Bono del Tesoro Nacional T31Y7,Soberano,Tesoro Nacional,ARS,0.27,106302736,0.27,0,Titulos de Deuda en Peso Argentina,70
+e,ON Rombo Cia Fciera S61,ON,Rombo Cia Fciera,ARS,0.27,106302736,0.27,0,Titulos de Deuda en Peso Argentina,14
+e,Bono Prov Mendoza TAMAR C2,Subsoberano,Prov. Mendoza TAMAR,ARS,0.27,106302736,0.27,0,Titulos de Deuda en Peso Argentina,24
+e,YPF S.A.,Acción,YPF,ARS,0.27,106302736,0.27,0,Participaciones Accionarias Argentina,125
+e,Pampa Energia S.A.,Acción,Pampa Energia,ARS,0.22,86617044,0.22,0,Participaciones Accionarias Argentina,126
+e,ON Latamly S1,ON,Latamly,ARS,0.2,78742767,0.2,0,Titulos de Deuda en Peso Argentina,14
+e,ON Toyota Clase 34,ON,Toyota,ARS,0.13,51182799,0.27,-0.14,Titulos de Deuda en Peso Argentina,22
+e,FF AySA S1,Fideicomiso financiero,AySA,,0.13,51182799,0.13,0,Certificados de Participacion Argentina,10
+e,FF Megabono 333 Clase A,Fideicomiso financiero,Megabono,,0.06,23622830,0.09,-0.03,Certificados de Participacion Argentina,14
+b,ON Bco Provincia Cl 4,1.23,ON,,,,,,,
+b,ON ICBC Clase 4 281126,0.95,ON,,,,,,,
+b,FF Megabono Crédito 328 Clase A,0.03,Fideicomiso financiero,,,,,,,
+b,FF Megabono 335 Clase A,0.02,Fideicomiso financiero,,,,,,,
+p,Galileo Renta,Delta,RM y Otros ARS,33.5719,0.4106,6,,,,
+p,BAVSA Global III,BAVSA,RF MULT Disc,28.3798,0.3512,5,,,,
+p,MEGAQM Acciones Latam,MegaQM,T+1,27.2827,0.4352,4,,,,
+p,Argenfunds Renta Mixta,Argenfunds,RF ARS Lecap,27.0992,0.3984,3,,,,
+p,Novus Liquidez Plus,Novus,T+1,26.9362,0.4294,4,,,,
+p,Argenfunds Financiamiento Pesos II,Argenfunds,INFRA,26.1938,0.4902,2,,,,
+p,Fima Balanceado,Galicia,RF MULT Disc,25.8341,0.4365,6,,,,
+p,First Renta Mixta VIII,First Cap Mkts,RF MULT Disc,24.6841,0.3242,6,,,,

@@ -1,0 +1,68 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Allaria Principal,,,,,,,,
+m,gerente,Allaria Fondos Administrados S.G.F.C.I.S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF ARS Disc,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-27,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-20,,,,,,,,
+m,pn,71238209934,,,,,,,,
+m,aum_planilla,71238209934,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-12 07:48,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/82400,,,,,,,,
+m,n_especies,17,,,,,,,,
+m,activos_pn,100.05,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0,,,,,,,,
+m,top1,19.48,,,,,,,,
+m,top5,49.41,,,,,,,,
+m,top10,81.21,,,,,,,,
+m,hhi_especies,871.8525,,,,,,,,
+m,n_emisores,1,,,,,,,,
+m,emisor_top,Adcap Ahorro Pesos,,,,,,,,
+m,emisor_top_pct,0.1,,,,,,,,
+m,hhi_emisores,0.01,,,,,,,,
+m,sin_emisor_pct,99.93,,,,,,,,
+t,Cheque,99.93,16,,,,,,,
+t,FCI,0.1,1,,,,,,,
+c,ARS,99.93,,,,,,,,
+c,sin dato,0.1,,,,,,,,
+r,Disponibilidades,,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,99.95,,,,,,,,
+r,Certificados de Participacion Argentina,0.1,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.05,,,,,,,,
+e,Cheque #MAV250270040,Cheque,,ARS,19.48,13877203295,26.53,-7.05,Titulos de Deuda en Peso Argentina,1
+e,Cheque #MAV030270034,Cheque,,ARS,7.95,5663437690,10.83,-2.88,Titulos de Deuda en Peso Argentina,1
+e,Cheque #MAV101260016,Cheque,,ARS,7.88,5613570943,10.72,-2.84,Titulos de Deuda en Peso Argentina,1
+e,Cheque #MAV250270044,Cheque,,ARS,7.05,5022293800,,7.05,Titulos de Deuda en Peso Argentina,1
+e,Cheque #MAV250270045,Cheque,,ARS,7.05,5022293800,,7.05,Titulos de Deuda en Peso Argentina,1
+e,Cheque #MAV250270043,Cheque,,ARS,7.05,5022293800,,7.05,Titulos de Deuda en Peso Argentina,1
+e,Cheque #MAV200170039,Cheque,,ARS,6.37,4537873973,8.68,-2.31,Titulos de Deuda en Peso Argentina,1
+e,Cheque #MAV200170038,Cheque,,ARS,6.37,4537873973,8.68,-2.31,Titulos de Deuda en Peso Argentina,1
+e,Cheque #MAV200170037,Cheque,,ARS,6.37,4537873973,8.68,-2.31,Titulos de Deuda en Peso Argentina,1
+e,Cheque #MAV250270041,Cheque,,ARS,5.64,4017835040,7.68,-2.04,Titulos de Deuda en Peso Argentina,1
+e,Cheque #MAV250270042,Cheque,,ARS,5.29,3768501305,,5.29,Titulos de Deuda en Peso Argentina,1
+e,Cheque #MAV200170035,Cheque,,ARS,3.23,2300994181,4.4,-1.17,Titulos de Deuda en Peso Argentina,1
+e,Cheque #MAV030270035,Cheque,,ARS,2.56,1823698174,3.48,-0.92,Titulos de Deuda en Peso Argentina,1
+e,Cheque #MAV200170052,Cheque,,ARS,2.56,1823698174,,2.56,Titulos de Deuda en Peso Argentina,1
+e,Cheque #MAV041260016,Cheque,,ARS,2.54,1809450532,3.45,-0.91,Titulos de Deuda en Peso Argentina,1
+e,Cheque #MAV271160010,Cheque,,ARS,2.54,1809450532,3.46,-0.92,Titulos de Deuda en Peso Argentina,1
+e,FCI Adcap Ahorro Pesos - Clase C,FCI,Adcap Ahorro Pesos,,0.1,71238210,,0.1,Certificados de Participacion Argentina,21
+b,Cheque #MAV201160028,3.46,Cheque,,,,,,,
+p,Balanz Retorno Total,Balanz,RM y Otros ARS,0.1,0.0004,1,,,,
+p,Allaria Estructurado,Allaria,RF ARS Disc,0.1,0.0002,1,,,,
+p,Balanz Opportunity,Balanz,RF MULT Disc,0.1,0.0002,1,,,,
+p,Allaria Renta Mixta,Allaria,RM y Otros ARS,0.1,0.0002,1,,,,
+p,Allaria Agro,Allaria,RF MULT Disc,0.1,0.0002,1,,,,
+p,Allaria Ahorro Plus,Allaria,T+1,0.1,0.0002,1,,,,
+p,Balanz Capital Renta Fija,Balanz,RF USD Linked,0.1,0.0001,1,,,,
+p,Balanz Excalibur Regisseur,Balanz,RM y Otros ARS,0.1,0.0001,1,,,,

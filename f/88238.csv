@@ -1,0 +1,81 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Chimpay Retorno Total,,,,,,,,
+m,gerente,Chimpay S.A.,,,,,,,,
+m,depositaria,Banco Industrial S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RM y Otros ARS,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-27,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-20,,,,,,,,
+m,pn,24344790107,,,,,,,,
+m,aum_planilla,24344790107,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-12 07:48,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/88238,,,,,,,,
+m,n_especies,24,,,,,,,,
+m,activos_pn,100.02,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.21,,,,,,,,
+m,top1,15.91,,,,,,,,
+m,top5,54.55,,,,,,,,
+m,top10,77.6,,,,,,,,
+m,hhi_especies,791.9078,,,,,,,,
+m,n_emisores,19,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,26.8,,,,,,,,
+m,hhi_emisores,1326.627,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Acción,56.93,10,,,,,,,
+t,Soberano,26.8,4,,,,,,,
+t,Subsoberano,6.1,2,,,,,,,
+t,Cedear,5.87,4,,,,,,,
+t,ETF,2.43,1,,,,,,,
+t,FCI,1.37,1,,,,,,,
+t,ON,0.32,2,,,,,,,
+c,ARS,96.02,,,,,,,,
+c,sin dato,3.8,,,,,,,,
+r,Disponibilidades,0.21,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,33.21,,,,,,,,
+r,Participaciones Accionarias Argentina,62.96,,,,,,,,
+r,Participaciones Accionarias Luxemburgo,2.27,,,,,,,,
+r,Certificados de Participacion Argentina,1.37,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.02,,,,,,,,
+e,Grupo Financiero Galicia S.A.,Acción,Grupo Financiero Galicia,ARS,15.91,3873256106,15.11,0.8,Participaciones Accionarias Argentina,117
+e,Banco Macro S.A.,Acción,Banco Macro,ARS,11.65,2836168047,11.78,-0.13,Participaciones Accionarias Argentina,91
+e,BBVA Argentina S.A.,Acción,BBVA Argentina,ARS,9.49,2310320581,9.65,-0.16,Participaciones Accionarias Argentina,83
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,9.28,2259196522,9.7,-0.42,Titulos de Deuda en Peso Argentina,246
+e,Bono del Tesoro Nacional AO28,Soberano,Tesoro Nacional,ARS,8.22,2001141747,8.49,-0.27,Titulos de Deuda en Peso Argentina,74
+e,Bono Boncer TXMJ9,Soberano,Tesoro Nacional,ARS,6.04,1470425322,6.11,-0.07,Titulos de Deuda en Peso Argentina,49
+e,Grupo Supervielle S.A.,Acción,Grupo Supervielle,ARS,5.07,1234280858,4.8,0.27,Participaciones Accionarias Argentina,59
+e,Pampa Energia S.A.,Acción,Pampa Energia,ARS,4.8,1168549925,4.83,-0.03,Participaciones Accionarias Argentina,126
+e,Bono Prov Cordoba Clase 4,Subsoberano,Prov. Cordoba,ARS,3.88,944577856,4.01,-0.13,Titulos de Deuda en Peso Argentina,39
+e,Bonos Rep Argentina AL41,Soberano,Tesoro Nacional,ARS,3.26,793640157,3.27,-0.01,Titulos de Deuda en Peso Argentina,16
+e,Loma Negra S.A.,Acción,Loma Negra,ARS,3.19,776598804,3.06,0.13,Participaciones Accionarias Argentina,81
+e,Cedear Broadcom Inc,Cedear,Broadcom Inc,ARS,2.66,647571417,2.74,-0.08,Participaciones Accionarias Argentina,7
+e,Cedear iShares Silver Trust,ETF,Cedear iShares Silver Trust,,2.43,591578400,2.4,0.03,Participaciones Accionarias Argentina,5
+e,Cedear Corporacion America Airports,Cedear,Corporacion America Airports,ARS,2.27,552626735,2.34,-0.07,Participaciones Accionarias Luxemburgo,5
+e,Bono Prov Cordoba 2027 COY27,Subsoberano,Prov. Cordoba,ARS,2.22,540454340,3.12,-0.9,Titulos de Deuda en Peso Argentina,26
+e,Inversiones y Representaciones S.A. (IRSA),Acción,Inversiones y Representaciones S.A. (IRSA),ARS,2.13,518544029,2.07,0.06,Participaciones Accionarias Argentina,38
+e,Telecom Argentina S.A.,Acción,Telecom Argentina,ARS,2.02,491764760,1.96,0.06,Participaciones Accionarias Argentina,41
+e,Cresud S.A.,Acción,Cresud,ARS,1.86,452813096,1.79,0.07,Participaciones Accionarias Argentina,38
+e,FCI Adcap Ahorro Pesos - Clase I,FCI,Adcap Ahorro Pesos,,1.37,333523624,0.6,0.77,Certificados de Participacion Argentina,48
+e,Transener S.A.,Acción,Transener,ARS,0.81,197192800,0.7,0.11,Participaciones Accionarias Argentina,83
+e,Cedear Amazon,Cedear,Amazon,ARS,0.64,155806657,0.65,-0.01,Participaciones Accionarias Argentina,17
+e,Cedear Nvidia Corp.,Cedear,Nvidia Corp.,ARS,0.3,73034370,0.27,0.03,Participaciones Accionarias Argentina,18
+e,ON P. Aconcagua Energia C19,ON,P. Aconcagua Energia,ARS,0.2,48689580,0.2,0,Titulos de Deuda en Peso Argentina,53
+e,ON P. Aconcagua Energia C21,ON,P. Aconcagua Energia,ARS,0.12,29213748,0.11,0.01,Titulos de Deuda en Peso Argentina,63
+p,Chimpay Agresivo,Chimpay,RV ARG Merval,56.4431,0.7905,12,,,,
+p,1822 Raices Valores Negociables,Provinfondos,RV ARG Merval,47.4351,0.6336,9,,,,
+p,Chimpay Pesos Moderado,Chimpay,RM y Otros ARS,44.9958,0.5786,14,,,,
+p,Novus Renta Mixta,Novus,RM y Otros ARS,44.6996,0.682,6,,,,
+p,Novus Renta Variable,Novus,RV ARG Merval,43.0492,0.5951,10,,,,
+p,Julio A. Roca Valores Negociables,Tutelar,RV ARG Otros,42.1227,0.55,6,,,,
+p,Premier Renta Variable,Supervielle,RV ARG Merval,42.067,0.5606,8,,,,
+p,Bull Market Acciones Argentinas,Bull Market,RV ARG Merval,41.8973,0.5937,10,,,,

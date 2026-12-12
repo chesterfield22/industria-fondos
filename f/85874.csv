@@ -1,0 +1,75 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Novus Performance,,,,,,,,
+m,gerente,Novus Asset Management S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,RF MULT Disc,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-27,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-20,,,,,,,,
+m,pn,38297030901,,,,,,,,
+m,aum_planilla,38297030901,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-12 07:48,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/85874,,,,,,,,
+m,n_especies,19,,,,,,,,
+m,activos_pn,102.52,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.08,,,,,,,,
+m,top1,21.89,,,,,,,,
+m,top5,81.31,,,,,,,,
+m,top10,98.67,,,,,,,,
+m,hhi_especies,1537.5928,,,,,,,,
+m,n_emisores,9,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,84.99,,,,,,,,
+m,hhi_emisores,7392.4615,,,,,,,,
+m,sin_emisor_pct,0.53,,,,,,,,
+t,Soberano,84.99,10,,,,,,,
+t,Subsoberano,12.89,1,,,,,,,
+t,ON,2.47,5,,,,,,,
+t,Fideicomiso financiero,1.56,2,,,,,,,
+t,Pagaré,0.53,1,,,,,,,
+c,ARS,100.35,,,,,,,,
+c,sin dato,1.56,,,,,,,,
+c,USD,0.53,,,,,,,,
+r,Disponibilidades,0.08,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,100.35,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,0.53,,,,,,,,
+r,Certificados de Participacion Argentina,1.56,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),2.52,,,,,,,,
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,21.89,8383220064,22.74,-0.85,Titulos de Deuda en Peso Argentina,246
+e,Bono Boncer TZXS7,Soberano,Tesoro Nacional,ARS,19.06,7299414090,19.46,-0.4,Titulos de Deuda en Peso Argentina,155
+e,Bono Boncer TZXD7,Soberano,Tesoro Nacional,ARS,17.34,6640705158,17.74,-0.4,Titulos de Deuda en Peso Argentina,168
+e,Letra Prov Bs As PBA27,Subsoberano,Prov. Buenos Aires,ARS,12.89,4936487283,13.15,-0.26,Titulos de Deuda en Peso Argentina,37
+e,Bono Boncer TZXS8,Soberano,Tesoro Nacional,ARS,10.13,3879489230,10.37,-0.24,Titulos de Deuda en Peso Argentina,71
+e,Bono Boncer TZX28,Soberano,Tesoro Nacional,ARS,9.98,3822043684,10.19,-0.21,Titulos de Deuda en Peso Argentina,126
+e,Bono Boncer TZXD8,Soberano,Tesoro Nacional,ARS,4.62,1769322828,4.73,-0.11,Titulos de Deuda en Peso Argentina,20
+e,FF Creditech S8 CA,Fideicomiso financiero,Creditech,,1.04,398289121,1.07,-0.03,Certificados de Participacion Argentina,9
+e,Bono Cuasipar ARS CUAP,Soberano,Tesoro Nacional,ARS,0.9,344673278,0.93,-0.03,Titulos de Deuda en Peso Argentina,6
+e,ON Santander Rio S 32,ON,Santander Rio,ARS,0.82,314035653,0.84,-0.02,Titulos de Deuda en Peso Argentina,42
+e,ON Morixe C4,ON,Morixe,ARS,0.8,306376247,0.82,-0.02,Titulos de Deuda en Peso Argentina,10
+e,Bono Bocon 2029 PR17,Soberano,Tesoro Nacional,ARS,0.75,287227732,0.78,-0.03,Titulos de Deuda en Peso Argentina,15
+e,Pagare #UMV310570067,Pagaré,,USD,0.53,202974264,0.53,0,Titulos de Deuda en Dolar Estadounidense,1
+e,FF Mercado Credito 51 CA,Fideicomiso financiero,Mercado Credito,,0.52,199144561,0.53,-0.01,Certificados de Participacion Argentina,34
+e,ON Hector Bertone Mediano Impacto S1 C1,ON,Hector Bertone Mediano Impacto,ARS,0.42,160847530,0.43,-0.01,Titulos de Deuda en Peso Argentina,4
+e,ON PyME Sion Serie 2,ON,PyME Sion,ARS,0.41,157017827,0.42,-0.01,Titulos de Deuda en Peso Argentina,6
+e,Letra Tamar TEM M30A7,Soberano,Tesoro Nacional,ARS,0.29,111061390,0.29,0,Titulos de Deuda en Peso Argentina,103
+e,Lelink D30N6,Soberano,Tesoro Nacional,ARS,0.03,11489109,0.03,0,Titulos de Deuda en Peso Argentina,89
+e,ON Epec C2,ON,Epec,ARS,0.02,7659406,0.02,0,Titulos de Deuda en Peso Argentina,12
+b,Lelink D29E7,6.06,Soberano,,,,,,,
+p,IAM Renta Plus,BIND,T+1,60.0115,0.7617,7,,,,
+p,Novus Estrategia,Novus,RF ARS CER,57.5944,0.6854,7,,,,
+p,Consultatio One Ahorro,Consultatio,RF ARS CER,55.2603,0.7188,4,,,,
+p,Consultatio Tactico,Consultatio,RF MULT Disc,53.914,0.6898,4,,,,
+p,Galileo Renta Fija,Delta,RF MULT Disc,52.1458,0.724,4,,,,
+p,Superfondo Renta $,Santander,RF ARS Disc,52.0949,0.7199,4,,,,
+p,1810 Ahorros Activos,Proahorro,RF ARS CER,51.9275,0.6189,4,,,,
+p,SBS Patrimonio VIII,SBS,RF ARS Disc,51.7804,0.7232,4,,,,

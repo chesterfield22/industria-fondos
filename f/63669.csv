@@ -1,0 +1,72 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Delta Crecimiento Infraestructura,,,,,,,,
+m,gerente,Delta Asset Management S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,INFRA,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-20,,,,,,,,
+m,dias,22,,,,,,,,
+m,fecha_anterior,2026-11-05,,,,,,,,
+m,pn,5084463105,,,,,,,,
+m,aum_planilla,5084463105,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-02 20:06,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63669,,,,,,,,
+m,n_especies,19,,,,,,,,
+m,activos_pn,100.01,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.06,,,,,,,,
+m,top1,19.6,,,,,,,,
+m,top5,68.93,,,,,,,,
+m,top10,89.3,,,,,,,,
+m,hhi_especies,1151.4388,,,,,,,,
+m,n_emisores,18,,,,,,,,
+m,emisor_top,Vista Gas y Oil Arg,,,,,,,,
+m,emisor_top_pct,19.6,,,,,,,,
+m,hhi_emisores,1200.5396,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,ON,82.63,10,,,,,,,
+t,Fideicomiso financiero,5.8,3,,,,,,,
+t,Subsoberano,5.59,2,,,,,,,
+t,Soberano,3.35,1,,,,,,,
+t,FCI,2.59,3,,,,,,,
+c,ARS,91.57,,,,,,,,
+c,sin dato,8.39,,,,,,,,
+r,Disponibilidades,0.06,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,91.56,,,,,,,,
+r,Certificados de Participacion Argentina,8.39,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.01,,,,,,,,
+e,ON Vista Gas y Oil Arg C25,ON,Vista Gas y Oil Arg,ARS,19.6,996554769,19.49,0.11,Titulos de Deuda en Peso Argentina,19
+e,ON Telecom C14 TLCFO,ON,Telecom,ARS,15.68,797243815,15.59,0.09,Titulos de Deuda en Peso Argentina,23
+e,ON Oldelval Clase 2,ON,Oldelval,ARS,15.64,795210030,15.55,0.09,Titulos de Deuda en Peso Argentina,19
+e,ON Pan Amer. Energy C 13,ON,Pan Amer. Energy,ARS,9.59,487600012,9.54,0.05,Titulos de Deuda en Peso Argentina,12
+e,ON Genneia Clase 39,ON,Genneia,ARS,8.42,428111793,8.36,0.06,Titulos de Deuda en Peso Argentina,13
+e,ON CGC C 27,ON,CGC,ARS,7.28,370148914,7.22,0.06,Titulos de Deuda en Peso Argentina,3
+e,FF Sion Conecta Infraestructura Privada S1,Fideicomiso financiero,Sion Conecta Infraestructura Privada,,4.15,211005219,4.2,-0.05,Certificados de Participacion Argentina,14
+e,Boncer Mendoza C1,Soberano,Tesoro Nacional,ARS,3.35,170329514,3.44,-0.09,Titulos de Deuda en Peso Argentina,49
+e,Bono CABA 2028 BDC28,Subsoberano,Prov. CABA,ARS,2.84,144398752,,2.84,Titulos de Deuda en Peso Argentina,21
+e,Bono Prov Cordoba Clase 6,Subsoberano,Prov. Cordoba,ARS,2.75,139822735,2.79,-0.04,Titulos de Deuda en Peso Argentina,36
+e,ON Pan Amer. Energy C 17,ON,Pan Amer. Energy,ARS,2.56,130162255,2.55,0.01,Titulos de Deuda en Peso Argentina,15
+e,ON Pan American C26,ON,Pan American,ARS,2.03,103214601,2.02,0.01,Titulos de Deuda en Peso Argentina,40
+e,FF Proyecto VIDA CP,Fideicomiso financiero,Proyecto VIDA CP,,1.45,73724715,1.45,0,Certificados de Participacion Argentina,9
+e,ON Refi Pampa S3 B,ON,Refi Pampa,ARS,1.12,56945987,1.13,-0.01,Titulos de Deuda en Peso Argentina,11
+e,FCI Terrazas del Volcan Inmobiliario FCIC,FCI,Terrazas del Volcan Inmobiliario FCIC,,1,50844631,1.02,-0.02,Certificados de Participacion Argentina,5
+e,FCI Dracma FCIC Inmobiliario - Clase B,FCI,Dracma FCIC Inmobiliario,,0.92,46777061,0.93,-0.01,Certificados de Participacion Argentina,7
+e,ON P. Aconcagua Energia C21,ON,P. Aconcagua Energia,ARS,0.71,36099688,0.71,0,Titulos de Deuda en Peso Argentina,63
+e,FCI Gainvest Pesos - Clase B,FCI,Gainvest Pesos,,0.67,34065903,3.54,-2.87,Certificados de Participacion Argentina,35
+e,FF Nasa Clase 4,Fideicomiso financiero,Nasa,,0.2,10168926,0.3,-0.1,Certificados de Participacion Argentina,5
+p,Ciclo Nova Estructurado II,Ciclo Nova,RM y Otros ARS,36.2519,0.5328,5,,,,
+p,GSS Energia,Grupo SS,RF MULT Corp,33.741,0.5281,7,,,,
+p,Delta Gestion IX,Delta,RF USD Linked,25.1856,0.3688,8,,,,
+p,Chaco FCI Abierto Infraestructura,Chaco,INFRA,25.0137,0.2951,5,,,,
+p,Fima Cartera Sustentable FCI ASG,Galicia,ASG,24.1096,0.341,2,,,,
+p,Alpha Infraestructura,ICBC,INFRA,23.0303,0.3842,7,,,,
+p,GSS Cobertura,Grupo SS,RF USD Linked,19.8901,0.2343,3,,,,
+p,Consultatio Infraestructura,Consultatio,INFRA,15.9391,0.1794,5,,,,

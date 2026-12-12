@@ -1,0 +1,64 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Balanz Infraestructura,,,,,,,,
+m,gerente,Balanz S.G.F.C.I.S.A.U.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,INFRA,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-20,,,,,,,,
+m,dias,22,,,,,,,,
+m,fecha_anterior,2026-11-05,,,,,,,,
+m,pn,9429888807,,,,,,,,
+m,aum_planilla,9429888807,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-02 20:06,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/82411,,,,,,,,
+m,n_especies,13,,,,,,,,
+m,activos_pn,100.48,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.08,,,,,,,,
+m,top1,22.41,,,,,,,,
+m,top5,78.47,,,,,,,,
+m,top10,97.73,,,,,,,,
+m,hhi_especies,1477.1416,,,,,,,,
+m,n_emisores,12,,,,,,,,
+m,emisor_top,Prov. Santa Fe,,,,,,,,
+m,emisor_top_pct,22.41,,,,,,,,
+m,hhi_emisores,1491.2716,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,ON,76.36,11,,,,,,,
+t,Subsoberano,22.41,1,,,,,,,
+t,FCI,1.65,1,,,,,,,
+c,ARS,98.77,,,,,,,,
+c,sin dato,1.65,,,,,,,,
+r,Disponibilidades,0.08,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,98.75,,,,,,,,
+r,Certificados de Participacion Argentina,1.65,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.48,,,,,,,,
+e,Bono Prov Santa Fe 8.1% 111234,Subsoberano,Prov. Santa Fe,ARS,22.41,2113238082,21.85,0.56,Titulos de Deuda en Peso Argentina,35
+e,ON Vista Gas y Oil Arg C21,ON,Vista Gas y Oil Arg,ARS,19.31,1820911529,19.06,0.25,Titulos de Deuda en Peso Argentina,28
+e,ON Telecom C18 TLCJO,ON,Telecom,ARS,17.76,1674748252,18.25,-0.49,Titulos de Deuda en Peso Argentina,11
+e,ON YPF C 20,ON,YPF,ARS,12.15,1145731490,12.17,-0.02,Titulos de Deuda en Peso Argentina,6
+e,ON Pampa Energia C13,ON,Pampa Energia,ARS,6.84,645004394,6.85,-0.01,Titulos de Deuda en Peso Argentina,30
+e,ON Banco Nacion Argentina Clase 3,ON,Banco Nacion Argentina,ARS,6.45,608227828,6.52,-0.07,Titulos de Deuda en Peso Argentina,29
+e,ON Pan Amer. Energy C 13,ON,Pan Amer. Energy,ARS,4.71,444147763,4.72,-0.01,Titulos de Deuda en Peso Argentina,12
+e,ON Capex C4,ON,Capex,ARS,4.15,391340385,4.15,0,Titulos de Deuda en Peso Argentina,9
+e,ON Plaza Logistica C13,ON,Plaza Logistica,ARS,2.3,216887443,2.35,-0.05,Titulos de Deuda en Peso Argentina,3
+e,FCI Schroder Liquidez - Clase B,FCI,Schroder Liquidez,,1.65,155593165,1.76,-0.11,Certificados de Participacion Argentina,55
+e,ON Pan Amer. Energy C 12,ON,Pan Amer. Energy,ARS,1.5,141448332,1.42,0.08,Titulos de Deuda en Peso Argentina,33
+e,ON Pan American C26,ON,Pan American,ARS,0.95,89583944,0.95,0,Titulos de Deuda en Peso Argentina,40
+e,ON GEMSA 18,ON,GEMSA,ARS,0.24,22631733,0.24,0,Titulos de Deuda en Peso Argentina,9
+p,Balanz Desarrollo FCI Ab para Financ Infra y Econ Real,Balanz,INFRA,24.0621,0.4054,3,,,,
+p,Chaco FCI Abierto Infraestructura,Chaco,INFRA,22.06,0.3033,5,,,,
+p,Balanz Performance III,Balanz,RF MULT Corp,22.0392,0.2657,5,,,,
+p,Balanz Crecimiento FCI Ab para Financ Infra y Econ Real,Balanz,INFRA,20.6828,0.331,3,,,,
+p,SBS Tavelli Renta,SBS,RF MULT Disc,20.2524,0.2538,3,,,,
+p,Allaria Desarrollo e Infraestructura,Allaria,INFRA,17.6512,0.2257,3,,,,
+p,Desarrollo Argentino I FCI Abierto para el Fin. de la Infra. y la Econ. Real,Investis,INFRA,17.3716,0.2322,2,,,,
+p,IAM Renta Capital,BIND,T+1,16.6623,0.2299,3,,,,

@@ -1,0 +1,80 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Ciclo Nova Multiestrategia V,,,,,,,,
+m,gerente,Ciclo Nova Asset Management S.A.,,,,,,,,
+m,depositaria,Banco Comafi S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,RF ARS Disc,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-27,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-20,,,,,,,,
+m,pn,32376325462,,,,,,,,
+m,aum_planilla,32376325462,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-12 07:48,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/85385,,,,,,,,
+m,n_especies,19,,,,,,,,
+m,activos_pn,121.77,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.22,,,,,,,,
+m,top1,15.77,,,,,,,,
+m,top5,62.97,,,,,,,,
+m,top10,96.9,,,,,,,,
+m,hhi_especies,1168.1581,,,,,,,,
+m,n_emisores,8,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,55.66,,,,,,,,
+m,hhi_emisores,3487.8079,,,,,,,,
+m,sin_emisor_pct,23.64,,,,,,,,
+t,Soberano,55.66,5,,,,,,,
+t,Plazo fijo,22.07,2,,,,,,,
+t,Pagaré,15.47,5,,,,,,,
+t,ON,8.95,3,,,,,,,
+t,Cheque,8.17,2,,,,,,,
+t,FCI,7.1,1,,,,,,,
+t,Subsoberano,4.13,1,,,,,,,
+c,ARS,111.25,,,,,,,,
+c,sin dato,7.1,,,,,,,,
+c,USD,3.2,,,,,,,,
+r,Disponibilidades,0.22,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,89.19,,,,,,,,
+r,Operaciones a Plazo en Peso Argentina,22.07,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,3.19,,,,,,,,
+r,Certificados de Participacion Argentina,7.1,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),21.77,,,,,,,,
+e,Pzo Fi $ Bco BBVA,Plazo fijo,Banco BBVA,ARS,15.77,5105746525,12.94,2.83,Operaciones a Plazo en Peso Argentina,42
+e,Bono del Tesoro Nacional TZXO7,Soberano,Tesoro Nacional,ARS,14.74,4772270373,12.07,2.67,Titulos de Deuda en Peso Argentina,102
+e,Bono Boncer TZXD7,Soberano,Tesoro Nacional,ARS,14.45,4678379029,11.85,2.6,Titulos de Deuda en Peso Argentina,168
+e,Letra Tamar TEM TMF27,Soberano,Tesoro Nacional,ARS,9.16,2965671412,7.53,1.63,Titulos de Deuda en Peso Argentina,156
+e,Bono Boncer TZXS7,Soberano,Tesoro Nacional,ARS,8.85,2865304803,10.13,-1.28,Titulos de Deuda en Peso Argentina,155
+e,Bono Boncer TXMJ9,Soberano,Tesoro Nacional,ARS,8.46,2739037134,6.85,1.61,Titulos de Deuda en Peso Argentina,49
+e,FCI IAM Ahorro Pesos C B,FCI,IAM Ahorro Pesos C B,,7.1,2298719108,,7.1,Certificados de Participacion Argentina,9
+e,Pzo Fi $ Bco Bibank,Plazo fijo,Banco Bibank,ARS,6.3,2039708504,5.17,1.13,Operaciones a Plazo en Peso Argentina,16
+e,Pagare #MAV151260070,Pagaré,,ARS,6.1,1974955853,5.01,1.09,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV110101341,Cheque,,ARS,5.97,1932866630,4.9,1.07,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV130170021,Pagaré,,ARS,5.97,1932866630,4.9,1.07,Titulos de Deuda en Peso Argentina,1
+e,ON Toyota Clase 40,ON,Toyota,ARS,5.15,1667380761,4.23,0.92,Titulos de Deuda en Peso Argentina,5
+e,Letra Prov Rio Negro S1 031226,Subsoberano,Prov. Rio Negro,ARS,4.13,1337142242,3.39,0.74,Titulos de Deuda en Peso Argentina,14
+e,ON Rombo Cia Fciera S68,ON,Rombo Cia Fciera,ARS,2.2,712279160,1.81,0.39,Titulos de Deuda en Peso Argentina,3
+e,Cheque E *MAV301102935,Cheque,,ARS,2.2,712279160,1.81,0.39,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UMV290170025,Pagaré,,USD,1.71,553635165,1.38,0.33,Titulos de Deuda en Dolar Estadounidense,1
+e,ON Pyme Urbano Express Argentina S1,ON,Pyme Urbano Express Argentina,ARS,1.6,518021207,1.31,0.29,Titulos de Deuda en Peso Argentina,19
+e,Pagare #UMV301160114,Pagaré,,USD,1.49,482407249,1.2,0.29,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare *MAV221201481,Pagaré,,ARS,0.2,64752651,0.16,0.04,Titulos de Deuda en Peso Argentina,1
+b,Bono del Tesoro Nacional TMG28,13.83,Soberano,,,,,,,
+b,Bono del Tesoro 2.5% 2031,2.46,Soberano,,,,,,,
+b,FCI Argenfunds Liquidez - Clase B,0.14,FCI,,,,,,,
+p,Fundcorp Long Performance,CMF,RF ARS CER,37.5576,0.599,5,,,,
+p,Galileo Renta Fija,Delta,RF MULT Disc,34.6741,0.4521,4,,,,
+p,Allaria Patrimonio V,Allaria,RF ARS Disc,32.5663,0.5706,4,,,,
+p,MEGAQM Retorno Absoluto,MegaQM,RF ARS CER,32.1241,0.4972,4,,,,
+p,Consultatio Global,Consultatio,RF MULT Disc,31.2958,0.6056,3,,,,
+p,Consultatio Estrategico,Consultatio,RF MULT Disc,31.2958,0.5989,3,,,,
+p,Fima Renta Pesos,Galicia,RF ARS CER,31.2958,0.5989,3,,,,
+p,Consultatio Deuda Argentina,Consultatio,RF ARS CER,31.2958,0.5793,3,,,,

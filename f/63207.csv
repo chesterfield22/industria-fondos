@@ -1,0 +1,72 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Superfondo Renta Fija,,,,,,,,
+m,gerente,Santander Asset Management G.F.C.I.S.A.,,,,,,,,
+m,depositaria,Banco Santander Argentina S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF ARS CER,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-20,,,,,,,,
+m,dias,22,,,,,,,,
+m,fecha_anterior,2026-11-05,,,,,,,,
+m,pn,594088635148,,,,,,,,
+m,aum_planilla,594088635148,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-02 19:05,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63207,,,,,,,,
+m,n_especies,19,,,,,,,,
+m,activos_pn,100.74,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,2.19,,,,,,,,
+m,top1,15.74,,,,,,,,
+m,top5,68.55,,,,,,,,
+m,top10,93.26,,,,,,,,
+m,hhi_especies,1114.6474,,,,,,,,
+m,n_emisores,9,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,94.14,,,,,,,,
+m,hhi_emisores,8871.9684,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,94.14,11,,,,,,,
+t,FCI,2.31,6,,,,,,,
+t,Subsoberano,2.11,1,,,,,,,
+t,Caución,2.02,1,,,,,,,
+c,ARS,98.7,,,,,,,,
+c,sin dato,1.88,,,,,,,,
+r,Disponibilidades,0.17,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,96.24,,,,,,,,
+r,Operaciones a Plazo en Peso Argentina,2.02,,,,,,,,
+r,Certificados de Participacion Argentina,2.31,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.74,,,,,,,,
+e,Lecer X29E7,Soberano,Tesoro Nacional,ARS,15.74,93509551172,15.62,0.12,Titulos de Deuda en Peso Argentina,106
+e,Bono Boncer TZXD6,Soberano,Tesoro Nacional,ARS,14.52,86261669823,16.02,-1.5,Titulos de Deuda en Peso Argentina,163
+e,Bono Boncer 2027 TZXM7,Soberano,Tesoro Nacional,ARS,14.03,83350635511,13.95,0.08,Titulos de Deuda en Peso Argentina,178
+e,Bono Boncer TZXD7,Soberano,Tesoro Nacional,ARS,12.75,75746300981,12.8,-0.05,Titulos de Deuda en Peso Argentina,168
+e,Bono Boncer TZXS7,Soberano,Tesoro Nacional,ARS,11.51,68379601905,9.19,2.32,Titulos de Deuda en Peso Argentina,155
+e,Bono del Tesoro Nacional TZXO7,Soberano,Tesoro Nacional,ARS,9.21,54715563297,9.19,0.02,Titulos de Deuda en Peso Argentina,102
+e,Bono Boncer TZX28,Soberano,Tesoro Nacional,ARS,6.1,36239406744,4.32,1.78,Titulos de Deuda en Peso Argentina,126
+e,Boncer TZXY7,Soberano,Tesoro Nacional,ARS,4.37,25961673356,4.33,0.04,Titulos de Deuda en Peso Argentina,84
+e,Letra Tamar TEM M30A7,Soberano,Tesoro Nacional,ARS,2.54,15089851333,,2.54,Titulos de Deuda en Peso Argentina,103
+e,Bono del Tesoro Nacional TML27,Soberano,Tesoro Nacional,ARS,2.49,14792807015,2.49,0,Titulos de Deuda en Peso Argentina,130
+e,Bono Prov Cordoba Clase 6,Subsoberano,Prov. Cordoba,ARS,2.11,12535270202,2.13,-0.02,Titulos de Deuda en Peso Argentina,36
+e,Caucion Colocadora $ Merval,Caución,Caución Merval,ARS,2.02,12000590430,1.35,0.67,Operaciones a Plazo en Peso Argentina,145
+e,Bono Boncer 2028 TZXM8,Soberano,Tesoro Nacional,ARS,0.88,5227979989,5.33,-4.45,Titulos de Deuda en Peso Argentina,72
+e,FCI Schroder Liquidez - Clase B,FCI,Schroder Liquidez,,0.63,3742758401,0.67,-0.04,Certificados de Participacion Argentina,55
+e,FCI MAF Money Market - Clase B,FCI,MAF Money Market,,0.49,2911034312,0.49,0,Certificados de Participacion Argentina,55
+e,FCI Premier Renta CP $ CC,FCI,Premier Renta CP $ CC,ARS,0.43,2554581131,0.42,0.01,Certificados de Participacion Argentina,27
+e,FCI MEGAQM Pesos - Clase B,FCI,MEGAQM Pesos,,0.38,2257536814,0.31,0.07,Certificados de Participacion Argentina,97
+e,FCI BM Smart Money Market - Clase B,FCI,BM Smart Money Market,,0.36,2138719087,0.36,0,Certificados de Participacion Argentina,35
+e,FCI Argenfunds Liquidez - Clase B,FCI,Argenfunds Liquidez,,0.02,118817727,0.02,0,Certificados de Participacion Argentina,56
+p,GSS Renta Fija Argentina,Grupo SS,RF ARS CER,62.2417,0.7995,7,,,,
+p,GSS III,Grupo SS,RF ARS Disc,61.6035,0.7422,9,,,,
+p,Parakeet Multimercado III,Parakeet,RM y Otros ARS,61.303,0.7809,7,,,,
+p,GSS Retorno Total,Grupo SS,RF MULT Disc,61.0378,0.7758,7,,,,
+p,MAF Ahorro Pesos,Mariva,RF ARS CER,60.606,0.8264,6,,,,
+p,Pionero Renta,Macro,RF ARS CER,59.6518,0.7324,7,,,,
+p,FBA Renta Mixta,BBVA,RM y Otros ARS,57.0916,0.774,6,,,,
+p,Champaquí Cobertura,Bancor,RF ARS CER,57.0711,0.7975,7,,,,

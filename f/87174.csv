@@ -1,0 +1,92 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Balanz Capital Estrategia VII USD,,,,,,,,
+m,gerente,Balanz S.G.F.C.I.S.A.U.,,,,,,,,
+m,depositaria,Banco Comafi S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,Sin clasificar,,,,,,,,
+m,moneda_fondo,Dolar Estadounidense,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-20,,,,,,,,
+m,dias,22,,,,,,,,
+m,fecha_anterior,2026-11-05,,,,,,,,
+m,pn,8515860,,,,,,,,
+m,aum_planilla,8515860,,,,,,,,
+m,dif_pn_aum,-0,,,,,,,,
+m,relevado,2026-12-02 20:06,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/87174,,,,,,,,
+m,n_especies,35,,,,,,,,
+m,activos_pn,100.43,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.3,,,,,,,,
+m,top1,17.79,,,,,,,,
+m,top5,42.6,,,,,,,,
+m,top10,66.79,,,,,,,,
+m,hhi_especies,652.09,,,,,,,,
+m,n_emisores,32,,,,,,,,
+m,emisor_top,YPF,,,,,,,,
+m,emisor_top_pct,17.79,,,,,,,,
+m,hhi_emisores,726.5026,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,ON,64.77,10,,,,,,,
+t,Cedear,14.31,16,,,,,,,
+t,Soberano,9.38,3,,,,,,,
+t,ETF,8.15,4,,,,,,,
+t,Subsoberano,2.74,1,,,,,,,
+t,FCI,0.01,1,,,,,,,
+c,USD,76.9,,,,,,,,
+c,ARS,14.31,,,,,,,,
+c,sin dato,8.15,,,,,,,,
+r,Disponibilidades,0.3,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,76.89,,,,,,,,
+r,Participaciones Accionarias Argentina,20.56,,,,,,,,
+r,Certificados de Participacion Estados Unidos,1.9,,,,,,,,
+r,Certificados de Participacion Argentina,0.01,,,,,,,,
+r,Otros Activos,0.77,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.43,,,,,,,,
+e,ON YPF Clase 44,ON,YPF,USD,17.79,1514972,17.9,-0.11,Titulos de Deuda en Dolar Estadounidense,14
+e,ON CGC C 41,ON,CGC,USD,6.68,568859.456,6.41,0.27,Titulos de Deuda en Dolar Estadounidense,13
+e,ON Pluspetrol Clase 7,ON,Pluspetrol,USD,6.33,539053.9456,6.05,0.28,Titulos de Deuda en Dolar Estadounidense,7
+e,ON Vista Energy 31,ON,Vista Energy,USD,5.91,503287.3331,5.78,0.13,Titulos de Deuda en Dolar Estadounidense,11
+e,ON Pampa Energia C26,ON,Pampa Energia,USD,5.89,501584.1611,5.94,-0.05,Titulos de Deuda en Dolar Estadounidense,37
+e,ON Telecom C24,ON,Telecom,USD,5.19,441973.1402,5.08,0.11,Titulos de Deuda en Dolar Estadounidense,33
+e,ON Luz De Tres Picos C1,ON,Luz De Tres Picos,USD,5.14,437715.2102,5.07,0.07,Titulos de Deuda en Dolar Estadounidense,6
+e,ON Aeropuertos 2000 C12,ON,Aeropuertos,USD,4.82,410464.4578,4.63,0.19,Titulos de Deuda en Dolar Estadounidense,4
+e,Bono del Tesoro Nacional AO28,Soberano,Tesoro Nacional,USD,4.56,388323.2215,4.69,-0.13,Titulos de Deuda en Dolar Estadounidense,74
+e,ON TGS C4 Reg S,ON,TGS,USD,4.48,381510.5334,4.54,-0.06,Titulos de Deuda en Dolar Estadounidense,26
+e,Bono Bonar 2029 AO29,Soberano,Tesoro Nacional,USD,4.35,370439.9152,4.43,-0.08,Titulos de Deuda en Dolar Estadounidense,38
+e,Bono Prov San Juan SJO35,Subsoberano,Prov. San Juan,USD,2.74,233334.5673,2.69,0.05,Titulos de Deuda en Dolar Estadounidense,35
+e,ON Telecom C27,ON,Telecom,USD,2.54,216302.847,2.5,0.04,Titulos de Deuda en Dolar Estadounidense,8
+e,Cedear Utilities Select Sectar SPDR Fund,ETF,Cedear Utilities Select Sectar SPDR Fund,,2.28,194161.6107,2.2,0.08,Participaciones Accionarias Argentina,8
+e,Cedear iShares Core MSCI Europe ETF,ETF,Cedear iShares Core MSCI Europe ETF,,2.13,181387.8206,2.18,-0.05,Participaciones Accionarias Argentina,1
+e,ETF Vanguard FTSE Emerging Markets,ETF,ETF Vanguard FTSE Emerging Markets,,1.9,161801.3423,1.92,-0.02,Certificados de Participacion Estados Unidos,1
+e,Cedear Shares MSCI Brazil ETF,ETF,Cedear Shares MSCI Brazil ETF,,1.84,156691.8262,1.97,-0.13,Participaciones Accionarias Argentina,18
+e,Cedear Mercado Libre,Cedear,Mercado Libre,ARS,1.65,140511.692,1.75,-0.1,Participaciones Accionarias Argentina,46
+e,Cedear Apple Inc,Cedear,Apple Inc,ARS,1.21,103041.9075,1.16,0.05,Participaciones Accionarias Argentina,5
+e,Cedear Mc Donalds,Cedear,Mc Donalds,ARS,1.19,101338.7354,1.14,0.05,Participaciones Accionarias Argentina,6
+e,Cedear Microsoft,Cedear,Microsoft,ARS,1.1,93674.4613,1.15,-0.05,Participaciones Accionarias Argentina,11
+e,Cedear JP Morgan,Cedear,JP Morgan,ARS,0.98,83455.4292,1.02,-0.04,Participaciones Accionarias Argentina,9
+e,Cedear Uber,Cedear,Uber,ARS,0.94,80049.0851,0.97,-0.03,Participaciones Accionarias Argentina,5
+e,Cedear Petrobras,Cedear,Petrobras,ARS,0.89,75791.1551,1,-0.11,Participaciones Accionarias Argentina,11
+e,Cedear Google,Cedear,Google,ARS,0.88,74939.5691,0.88,0,Participaciones Accionarias Argentina,29
+e,Cedear NU Holdings Ltd,Cedear,NU Holdings Ltd,ARS,0.82,69830.053,0.79,0.03,Participaciones Accionarias Argentina,33
+e,Cedear Vista Oil Gas,Cedear,Vista Oil Gas,ARS,0.76,64720.5369,0.83,-0.07,Participaciones Accionarias Argentina,48
+e,Cedear Oracle,Cedear,Oracle,ARS,0.72,61314.1929,0.79,-0.07,Participaciones Accionarias Argentina,2
+e,Cedear Vale R Doce ON ADR,Cedear,Vale R Doce ON ADR,ARS,0.71,60462.6069,0.8,-0.09,Participaciones Accionarias Argentina,12
+e,Cedear Microstrategy,Cedear,Microstrategy,ARS,0.62,52798.3327,0.97,-0.35,Participaciones Accionarias Argentina,1
+e,Cedear Nvidia Corp.,Cedear,Nvidia Corp.,ARS,0.62,52798.3327,0.84,-0.22,Participaciones Accionarias Argentina,18
+e,Cedear Visa,Cedear,Visa,ARS,0.61,51946.7467,0.6,0.01,Participaciones Accionarias Argentina,6
+e,Cedear Mastercard,Cedear,Mastercard,ARS,0.61,51946.7467,0.6,0.01,Participaciones Accionarias Argentina,3
+e,Bono del Tesoro Nacional AO27,Soberano,Tesoro Nacional,USD,0.47,40024.5426,0.45,0.02,Titulos de Deuda en Dolar Estadounidense,90
+e,FCI Adcap Ahorro Dólares - Clase E,FCI,Adcap Ahorro Dólares,USD,0.01,851.586,0.01,0,Certificados de Participacion Argentina,38
+p,Galileo Multi Strategy,Delta,RF USD corp loc,30.9064,0.5561,8,,,,
+p,MAF Mix II,Mariva,RF USD corp loc,29.8835,0.4218,6,,,,
+p,Axis S&C Renta Fija Dolar,Axis,RF USD corp loc,18.967,0.2684,10,,,,
+p,Allaria Renta Mixta Dólares,Allaria,RM y Otros USD,18.0638,0.2133,7,,,,
+p,Chimpay Ahorro en Dólares,Chimpay,RF USD Disc,17.4992,0.2792,5,,,,
+p,Consultatio Multimercado III,Consultatio,RF USD corp loc,13.9704,0.1692,4,,,,
+p,CYC Dólares Renta Fija,CYC,RF USD Disc,13.7355,0.1739,4,,,,
+p,Schroder Retorno Total,Schroder,RF USD corp loc,13.6675,0.2129,4,,,,

@@ -1,0 +1,71 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Crecer Renta Plus,,,,,,,,
+m,gerente,Ciudad Administradora de Activos S.A.U.,,,,,,,,
+m,depositaria,Banco Ciudad de Buenos Aires,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF ARS Disc,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-27,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-20,,,,,,,,
+m,pn,89285730515,,,,,,,,
+m,aum_planilla,89285730515,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-12 07:48,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/87469,,,,,,,,
+m,n_especies,20,,,,,,,,
+m,activos_pn,101.5,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.42,,,,,,,,
+m,top1,11.65,,,,,,,,
+m,top5,44.87,,,,,,,,
+m,top10,71.79,,,,,,,,
+m,hhi_especies,660.9901,,,,,,,,
+m,n_emisores,6,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,87.86,,,,,,,,
+m,hhi_emisores,7755.3431,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,87.86,15,,,,,,,
+t,Plazo fijo,13.21,5,,,,,,,
+c,ARS,101.07,,,,,,,,
+r,Disponibilidades,0.42,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,87.86,,,,,,,,
+r,Operaciones a Plazo en Peso Argentina,13.22,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),1.5,,,,,,,,
+e,Letra Tesoro Nac D15E7,Soberano,Tesoro Nacional,ARS,11.65,10401787605,11.57,0.08,Titulos de Deuda en Peso Argentina,101
+e,Lecap S29E7,Soberano,Tesoro Nacional,ARS,10.82,9660716042,11.99,-1.17,Titulos de Deuda en Peso Argentina,132
+e,Bono Boncer 2027 TZXM7,Soberano,Tesoro Nacional,ARS,8.7,7767858555,8.69,0.01,Titulos de Deuda en Peso Argentina,178
+e,Letra Tesoro Nac T30A7,Soberano,Tesoro Nacional,ARS,7.07,6312501147,,7.07,Titulos de Deuda en Peso Argentina,109
+e,Bono Boncer TZXS8,Soberano,Tesoro Nacional,ARS,6.63,5919643933,5.51,1.12,Titulos de Deuda en Peso Argentina,71
+e,Letra Tamar TEM TMF27,Soberano,Tesoro Nacional,ARS,6.51,5812501057,6.51,0,Titulos de Deuda en Peso Argentina,156
+e,Letra Tamar TEM M30A7,Soberano,Tesoro Nacional,ARS,5.66,5053572347,5.63,0.03,Titulos de Deuda en Peso Argentina,103
+e,Bono del Tesoro Nacional TMG27,Soberano,Tesoro Nacional,ARS,5.51,4919643751,5.52,-0.01,Titulos de Deuda en Peso Argentina,67
+e,Bono Boncer TZXD6,Soberano,Tesoro Nacional,ARS,4.67,4169643615,4.66,0.01,Titulos de Deuda en Peso Argentina,163
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,4.57,4080357885,1.68,2.89,Titulos de Deuda en Peso Argentina,246
+e,Bono Boncer TZXS7,Soberano,Tesoro Nacional,ARS,4.18,3732143536,5.12,-0.94,Titulos de Deuda en Peso Argentina,155
+e,Lecap S30N6,Soberano,Tesoro Nacional,ARS,4.07,3633929232,5.81,-1.74,Titulos de Deuda en Peso Argentina,164
+e,Pzo Fi $ Bco Santander Ri,Plazo fijo,Banco Santander Ri,ARS,3.45,3080357703,3.44,0.01,Operaciones a Plazo en Peso Argentina,59
+e,Bono del Tesoro Nacional TML27,Soberano,Tesoro Nacional,ARS,3.19,2848214803,3.19,0,Titulos de Deuda en Peso Argentina,130
+e,Pzo Fi $ Bco Galicia,Plazo fijo,Banco Galicia,ARS,2.87,2562500466,2.87,0,Operaciones a Plazo en Peso Argentina,59
+e,Bono del Tesoro Nacional T15E7,Soberano,Tesoro Nacional,ARS,2.63,2348214713,4.36,-1.73,Titulos de Deuda en Peso Argentina,132
+e,Pzo Fi $ Bco Hipotecario,Plazo fijo,Banco Hipotecario,ARS,2.3,2053571802,2.3,0,Operaciones a Plazo en Peso Argentina,19
+e,Pzo Fi $ Bco BBVA,Plazo fijo,Banco BBVA,ARS,2.3,2053571802,2.3,0,Operaciones a Plazo en Peso Argentina,42
+e,Pzo Fi $ Bco Macro Bansud,Plazo fijo,Banco Macro Bansud,ARS,2.29,2044643229,2.29,0,Operaciones a Plazo en Peso Argentina,24
+e,Bono Dual TTD26,Soberano,Tesoro Nacional,ARS,2,1785714610,2,0,Titulos de Deuda en Peso Argentina,82
+b,Bono Boncer 2028 TZXM8,2.93,Soberano,,,,,,,
+b,Lecap S26F7,1.71,Soberano,,,,,,,
+p,Argenfunds Ahorro Pesos,Argenfunds,T+1,41.7763,0.5605,7,,,,
+p,Pellegrini Renta Fija III,Pellegrini,T+1,41.7712,0.4518,10,,,,
+p,Chimpay Pesos Conservador,Chimpay,RF ARS Disc,39.9903,0.4519,10,,,,
+p,Toronto Trust Estrategico,Investis,RF ARS Disc,39.6878,0.5003,8,,,,
+p,Alpha Planeamiento Conservador,ICBC,RF MULT Disc,39.5774,0.5009,13,,,,
+p,Fundcorp Performance Balanceado,CMF,RF ARS Disc,39.2825,0.4874,12,,,,
+p,Galileo Renta,Delta,RM y Otros ARS,39.2719,0.4761,9,,,,
+p,Compass Ahorro,Investis,T+1,38.8546,0.5009,7,,,,
