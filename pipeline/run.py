@@ -3,7 +3,7 @@ Uso: python pipeline/run.py <ruta ArgentinaDatos datos/v1> <dir base> <dir salid
 Variables opcionales: PREV_BASE (dir con la base publicada anterior, respaldo si ArgentinaDatos no está), CNV_DIAS (default 10)."""
 import os, sys, json, shutil
 sys.path.insert(0, os.path.dirname(__file__))
-import fx, base, maestro, publish, metrics, cnv
+import fx, base, maestro, publish, metrics, cnv, alertas
 import pandas as pd
 
 ad, base_dir, out = sys.argv[1], sys.argv[2], sys.argv[3]
@@ -27,7 +27,8 @@ Tc = T or str(metrics.corte(base_dir)[0].date())        # misma fecha que usará
 m, mt = maestro.build(base_dir, ref, Tc)
 m.to_parquet(os.path.join(base_dir, 'maestro.parquet'), index=False)
 mt.to_csv(os.path.join(out if os.path.isdir(out) else base_dir, 'match1816_log.csv'), index=False)
-publish.publish(base_dir, out, T)
+r = publish.publish(base_dir, out, T)
+alertas.publicar(base_dir, out, ref, r, ad)   # métricas para las alertas de Slack (nunca corta la corrida)
 
 # no reemplazar datos publicados por otros peores (p. ej. la CNV no respondió y la corrida anterior sí la tenía):
 # se publica sólo si la fecha de corte es posterior, o igual sin pasar de 'definitivo' a 'preliminar'
