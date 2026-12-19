@@ -54,6 +54,10 @@ t('Merval: rendimiento en la ventana y cambio de base (MSCI) detectado', () => {
   cerca(A.rendIndice_(merval, '2026-12-11', '2026-12-18').rend, 0.0928, 0.0001, 'Merval 7d');
   assert(A.rendIndice_(merval, '2025-12-18', '2026-12-18').quiebre, 'el 365d cruza el cambio de base');
 });
+t('quiebre de índice marcado desde una serie de planilla', () => {
+  const s = A.marcarQuiebres_(merval.map((x) => ({ f: x.f, v: x.v })), 0.5);
+  assert.deepStrictEqual(s.filter((x) => x.q).map((x) => x.f), merval.filter((x) => x.q).map((x) => x.f));
+});
 t('CER en la ventana', () => {
   const r = A.rendIndice_(cer, '2026-11-18', '2026-12-18');
   assert(r && r.rend > 0 && r.rend < 0.05, 'CER 30d razonable: ' + (r && r.rend));

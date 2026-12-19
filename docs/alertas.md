@@ -10,7 +10,7 @@ reenviar.
 | Capa | Dónde | Qué hace |
 |---|---|---|
 | Métricas | `pipeline/alertas.py` (GitHub Actions, después de cada publicación) | Rendimiento por horizonte, **días devengados** con la convención inferida de cada fondo, TNA, posición y mediana de los comparables, volatilidad, control de saltos. Publica `alertas_fondos.csv` en la rama `data`. |
-| Benchmarks de mercado públicos | idem | Merval (API de IOL, con detección de cambios de base) y plazo fijo en dólares por banco (BCRA, Régimen de Transparencia; respaldo ArgentinaDatos). |
+| Benchmarks de mercado públicos | idem | Plazo fijo en dólares por banco (BCRA, Régimen de Transparencia; respaldo ArgentinaDatos). Merval: intenta las fuentes de `merval_fuentes` (hoy ninguna responde desde GitHub; ver abajo). |
 | Benchmarks propios, reglas y envío | `sheets/alertas.gs` (Apps Script de la planilla Industria Fondos) | Caución y TAMAR de `_tasas` (planilla Analisis), CER de Curva Pesos; calcula cada benchmark en la misma ventana que el fondo, aplica las reglas y manda el mensaje por webhook, una vez por fecha de corte. |
 
 Los datos de clientes (Databricks, Power BI) **no pasan por este repo**: es público.
@@ -44,6 +44,15 @@ en `alertas_subtipos.csv`.
   comparables y anualizado contra el plazo fijo en dólares de los bancos (ventanas de 30 días o más).
 - **No se publica:** rendimientos negativos, posiciones fuera de lo destacable, saltos de valuación del día, fondos que
   no informaron el corte.
+
+## Pendiente: fuente diaria del Merval
+
+Desde GitHub Actions ni la API de IOL (serie histórica bCBA, con y sin ajuste) ni la de BYMA devuelven el Merval
+(probado el 19/12/2026 con `probar_benchmarks.yml`). Mientras tanto, el Potenciado se compara contra CER y las
+comparaciones con Merval y 50/50 salen en Controles como "sin dato". Para activarlas alcanza con una serie diaria del
+cierre del Merval en cualquier planilla (p. ej. agregando el índice al importador de precios de IOL de Curva Pesos) y
+completar `merval_planilla_id`, `merval_hoja` y `merval_col` en `_alertas_cfg`. Los cambios de base (como el MSCI Merval,
+base 100.000, desde el 19/10/2026) se detectan solos.
 
 ## Instalación (una vez)
 

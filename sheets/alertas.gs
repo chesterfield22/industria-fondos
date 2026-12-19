@@ -147,6 +147,12 @@ function rendIndice_(serie, desde, hasta) {
   return { rend: b.v / a.v - 1, f0: a.f, f1: b.f };
 }
 
+/** Marca cambios de base de un índice: variación diaria mayor al umbral (p. ej. S&P Merval -> MSCI Merval). */
+function marcarQuiebres_(serie, umbral) {
+  for (var i = 1; i < serie.length; i++) serie[i].q = Math.abs(serie[i].v / serie[i - 1].v - 1) > umbral;
+  return serie;
+}
+
 /** TEA de plazo fijo en USD por banco: para cada entidad, la tasa de su plazo mínimo (el más líquido). */
 function pfUsdResumen_(filas) {
   var por = {};
@@ -355,8 +361,13 @@ function contexto_() {
   ctx.tamar = serieDeHoja_(tv, String(c.tamar_col));
   var cv = SpreadsheetApp.openById(String(c.cer_planilla_id)).getSheetByName(String(c.cer_hoja)).getDataRange().getValues();
   ctx.cer = serieDeHoja_(cv, String(c.cer_col));
-  var mv = bajar_(base, 'bench_merval.csv', true);
-  ctx.merval = mv ? tabla_(mv).map(function (r) { return { f: aFecha_(r.fecha), v: aNum_(r.cierre), q: r.quiebre === '1' }; }) : null;
+  if (String(c.merval_planilla_id || '').trim()) {          // Merval desde una planilla propia (si está configurada)
+    var mvv = SpreadsheetApp.openById(String(c.merval_planilla_id)).getSheetByName(String(c.merval_hoja)).getDataRange().getValues();
+    ctx.merval = marcarQuiebres_(serieDeHoja_(mvv, String(c.merval_col)), param.indice_quiebre_umbral);
+  } else {                                                   // si no, el que publica el pipeline (API de IOL)
+    var mv = bajar_(base, 'bench_merval.csv', true);
+    ctx.merval = mv ? tabla_(mv).map(function (r) { return { f: aFecha_(r.fecha), v: aNum_(r.cierre), q: r.quiebre === '1' }; }) : null;
+  }
   var pf = bajar_(base, 'bench_pf_usd.csv', true);
   ctx.pfUsd = pf ? pfUsdResumen_(tabla_(pf)) : null;
   ctx.bench = construirBench_(ctx);
@@ -402,7 +413,7 @@ function alertasInstalar() {
   var ss = SpreadsheetApp.getActive();
   if (!ss.getSheetByName('_alertas_cfg')) {
     var sh = ss.insertSheet('_alertas_cfg');
-    sh.getRange(1, 1, 14, 3).setValues([
+    sh.getRange(1, 1, 17, 3).setValues([
       ['clave', 'valor', 'nota'],
       ['url_base', "=_cfg!B1", 'Rama data del repo (misma URL que usa el resto de la planilla)'],
       ['tasas_hoja', '_tasas', 'Hoja con caución y TAMAR (IMPORTRANGE de Analisis)'],
@@ -416,7 +427,10 @@ function alertasInstalar() {
       ['titulo', 'Rendimientos FCI IOL', 'Título del mensaje'],
       ['leyenda', 'Rendimientos pasados no garantizan rendimientos futuros.', 'Leyenda al pie de lo sugerido'],
       ['margen_benchmark_pp', 0, 'Diferencia mínima (en puntos porcentuales) para destacar contra un benchmark'],
-      ['pf_usd_min_dias', 30, 'Ventana mínima (días) para comparar el Dólar Ahorro Plus anualizado contra el plazo fijo en USD']
+      ['pf_usd_min_dias', 30, 'Ventana mínima (días) para comparar el Dólar Ahorro Plus anualizado contra el plazo fijo en USD'],
+      ['merval_planilla_id', '', 'Opcional: planilla con el cierre diario del Merval (si está vacío, se usa bench_merval.csv del pipeline)'],
+      ['merval_hoja', '', 'Hoja de esa planilla'],
+      ['merval_col', '', 'Título de la columna del cierre (su fecha es la columna Fecha a su izquierda)']
     ]);
     sh.hideSheet();
   }
@@ -427,5 +441,5 @@ function alertasInstalar() {
 if (typeof module !== 'undefined') module.exports = {
   parseCsv_: parseCsv_, tabla_: tabla_, aNum_: aNum_, aFecha_: aFecha_, sumarDias_: sumarDias_, difDias_: difDias_, valorAl_: valorAl_,
   serieDeHoja_: serieDeHoja_, costosAnuales_: costosAnuales_, caucionVentana_: caucionVentana_, promedioTasa_: promedioTasa_,
-  rendIndice_: rendIndice_, pfUsdResumen_: pfUsdResumen_, evaluar_: evaluar_, construirBench_: construirBench_, armarMensaje_: armarMensaje_
+  rendIndice_: rendIndice_, marcarQuiebres_: marcarQuiebres_, pfUsdResumen_: pfUsdResumen_, evaluar_: evaluar_, construirBench_: construirBench_, armarMensaje_: armarMensaje_
 };
