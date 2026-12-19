@@ -1,0 +1,8 @@
+benchmark,componente,peso,nombre,fuente
+caucion_neta,caucion_ars_neta,1,"Caución pesos neta de costos","Caución BYMA pesos, plazo próximo hábil, precio promedio ponderado por volumen (planilla Analisis, Datos_Raw, vía _tasas), menos los costos de alertas_costos.csv"
+tamar,tamar,1,"TAMAR bancos privados","BCRA (planilla Analisis, Datos_Raw, vía _tasas): promedio simple de los datos publicados en la ventana"
+cer,cer,1,"CER","BCRA, columna 'CER real (BCRA)' de la hoja CER de la planilla Curva Pesos"
+merval,merval,1,"S&P Merval","API de IOL (bench_merval.csv en la rama data)"
+cer50_merval50,cer,0.5,"50% CER + 50% Merval","Benchmark del reglamento del Potenciado: promedio ponderado de los rendimientos de sus componentes en la misma ventana"
+cer50_merval50,merval,0.5,"50% CER + 50% Merval","idem"
+pf_usd,pf_usd,1,"Plazo fijo en dólares (bancos)","BCRA, Régimen de Transparencia (bench_pf_usd.csv): TEA mínima informada por cada banco; respaldo ArgentinaDatos"
