@@ -295,13 +295,20 @@ def merval(p, T):
     for fuente in str(p['merval_fuentes']).split('|'):
         tipo, sim = fuente.split(':', 1)
         try:
-            if tipo == 'iol':
+            if tipo in ('iol', 'iolaj'):
                 user, pwd = os.environ.get('IOL_USER'), os.environ.get('IOL_PASS')
                 if not (user and pwd):
                     log('Merval: sin IOL_USER / IOL_PASS, se saltea', fuente); continue
                 from titulos import IOLApi
                 api = api or IOLApi(user, pwd)
-                s = api.serie(sim, d0, d1)
+                if tipo == 'iol':
+                    s = api.serie(sim, d0, d1)
+                else:                        # serie ajustada de la API de IOL
+                    j = api.get(f'/api/v2/bCBA/Titulos/{urllib.parse.quote(sim)}/Cotizacion/seriehistorica/{d0}/{d1}/ajustada')
+                    s = pd.DataFrame([dict(fecha=pd.Timestamp(str(x.get('fechaHora') or x.get('fecha'))[:10]),
+                                           precio=float(x.get('ultimoPrecio', x.get('cierre'))))
+                                      for x in (j or []) if isinstance(x, dict) and x.get('ultimoPrecio', x.get('cierre')) is not None])
+                    s = s.groupby('fecha', as_index=False).last() if len(s) else s
             else:
                 s = _byma_hist(sim, d0, d1)
         except Exception as e:
