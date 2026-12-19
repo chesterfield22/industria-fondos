@@ -1,5 +1,5 @@
 /**
- * Alertas de rendimiento de los FCI IOL -> Slack (#alerta-fci-iol).
+ * Alertas de rendimiento de los FCI IOL -> Slack (#alertas-fci-iol).
  *
  * Va en el proyecto de Apps Script de la planilla "Industria Fondos" (Extensiones > Apps Script), como archivo
  * "alertas.gs". Se instala una vez con alertasInstalar() (ver docs/alertas.md).
@@ -299,13 +299,13 @@ function armarMensaje_(ctx) {
       ev.controles.forEach(function (c) { ctrl.push(fo + ' ' + h + ': ' + c); });
       var val = f.metrica === 'tna' ? pct_(aNum_(f.tna), 1) : pct_(aNum_(f.rend));
       var bs = Object.keys(ev.bench).map(function (k) { var b = ev.bench[k]; return k + ' ' + pp_(b.comparar - b.valor); }).join(' · ');
-      tab.push(pad_(h, 5) + pad_(val, 9) + pad_('#' + f.pos + '/' + f.n, 8) + pad_('med ' + (f.metrica === 'tna' ? pct_(aNum_(f.mediana), 1) : pct_(aNum_(f.mediana))), 13) +
-        (f.metrica === 'tna' ? pad_(f.dias_dev + 'd dev', 8) : '') + bs);
+      tab.push((pad_(h, 5) + pad_(val, 9) + pad_('#' + f.pos + '/' + f.n, 8) + pad_('med ' + (f.metrica === 'tna' ? pct_(aNum_(f.mediana), 1) : pct_(aNum_(f.mediana))), 13) +
+        (f.metrica === 'tna' ? pad_(f.dias_dev + 'd dev', 8) : '') + bs).replace(/\s+$/, ''));
     });
     if (dest.length) sug.push('*' + fo + '*\n' + dest.join('\n'));
     var conv = ff[0].convencion === 'proximo_habil' ? 'devenga hasta el próximo hábil' : ff[0].convencion === 'dia' ? 'devenga al día' : '';
     priv.push('*' + fo + '* — ' + ff[0].clase + ' · ' + ff[0].subtipo + (conv ? ' · ' + conv : '') +
-      ' · ' + (ff[0].metrica === 'tna' ? 'TNA sobre días devengados' : 'rendimiento directo') + '\n```' + tab.join('\n') + '```');
+      ' · ' + (ff[0].metrica === 'tna' ? 'TNA sobre días devengados' : 'rendimiento directo') + '\n```\n' + tab.join('\n') + '\n```');
   });
   var cab = '*' + p.titulo + ' · cierre ' + fechaTxt_(corte) + '*' + (estado === 'preliminar' ? '  _(corte CNV preliminar)_' : '');
   var txt = cab + '\n\n:outbox_tray: *Sugerido para canales*\n';
