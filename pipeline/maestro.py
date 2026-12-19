@@ -38,6 +38,9 @@ CAND = {
     ('PyMEs', 'ARS'): ['PYME'], ('PyMes', 'ARS'): ['PYME'], ('Infraestructura', 'ARS'): ['INFRA'], ('Infraestructura', 'USD'): ['INFRA'], ('ASG', 'ARS'): ['ASG'],
 }
 EXCLUIR = ('Fondos Cerrados', 'Cerrado')  # fuera del universo 1816 (los RG900 sí están en el informe: Pionero Renta Pesos, Delta Performance)
+# fondos cerrados con categoría mal cargada en la fuente (p. ej. 'Mercado de Dinero': FCIC Inmobiliario Reit Ciclo Nova,
+# Allaria Argencons, Quinquela Predial): por nombre. Sumaban ~240.000 M de suscripciones YTD falsas a los Money Market
+CERRADO_NOMBRE = r'\bFCIC\b|\bCerrado\b'
 
 
 def norm(s):
@@ -184,14 +187,15 @@ def corr_classify(base, meta_f, seg_ref, unclassified, window=250, k=3, min_obs=
         cands = CAND.get((f.tipo_renta, f.moneda), [])
         if len(cands) == 1:                      # categoría unívoca: no hace falta correlación
             res.append((f.fondo_id, cands[0], 0.0)); continue
-        if f.ref_clase not in piv.columns:
+        rc = f.ref_clasif if 'ref_clasif' in f and pd.notna(f.ref_clasif) else f.ref_clase
+        if rc not in piv.columns:
             res.append((f.fondo_id, None, None)); continue
-        x = piv[f.ref_clase]
+        x = piv[rc]
         if x.count() >= min_obs:
             with np.errstate(divide='ignore', invalid='ignore'):
                 cc = R.corrwith(x)
             cc = cc[R.notna().mul(x.notna(), axis=0).sum() >= min_obs]
-            cc = cc.drop(f.ref_clase, errors='ignore').dropna()
+            cc = cc.drop(rc, errors='ignore').dropna()
             cc = cc[cc.index.map(lab).isin(cands)]
             if len(cc):
                 top = cc.sort_values(ascending=False).head(k)
@@ -297,7 +301,15 @@ def build(base_dir, ref_dir, fecha_ref):
     # (MAF Renta Balanceada: clases D y E en USD vacías, clase U en pesos -> iba a RM y Otros USD)
     mon_ref = fondos.ref_clase.map(meta.set_index('clase_id').moneda)
     fondos['moneda'] = mon_ref.fillna(fondos.moneda)
-    unc = fondos[fondos.subtipo.isna() & ~fondos.tipo_renta.isin(EXCLUIR)]
+    # fondo sin clases activas (dejó de informar en el año): se clasifica por su clase de mayor patrimonio histórico, para
+    # que sus rescates del año caigan en su subtipo y no en 'Sin clasificar' (Consultatio Renta Variable: -33.000 M YTD)
+    hist = con.sql(f"""select clase_id, arg_max(aum, fecha) aum_h from read_parquet('{base_dir}/clases_diario_*.parquet')
+                       where aum > 0 and fecha <= '{fecha_ref}' group by 1""").df()
+    hist['clase_id'] = hist.clase_id.astype(str)
+    hm = meta[['clase_id', 'fondo_id']].assign(clase_id=lambda x: x.clase_id.astype(str)).merge(hist, on='clase_id')
+    ref_h = hm.sort_values('aum_h', ascending=False).drop_duplicates('fondo_id').set_index('fondo_id').clase_id
+    fondos['ref_clasif'] = fondos.ref_clase.fillna(fondos.fondo_id.map(ref_h))
+    unc = fondos[fondos.subtipo.isna() & ~fondos.tipo_renta.isin(EXCLUIR) & ~fondos.clase.fillna('').str.contains(CERRADO_NOMBRE, case=False, regex=True)]
     seg_ref = mm.groupby('subtipo').clase_id.apply(list).to_dict()
     base = con.sql(f"""select fecha, clase_id, rend from read_parquet('{base_dir}/clases_diario_*.parquet')
                        where fecha > cast('{fecha_ref}' as date) - interval 400 day and fecha <= '{fecha_ref}'""").df()
@@ -312,7 +324,8 @@ def build(base_dir, ref_dir, fecha_ref):
         mn = pd.read_csv(man, dtype={'fondo_id': str}).set_index('fondo_id').subtipo
         hit = meta.fondo_id.isin(mn.index)
         meta.loc[hit, 'subtipo'] = meta.loc[hit, 'fondo_id'].map(mn); meta.loc[hit, 'origen_segmento'] = 'manual'
-    meta.loc[meta.tipo_renta.isin(EXCLUIR), ['subtipo', 'origen_segmento']] = ['Fuera de universo', 'excluido']
+    cerr = meta.tipo_renta.isin(EXCLUIR) | meta.clase.fillna('').str.contains(CERRADO_NOMBRE, case=False, regex=True)
+    meta.loc[cerr, ['subtipo', 'origen_segmento']] = ['Fuera de universo', 'excluido']
     meta['subtipo'] = meta.subtipo.fillna('Sin clasificar')
     meta['tipo'] = meta.subtipo.map(TIPO).fillna(meta.subtipo)
     meta['fondo'] = meta.clase.str.replace(r'\s*-\s*Clase.*$', '', regex=True)

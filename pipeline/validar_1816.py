@@ -37,12 +37,21 @@ def parse_table(txt, ncols):
     names = sorted(ORDEN, key=len, reverse=True)
     for l in txt.splitlines():
         parts = re.split(r'\s{2,}', l.strip())
-        if len(parts) < ncols + 1:
+        if len(parts) < ncols:
             continue
-        nums = parts[-ncols:]
-        if sum(bool(re.match(r'^-?[\d\.]*,?\d+%?$', x)) for x in nums) < ncols - 2:
-            continue
-        label = ' '.join(parts[:-ncols])
+        isn = lambda x: bool(re.match(r'^-?[\d\.]*,?\d+%?$', x))
+        k = len(parts)
+        while k > 0 and isn(parts[k - 1]):
+            k -= 1
+        nums = parts[k:]
+        if ncols == 13 and len(nums) == 12:
+            # AUM en USD vacío (clases sólo en pesos: en ARS == Total) o AUM en ARS vacío (MM USD Clásico)
+            nums = nums[:1] + [''] + nums[1:] if num(nums[0]) == num(nums[1]) else [''] + nums
+        if len(nums) != ncols:
+            if len(parts) < ncols + 1 or sum(isn(x) for x in parts[-ncols:]) < ncols - 2:
+                continue
+            nums, k = parts[-ncols:], len(parts) - ncols
+        label = ' '.join(parts[:k])
         sub = next((n for n in names if n.lower() in label.lower()), None)
         if sub is None:
             if 'Total' in label and not seen_total:

@@ -48,7 +48,8 @@ def main(pdf, out):
         if not title or not any('Rendimientos diarios' in h for h in head):
             continue
         tipo, sub = next((s[1], s[2]) for s in SEG if re.search(s[0], title))
-        for l in lines:
+        texto = lambda x: len(re.split(r'\s{2,}', x.strip())) == 1 and not NUM.match(x.strip())
+        for i, l in enumerate(lines):
             parts = re.split(r'\s{2,}', l.strip())
             # fila de fondo: nombre, gerente, AUM cuota, AUM FCI, luego numeros
             if parts[0].startswith(('Promedio', 'Tamar', 'Cuota')):
@@ -58,15 +59,22 @@ def main(pdf, out):
                                  aum_cuota_m=parts[2].replace('.', '').replace(',', '.'),
                                  aum_fci_m=parts[3].replace('.', '').replace(',', '.')))
             elif len(parts) >= 5 and NUM.match(parts[1]) and NUM.match(parts[2]):
-                pend.append((p, tipo, sub, parts))   # nombre y gerente pegados (nombre truncado con '..')
+                # nombre y gerente pegados (nombre truncado con '..'), o nombre partido en dos renglones alrededor de la
+                # fila de datos (p. ej. '1822 Raices Valores' / 'Provinfondos 258.498 ...' / 'Fiduciarios')
+                arriba = lines[i - 1].strip() if i > 0 and texto(lines[i - 1]) else ''
+                abajo = lines[i + 1].strip() if i + 1 < len(lines) and texto(lines[i + 1]) else ''
+                pend.append((p, tipo, sub, parts, l.startswith(' ' * 10), ' '.join(x for x in (arriba, abajo) if x)))
     m = re.search(r'Datos (?:del|al) (\d{1,2})/(\d{1,2})/(\d{4})', page_text(pdf, 1))
     fecha = f'{m.group(3)}-{int(m.group(2)):02d}-{int(m.group(1)):02d}' if m else ''
     known = sorted({r['gerente'] for r in rows}, key=len, reverse=True)
-    for p, tipo, sub, parts in pend:
-        g = next((k for k in known if parts[0].endswith(' ' + k)), None)
-        if not g:
-            continue
-        cuota = parts[0][: -len(g)].strip(' .')
+    for p, tipo, sub, parts, sangria, partido in pend:
+        if sangria and partido and parts[0] in known:
+            g, cuota = parts[0], partido
+        else:
+            g = next((k for k in known if parts[0].endswith(' ' + k)), None)
+            if not g:
+                continue
+            cuota = parts[0][: -len(g)].strip(' .')
         if not cuota:
             continue
         rows.append(dict(pagina=p, tipo=tipo, subtipo=sub, cuota=cuota, gerente=g,

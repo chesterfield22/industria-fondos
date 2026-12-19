@@ -8,10 +8,21 @@ Reglas de calidad (sin recortar historia válida):
   - flujo_t = AUM_t - AUM_{t-1} * VCP_t / VCP_{t-1}   (por clase, observaciones consecutivas)
   - días sin patrimonio informado (hasta 5 ruedas) no cortan la serie de flujos: el flujo se mide contra el último AUM
     informado; un hueco más largo es una clase vacía y el rescate se registra el primer día sin patrimonio
+  - clase que deja de informar (último dato con patrimonio > 0 a más de 10 días del último dato de la base): se agrega
+    una observación con AUM 0 el día hábil siguiente a su último dato y el rescate de todo su AUM (antes ese rescate no
+    se registraba: HF Infraestructura I dejó de informar el 27/08/2026 con 51.878 M y el YTD de INFRA quedaba +55.000 M
+    sobre el de 1816, que sí lo cuenta)
   - primer dato de una clase nueva (posterior al inicio de la historia): flujo = AUM (todo es suscripción). Así un cambio
     de clase dentro del fondo (p. ej. Lombard Renta en Pesos A -> B el 17/11/2026) neta ~0 en vez de un rescate falso
   - se anula flujo y rendimiento del día si |rend| > umbral (10% ARS / 5% USD) o AUM_t/AUM_{t-1} ~ x1000 (error de unidad)
   - clases duplicadas (mismo claseId en dos slugs) -> se conserva la serie más reciente/larga
+  - pico de AUM (x5 que vuelve en <= 5 ruedas): se descarta como error de carga sólo si el VCP también se mueve de forma
+    anormal (|rend| > 1,5% algún día del pico), o si el salto tiene forma de error de unidad (~10^k) o de moneda (~TC) y
+    el dato no viene validado por la CNV. Con VCP normal es un flujo real: clases institucionales de Money Market que se
+    vacían y se llenan en el día (Ualintec Ahorro Pesos B 105.592 -> 16.992 -> 72.699 M el 16-18/12/2026; Consultatio
+    Zero D, que pasa de ~35 M a ~35.000 M y vuelve). Validado por la CNV (columna cnv=1): patrimonio = cuotapartes x VCP
+    en la planilla diaria; esas observaciones se archivan en la base publicada para que la validación no se pierda cuando
+    salen de la ventana de 10 planillas
 """
 import json, glob, os, sys
 import numpy as np, pandas as pd
@@ -91,6 +102,34 @@ def _spikes(x, L, back, k_max=5):
     return drop, brk
 
 
+PICO_REND_MAX = 0.015   # rend. diario máximo (en valor absoluto) para tomar un pico de AUM como flujo real
+
+
+def _aum_spikes(a, vcp, fx, cnv=None):
+    """Picos transitorios de AUM (x5 que vuelve a x1,5 del nivel previo en <= 5 obs) que son error de carga.
+    a, vcp: arrays alineados (a sin NaN ni ceros); fx: tipo de cambio por obs (o None); cnv: obs validadas por la CNV.
+    Un pico con VCP normal (|rend| <= 1,5% desde el día previo hasta el regreso) es un flujo real y se conserva, salvo
+    que el salto parezca de unidad (10^k +-15%) o de moneda (TC +-35%) y el pico no esté validado por la CNV."""
+    la = np.log(a)
+    j = np.diff(la, prepend=np.nan)
+    r = vcp / np.r_[np.nan, vcp[:-1]] - 1
+    drop = np.zeros(len(a), bool)
+    for t in np.where(np.abs(j) > np.log(5))[0]:
+        if drop[t] or t == 0:
+            continue
+        for k in range(1, 6):
+            if t + k < len(a) and abs(la[t + k] - la[t - 1]) < np.log(1.5):
+                q = abs(j[t])
+                unidad = np.min(np.abs(q - np.log(10.0) * np.arange(1, 7))) < np.log(1.15)
+                moneda = fx is not None and np.isfinite(fx[t]) and abs(q - np.log(fx[t])) < np.log(1.35)
+                vcp_ok = np.all(np.abs(r[t:t + k + 1]) <= PICO_REND_MAX)
+                validado = cnv is not None and bool(np.all(cnv[t:t + k]))
+                if not vcp_ok or ((unidad or moneda) and not validado):
+                    drop[t:t + k] = True
+                break
+    return drop
+
+
 MIN_TRAMO_USD = 2e4   # un salto ~xFX desde (o hacia) un nivel menor a USD 20 mil es una suscripción/rescate real, no moneda
 
 
@@ -142,6 +181,8 @@ def clean_flows(df, moneda, fx=None, anclado=False):
     4) AUM x1000 / /1000 -> flag=1"""
     d = df.dropna(subset=['vcp']).copy()
     d = d[d.vcp > 0].reset_index(drop=True)
+    d['cnv'] = (d.cnv.fillna(0) if 'cnv' in d else 0)
+    d['cnv'] = d.cnv.astype('int8')
     d, ncur = fix_currency(d, moneda, fx, anclado)
     if len(d) > 2:
         dv, bv = _spikes(d.vcp.values, np.log(1.4), np.log(1.1))
@@ -149,8 +190,10 @@ def clean_flows(df, moneda, fx=None, anclado=False):
         ok = ~np.isnan(a)
         da = np.zeros(len(d), bool)
         if ok.sum() > 2:
-            da_ok, _ = _spikes(a[ok], np.log(5), np.log(1.5))
-            da[np.where(ok)[0]] = da_ok
+            keep = ~dv                                   # los picos de VCP ya se descartan
+            idx = np.where(ok & keep)[0]
+            f = fx.reindex(d.fecha).ffill().bfill().values if fx is not None else None
+            da[idx] = _aum_spikes(a[idx], d.vcp.values[idx], None if f is None else f[idx], d.cnv.values[idx].astype(bool))
         brk_dates = set(d.fecha[bv & ~dv])
         d = d[~(dv | da)].reset_index(drop=True)
     else:
@@ -182,11 +225,51 @@ def clean_flows(df, moneda, fx=None, anclado=False):
     return d
 
 
+def _leer_cnv(f, solo_cnv=False):
+    """fecha, clase_id, vcp, aum, cnv de un parquet de la base publicada (cnv=0 si la base es anterior a esa columna)."""
+    import pyarrow.parquet as pq
+    tiene = 'cnv' in pq.read_schema(f).names
+    if solo_cnv and not tiene:
+        return pd.DataFrame(columns=['fecha', 'clase_id', 'vcp', 'aum', 'cnv'])
+    d = pd.read_parquet(f, columns=['fecha', 'clase_id', 'vcp', 'aum'] + (['cnv'] if tiene else []),
+                        filters=[('cnv', '==', 1)] if solo_cnv else None)
+    if not tiene:
+        d['cnv'] = 0
+    return d
+
+
+def archivo_cnv(prev_dir):
+    """Observaciones validadas por la CNV en corridas anteriores (archivadas en la base publicada)."""
+    fs = sorted(glob.glob(os.path.join(prev_dir or '', 'clases_diario_*.parquet')))
+    if not fs:
+        return None
+    d = pd.concat([_leer_cnv(f, solo_cnv=True) for f in fs], ignore_index=True)
+    if d.empty:
+        return None
+    d['fecha'] = pd.to_datetime(d.fecha); d['clase_id'] = d.clase_id.astype(str)
+    return d[['fecha', 'clase_id', 'vcp', 'aum']]
+
+
+FIN_DIAS = 10    # sin datos hace más de 10 días corridos (> GAP_MAX ruedas) respecto del último dato de la base
+
+
+def cierre_clase(d, fmax):
+    """Clase que dejó de informar con patrimonio > 0: AUM 0 el día hábil siguiente a su último dato y rescate total."""
+    v = d.dropna(subset=['aum'])
+    if v.empty or v.aum.iloc[-1] <= 0 or d.fecha.iloc[-1] >= fmax - pd.Timedelta(days=FIN_DIAS):
+        return d, 0
+    u = d.iloc[-1]
+    fila = {c: u[c] for c in d.columns}
+    fila.update(fecha=u.fecha + pd.offsets.BDay(1), aum=0.0, flujo=-float(v.aum.iloc[-1]), rend=np.nan, flag=0)
+    if 'cnv' in d:
+        fila['cnv'] = 0
+    return pd.concat([d, pd.DataFrame([fila]).astype(d.dtypes.to_dict(), errors='ignore')], ignore_index=True), 1
+
+
 def read_prev(prev_dir):
     """Respaldo si ArgentinaDatos no está disponible: base publicada en la corrida anterior (rama data)."""
     meta = pd.read_parquet(os.path.join(prev_dir, 'clases_meta.parquet'))
-    d = pd.concat([pd.read_parquet(f, columns=['fecha', 'clase_id', 'vcp', 'aum'])
-                   for f in sorted(glob.glob(os.path.join(prev_dir, 'clases_diario_*.parquet')))], ignore_index=True)
+    d = pd.concat([_leer_cnv(f) for f in sorted(glob.glob(os.path.join(prev_dir, 'clases_diario_*.parquet')))], ignore_index=True)
     d['fecha'] = pd.to_datetime(d.fecha); d['clase_id'] = d.clase_id.astype(str)
     g = dict(tuple(d.groupby('clase_id')))
     return {str(m['clase_id']): (m, g[str(m['clase_id'])].drop(columns='clase_id').sort_values('fecha').reset_index(drop=True))
@@ -205,7 +288,7 @@ def merge_cnv(parts, filas, meta_cnv):
     mc = meta_cnv.set_index('clase_id')
     reemplazos = nuevas = 0
     for k, g in filas.groupby('clase_id'):
-        g = g.drop(columns='clase_id')
+        g = g.drop(columns='clase_id').assign(cnv=1)
         # cuotapartes informadas a la CNV (se validan contra patrimonio / VCP en publish)
         cp = {'cuotapartes_cnv': mc.at[k, 'cuotapartes'], 'fecha_cuotapartes_cnv': mc.at[k, 'fecha_cuotapartes']} \
             if k in mc.index and 'cuotapartes' in mc.columns else {}
@@ -252,12 +335,24 @@ def build(src_fondos, out_dir, fx_csv=None, cnv_filas=None, cnv_meta=None, prev_
         if not (prev_dir and os.path.exists(os.path.join(prev_dir, 'clases_meta.parquet'))):
             raise RuntimeError('Sin historia: ArgentinaDatos no disponible y no hay base anterior')
         parts = read_prev(prev_dir); historia = 'base anterior publicada (ArgentinaDatos no disponible)'
+    arch = archivo_cnv(prev_dir)
+    if arch is not None and len(arch):      # validadas por la CNV en corridas anteriores (fuera de la ventana de 10 planillas)
+        if cnv_filas is not None and len(cnv_filas):
+            ya = pd.MultiIndex.from_arrays([cnv_filas.clase_id.astype(str), pd.to_datetime(cnv_filas.fecha)])
+            arch = arch[~pd.MultiIndex.from_arrays([arch.clase_id, arch.fecha]).isin(ya)]
+        arch = arch[arch.clase_id.isin(list(parts.keys()))]
+        parts, _, _ = merge_cnv(parts, arch, pd.DataFrame(columns=['clase_id']))
+        print(f'archivo CNV: {len(arch):,} observaciones validadas de corridas anteriores')
     parts, reemp, nuevas = merge_cnv(parts, cnv_filas, cnv_meta)
     print(f'historia: {historia} | CNV: {0 if cnv_filas is None else len(cnv_filas)} obs, {reemp} VCP distintos reemplazados, {nuevas} clases nuevas')
     allrows = []
     cnv_ids = set() if cnv_filas is None else set(cnv_filas.clase_id.astype(str))
+    fmax = max(df.fecha.max() for _, df in parts.values())
+    n_fin = 0
     for k, (m, df) in parts.items():
         d = clean_flows(df, m['moneda'], fx, anclado=str(k) in cnv_ids)
+        d, fin = cierre_clase(d, fmax)
+        n_fin += fin
         d['clase_id'] = k
         allrows.append(d)
         metas.append(m)
@@ -268,6 +363,7 @@ def build(src_fondos, out_dir, fx_csv=None, cnv_filas=None, cnv_meta=None, prev_
         g.drop(columns=[]).to_parquet(os.path.join(out_dir, f'clases_diario_{y}.parquet'), index=False, compression='zstd')
     meta.to_parquet(os.path.join(out_dir, 'clases_meta.parquet'), index=False)
     open(os.path.join(out_dir, 'fuente_historia.txt'), 'w').write(historia)
+    print(f'clases que dejaron de informar (rescate final registrado): {n_fin}')
     print(f'clases={len(meta)} filas={len(base):,} desde={base.fecha.min().date()} hasta={base.fecha.max().date()} '
           f'flag1={int((base.flag == 1).sum())} quiebres={int((base.flag == 2).sum())}')
     return base, meta
