@@ -4,6 +4,10 @@ name: probar-benchmarks-alertas
 # correr el pipeline ni publicar nada. Muestra en el registro qué fuente funcionó.
 on:
   workflow_dispatch:
+    inputs:
+      rama:
+        description: "Rama con el código a probar (vacío = main)"
+        required: false
 
 jobs:
   probar:
@@ -11,6 +15,8 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.inputs.rama }}
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
