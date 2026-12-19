@@ -1,0 +1,16 @@
+clave,valor,descripcion
+aum_min_fondo_ars,1000000000,AUM mínimo del fondo (ARS) para entrar al universo de comparables (igual que el ranking y el informe 1816)
+excluir_pares_sin_dato,1,1 = no compara contra fondos que no informaron la fecha de corte (arrastran su último dato)
+horizontes,1d|7d|MTD|30d|90d|YTD|365d,Horizontes que se calculan (los que se publican los elige cada regla en alertas_subtipos.csv)
+top_n,10,Se destaca una posición si está entre las primeras N del subtipo
+top_cuartil,0.25,...o dentro de esta fracción superior del subtipo (posición / cantidad de fondos)
+salto_mult,3,"1d: si la TNA del día supera este múltiplo de la mediana diaria de los últimos 30 datos del fondo, se marca como salto de valuación y no se publica"
+salto_ventana_obs,30,Cantidad de datos diarios previos para la mediana del control de salto
+conv_ventana_dias,180,Días corridos de historia para inferir la convención de devengamiento de cada clase
+conv_min_obs,40,Mínimo de rendimientos diarios positivos para inferir la convención
+conv_umbral,1.5,"Cociente de dispersiones (MAD) que tiene que superar una convención sobre la otra para elegirla; si no, queda 'indeterminada' y se usan días corridos"
+cal_ventana_dias,400,Días hacia atrás del calendario hábil que se publica
+cal_adelante_dias,20,Días hacia adelante del calendario hábil que se publica (para el próximo hábil del corte)
+merval_simbolo,MERVAL,Símbolo del índice en la API de IOL (mercado bCBA)
+merval_dias,800,Días de historia del Merval que se publican
+indice_quiebre_umbral,0.5,"Variación diaria de un índice (Merval) por encima de la cual se considera cambio de base: se marca y no se mide rendimiento a través de esa fecha (p. ej. MSCI Merval, base 100.000 desde el 19/10/2026)"
