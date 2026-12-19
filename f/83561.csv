@@ -1,0 +1,68 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,First Renta Mixta VI,,,,,,,,
+m,gerente,First Capital Markets S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF MULT Disc,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-27,,,,,,,,
+m,dias,21,,,,,,,,
+m,fecha_anterior,2026-11-20,,,,,,,,
+m,pn,576333014,,,,,,,,
+m,aum_planilla,576333014,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-18 23:24,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/83561,,,,,,,,
+m,n_especies,12,,,,,,,,
+m,activos_pn,129.84,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,3.99,,,,,,,,
+m,top1,29.46,,,,,,,,
+m,top5,103.87,,,,,,,,
+m,top10,129.76,,,,,,,,
+m,hhi_especies,2765.0603,,,,,,,,
+m,n_emisores,6,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,95.49,,,,,,,,
+m,hhi_emisores,9157.8519,,,,,,,,
+m,sin_emisor_pct,23.78,,,,,,,,
+t,Soberano,95.49,4,,,,,,,
+t,Pagaré,23.78,3,,,,,,,
+t,FCI,4.43,3,,,,,,,
+t,Caución,3.99,1,,,,,,,
+t,ON,2.14,1,,,,,,,
+c,ARS,101.62,,,,,,,,
+c,USD,23.78,,,,,,,,
+c,sin dato,4.43,,,,,,,,
+r,Disponibilidades,,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,97.64,,,,,,,,
+r,Operaciones a Plazo en Peso Argentina,3.99,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,23.78,,,,,,,,
+r,Certificados de Participacion Argentina,4.43,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),29.84,,,,,,,,
+e,Lelink D29E7,Soberano,Tesoro Nacional,ARS,29.46,169787706,,29.46,Titulos de Deuda en Peso Argentina,102
+e,Lelink D30N6,Soberano,Tesoro Nacional,ARS,28.14,162180110,28.81,-0.67,Titulos de Deuda en Peso Argentina,84
+e,Letra Tesoro Nac D15E7,Soberano,Tesoro Nacional,ARS,27.84,160451111,28.64,-0.8,Titulos de Deuda en Peso Argentina,109
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,10.05,57921468,10.54,-0.49,Titulos de Deuda en Peso Argentina,249
+e,Pagare #UMV101260102,Pagaré,,USD,8.38,48296707,,8.38,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UMV261160001,Pagaré,,USD,8.38,48296707,8.57,-0.19,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UMV281160001,Pagaré,,USD,7.02,40458578,7.18,-0.16,Titulos de Deuda en Dolar Estadounidense,1
+e,FCI Tango Money Market Dinámico - Clase B,FCI,Tango Money Market Dinámico,,4.36,25128119,4.47,-0.11,Certificados de Participacion Argentina,13
+e,Caucion Colocadora $ Merval,Caución,Caución Merval,ARS,3.99,22995687,9.55,-5.56,Operaciones a Plazo en Peso Argentina,153
+e,ON Oldelval Clase 3,ON,Oldelval,ARS,2.14,12333527,2.18,-0.04,Titulos de Deuda en Peso Argentina,40
+e,FCI Axis Pesos - Clase B,FCI,Axis Pesos,,0.04,230533.2057,0.04,0,Certificados de Participacion Argentina,11
+e,FCI MEGAQM Pesos - Clase B,FCI,MEGAQM Pesos,,0.03,172899.9043,0.03,0,Certificados de Participacion Argentina,95
+p,Pionero Soja,Macro,RM y Otros ARS,72.6562,0.9544,4,,,,
+p,Pionero Abierto,Macro,RF USD Linked,65.8091,0.9043,3,,,,
+p,BAVSA Cobertura,BAVSA,RF USD Linked,65.0254,0.8642,5,,,,
+p,First Renta Mixta III,First Cap Mkts,RF USD Linked,62.4022,0.8172,7,,,,
+p,MEGAQM Performance II,MegaQM,MM ARS Clásico,57.2741,0.849,3,,,,
+p,DXA Multicobertura,Dracma,RM y Otros ARS,55.6685,0.7728,4,,,,
+p,Premier Renta Mixta,Supervielle,RF USD Linked,53.3017,0.7116,4,,,,
+p,CMA Performance,Capital Mark..,RF USD Linked,52.4328,0.7604,4,,,,

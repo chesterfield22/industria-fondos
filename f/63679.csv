@@ -1,0 +1,104 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Toronto Trust Global Capital,,,,,,,,
+m,gerente,Investis Asset Management S.A.S.G.F.C.I.,,,,,,,,
+m,depositaria,Banco Credito y Securitizacion S.A. (BACS),,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF USD Linked,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-27,,,,,,,,
+m,dias,21,,,,,,,,
+m,fecha_anterior,2026-11-20,,,,,,,,
+m,pn,7645977848,,,,,,,,
+m,aum_planilla,7645977848,,,,,,,,
+m,dif_pn_aum,-0,,,,,,,,
+m,relevado,2026-12-16 06:07,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63679,,,,,,,,
+m,n_especies,48,,,,,,,,
+m,activos_pn,100.27,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.52,,,,,,,,
+m,top1,17.48,,,,,,,,
+m,top5,57.07,,,,,,,,
+m,top10,83.25,,,,,,,,
+m,hhi_especies,881.1714,,,,,,,,
+m,n_emisores,8,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,55.63,,,,,,,,
+m,hhi_emisores,3207.1344,,,,,,,,
+m,sin_emisor_pct,23.3,,,,,,,,
+t,Soberano,55.63,5,,,,,,,
+t,Pagaré,23.3,36,,,,,,,
+t,ON,17.9,6,,,,,,,
+t,FCI,2.93,1,,,,,,,
+c,ARS,89.61,,,,,,,,
+c,sin dato,5.08,,,,,,,,
+c,USD,5.07,,,,,,,,
+r,Disponibilidades,0.52,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,85.7,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense MEP,7.23,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense Billete,3.89,,,,,,,,
+r,Certificados de Participacion Argentina,2.93,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.27,,,,,,,,
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,17.48,1336516928,18.11,-0.63,Titulos de Deuda en Peso Argentina,249
+e,Lelink D30N6,Soberano,Tesoro Nacional,ARS,12.58,961864013,12.74,-0.16,Titulos de Deuda en Peso Argentina,84
+e,Letra Tesoro Nac D15E7,Soberano,Tesoro Nacional,ARS,10.39,794417098,10.55,-0.16,Titulos de Deuda en Peso Argentina,109
+e,ON Futuros y Opciones.com S4 CB,ON,Futuros y Opciones.com,ARS,8.7,665200073,8.78,-0.08,Titulos de Deuda en Peso Argentina,7
+e,Bono del Tesoro Nacional TZVD8,Soberano,Tesoro Nacional,ARS,7.92,605561446,8.1,-0.18,Titulos de Deuda en Peso Argentina,60
+e,Lelink D29E7,Soberano,Tesoro Nacional,ARS,7.26,555097992,,7.26,Titulos de Deuda en Peso Argentina,102
+e,Pagare #UMV070670005,Pagaré,,USD,5.07,387651077,5.12,-0.05,Titulos de Deuda en Dolar Estadounidense MEP,1
+e,Pagare #UMV310570047,Pagaré,,ARS,4.78,365477741,4.9,-0.12,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UPO120870003,Pagaré,,ARS,4.71,360125557,4.82,-0.11,Titulos de Deuda en Peso Argentina,1
+e,ON Banco Hipotecario C15,ON,Banco Hipotecario,ARS,4.36,333364634,4.52,-0.16,Titulos de Deuda en Peso Argentina,18
+e,FCI GMC Money Market - Clase C,FCI,GMC Money Market,,2.93,224027151,,2.93,Certificados de Participacion Argentina,20
+e,Pagare #UPO030370002,Pagaré,,ARS,2.66,203383011,2.69,-0.03,Titulos de Deuda en Dolar Estadounidense Billete,1
+e,ON 360 Energy Solar C5,ON,360 Energy Solar,,2.15,164388524,2.18,-0.03,Titulos de Deuda en Dolar Estadounidense MEP,7
+e,ON Vista Gas y Oil Arg C25,ON,Vista Gas y Oil Arg,ARS,2.08,159036339,2.09,-0.01,Titulos de Deuda en Peso Argentina,19
+e,Pagare #UPO090670001,Pagaré,,ARS,1.23,94045528,1.24,-0.01,Titulos de Deuda en Dolar Estadounidense Billete,1
+e,Pagare #UPO180670003,Pagaré,,ARS,0.96,73401387,0.98,-0.02,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UPO110670003,Pagaré,,ARS,0.96,73401387,0.98,-0.02,Titulos de Deuda en Peso Argentina,1
+e,ON Pan American C26,ON,Pan American,ARS,0.4,30583911,0.4,0,Titulos de Deuda en Peso Argentina,40
+e,ON Oldelval Clase 3,ON,Oldelval,ARS,0.21,16056553,0.21,0,Titulos de Deuda en Peso Argentina,40
+e,Pagare #UDO090870001,Pagaré,,ARS,0.19,14527358,0.2,-0.01,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UDO110870002,Pagaré,,ARS,0.19,14527358,0.2,-0.01,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UDO020870001,Pagaré,,ARS,0.16,12233565,0.16,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UDO060870002,Pagaré,,ARS,0.16,12233565,0.16,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UDO040870001,Pagaré,,ARS,0.16,12233565,0.16,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UDO310870001,Pagaré,,ARS,0.16,12233565,0.16,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UDO200870008,Pagaré,,ARS,0.16,12233565,0.16,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UDO230870001,Pagaré,,ARS,0.16,12233565,0.16,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UDO160870001,Pagaré,,ARS,0.16,12233565,0.16,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UDO180870001,Pagaré,,ARS,0.16,12233565,0.16,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UDO250870001,Pagaré,,ARS,0.16,12233565,0.16,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UDO130870002,Pagaré,,ARS,0.09,6881380,0.09,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UAB010180001,Pagaré,,ARS,0.06,4587587,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UAB200280001,Pagaré,,ARS,0.06,4587587,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UAB100280001,Pagaré,,ARS,0.06,4587587,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UAB310180001,Pagaré,,ARS,0.06,4587587,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UAB210180001,Pagaré,,ARS,0.06,4587587,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UAB110180001,Pagaré,,ARS,0.06,4587587,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UAB010380001,Pagaré,,ARS,0.06,4587587,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UAB210380001,Pagaré,,ARS,0.06,4587587,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UAB110380001,Pagaré,,ARS,0.06,4587587,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UAB100580001,Pagaré,,ARS,0.06,4587587,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UAB300480001,Pagaré,,ARS,0.06,4587587,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UAB200480001,Pagaré,,ARS,0.06,4587587,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UAB100480001,Pagaré,,ARS,0.06,4587587,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UAB310380001,Pagaré,,ARS,0.06,4587587,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UAB090680001,Pagaré,,ARS,0.06,4587587,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UAB200580001,Pagaré,,ARS,0.06,4587587,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UAB300580001,Pagaré,,ARS,0.06,4587587,0.06,0,Titulos de Deuda en Peso Argentina,1
+b,FCI MAF Money Market - Clase B,8.32,FCI,,,,,,,
+p,First Renta Mixta III,First Cap Mkts,RF USD Linked,53.5858,0.7635,5,,,,
+p,Dracma Multiestrategia,Dracma,RM y Otros ARS,48.958,0.7834,5,,,,
+p,BAVSA Cobertura,BAVSA,RF USD Linked,47.8248,0.7198,4,,,,
+p,First Renta Mixta I,First Cap Mkts,RF USD Linked,46.4057,0.746,7,,,,
+p,Pellegrini Proteccion,Pellegrini,RF USD Linked,44.8598,0.7344,6,,,,
+p,First Renta Mixta V,First Cap Mkts,RF USD Linked,43.3887,0.7216,6,,,,
+p,Schroder Patrimonio Dos,Schroder,RF MULT Disc,43.3536,0.7001,5,,,,
+p,First Renta Mixta VII,First Cap Mkts,RF USD Linked,43.1986,0.6183,5,,,,

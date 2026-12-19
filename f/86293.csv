@@ -1,0 +1,63 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Allaria Agro,,,,,,,,
+m,gerente,Allaria Fondos Administrados S.G.F.C.I.S.A.,,,,,,,,
+m,depositaria,Banco Comafi S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF MULT Disc,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-27,,,,,,,,
+m,dias,21,,,,,,,,
+m,fecha_anterior,2026-11-20,,,,,,,,
+m,pn,729302285,,,,,,,,
+m,aum_planilla,729302285,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-18 23:24,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/86293,,,,,,,,
+m,n_especies,13,,,,,,,,
+m,activos_pn,99.6,,,,,,,,
+m,pasivos_cnv,0.4,,,,,,,,
+m,liquidez,0.2,,,,,,,,
+m,top1,32.84,,,,,,,,
+m,top5,99.18,,,,,,,,
+m,top10,99.37,,,,,,,,
+m,hhi_especies,3212.7416,,,,,,,,
+m,n_emisores,10,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,98.22,,,,,,,,
+m,hhi_emisores,9648.0824,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,98.22,4,,,,,,,
+t,FCI,1.18,9,,,,,,,
+c,ARS,98.22,,,,,,,,
+c,sin dato,1.18,,,,,,,,
+r,Disponibilidades,0.2,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,98.22,,,,,,,,
+r,Certificados de Participacion Argentina,1.18,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,0.4,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),-0.4,,,,,,,,
+e,Lelink D29E7,Soberano,Tesoro Nacional,ARS,32.84,239502870,29.65,3.19,Titulos de Deuda en Peso Argentina,102
+e,Letra Tesoro Nac D15E7,Soberano,Tesoro Nacional,ARS,32.72,238627708,29.61,3.11,Titulos de Deuda en Peso Argentina,109
+e,Letra Tesoro Nac D31M7,Soberano,Tesoro Nacional,ARS,32.6,237752545,29.59,3.01,Titulos de Deuda en Peso Argentina,35
+e,FCI Adcap Ahorro Pesos - Clase C,FCI,Adcap Ahorro Pesos,,0.95,6928372,2.73,-1.78,Certificados de Participacion Argentina,22
+e,FCI ST Zero - Clase B,FCI,ST Zero,,0.07,510511.5997,0.06,0.01,Certificados de Participacion Argentina,18
+e,Lelink D30N6,Soberano,Tesoro Nacional,ARS,0.06,437581.3712,0.06,0,Titulos de Deuda en Peso Argentina,84
+e,FCI Schroder Liquidez - Clase B,FCI,Schroder Liquidez,,0.06,437581.3712,0.06,0,Certificados de Participacion Argentina,54
+e,FCI Gainvest Pesos - Clase B,FCI,Gainvest Pesos,,0.05,364651.1426,0.04,0.01,Certificados de Participacion Argentina,35
+e,FCI GMC Money Market - Clase C,FCI,GMC Money Market,,0.01,72930.2285,0.01,0,Certificados de Participacion Argentina,20
+e,FCI SBS Ahorro Pesos Cl B,FCI,SBS Ahorro Pesos Cl B,,0.01,72930.2285,0.01,0,Certificados de Participacion Argentina,37
+e,FCI Toronto T Ahorro B,FCI,Toronto T Ahorro B,,0.01,72930.2285,0.01,0,Certificados de Participacion Argentina,9
+e,FCI BAVSA Ahorro - Clase B,FCI,BAVSA Ahorro,,0.01,72930.2285,0.01,0,Certificados de Participacion Argentina,17
+e,FCI Cocos Ahorro - Clase C,FCI,Cocos Ahorro,,0.01,72930.2285,0.01,0,Certificados de Participacion Argentina,34
+p,Max Cobertura,Max Capital,RF USD Linked,77.0691,0.9593,3,,,,
+p,Allaria Gestión Dinámica,Allaria,RF MULT Disc,74.6557,0.8499,5,,,,
+p,Delta Gestion XI,Delta,RF MULT Corp,69.8414,0.8787,4,,,,
+p,Tango Multiestrategia,Tango,RF USD Linked,65.9557,0.6675,2,,,,
+p,Max Retorno Total Pesos III,Max Capital,RF MULT Disc,65.7621,0.7872,2,,,,
+p,Champaquí Estratégico,Bancor,RF USD Linked,65.6222,0.7944,3,,,,
+p,Megainver Renta Global,MegaQM,RF ARS Disc,65.2586,0.8057,4,,,,
+p,FBA Horizonte,BBVA,RF USD Linked,63.9555,0.7734,2,,,,

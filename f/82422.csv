@@ -1,0 +1,105 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,First Renta Mixta V,,,,,,,,
+m,gerente,First Capital Markets S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF USD Linked,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-27,,,,,,,,
+m,dias,21,,,,,,,,
+m,fecha_anterior,2026-11-20,,,,,,,,
+m,pn,3038027385,,,,,,,,
+m,aum_planilla,3038027385,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-15 21:31,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/82422,,,,,,,,
+m,n_especies,48,,,,,,,,
+m,activos_pn,105.23,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,7.21,,,,,,,,
+m,top1,24.66,,,,,,,,
+m,top5,63.23,,,,,,,,
+m,top10,80.37,,,,,,,,
+m,hhi_especies,1098.4196,,,,,,,,
+m,n_emisores,34,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,58.68,,,,,,,,
+m,hhi_emisores,3664.6062,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,58.68,6,,,,,,,
+t,ON,15.47,13,,,,,,,
+t,Fideicomiso financiero,11.58,23,,,,,,,
+t,Subsoberano,11.46,1,,,,,,,
+t,Pase,7.05,1,,,,,,,
+t,FCI,0.84,4,,,,,,,
+c,ARS,92.47,,,,,,,,
+c,sin dato,12.42,,,,,,,,
+c,USD,0.19,,,,,,,,
+r,Disponibilidades,0.16,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,85.41,,,,,,,,
+r,Operaciones a Plazo en Peso Argentina,7.05,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,0.19,,,,,,,,
+r,Certificados de Participacion Argentina,12.42,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),5.23,,,,,,,,
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,24.66,749177553,24.88,-0.22,Titulos de Deuda en Peso Argentina,249
+e,Bono Prov de Buenos Aires TZV28,Subsoberano,Prov. Buenos Aires,ARS,11.46,348157938,9.96,1.5,Titulos de Deuda en Peso Argentina,44
+e,Bono del Tesoro Nacional TZVD8,Soberano,Tesoro Nacional,ARS,11.44,347550333,9.77,1.67,Titulos de Deuda en Peso Argentina,60
+e,Lelink D29E7,Soberano,Tesoro Nacional,ARS,7.84,238181347,7.59,0.25,Titulos de Deuda en Peso Argentina,102
+e,Lelink D30N6,Soberano,Tesoro Nacional,ARS,7.83,237877544,7.71,0.12,Titulos de Deuda en Peso Argentina,84
+e,Pase Colocador ARS MAV,Pase,Pase MAV,ARS,7.05,214180931,7,0.05,Operaciones a Plazo en Peso Argentina,9
+e,Bono Dual TXMJ8,Soberano,Tesoro Nacional,ARS,3.77,114533632,3.76,0.01,Titulos de Deuda en Peso Argentina,46
+e,Letra Tesoro Nac D15E7,Soberano,Tesoro Nacional,ARS,3.14,95394060,,3.14,Titulos de Deuda en Peso Argentina,109
+e,FF Crucianelli S1 CA,Fideicomiso financiero,Crucianelli,,1.65,50127452,1.63,0.02,Certificados de Participacion Argentina,10
+e,ON Grz Georgalos S2 C2,ON,Grz Georgalos,ARS,1.53,46481819,1.51,0.02,Titulos de Deuda en Peso Argentina,13
+e,ON Oldelval Clase 6,ON,Oldelval,ARS,1.47,44659003,1.5,-0.03,Titulos de Deuda en Peso Argentina,41
+e,ON John Deere Cia. Fin C19,ON,John Deere Cia. Fin,ARS,1.46,44355200,1.49,-0.03,Titulos de Deuda en Peso Argentina,19
+e,ON Pluspetrol Clase 3,ON,Pluspetrol,ARS,1.44,43747594,1.46,-0.02,Titulos de Deuda en Peso Argentina,18
+e,ON Pan American C41,ON,Pan American,ARS,1.44,43747594,1.47,-0.03,Titulos de Deuda en Peso Argentina,9
+e,ON Profertil C2,ON,Profertil,ARS,1.43,43443792,1.45,-0.02,Titulos de Deuda en Peso Argentina,20
+e,FF Agrocap S4,Fideicomiso financiero,Agrocap,,1.42,43139989,1.42,0,Certificados de Participacion Argentina,6
+e,ON YPF Clase 42,ON,YPF,ARS,1.41,42836186,1.44,-0.03,Titulos de Deuda en Peso Argentina,48
+e,ON Del Fabro Hnos S1 DFS1L,ON,Del Fabro Hnos,ARS,1.36,41317172,1.38,-0.02,Titulos de Deuda en Peso Argentina,15
+e,ON Diransa C2,ON,Diransa,ARS,1.36,41317172,1.37,-0.01,Titulos de Deuda en Peso Argentina,12
+e,ON Pyme Gar Venturino S2,ON,Pyme Gar Venturino,ARS,1.34,40709567,1.36,-0.02,Titulos de Deuda en Peso Argentina,11
+e,FF Agrocap S5 CA,Fideicomiso financiero,Agrocap,,1.05,31899288,1.01,0.04,Certificados de Participacion Argentina,8
+e,FF Mercado Credito 49 CA,Fideicomiso financiero,Mercado Credito,,0.99,30076471,0.99,0,Certificados de Participacion Argentina,25
+e,FF Mercado Credito 51 CA,Fideicomiso financiero,Mercado Credito,,0.99,30076471,0.98,0.01,Certificados de Participacion Argentina,34
+e,ON Oldelval Clase 3,ON,Oldelval,ARS,0.81,24608022,0.8,0.01,Titulos de Deuda en Peso Argentina,40
+e,FCI Tango Money Market Dinámico - Clase B,FCI,Tango Money Market Dinámico,,0.81,24608022,0.92,-0.11,Certificados de Participacion Argentina,13
+e,FF Waynimovil S14 CA,Fideicomiso financiero,Waynimovil,,0.55,16709151,0.67,-0.12,Certificados de Participacion Argentina,9
+e,FF Moni Mobile 18 A,Fideicomiso financiero,Moni Mobile,,0.51,15493940,0.51,0,Certificados de Participacion Argentina,10
+e,FF Megabono 353 Clase A,Fideicomiso financiero,Megabono,,0.46,13974926,0.59,-0.13,Certificados de Participacion Argentina,11
+e,FF AMFAyS S51 Clase A,Fideicomiso financiero,AMFAyS,,0.46,13974926,0.46,0,Certificados de Participacion Argentina,10
+e,FF Inverlease FSA S2 CA,Fideicomiso financiero,Inverlease FSA,,0.38,11544504,0.38,0,Certificados de Participacion Argentina,11
+e,FF Megabono 326 Clase B,Fideicomiso financiero,Megabono,,0.38,11544504,1.03,-0.65,Certificados de Participacion Argentina,5
+e,FF Megabono 348 Clase A,Fideicomiso financiero,Megabono,,0.37,11240701,0.5,-0.13,Certificados de Participacion Argentina,11
+e,FF Tarj Fertil S26 CA,Fideicomiso financiero,Tarj Fertil,,0.36,10936899,0.46,-0.1,Certificados de Participacion Argentina,11
+e,FF Creditech S7 CA,Fideicomiso financiero,Creditech,,0.31,9417885,0.31,0,Certificados de Participacion Argentina,10
+e,FF Provincia Leasing S 6A,Fideicomiso financiero,Provincia Leasing,,0.31,9417885,0.3,0.01,Certificados de Participacion Argentina,13
+e,FF Creditech S6 CA,Fideicomiso financiero,Creditech,,0.29,8810279,0.29,0,Certificados de Participacion Argentina,11
+e,FF Fiducar 32 Clase A,Fideicomiso financiero,Fiducar,,0.28,8506477,0.39,-0.11,Certificados de Participacion Argentina,10
+e,ON Agronorte Serie 1,ON,Agronorte,ARS,0.23,6987463,0.23,0,Titulos de Deuda en Peso Argentina,14
+e,FF Grupo GEP Colservice S1 CA,Fideicomiso financiero,Grupo GEP Colservice,,0.22,6683660,0.22,0,Certificados de Participacion Argentina,10
+e,FF Confibono S86 Clase A,Fideicomiso financiero,Confibono,,0.21,6379858,0.21,0,Certificados de Participacion Argentina,9
+e,ON Otamerica S6,ON,Otamerica,USD,0.19,5772252,0.18,0.01,Titulos de Deuda en Dolar Estadounidense,16
+e,FF Elebar XVI Clase A,Fideicomiso financiero,Elebar XVI,,0.15,4557041,0.15,0,Certificados de Participacion Argentina,9
+e,FF Moni Mobile 17 A,Fideicomiso financiero,Moni Mobile,,0.15,4557041,0.15,0,Certificados de Participacion Argentina,9
+e,FF Confibono S85 Clase A,Fideicomiso financiero,Confibono,,0.06,1822816,0.06,0,Certificados de Participacion Argentina,7
+e,FF AMFAyS S50 Clase A,Fideicomiso financiero,AMFAyS,,0.03,911408.2154,0.03,0,Certificados de Participacion Argentina,11
+e,FCI Axis Pesos - Clase B,FCI,Axis Pesos,,0.01,303802.7385,0.01,0,Certificados de Participacion Argentina,11
+e,FCI Fima Premium Clase B,FCI,Fima Premium,,0.01,303802.7385,0.01,0,Certificados de Participacion Argentina,80
+e,FCI MEGAQM Pesos - Clase B,FCI,MEGAQM Pesos,,0.01,303802.7385,0.01,0,Certificados de Participacion Argentina,95
+p,First Renta Mixta I,First Cap Mkts,RF USD Linked,79.6976,0.9783,40,,,,
+p,First Renta Mixta VII,First Cap Mkts,RF USD Linked,62.671,0.8933,9,,,,
+p,Lombard Renta Fija,Patagonia,RF USD Linked,56.9464,0.8794,6,,,,
+p,Novus Valor,Novus,RF USD Linked,50.2486,0.8199,5,,,,
+p,First Renta Mixta III,First Cap Mkts,RF USD Linked,49.3221,0.7008,11,,,,
+p,Schroder Patrimonio Dos,Schroder,RF MULT Disc,44.3212,0.6894,5,,,,
+p,SBS Capital Plus,SBS,RF USD Linked,43.7053,0.736,4,,,,
+p,Toronto Trust Global Capital,Investis,RF USD Linked,43.3887,0.7216,6,,,,

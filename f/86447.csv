@@ -1,0 +1,67 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Ciclo Nova Estructurado II,,,,,,,,
+m,gerente,Ciclo Nova Asset Management S.A.,,,,,,,,
+m,depositaria,Banco Comafi S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,RM y Otros ARS,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-27,,,,,,,,
+m,dias,21,,,,,,,,
+m,fecha_anterior,2026-11-20,,,,,,,,
+m,pn,6026266988,,,,,,,,
+m,aum_planilla,6026266988,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-16 06:07,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/86447,,,,,,,,
+m,n_especies,15,,,,,,,,
+m,activos_pn,99.62,,,,,,,,
+m,pasivos_cnv,0.38,,,,,,,,
+m,liquidez,0.7,,,,,,,,
+m,top1,16.52,,,,,,,,
+m,top5,63.88,,,,,,,,
+m,top10,90.32,,,,,,,,
+m,hhi_especies,1023.0703,,,,,,,,
+m,n_emisores,11,,,,,,,,
+m,emisor_top,Vista Gas y Oil Arg,,,,,,,,
+m,emisor_top_pct,19.11,,,,,,,,
+m,hhi_emisores,1091.6762,,,,,,,,
+m,sin_emisor_pct,7.87,,,,,,,,
+t,ON,69.63,11,,,,,,,
+t,BCRA,12.21,1,,,,,,,
+t,Soberano,9.22,1,,,,,,,
+t,Cheque,4.65,1,,,,,,,
+t,Pagaré,3.22,1,,,,,,,
+c,ARS,98.93,,,,,,,,
+r,Disponibilidades,0.7,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,98.92,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,0.38,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),-0.38,,,,,,,,
+e,ON Vista Gas y Oil Arg C25,ON,Vista Gas y Oil Arg,ARS,16.52,995539306,16.37,0.15,Titulos de Deuda en Peso Argentina,19
+e,ON Aluar Serie 6,ON,Aluar,ARS,13.36,805109270,13.24,0.12,Titulos de Deuda en Peso Argentina,29
+e,ON Telecom C14 TLCFO,ON,Telecom,ARS,12.57,757501760,12.47,0.1,Titulos de Deuda en Peso Argentina,23
+e,Bono Bopreal 2028 Serie 4 Clase B BPOB8,BCRA,BCRA,ARS,12.21,735807199,12.4,-0.19,Titulos de Deuda en Peso Argentina,14
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,9.22,555621816,9.45,-0.23,Titulos de Deuda en Peso Argentina,249
+e,ON Pan American C26,ON,Pan American,ARS,8.9,536337762,8.81,0.09,Titulos de Deuda en Peso Argentina,40
+e,ON Genneia Clase 39,ON,Genneia,ARS,5.19,312763257,5.15,0.04,Titulos de Deuda en Peso Argentina,13
+e,Cheque E *MAV091201966,Cheque,,ARS,4.65,280221415,4.7,-0.05,Titulos de Deuda en Peso Argentina,1
+e,ON Pampa Energia C13,ON,Pampa Energia,ARS,4.14,249487453,4.11,0.03,Titulos de Deuda en Peso Argentina,30
+e,ON P. Aconcagua Energia C19,ON,P. Aconcagua Energia,ARS,3.56,214535105,3.56,0,Titulos de Deuda en Peso Argentina,53
+e,Pagare #MAV040170050,Pagaré,,ARS,3.22,194045797,3.25,-0.03,Titulos de Deuda en Peso Argentina,1
+e,ON Vista Gas y Oil Arg C19,ON,Vista Gas y Oil Arg,ARS,2.59,156080315,2.57,0.02,Titulos de Deuda en Peso Argentina,10
+e,ON P. Aconcagua Energia C21,ON,P. Aconcagua Energia,ARS,2.11,127154233,2.1,0.01,Titulos de Deuda en Peso Argentina,63
+e,ON YPF Clase 33,ON,YPF,ARS,0.68,40978616,0.71,-0.03,Titulos de Deuda en Peso Argentina,13
+e,ON Agrofina Clase 12,ON,Agrofina,ARS,0.01,602626.6988,0.01,0,Titulos de Deuda en Peso Argentina,10
+b,FCI Argenfunds Liquidez - Clase B,2.53,FCI,,,,,,,
+p,Delta Crecimiento Infraestructura,Delta,INFRA,35.0018,0.4835,5,,,,
+p,GSS Energia,Grupo SS,RF MULT Corp,24.7803,0.274,5,,,,
+p,Alpha Renta Cobertura,ICBC,RF USD Linked,24.474,0.2775,6,,,,
+p,Argenfunds Infraestructura,Argenfunds,INFRA,24.333,0.3621,3,,,,
+p,Chaco FCI Abierto Infraestructura,Chaco,INFRA,23.3672,0.2362,5,,,,
+p,Fima Cartera Sustentable FCI ASG,Galicia,ASG,22.1369,0.2935,3,,,,
+p,SBS Desarrollo Infraestructura,SBS,INFRA,21.0085,0.3794,3,,,,
+p,Fima Capital Plus,Galicia,RF USD Linked,20.5533,0.2669,8,,,,

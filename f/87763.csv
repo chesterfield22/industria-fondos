@@ -1,0 +1,95 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Consultatio Estrategia III,,,,,,,,
+m,gerente,Consultatio Asset Management S.G.F.C.I.S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,RM y Otros USD,,,,,,,,
+m,moneda_fondo,Dolar Estadounidense,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-27,,,,,,,,
+m,dias,21,,,,,,,,
+m,fecha_anterior,2026-11-20,,,,,,,,
+m,pn,4186935,,,,,,,,
+m,aum_planilla,4186935,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-16 06:07,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/87763,,,,,,,,
+m,n_especies,35,,,,,,,,
+m,activos_pn,170.16,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,11.04,,,,,,,,
+m,top1,25.36,,,,,,,,
+m,top5,84.85,,,,,,,,
+m,top10,116.49,,,,,,,,
+m,hhi_especies,1974.7343,,,,,,,,
+m,n_emisores,32,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,49.24,,,,,,,,
+m,hhi_emisores,3505.6245,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,49.24,3,,,,,,,
+t,Acción,38.77,23,,,,,,,
+t,BCRA,23.33,1,,,,,,,
+t,Cedear,14.81,4,,,,,,,
+t,Subsoberano,12.28,1,,,,,,,
+t,Soberano exterior,10.4,1,,,,,,,
+t,ON,9.1,2,,,,,,,
+c,USD,81.02,,,,,,,,
+c,sin dato,38.77,,,,,,,,
+c,ARS,38.14,,,,,,,,
+r,Disponibilidades,11.04,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,81.03,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,23.34,,,,,,,,
+r,Participaciones Accionarias Estados Unidos,38.77,,,,,,,,
+r,Participaciones Accionarias Argentina,14.81,,,,,,,,
+r,Certificados de Participacion Argentina,,,,,,,,,
+r,Otros Activos,1.17,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),70.16,,,,,,,,
+e,Bono del Tesoro Nacional AO27,Soberano,Tesoro Nacional,USD,25.36,1061807,26.29,-0.93,Titulos de Deuda en Dolar Estadounidense,92
+e,Bono Bopreal 2027 Serie 1 Clase C BPOC7,BCRA,BCRA,USD,23.33,976811.9402,23.87,-0.54,Titulos de Deuda en Dolar Estadounidense,38
+e,Bonos Rep Argentina 2030,Soberano,Tesoro Nacional,USD,12.83,537183.7631,12.85,-0.02,Titulos de Deuda en Dolar Estadounidense,71
+e,Letra Prov Bs As PBA27,Subsoberano,Prov. Buenos Aires,ARS,12.28,514155.6205,13.02,-0.74,Titulos de Deuda en Peso Argentina,37
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,11.05,462656.3197,11.88,-0.83,Titulos de Deuda en Peso Argentina,249
+e,US Treasury Bond 150136,Soberano exterior,Tesoro EE.UU.,USD,10.4,435441.2421,10.91,-0.51,Titulos de Deuda en Dolar Estadounidense,1
+e,Morgan Stanley Capital International (MSCI),Acción,Morgan Stanley Capital International (MSCI),,5.66,236980.5221,5.69,-0.03,Participaciones Accionarias Estados Unidos,2
+e,ON Pluspetrol Clase 7,ON,Pluspetrol,USD,5.42,226931.8781,5.68,-0.26,Titulos de Deuda en Dolar Estadounidense,7
+e,Cedear Facebook,Cedear,Facebook,ARS,5.38,225257.1041,5.03,0.35,Participaciones Accionarias Argentina,17
+e,Pepsico Incorporated,Acción,Pepsico Incorporated,,4.78,200135.494,4.85,-0.07,Participaciones Accionarias Estados Unidos,2
+e,"Domino's Pizza, Inc.",Acción,"Domino's Pizza, Inc",,4.37,182969.0604,4.45,-0.08,Participaciones Accionarias Estados Unidos,2
+e,TransDigm Group Incorporated,Acción,TransDigm Group Incorporated,,4.35,182131.6734,4.35,0,Participaciones Accionarias Estados Unidos,2
+e,ON Telecom 9.5% 2031,ON,Telecom,USD,3.68,154079.2087,3.86,-0.18,Titulos de Deuda en Dolar Estadounidense,35
+e,Cedear Taiwan Semiconduct,Cedear,Taiwan Semiconduct,ARS,3.55,148636.1932,3.37,0.18,Participaciones Accionarias Argentina,4
+e,Mastercard Incorporated,Acción,Mastercard Incorporated,,3.52,147380.1127,3.46,0.06,Participaciones Accionarias Estados Unidos,2
+e,Canadian Pacific Kansas City,Acción,Canadian Pacific Kansas City,,3.44,144030.5647,3.45,-0.01,Participaciones Accionarias Estados Unidos,2
+e,Cedear Nvidia Corp.,Cedear,Nvidia Corp.,ARS,3.37,141099.7102,2.97,0.4,Participaciones Accionarias Argentina,23
+e,Facebook,Acción,Facebook,,3.36,140681.0167,3.17,0.19,Participaciones Accionarias Estados Unidos,2
+e,Broadcom Inc.,Acción,Broadcom Inc,,2.76,115559.4066,2.81,-0.05,Participaciones Accionarias Estados Unidos,4
+e,Cedear Mastercard,Cedear,Mastercard,ARS,2.51,105092.069,2.45,0.06,Participaciones Accionarias Argentina,3
+e,Comfort Systems USA Inc,Acción,Comfort Systems USA Inc,,0.67,28052.4646,0.65,0.02,Participaciones Accionarias Estados Unidos,1
+e,Western Digital Corporation,Acción,Western Digital Corporation,,0.67,28052.4646,0.63,0.04,Participaciones Accionarias Estados Unidos,1
+e,GE Vernova Inc,Acción,GE Vernova Inc,,0.61,25540.3036,0.61,0,Participaciones Accionarias Estados Unidos,1
+e,Expedia Incorporated,Acción,Expedia Incorporated,,0.59,24702.9166,0.59,0,Participaciones Accionarias Estados Unidos,1
+e,Micron Technology Incorporated,Acción,Micron Technology Incorporated,,0.59,24702.9166,0.57,0.02,Participaciones Accionarias Estados Unidos,2
+e,Altria Group Incorporated,Acción,Altria Group Incorporated,,0.57,23865.5296,0.58,-0.01,Participaciones Accionarias Estados Unidos,1
+e,Signet Jewelers Ltd,Acción,Signet Jewelers Ltd,,0.56,23446.8361,0.55,0.01,Participaciones Accionarias Estados Unidos,1
+e,MGM Resorts International,Acción,MGM Resorts International,,0.51,21353.3686,0.49,0.02,Participaciones Accionarias Estados Unidos,1
+e,Canadian National Railway,Acción,Canadian National Railway,,0.5,20934.6751,0.51,-0.01,Participaciones Accionarias Estados Unidos,1
+e,Crocs Inc.,Acción,Crocs Inc,,0.46,19259.9011,0.46,0,Participaciones Accionarias Estados Unidos,1
+e,Centene Corporation (CNC),Acción,Centene Corporation (CNC),,0.26,10886.0311,0.27,-0.01,Participaciones Accionarias Estados Unidos,1
+e,United Parks Resorts,Acción,United Parks Resorts,,0.25,10467.3376,0.25,0,Participaciones Accionarias Estados Unidos,1
+e,V2X Inc.,Acción,V2X Inc,,0.15,6280.4025,0.15,0,Participaciones Accionarias Estados Unidos,1
+e,SanDisk Corporation,Acción,SanDisk Corporation,,0.07,2930.8545,0.06,0.01,Participaciones Accionarias Estados Unidos,1
+e,National Beverage Corp.,Acción,National Beverage Corp,,0.07,2930.8545,0.08,-0.01,Participaciones Accionarias Estados Unidos,1
+b,FCI Argenfunds Liquidez - Clase B,0.02,FCI,,,,,,,
+p,Novus Ahorro Dólares,Novus,RF USD Disc,30.8301,0.6606,2,,,,
+p,Allaria Dólar Performance II,Allaria,RF USD Disc,30.8301,0.6219,2,,,,
+p,Novus Capital,Novus,RM y Otros USD,29.189,0.5617,4,,,,
+p,FBA Renta Fija Dólar Plus I,BBVA,RF USD Disc,28.1302,0.4869,3,,,,
+p,Max Estrategico IV,Max Capital,RF USD GL Inc ARG,26.2278,0.5172,2,,,,
+p,BAVSA Retorno Total,BAVSA,RM y Otros ARS,25.1884,0.4818,3,,,,
+p,Novus Retorno Total,Novus,RF MULT Disc,25.0301,0.3611,4,,,,
+p,Alpha Renta Capital Dólar,ICBC,RF USD Disc,24.1816,0.5118,2,,,,

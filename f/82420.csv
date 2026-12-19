@@ -1,0 +1,66 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,First Renta Mixta III,,,,,,,,
+m,gerente,First Capital Markets S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF USD Linked,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-27,,,,,,,,
+m,dias,21,,,,,,,,
+m,fecha_anterior,2026-11-20,,,,,,,,
+m,pn,1091081876,,,,,,,,
+m,aum_planilla,1091081876,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-18 23:24,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/82420,,,,,,,,
+m,n_especies,14,,,,,,,,
+m,activos_pn,105.02,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,2.25,,,,,,,,
+m,top1,21.84,,,,,,,,
+m,top5,90.29,,,,,,,,
+m,top10,102.69,,,,,,,,
+m,hhi_especies,1764.893,,,,,,,,
+m,n_emisores,8,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,96.21,,,,,,,,
+m,hhi_emisores,9291.0084,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,96.21,6,,,,,,,
+t,Subsoberano,5.87,1,,,,,,,
+t,FCI,0.37,5,,,,,,,
+t,Fideicomiso financiero,0.31,2,,,,,,,
+c,ARS,102.08,,,,,,,,
+c,sin dato,0.68,,,,,,,,
+r,Disponibilidades,2.25,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,102.09,,,,,,,,
+r,Certificados de Participacion Argentina,0.68,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),5.02,,,,,,,,
+e,Letra Tesoro Nac D15E7,Soberano,Tesoro Nacional,ARS,21.84,238292282,21.77,0.07,Titulos de Deuda en Peso Argentina,109
+e,Lelink D29E7,Soberano,Tesoro Nacional,ARS,20.65,225308407,14.19,6.46,Titulos de Deuda en Peso Argentina,102
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,20.42,222798919,20.75,-0.33,Titulos de Deuda en Peso Argentina,249
+e,Lecer X30N6,Soberano,Tesoro Nacional,ARS,13.75,150023758,13.82,-0.07,Titulos de Deuda en Peso Argentina,79
+e,Lelink D30N6,Soberano,Tesoro Nacional,ARS,13.63,148714460,13.52,0.11,Titulos de Deuda en Peso Argentina,84
+e,Bono del Tesoro Nacional TZVD8,Soberano,Tesoro Nacional,ARS,5.92,64592047,5.94,-0.02,Titulos de Deuda en Peso Argentina,60
+e,Bono Prov de Buenos Aires TZV28,Subsoberano,Prov. Buenos Aires,ARS,5.87,64046506,5.95,-0.08,Titulos de Deuda en Peso Argentina,44
+e,FCI Adcap Ahorro Pesos - Clase C,FCI,Adcap Ahorro Pesos,,0.3,3273246,0.3,0,Certificados de Participacion Argentina,22
+e,FF AMFAyS S50 Clase A,Fideicomiso financiero,AMFAyS,,0.27,2945921,0.27,0,Certificados de Participacion Argentina,11
+e,FF AMFAyS S49 Clase A,Fideicomiso financiero,AMFAyS,,0.04,436432.7503,0.04,0,Certificados de Participacion Argentina,1
+e,FCI Fima Premium Clase B,FCI,Fima Premium,,0.02,218216.3752,0.02,0,Certificados de Participacion Argentina,80
+e,FCI MEGAQM Pesos - Clase B,FCI,MEGAQM Pesos,,0.02,218216.3752,0.02,0,Certificados de Participacion Argentina,95
+e,FCI Tango Money Market Dinámico - Clase B,FCI,Tango Money Market Dinámico,,0.02,218216.3752,1.49,-1.47,Certificados de Participacion Argentina,13
+e,FCI Axis Pesos - Clase B,FCI,Axis Pesos,,0.01,109108.1876,0.01,0,Certificados de Participacion Argentina,11
+p,BAVSA Cobertura,BAVSA,RF USD Linked,74.4616,0.8882,5,,,,
+p,Schroder Patrimonio Dos,Schroder,RF MULT Disc,64.7455,0.842,5,,,,
+p,First Renta Mixta VI,First Cap Mkts,RF MULT Disc,62.4022,0.8172,7,,,,
+p,Pionero Soja,Macro,RM y Otros ARS,61.4792,0.8257,5,,,,
+p,Stonex Renta Fija Proteccion Plus,StoneX,RF USD Linked,61.2203,0.8376,3,,,,
+p,Pellegrini Proteccion,Pellegrini,RF USD Linked,57.4091,0.8238,5,,,,
+p,Megainver Renta Global,MegaQM,RF ARS Disc,55.7861,0.7886,4,,,,
+p,MEGAQM Retorno Total,MegaQM,RF ARS Disc,55.4242,0.6976,4,,,,

@@ -1,0 +1,87 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,IAM Renta Capital,,,,,,,,
+m,gerente,Industrial Asset Management S.G.F.C.I.S.A.,,,,,,,,
+m,depositaria,Banco Industrial S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,T+1,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-27,,,,,,,,
+m,dias,21,,,,,,,,
+m,fecha_anterior,2026-11-20,,,,,,,,
+m,pn,11156749000,,,,,,,,
+m,aum_planilla,11156749000,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-16 12:07,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63776,,,,,,,,
+m,n_especies,30,,,,,,,,
+m,activos_pn,100.01,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.07,,,,,,,,
+m,top1,16,,,,,,,,
+m,top5,55.45,,,,,,,,
+m,top10,77.74,,,,,,,,
+m,hhi_especies,799.5032,,,,,,,,
+m,n_emisores,13,,,,,,,,
+m,emisor_top,Mercado Credito,,,,,,,,
+m,emisor_top_pct,17.16,,,,,,,,
+m,hhi_emisores,959.8051,,,,,,,,
+m,sin_emisor_pct,10.85,,,,,,,,
+t,ON,63.88,9,,,,,,,
+t,Fideicomiso financiero,20.47,4,,,,,,,
+t,Pagaré,10.85,15,,,,,,,
+t,FCI,3.83,1,,,,,,,
+t,ETF,0.91,1,,,,,,,
+c,ARS,63.88,,,,,,,,
+c,sin dato,25.21,,,,,,,,
+c,USD,10.85,,,,,,,,
+r,Disponibilidades,0.07,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,63.87,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,10.86,,,,,,,,
+r,Certificados de Participacion Argentina,24.3,,,,,,,,
+r,Certificados de Participacion Estados Unidos,0.91,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.01,,,,,,,,
+e,ON Bco Ciudad C23,ON,Banco Ciudad,ARS,16,1785079840,16.27,-0.27,Titulos de Deuda en Peso Argentina,16
+e,ON Banco Nacion Argentina Clase 3,ON,Banco Nacion Argentina,ARS,12.68,1414675773,12.61,0.07,Titulos de Deuda en Peso Argentina,29
+e,FF Mercado Credito 55 CA,Fideicomiso financiero,Mercado Credito,,9.66,1077741953,9.82,-0.16,Certificados de Participacion Argentina,30
+e,ON Telecom C18 TLCJO,ON,Telecom,ARS,9.34,1042040357,9.31,0.03,Titulos de Deuda en Peso Argentina,11
+e,ON Plaza Logistica C4 ZPC4O,ON,Plaza Logistica,ARS,7.77,866879397,7.78,-0.01,Titulos de Deuda en Peso Argentina,5
+e,ON Credito Directo C31,ON,Credito Directo,ARS,5.13,572341224,5.14,-0.01,Titulos de Deuda en Peso Argentina,14
+e,ON Pan American C26,ON,Pan American,ARS,4.81,536639627,4.73,0.08,Titulos de Deuda en Peso Argentina,40
+e,FF Mercado Credito 53 CA,Fideicomiso financiero,Mercado Credito,,4.42,493128306,4.45,-0.03,Certificados de Participacion Argentina,25
+e,ON PSA Serie 34,ON,PSA,ARS,4.1,457426709,4.11,-0.01,Titulos de Deuda en Peso Argentina,7
+e,FCI MAF Money Market - Clase B,FCI,MAF Money Market,,3.83,427303487,3.22,0.61,Certificados de Participacion Argentina,52
+e,FF Pedidos Ya S1,Fideicomiso financiero,Pedidos Ya,,3.31,369288392,3.78,-0.47,Certificados de Participacion Argentina,14
+e,FF Mercado Credito 46 CA,Fideicomiso financiero,Mercado Credito,,3.08,343627869,3.08,0,Certificados de Participacion Argentina,28
+e,ON Credicuotas Consumo S20,ON,Credicuotas Consumo,ARS,2.15,239870104,2.31,-0.16,Titulos de Deuda en Peso Argentina,19
+e,Pagare #UPO210370001,Pagaré,,USD,2.1,234291729,2.08,0.02,Titulos de Deuda en Dolar Estadounidense,1
+e,ON CGC C 39,ON,CGC,ARS,1.9,211978231,1.88,0.02,Titulos de Deuda en Peso Argentina,34
+e,Pagare #UPO020470001,Pagaré,,USD,1.47,164004210,1.45,0.02,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UAC221260002,Pagaré,,USD,1.07,119377214,1.06,0.01,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UAC291260001,Pagaré,,USD,1,111567490,0.99,0.01,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UAC140170001,Pagaré,,USD,0.99,110451815,0.98,0.01,Titulos de Deuda en Dolar Estadounidense,1
+e,Ishares Bitcoin Trust ETF,ETF,Ishares Bitcoin Trust ETF,,0.91,101526416,0.92,-0.01,Certificados de Participacion Estados Unidos,3
+e,Pagare #UPO011260001,Pagaré,,USD,0.72,80328593,0.71,0.01,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UPO010170001,Pagaré,,USD,0.71,79212918,0.71,0,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UPO310870001,Pagaré,,USD,0.68,75865893,0.67,0.01,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UTD020870001,Pagaré,,USD,0.34,37932947,0.34,0,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UTD230870001,Pagaré,,USD,0.34,37932947,0.34,0,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UTD070970001,Pagaré,,USD,0.34,37932947,0.34,0,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UPO240270002,Pagaré,,USD,0.28,31238897,0.28,0,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UPO030470001,Pagaré,,USD,0.28,31238897,0.28,0,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UPO260370001,Pagaré,,USD,0.28,31238897,0.28,0,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UPO030170001,Pagaré,,USD,0.25,27891873,0.25,0,Titulos de Deuda en Dolar Estadounidense,1
+b,FCI MEGAQM Pesos - Clase B,0.01,FCI,,,,,,,
+p,Balanz Performance III,Balanz,RF MULT Corp,24.8848,0.3881,5,,,,
+p,Balanz Infraestructura,Balanz,INFRA,16.0322,0.2294,3,,,,
+p,Parakeet Multimercado,Parakeet,RF MULT Disc,12.6876,0.2493,1,,,,
+p,1822 Raices Inversion,Provinfondos,RF ARS CER,12.2038,0.2356,4,,,,
+p,Allaria Renta Balanceada II,Allaria,RF ARS Disc,11.2829,0.1283,2,,,,
+p,SBS Estrategia,SBS,RF MULT Corp,9.5333,0.1307,1,,,,
+p,Allaria Ahorro Plus,Allaria,T+1,9.2497,0.0868,4,,,,
+p,Consultatio Multiestrategia,Consultatio,RF MULT Corp,9.0637,0.1834,2,,,,

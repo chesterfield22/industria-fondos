@@ -1,0 +1,67 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,MAF Ahorro,,,,,,,,
+m,gerente,Mariva Asset Management S.A.U.S.G.F.C.I.,,,,,,,,
+m,depositaria,Banco Mariva S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,T+1,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-27,,,,,,,,
+m,dias,21,,,,,,,,
+m,fecha_anterior,2026-11-20,,,,,,,,
+m,pn,11425820005,,,,,,,,
+m,aum_planilla,11425820004,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-16 12:07,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63701,,,,,,,,
+m,n_especies,14,,,,,,,,
+m,activos_pn,112.32,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0,,,,,,,,
+m,top1,17.33,,,,,,,,
+m,top5,59.91,,,,,,,,
+m,top10,102.05,,,,,,,,
+m,hhi_especies,1145.0973,,,,,,,,
+m,n_emisores,3,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,79.89,,,,,,,,
+m,hhi_emisores,6393.0922,,,,,,,,
+m,sin_emisor_pct,27.93,,,,,,,,
+t,Soberano,79.89,9,,,,,,,
+t,Cheque,19.26,2,,,,,,,
+t,Pagaré,8.67,1,,,,,,,
+t,FCI,4.51,2,,,,,,,
+c,ARS,107.82,,,,,,,,
+c,sin dato,4.51,,,,,,,,
+r,Disponibilidades,,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,107.81,,,,,,,,
+r,Certificados de Participacion Argentina,4.51,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),12.32,,,,,,,,
+e,Cheque Gar.MARV 00072,Cheque,,ARS,17.33,1980094607,17.32,0.01,Titulos de Deuda en Peso Argentina,2
+e,Bono Boncer 2027 TZXM7,Soberano,Tesoro Nacional,ARS,11.38,1300258317,8.38,3,Titulos de Deuda en Peso Argentina,179
+e,Lecer X29E7,Soberano,Tesoro Nacional,ARS,10.6,1211136921,10.6,0,Titulos de Deuda en Peso Argentina,106
+e,Letra Tamar TEM TMF27,Soberano,Tesoro Nacional,ARS,10.52,1201996265,10.54,-0.02,Titulos de Deuda en Peso Argentina,154
+e,Bono Dual TXMD8,Soberano,Tesoro Nacional,ARS,10.08,1151722657,10.07,0.01,Titulos de Deuda en Peso Argentina,64
+e,Lelink D30N6,Soberano,Tesoro Nacional,ARS,9.86,1126585853,9.74,0.12,Titulos de Deuda en Peso Argentina,84
+e,Bono del Tesoro Nacional TML27,Soberano,Tesoro Nacional,ARS,9.14,1044319948,9.15,-0.01,Titulos de Deuda en Peso Argentina,130
+e,Pagare #MAV101260089,Pagaré,,ARS,8.67,990618594,8.66,0.01,Titulos de Deuda en Peso Argentina,1
+e,Bono Boncer TZXD6,Soberano,Tesoro Nacional,ARS,7.89,901497198,7.02,0.87,Titulos de Deuda en Peso Argentina,161
+e,Boncer TZXY7,Soberano,Tesoro Nacional,ARS,6.58,751818956,,6.58,Titulos de Deuda en Peso Argentina,93
+e,Letra Tesoro Nac T30A7,Soberano,Tesoro Nacional,ARS,3.84,438751488,3.84,0,Titulos de Deuda en Peso Argentina,114
+e,FCI MEGAQM Pesos - Clase B,FCI,MEGAQM Pesos,,2.76,315352632,3.35,-0.59,Certificados de Participacion Argentina,95
+e,Cheque E *MAV110101156,Cheque,,ARS,1.93,220518326,1.93,0,Titulos de Deuda en Peso Argentina,1
+e,FCI Schroder Liquidez - Clase B,FCI,Schroder Liquidez,,1.75,199951850,,1.75,Certificados de Participacion Argentina,54
+b,Pagare #MAV241160089,4.38,Pagaré,,,,,,,
+p,Blacktoro Gestion Calificado I,BlackToro,RF ARS Disc,44.1007,0.4763,6,,,,
+p,BAVSA Pesos Plus,BAVSA,T+1,39.7818,0.5215,6,,,,
+p,BM Active Renta Fija Argentina,Bull Market,RF ARS CER,38.2611,0.3553,6,,,,
+p,Adcap Balance Multiactivo,Adcap,RF ARS Disc,36.9803,0.466,5,,,,
+p,Supergestion Mix VI,Santander,T+1,36.7784,0.4888,5,,,,
+p,MEGAQM Acciones Latam,MegaQM,RF ARS Disc,36.2976,0.5649,5,,,,
+p,Max Ahorro Pesos,Max Capital,T+1,35.9566,0.5845,4,,,,
+p,Compass Ahorro,Investis,T+1,34.7258,0.4793,5,,,,

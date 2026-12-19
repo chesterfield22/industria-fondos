@@ -1,0 +1,65 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Delta Moneda,,,,,,,,
+m,gerente,Delta Asset Management S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF USD Linked,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-27,,,,,,,,
+m,dias,21,,,,,,,,
+m,fecha_anterior,2026-11-20,,,,,,,,
+m,pn,12234335101,,,,,,,,
+m,aum_planilla,12234335101,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-16 12:07,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63469,,,,,,,,
+m,n_especies,13,,,,,,,,
+m,activos_pn,100.71,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.16,,,,,,,,
+m,top1,26.72,,,,,,,,
+m,top5,82.61,,,,,,,,
+m,top10,99.77,,,,,,,,
+m,hhi_especies,1763.0504,,,,,,,,
+m,n_emisores,11,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,50.91,,,,,,,,
+m,hhi_emisores,3391.1972,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,50.91,3,,,,,,,
+t,Subsoberano,26.72,1,,,,,,,
+t,ON,22.33,8,,,,,,,
+t,FCI,0.6,1,,,,,,,
+c,ARS,99.96,,,,,,,,
+c,sin dato,0.6,,,,,,,,
+r,Disponibilidades,0.16,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,99.95,,,,,,,,
+r,Certificados de Participacion Argentina,0.6,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.71,,,,,,,,
+e,Bono Prov de Buenos Aires TZV28,Subsoberano,Prov. Buenos Aires,ARS,26.72,3269014339,26.34,0.38,Titulos de Deuda en Peso Argentina,44
+e,Letra Tesoro Nac D15E7,Soberano,Tesoro Nacional,ARS,25.06,3065924376,25.11,-0.05,Titulos de Deuda en Peso Argentina,109
+e,Bono del Tesoro Nacional TZVD8,Soberano,Tesoro Nacional,ARS,13.81,1689561677,13.93,-0.12,Titulos de Deuda en Peso Argentina,60
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,12.04,1473013946,10.23,1.81,Titulos de Deuda en Peso Argentina,249
+e,ON San Miguel Serie 13 CA,ON,San Miguel,ARS,4.98,609269888,4.95,0.03,Titulos de Deuda en Peso Argentina,19
+e,ON BBVA Frances Cl 48,ON,BBVA Frances,ARS,4.17,510171774,4.27,-0.1,Titulos de Deuda en Peso Argentina,5
+e,ON Pan American C26,ON,Pan American,ARS,3.62,442882931,3.6,0.02,Titulos de Deuda en Peso Argentina,40
+e,ON GEMSA y CTR C36,ON,GEMSA y CTR,ARS,3.54,433095463,3.58,-0.04,Titulos de Deuda en Peso Argentina,5
+e,ON GEMSA Clase 24,ON,GEMSA,ARS,3.23,395169024,3.27,-0.04,Titulos de Deuda en Peso Argentina,1
+e,ON Vista Gas y Oil Arg C18,ON,Vista Gas y Oil Arg,ARS,2.6,318092713,2.59,0.01,Titulos de Deuda en Peso Argentina,42
+e,FCI Pionero Pesos Plus - Clase B,FCI,Pionero Pesos Plus,,0.6,73406011,2.41,-1.81,Certificados de Participacion Argentina,40
+e,ON TGLT Clase 16,ON,TGLT,ARS,0.18,22021803,0.18,0,Titulos de Deuda en Peso Argentina,14
+e,ON Impsa Clase 7 2036,ON,Impsa,ARS,0.01,1223434,0.01,0,Titulos de Deuda en Peso Argentina,15
+p,First Renta Mixta VII,First Cap Mkts,RF USD Linked,55.2759,0.7409,4,,,,
+p,MAF Gestión Activa III,Mariva,RF USD Linked,52.2772,0.7434,3,,,,
+p,Balanz Soja,Balanz,RV ARG Rofex 20,52.0451,0.6838,3,,,,
+p,Wise Capital Hedge,Wise,RM y Otros ARS,51.5212,0.6971,3,,,,
+p,Galileo Argentina,Delta,RM y Otros ARS,51.4916,0.7047,2,,,,
+p,Puente Renta Fija Pesos IV,Puente,RF ARS Disc,51.1747,0.8034,3,,,,
+p,Balanz Capital Renta Fija,Balanz,RF USD Linked,49.8817,0.7977,4,,,,
+p,First Renta Mixta III,First Cap Mkts,RF USD Linked,44.6997,0.5849,4,,,,

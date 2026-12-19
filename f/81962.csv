@@ -1,0 +1,68 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Balanz Performance V,,,,,,,,
+m,gerente,Balanz S.G.F.C.I.S.A.U.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF USD Linked,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-27,,,,,,,,
+m,dias,21,,,,,,,,
+m,fecha_anterior,2026-11-20,,,,,,,,
+m,pn,15170320540,,,,,,,,
+m,aum_planilla,15170320540,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-16 12:07,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/81962,,,,,,,,
+m,n_especies,16,,,,,,,,
+m,activos_pn,100.37,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.61,,,,,,,,
+m,top1,19.45,,,,,,,,
+m,top5,61.5,,,,,,,,
+m,top10,82.61,,,,,,,,
+m,hhi_especies,1020.4798,,,,,,,,
+m,n_emisores,5,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,85.68,,,,,,,,
+m,hhi_emisores,7413.007,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,85.68,11,,,,,,,
+t,Subsoberano,13.63,4,,,,,,,
+t,FCI,0.45,1,,,,,,,
+c,ARS,99.31,,,,,,,,
+c,sin dato,0.45,,,,,,,,
+r,Disponibilidades,0.61,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,99.31,,,,,,,,
+r,Certificados de Participacion Argentina,0.45,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.37,,,,,,,,
+e,Bono del Tesoro Nacional AO27,Soberano,Tesoro Nacional,ARS,19.45,2950627345,19.8,-0.35,Titulos de Deuda en Peso Argentina,92
+e,Bono del Tesoro Nacional T31Y7,Soberano,Tesoro Nacional,ARS,15.77,2392359549,15.74,0.03,Titulos de Deuda en Peso Argentina,77
+e,Bono Dual TXMD9,Soberano,Tesoro Nacional,ARS,11.73,1779478599,14.34,-2.61,Titulos de Deuda en Peso Argentina,47
+e,Bono Boncer TZXS8,Soberano,Tesoro Nacional,ARS,8.42,1277340989,8.41,0.01,Titulos de Deuda en Peso Argentina,71
+e,Bono Boncer TZX28,Soberano,Tesoro Nacional,ARS,6.13,929940649,6.11,0.02,Titulos de Deuda en Peso Argentina,126
+e,Letra Tesoro Nac T30A7,Soberano,Tesoro Nacional,ARS,5.1,773686348,5.1,0,Titulos de Deuda en Peso Argentina,114
+e,Bono Boncer TZXD7,Soberano,Tesoro Nacional,ARS,4.93,747896803,4.92,0.01,Titulos de Deuda en Peso Argentina,166
+e,Bono Bonar 2029 AO29,Soberano,Tesoro Nacional,ARS,3.92,594676565,3.99,-0.07,Titulos de Deuda en Peso Argentina,37
+e,Letra Prov Chubut S124 C1,Subsoberano,Prov. Chubut,ARS,3.65,553716700,3.66,-0.01,Titulos de Deuda en Peso Argentina,16
+e,Lecap S26F7,Soberano,Tesoro Nacional,ARS,3.51,532478251,3.5,0.01,Titulos de Deuda en Peso Argentina,96
+e,Bono Muni Cordoba S1 01102027,Subsoberano,Muni. Cordoba,ARS,3.48,527927155,3.49,-0.01,Titulos de Deuda en Peso Argentina,7
+e,Letra Prov Chubut S122 C2,Subsoberano,Prov. Chubut,ARS,3.44,521859027,3.45,-0.01,Titulos de Deuda en Peso Argentina,6
+e,Boncer TZXY7,Soberano,Tesoro Nacional,ARS,3.41,517307930,3.44,-0.03,Titulos de Deuda en Peso Argentina,93
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,3.31,502137610,,3.31,Titulos de Deuda en Peso Argentina,249
+e,Letra Prov Bs As PBA27,Subsoberano,Prov. Buenos Aires,ARS,3.06,464211809,3.06,0,Titulos de Deuda en Peso Argentina,37
+e,FCI Adcap Ahorro Pesos - Clase C,FCI,Adcap Ahorro Pesos,,0.45,68266442,,0.45,Certificados de Participacion Argentina,22
+b,FCI Schroder Liquidez - Clase B,0.29,FCI,,,,,,,
+p,Bull Market Ahorro Balanceado II,Bull Market,RF MULT Disc,32.5206,0.3956,6,,,,
+p,Mills Renta Fija Crecimiento Pesos,Mills Capital,RF ARS Disc,27.9002,0.3215,5,,,,
+p,Parakeet Gestion Activa II,Parakeet,RF MULT Disc,27.7566,0.4937,3,,,,
+p,Delta Gestion III,Delta,RF MULT Disc,27.1141,0.4296,4,,,,
+p,MEGAQM Estrategia 5,Puente,RF MULT Disc,26.8945,0.3561,3,,,,
+p,Adcap Gestión Estratégica III,Adcap,RF MULT Disc,26.7725,0.4267,4,,,,
+p,Schroder Renta Global Dos,Schroder,RF MULT Disc,26.2834,0.3153,7,,,,
+p,Schroder Renta Performance,Schroder,RF ARS CER,25.3709,0.3086,3,,,,

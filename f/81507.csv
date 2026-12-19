@@ -1,0 +1,71 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Delta Gestion IX,,,,,,,,
+m,gerente,Delta Asset Management S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF USD Linked,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-27,,,,,,,,
+m,dias,21,,,,,,,,
+m,fecha_anterior,2026-11-20,,,,,,,,
+m,pn,5978748865,,,,,,,,
+m,aum_planilla,5978748865,,,,,,,,
+m,dif_pn_aum,-0,,,,,,,,
+m,relevado,2026-12-16 06:07,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/81507,,,,,,,,
+m,n_especies,20,,,,,,,,
+m,activos_pn,101.47,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,3.42,,,,,,,,
+m,top1,10.83,,,,,,,,
+m,top5,43.16,,,,,,,,
+m,top10,74.39,,,,,,,,
+m,hhi_especies,659.8615,,,,,,,,
+m,n_emisores,14,,,,,,,,
+m,emisor_top,Vista Gas y Oil Arg,,,,,,,,
+m,emisor_top_pct,15.43,,,,,,,,
+m,hhi_emisores,947.6675,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,ON,94.76,19,,,,,,,
+t,FCI,3.29,1,,,,,,,
+c,ARS,94.76,,,,,,,,
+c,sin dato,3.29,,,,,,,,
+r,Disponibilidades,3.42,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,94.76,,,,,,,,
+r,Certificados de Participacion Argentina,3.29,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),1.47,,,,,,,,
+e,ON Cresud S31 C47,ON,Cresud,ARS,10.83,647498502,11.24,-0.41,Titulos de Deuda en Peso Argentina,18
+e,ON Telecom C12 TLCDO,ON,Telecom,ARS,9.89,591298263,9.9,-0.01,Titulos de Deuda en Peso Argentina,28
+e,ON P. Aconcagua Energia C21,ON,P. Aconcagua Energia,ARS,8.29,495638281,8.3,-0.01,Titulos de Deuda en Peso Argentina,63
+e,ON Vista Gas y Oil Arg C28,ON,Vista Gas y Oil Arg,ARS,7.5,448406165,7.61,-0.11,Titulos de Deuda en Peso Argentina,21
+e,ON Pan Amer. Energy C 17,ON,Pan Amer. Energy,ARS,6.65,397586800,6.67,-0.02,Titulos de Deuda en Peso Argentina,14
+e,ON Capex C10,ON,Capex,ARS,6.58,393401675,,6.58,Titulos de Deuda en Peso Argentina,18
+e,ON GEMSA y CTR C36,ON,GEMSA y CTR,ARS,6.48,387422926,6.6,-0.12,Titulos de Deuda en Peso Argentina,5
+e,ON Oldelval Clase 2,ON,Oldelval,ARS,6.32,377856928,6.33,-0.01,Titulos de Deuda en Peso Argentina,19
+e,ON Pan American C26,ON,Pan American,ARS,6.12,365899431,6.14,-0.02,Titulos de Deuda en Peso Argentina,40
+e,ON YPF Clase 33,ON,YPF,ARS,5.73,342582310,5.94,-0.21,Titulos de Deuda en Peso Argentina,13
+e,ON Vista Gas y Oil Arg C25,ON,Vista Gas y Oil Arg,ARS,4.43,264858575,4.44,-0.01,Titulos de Deuda en Peso Argentina,19
+e,ON Pan Amer. Energy C 13,ON,Pan Amer. Energy,ARS,4.29,256488326,4.29,0,Titulos de Deuda en Peso Argentina,11
+e,ON Telecom C14 TLCFO,ON,Telecom,ARS,3.83,228986082,3.84,-0.01,Titulos de Deuda en Peso Argentina,23
+e,FCI Gainvest Pesos - Clase B,FCI,Gainvest Pesos,,3.29,196700838,2.59,0.7,Certificados de Participacion Argentina,35
+e,ON Vista Gas y Oil Arg C21,ON,Vista Gas y Oil Arg,ARS,2.56,153055971,2.58,-0.02,Titulos de Deuda en Peso Argentina,28
+e,ON Aluar Serie 6,ON,Aluar,ARS,2.55,152458096,2.54,0.01,Titulos de Deuda en Peso Argentina,29
+e,ON CGC C 39,ON,CGC,ARS,1.6,95659982,1.6,0,Titulos de Deuda en Peso Argentina,34
+e,ON Vista Gas y Oil Arg C17,ON,Vista Gas y Oil Arg,ARS,0.94,56200239,0.94,0,Titulos de Deuda en Peso Argentina,23
+e,ON Aeropuertos 2000 2027,ON,Aeropuertos,ARS,0.16,9565998,0.17,-0.01,Titulos de Deuda en Peso Argentina,4
+e,ON Pan Amer. Energy C 12,ON,Pan Amer. Energy,ARS,0.01,597874.8865,0.01,0,Titulos de Deuda en Peso Argentina,32
+b,ON Capex C7,6.64,ON,,,,,,,
+p,Alpha Infraestructura,ICBC,INFRA,30.9404,0.3287,10,,,,
+p,Pellegrini Desarrollo Arg. Infraest.,Pellegrini,INFRA,26.5103,0.4331,14,,,,
+p,Delta Crecimiento Infraestructura,Delta,INFRA,25.1623,0.3891,8,,,,
+p,GSS Energia,Grupo SS,RF MULT Corp,20.6522,0.2884,5,,,,
+p,Chaco FCI Abierto Infraestructura,Chaco,INFRA,20.457,0.2359,6,,,,
+p,Ciclo Nova Estructurado II,Ciclo Nova,RM y Otros ARS,20.0869,0.2815,6,,,,
+p,Desarrollo Argentino III FCI Abierto para el Fin. de la Infra. y la Econ. Real,Investis,INFRA,19.5321,0.1873,6,,,,
+p,SBS Tavelli Renta,SBS,RF MULT Disc,18.8385,0.2429,4,,,,

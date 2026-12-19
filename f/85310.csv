@@ -1,0 +1,70 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Balanz Performance XII,,,,,,,,
+m,gerente,Balanz S.G.F.C.I.S.A.U.,,,,,,,,
+m,depositaria,Banco Comafi S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,T+1,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-27,,,,,,,,
+m,dias,21,,,,,,,,
+m,fecha_anterior,2026-11-20,,,,,,,,
+m,pn,6836027858,,,,,,,,
+m,aum_planilla,6836027858,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-16 09:35,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/85310,,,,,,,,
+m,n_especies,15,,,,,,,,
+m,activos_pn,100.21,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,24.11,,,,,,,,
+m,top1,24.07,,,,,,,,
+m,top5,63.35,,,,,,,,
+m,top10,93.73,,,,,,,,
+m,hhi_especies,1195.9236,,,,,,,,
+m,n_emisores,6,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,65.72,,,,,,,,
+m,hhi_emisores,4946.3581,,,,,,,,
+m,sin_emisor_pct,0.71,,,,,,,,
+t,Soberano,65.72,9,,,,,,,
+t,Caución,24.07,1,,,,,,,
+t,Plazo fijo,5.61,1,,,,,,,
+t,Fideicomiso financiero,4.05,1,,,,,,,
+t,Cheque,0.71,1,,,,,,,
+t,FCI,0.02,2,,,,,,,
+c,ARS,96.11,,,,,,,,
+c,sin dato,4.07,,,,,,,,
+r,Disponibilidades,0.04,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,66.41,,,,,,,,
+r,Operaciones a Plazo en Peso Argentina,29.69,,,,,,,,
+r,Certificados de Participacion Argentina,4.07,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.21,,,,,,,,
+e,Caucion Colocadora $ Merval,Caución,Caución Merval,ARS,24.07,1645431905,,24.07,Operaciones a Plazo en Peso Argentina,153
+e,Bono Boncer TZXD6,Soberano,Tesoro Nacional,ARS,13.48,921496555,14.56,-1.08,Titulos de Deuda en Peso Argentina,161
+e,Letra Tamar TEM TMF27,Soberano,Tesoro Nacional,ARS,9.45,646004633,,9.45,Titulos de Deuda en Peso Argentina,154
+e,Letra Tamar TEM M30A7,Soberano,Tesoro Nacional,ARS,8.86,605672068,9.56,-0.7,Titulos de Deuda en Peso Argentina,104
+e,Boncer TZXY7,Soberano,Tesoro Nacional,ARS,7.49,512018487,8.15,-0.66,Titulos de Deuda en Peso Argentina,93
+e,Bono del Tesoro Nacional T31Y7,Soberano,Tesoro Nacional,ARS,7.45,509284075,8.03,-0.58,Titulos de Deuda en Peso Argentina,77
+e,Lecap S26F7,Soberano,Tesoro Nacional,ARS,7.39,505182459,7.96,-0.57,Titulos de Deuda en Peso Argentina,96
+e,Pzo Fi $ Bco Santander Ri,Plazo fijo,Banco Santander Ri,ARS,5.61,383501163,6.06,-0.45,Operaciones a Plazo en Peso Argentina,58
+e,Letra Tesoro Nac T30A7,Soberano,Tesoro Nacional,ARS,5.39,368461902,5.82,-0.43,Titulos de Deuda en Peso Argentina,114
+e,Lecer X29E7,Soberano,Tesoro Nacional,ARS,4.54,310355665,4.91,-0.37,Titulos de Deuda en Peso Argentina,106
+e,FF Coppel S2 CA,Fideicomiso financiero,Coppel,,4.05,276859128,5.04,-0.99,Certificados de Participacion Argentina,5
+e,Lecap S30N6,Soberano,Tesoro Nacional,ARS,1.67,114161665,1.81,-0.14,Titulos de Deuda en Peso Argentina,153
+e,Cheque E *MAV110101365,Cheque,,ARS,0.71,48535798,0.76,-0.05,Titulos de Deuda en Peso Argentina,1
+e,FCI Adcap Ahorro Pesos - Clase C,FCI,Adcap Ahorro Pesos,,0.01,683602.7858,,0.01,Certificados de Participacion Argentina,22
+e,FCI Schroder Liquidez - Clase B,FCI,Schroder Liquidez,,0.01,683602.7858,11.66,-11.65,Certificados de Participacion Argentina,54
+p,Blacktoro Gestion Calificado I,BlackToro,RF ARS Disc,44.1196,0.4361,7,,,,
+p,Super Ahorro Plus,Santander,MM ARS Dinámico,43.548,0.7082,4,,,,
+p,BAVSA Ahorro Plus,BAVSA,RF ARS Lecap,40.7391,0.5453,6,,,,
+p,Blacktoro Ahorro,BlackToro,T+1,40.423,0.4826,5,,,,
+p,Mills Renta Fija Pesos,Mills Capital,RF ARS Disc,38.7974,0.4163,6,,,,
+p,Tango Ahorro Plus,Tango,T+1,37.7446,0.502,6,,,,
+p,Allaria Dinámico,Allaria,RM y Otros ARS,37.5614,0.6927,7,,,,
+p,Schroder Balanceado,Schroder,RM y Otros ARS,37.4825,0.7664,2,,,,

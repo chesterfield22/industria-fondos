@@ -1,0 +1,72 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Consultatio ST Fondo Comun De Inversión ASG,,,,,,,,
+m,gerente,Consultatio Asset Management S.G.F.C.I.S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,ASG,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-27,,,,,,,,
+m,dias,21,,,,,,,,
+m,fecha_anterior,2026-11-20,,,,,,,,
+m,pn,4271081474,,,,,,,,
+m,aum_planilla,4271081474,,,,,,,,
+m,dif_pn_aum,-0,,,,,,,,
+m,relevado,2026-12-16 06:07,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/83698,,,,,,,,
+m,n_especies,20,,,,,,,,
+m,activos_pn,99.37,,,,,,,,
+m,pasivos_cnv,0.63,,,,,,,,
+m,liquidez,0.45,,,,,,,,
+m,top1,15.9,,,,,,,,
+m,top5,51.2,,,,,,,,
+m,top10,77.73,,,,,,,,
+m,hhi_especies,780.3593,,,,,,,,
+m,n_emisores,13,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,27.13,,,,,,,,
+m,hhi_emisores,1445.8363,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,ON,71.43,15,,,,,,,
+t,Soberano,27.13,4,,,,,,,
+t,FCI,0.39,1,,,,,,,
+c,ARS,98.56,,,,,,,,
+c,sin dato,0.39,,,,,,,,
+r,Disponibilidades,0.45,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,98.53,,,,,,,,
+r,Certificados de Participacion Argentina,0.39,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,0.63,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),-0.63,,,,,,,,
+e,ON Genneia Clase 39,ON,Genneia,ARS,15.9,679101954,15.62,0.28,Titulos de Deuda en Peso Argentina,13
+e,Lecap S26F7,Soberano,Tesoro Nacional,ARS,9.56,408315389,9.48,0.08,Titulos de Deuda en Peso Argentina,96
+e,ON Banco de Galicia 32 BYY1O,ON,Banco de Galicia,ARS,9.34,398919010,9.29,0.05,Titulos de Deuda en Peso Argentina,43
+e,ON BBVA Frances Cl 47,ON,BBVA Frances,ARS,8.71,372011196,8.66,0.05,Titulos de Deuda en Peso Argentina,42
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,7.69,328446165,7.75,-0.06,Titulos de Deuda en Peso Argentina,249
+e,ON Telecom C18 TLCJO,ON,Telecom,ARS,6.41,273776322,6.38,0.03,Titulos de Deuda en Peso Argentina,11
+e,ON YPF Clase 34,ON,YPF,ARS,5.67,242170320,5.82,-0.15,Titulos de Deuda en Peso Argentina,45
+e,Bono del Tesoro Nacional TY30P,Soberano,Tesoro Nacional,ARS,5.13,219106480,5.85,-0.72,Titulos de Deuda en Peso Argentina,37
+e,Lecer X29E7,Soberano,Tesoro Nacional,ARS,4.75,202876370,,4.75,Titulos de Deuda en Peso Argentina,106
+e,ON YPF Energia Electrica C21,ON,YPF Energia Electrica,ARS,4.57,195188423,4.61,-0.04,Titulos de Deuda en Peso Argentina,17
+e,ON Banco Hipotecario C13,ON,Banco Hipotecario,ARS,3.93,167853502,3.91,0.02,Titulos de Deuda en Peso Argentina,13
+e,ON Supervielle Clase X,ON,Supervielle,ARS,3.92,167426394,3.96,-0.04,Titulos de Deuda en Peso Argentina,19
+e,ON YPF Luz C18 YFCJO,ON,YPF Luz,ARS,3.82,163155312,3.98,-0.16,Titulos de Deuda en Peso Argentina,42
+e,ON YPF Clase 43,ON,YPF,ARS,3.81,162728204,3.92,-0.11,Titulos de Deuda en Peso Argentina,36
+e,ON BBVA Frances Cl 39,ON,BBVA Frances,ARS,2.81,120017389,2.86,-0.05,Titulos de Deuda en Peso Argentina,10
+e,ON BBVA Frances Cl 40,ON,BBVA Frances,ARS,1.59,67910195,1.6,-0.01,Titulos de Deuda en Peso Argentina,20
+e,ON Sumatoria C7 S2,ON,Sumatoria,ARS,0.6,25626489,0.59,0.01,Titulos de Deuda en Peso Argentina,12
+e,FCI GMC Money Market - Clase C,FCI,GMC Money Market,,0.39,16657218,0.81,-0.42,Certificados de Participacion Argentina,20
+e,ON Red Surcos S9 Clase A,ON,Red Surcos,ARS,0.2,8542163,0.19,0.01,Titulos de Deuda en Peso Argentina,9
+e,ON Red Surcos S14 Clase A,ON,Red Surcos,ARS,0.15,6406622,0.15,0,Titulos de Deuda en Peso Argentina,6
+b,FCI Argenfunds Liquidez - Clase B,3.91,FCI,,,,,,,
+p,Fima Cartera Sustentable FCI ASG,Galicia,ASG,24.8711,0.4238,2,,,,
+p,Consultatio SMSV Renta en Pesos,Consultatio,RF MULT Disc,22.8843,0.3334,4,,,,
+p,Consultatio Crecimiento,Consultatio,RF MULT Disc,22.6175,0.2637,3,,,,
+p,Consultatio Renta y Capital,Consultatio,RM y Otros ARS,19.8668,0.3522,4,,,,
+p,Consultatio Infraestructura,Consultatio,INFRA,18.9013,0.2845,5,,,,
+p,GMC Retorno Total IV,GMC,RM y Otros ARS,18.2415,0.262,2,,,,
+p,Consultatio Renta Nacional,Consultatio,T+1,17.7442,0.256,5,,,,
+p,Adcap Moneda,Adcap,RF USD Linked,17.543,0.3084,3,,,,

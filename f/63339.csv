@@ -1,0 +1,72 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Alpha Retorno Total,,,,,,,,
+m,gerente,ICBC Investments Argentina S.A.U.S.G.F.C.I.,,,,,,,,
+m,depositaria,ICBC (Arg) S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,RM y Otros ARS,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-27,,,,,,,,
+m,dias,21,,,,,,,,
+m,fecha_anterior,2026-11-20,,,,,,,,
+m,pn,15560236079,,,,,,,,
+m,aum_planilla,15559291946,,,,,,,,
+m,dif_pn_aum,0.0001,,,,,,,,
+m,relevado,2026-12-16 12:07,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63339,,,,,,,,
+m,n_especies,18,,,,,,,,
+m,activos_pn,100.28,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.5,,,,,,,,
+m,top1,20.31,,,,,,,,
+m,top5,58.49,,,,,,,,
+m,top10,86.86,,,,,,,,
+m,hhi_especies,1012.0745,,,,,,,,
+m,n_emisores,10,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,80.98,,,,,,,,
+m,hhi_emisores,6625.4875,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,80.98,9,,,,,,,
+t,Acción,6.26,6,,,,,,,
+t,Cedear,5.88,1,,,,,,,
+t,ETF,4.49,1,,,,,,,
+t,FCI,2.16,1,,,,,,,
+c,ARS,93.12,,,,,,,,
+c,sin dato,6.65,,,,,,,,
+r,Disponibilidades,0.5,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,80.99,,,,,,,,
+r,Participaciones Accionarias Argentina,16.63,,,,,,,,
+r,Certificados de Participacion Argentina,2.16,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.28,,,,,,,,
+e,Bono del Tesoro Nacional AO27,Soberano,Tesoro Nacional,ARS,20.31,3160283948,22.2,-1.89,Titulos de Deuda en Peso Argentina,92
+e,Letra Tamar TEM TMF27,Soberano,Tesoro Nacional,ARS,14.98,2330923365,16.09,-1.11,Titulos de Deuda en Peso Argentina,154
+e,Bono Boncer 2027 TZXM7,Soberano,Tesoro Nacional,ARS,8.08,1257267075,7.99,0.09,Titulos de Deuda en Peso Argentina,179
+e,Bono CER TZX27,Soberano,Tesoro Nacional,ARS,7.6,1182577942,7.56,0.04,Titulos de Deuda en Peso Argentina,36
+e,Letra Tesoro Nac T30A7,Soberano,Tesoro Nacional,ARS,7.52,1170129753,7.43,0.09,Titulos de Deuda en Peso Argentina,114
+e,Bono del Tesoro Nacional TML27,Soberano,Tesoro Nacional,ARS,6.6,1026975581,6.52,0.08,Titulos de Deuda en Peso Argentina,130
+e,Cedear Amazon,Cedear,Amazon,ARS,5.88,914941881,5.75,0.13,Participaciones Accionarias Argentina,17
+e,Bono del Tesoro 2.5% 2031,Soberano,Tesoro Nacional,ARS,5.55,863593102,5.6,-0.05,Titulos de Deuda en Peso Argentina,21
+e,Bono Boncer 2028 TZXM8,Soberano,Tesoro Nacional,ARS,5.3,824692512,5.25,0.05,Titulos de Deuda en Peso Argentina,72
+e,Letra Tamar TEM M30A7,Soberano,Tesoro Nacional,ARS,5.04,784235898,4.97,0.07,Titulos de Deuda en Peso Argentina,104
+e,Cedear Shares MSCI Brazil ETF,ETF,Cedear Shares MSCI Brazil ETF,,4.49,698654600,3.92,0.57,Participaciones Accionarias Argentina,21
+e,FCI Pionero Pesos Plus - Clase B,FCI,Pionero Pesos Plus,,2.16,336101099,0.8,1.36,Certificados de Participacion Argentina,40
+e,Transportadora Gas del Sur S.A.,Acción,Transportadora Gas del Sur,ARS,1.76,273860155,1.65,0.11,Participaciones Accionarias Argentina,102
+e,Transener S.A.,Acción,Transener,ARS,1.72,267636061,1.42,0.3,Participaciones Accionarias Argentina,81
+e,Distribuidora de Gas del Centro S.A.,Acción,Distribuidora de Gas del Centro,ARS,1.02,158714408,0.97,0.05,Participaciones Accionarias Argentina,76
+e,Edenor S.A.,Acción,Edenor,ARS,0.95,147822243,0.89,0.06,Participaciones Accionarias Argentina,47
+e,Metrogas S.A.,Acción,Metrogas,ARS,0.41,63796968,0.4,0.01,Participaciones Accionarias Argentina,55
+e,BBVA Argentina S.A.,Acción,BBVA Argentina,ARS,0.4,62240944,0.38,0.02,Participaciones Accionarias Argentina,84
+p,MEGAQM Estrategia 2,MegaQM,RF MULT Disc,44.7229,0.637,4,,,,
+p,BAVSA Pesos Plus,BAVSA,T+1,41.9347,0.5712,5,,,,
+p,Novus Gestion II,Novus,T+1,41.7522,0.5497,5,,,,
+p,Adcap Gestión Estratégica III,Adcap,RF MULT Disc,37.5703,0.6118,4,,,,
+p,Alpha Renta Fija Serie 7,ICBC,RF ARS Disc,35.7569,0.4322,6,,,,
+p,Argenfunds Ahorro Pesos,Argenfunds,T+1,31.327,0.3846,4,,,,
+p,Adcap Pesos Plus,Adcap,T+1,30.9656,0.4053,6,,,,
+p,Toronto Trust Renta Fija,Investis,T+1,30.8132,0.446,6,,,,

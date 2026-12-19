@@ -1,0 +1,64 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Fima Balanceado,,,,,,,,
+m,gerente,Galicia Asset Management S.A.U.,,,,,,,,
+m,depositaria,Banco de Galicia y Buenos Aires S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF MULT Disc,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-27,,,,,,,,
+m,dias,21,,,,,,,,
+m,fecha_anterior,2026-11-20,,,,,,,,
+m,pn,11627395456,,,,,,,,
+m,aum_planilla,11627395456,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-16 12:07,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63239,,,,,,,,
+m,n_especies,11,,,,,,,,
+m,activos_pn,98.57,,,,,,,,
+m,pasivos_cnv,1.43,,,,,,,,
+m,liquidez,0.66,,,,,,,,
+m,top1,19.99,,,,,,,,
+m,top5,74.56,,,,,,,,
+m,top10,97.56,,,,,,,,
+m,hhi_especies,1311.6498,,,,,,,,
+m,n_emisores,4,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,88.95,,,,,,,,
+m,hhi_emisores,7979.1606,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,88.95,8,,,,,,,
+t,Subsoberano,8.17,1,,,,,,,
+t,FCI,0.44,1,,,,,,,
+t,Fideicomiso financiero,0.34,1,,,,,,,
+c,ARS,97.12,,,,,,,,
+c,sin dato,0.78,,,,,,,,
+r,Disponibilidades,0.66,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,97.13,,,,,,,,
+r,Certificados de Participacion Argentina,0.78,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,1.43,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),-1.43,,,,,,,,
+e,Letra Tamar TEM TMF27,Soberano,Tesoro Nacional,ARS,19.99,2324316352,21.95,-1.96,Titulos de Deuda en Peso Argentina,154
+e,Bono Boncer 2027 TZXM7,Soberano,Tesoro Nacional,ARS,14.59,1696436997,13.73,0.86,Titulos de Deuda en Peso Argentina,179
+e,Boncer TZXY7,Soberano,Tesoro Nacional,ARS,14.46,1681321383,13.69,0.77,Titulos de Deuda en Peso Argentina,93
+e,Bono del Tesoro Nacional TZV27,Soberano,Tesoro Nacional,ARS,13.67,1589464959,12.82,0.85,Titulos de Deuda en Peso Argentina,22
+e,Bono Boncer TZXS7,Soberano,Tesoro Nacional,ARS,11.85,1377846362,11.09,0.76,Titulos de Deuda en Peso Argentina,154
+e,Bono Prov Mendoza TAMAR C2,Subsoberano,Prov. Mendoza TAMAR,ARS,8.17,949958209,7.68,0.49,Titulos de Deuda en Peso Argentina,25
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,7.66,890658492,7.3,0.36,Titulos de Deuda en Peso Argentina,249
+e,Bono Boncer TZXD7,Soberano,Tesoro Nacional,ARS,6.05,703457425,5.67,0.38,Titulos de Deuda en Peso Argentina,166
+e,Letra Tesoro Nac D31M7,Soberano,Tesoro Nacional,ARS,0.68,79066289,0.64,0.04,Titulos de Deuda en Peso Argentina,35
+e,FCI Pionero Pesos - Clase A,FCI,Pionero Pesos,,0.44,51160540,2.56,-2.12,Certificados de Participacion Argentina,13
+e,FF Mercado Credito 44 CA,Fideicomiso financiero,Mercado Credito,,0.34,39533145,0.31,0.03,Certificados de Participacion Argentina,25
+b,Bono del Tesoro Nacional T15E7,2.21,Soberano,,,,,,,
+p,MEGAQM Retorno Absoluto,MegaQM,RF ARS CER,50.8892,0.6547,4,,,,
+p,MEGAQM Acciones Latam,MegaQM,RF ARS Disc,50.0919,0.6428,3,,,,
+p,Adcap Cobertura,Adcap,RF ARS CER,48.4696,0.551,5,,,,
+p,FBA Cobertura Pesos,BBVA,RF ARS CER,47.8994,0.6562,4,,,,
+p,Toronto Trust Estrategico,Investis,RF ARS Disc,47.6875,0.587,5,,,,
+p,GSS III,Grupo SS,RF ARS Disc,43.7398,0.5037,5,,,,
+p,Pellegrini Renta Fija II,Pellegrini,T+1,43.6833,0.5378,5,,,,
+p,Pionero Renta,Macro,RF ARS CER,42.3266,0.5249,4,,,,

@@ -1,0 +1,71 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Novus Multiestrategia,,,,,,,,
+m,gerente,Novus Asset Management S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,RM y Otros ARS,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-27,,,,,,,,
+m,dias,21,,,,,,,,
+m,fecha_anterior,2026-11-20,,,,,,,,
+m,pn,5946795873,,,,,,,,
+m,aum_planilla,5946795873,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-16 06:07,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/85872,,,,,,,,
+m,n_especies,13,,,,,,,,
+m,activos_pn,103.29,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.22,,,,,,,,
+m,top1,21.84,,,,,,,,
+m,top5,68.53,,,,,,,,
+m,top10,94.06,,,,,,,,
+m,hhi_especies,1211.0528,,,,,,,,
+m,n_emisores,8,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,14.75,,,,,,,,
+m,hhi_emisores,379.2114,,,,,,,,
+m,sin_emisor_pct,56.38,,,,,,,,
+t,Pagaré,56.38,4,,,,,,,
+t,Soberano,14.75,2,,,,,,,
+t,Fideicomiso financiero,14.57,2,,,,,,,
+t,ON,8.36,2,,,,,,,
+t,Cedear,2.98,1,,,,,,,
+t,Acción,2.82,1,,,,,,,
+t,FCI,0.04,1,,,,,,,
+c,ARS,81.09,,,,,,,,
+c,sin dato,14.61,,,,,,,,
+c,USD,4.2,,,,,,,,
+r,Disponibilidades,0.22,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,75.3,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,4.2,,,,,,,,
+r,Participaciones Accionarias Argentina,5.8,,,,,,,,
+r,Certificados de Participacion Argentina,14.61,,,,,,,,
+r,Otros Activos,3.16,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),3.29,,,,,,,,
+e,Pagare #MAV190170017,Pagaré,,ARS,21.84,1298780219,21.84,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV310370027,Pagaré,,ARS,16.67,991330872,16.68,-0.01,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV260170017,Pagaré,,ARS,11.81,702316593,11.82,-0.01,Titulos de Deuda en Peso Argentina,1
+e,Letra Tamar TEM TMF27,Soberano,Tesoro Nacional,ARS,9.56,568513685,9.59,-0.03,Titulos de Deuda en Peso Argentina,154
+e,FF Milaires Clase A,Fideicomiso financiero,Milaires,,8.65,514397843,8.71,-0.06,Certificados de Participacion Argentina,3
+e,Pagare #MAV120170016,Pagaré,,ARS,6.06,360375830,6.06,0,Titulos de Deuda en Peso Argentina,1
+e,FF River Plate S1,Fideicomiso financiero,River Plate,,5.92,352050316,5.93,-0.01,Certificados de Participacion Argentina,6
+e,Letra Tamar TEM M30A7,Soberano,Tesoro Nacional,ARS,5.19,308638706,5.19,0,Titulos de Deuda en Peso Argentina,104
+e,ON Cresud Clase 50,ON,Cresud,USD,4.2,249765427,4.15,0.05,Titulos de Deuda en Dolar Estadounidense,19
+e,ON Epec C2,ON,Epec,ARS,4.16,247386708,4.29,-0.13,Titulos de Deuda en Peso Argentina,12
+e,Cedear Vista Oil Gas,Cedear,Vista Oil Gas,ARS,2.98,177214517,2.82,0.16,Participaciones Accionarias Argentina,48
+e,YPF S.A.,Acción,YPF,ARS,2.82,167699644,2.82,0,Participaciones Accionarias Argentina,125
+e,FCI Fima Premium Clase B,FCI,Fima Premium,,0.04,2378718,0.04,0,Certificados de Participacion Argentina,80
+p,Pionero Renta Ahorro,Macro,T+1,14.8048,0.2659,3,,,,
+p,Pionero Moneda,Macro,RF MULT Disc,14.8048,0.1986,3,,,,
+p,Pionero Multiestrategia Mix,Macro,RF MULT Disc,14.8048,0.1444,3,,,,
+p,Delta Performance,Delta,T+1,14.7648,0.2724,2,,,,
+p,Argenfunds Financiamiento Pesos,Argenfunds,RF ARS Disc,14.7648,0.2375,2,,,,
+p,Axis Capital 1,Axis,RF MULT Disc,14.7648,0.2313,2,,,,
+p,Novus Liquidez Plus,Novus,T+1,14.7648,0.2105,2,,,,
+p,Argenfunds Renta Mixta,Argenfunds,RF ARS Lecap,14.7648,0.1794,2,,,,

@@ -1,0 +1,86 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Mills Renta Fija Dólares,,,,,,,,
+m,gerente,Mills Asset Management S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF USD Disc,,,,,,,,
+m,moneda_fondo,Dolar Estadounidense,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-27,,,,,,,,
+m,dias,21,,,,,,,,
+m,fecha_anterior,2026-11-20,,,,,,,,
+m,pn,8905710,,,,,,,,
+m,aum_planilla,8905710,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-16 12:07,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/88282,,,,,,,,
+m,n_especies,33,,,,,,,,
+m,activos_pn,99.78,,,,,,,,
+m,pasivos_cnv,0.22,,,,,,,,
+m,liquidez,5.59,,,,,,,,
+m,top1,11.62,,,,,,,,
+m,top5,38.59,,,,,,,,
+m,top10,58.29,,,,,,,,
+m,hhi_especies,518.0271,,,,,,,,
+m,n_emisores,17,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,47.8,,,,,,,,
+m,hhi_emisores,2539.3327,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,47.8,9,,,,,,,
+t,ON,35.34,17,,,,,,,
+t,BCRA,7.54,4,,,,,,,
+t,Caución,5.59,1,,,,,,,
+t,FCI,3.5,2,,,,,,,
+c,USD,99.77,,,,,,,,
+r,Disponibilidades,,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,90.69,,,,,,,,
+r,Operaciones a Plazo en Dolar Estadounidense,5.59,,,,,,,,
+r,Certificados de Participacion Argentina,3.5,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,0.22,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),-0.22,,,,,,,,
+e,Bono del Tesoro Nacional AO28,Soberano,Tesoro Nacional,USD,11.62,1034844,11.4,0.22,Titulos de Deuda en Dolar Estadounidense,74
+e,Bono del Tesoro Nacional AO27,Soberano,Tesoro Nacional,USD,11.42,1017032,11.41,0.01,Titulos de Deuda en Dolar Estadounidense,92
+e,Caucion Colocadora U$S Merval,Caución,Caución Merval,USD,5.59,497829.2035,6.88,-1.29,Operaciones a Plazo en Dolar Estadounidense,50
+e,ON YPF Clase 43,ON,YPF,USD,5.44,484470.6381,5.55,-0.11,Titulos de Deuda en Dolar Estadounidense,36
+e,Bono del Tesoro Nacional AN29,Soberano,Tesoro Nacional,USD,4.52,402538.1038,4.67,-0.15,Titulos de Deuda en Dolar Estadounidense,25
+e,Bonos Rep Argentina 2030,Soberano,Tesoro Nacional,USD,4.24,377602.115,4.09,0.15,Titulos de Deuda en Dolar Estadounidense,71
+e,Bonos Rep Argentina AE38,Soberano,Tesoro Nacional,USD,4.14,368696.4048,3.91,0.23,Titulos de Deuda en Dolar Estadounidense,66
+e,Bono Bonar 2029 AO29,Soberano,Tesoro Nacional,USD,4.03,358900.1235,4,0.03,Titulos de Deuda en Dolar Estadounidense,37
+e,Bonos Rep Argentina AL41,Soberano,Tesoro Nacional,USD,3.69,328620.7086,3.47,0.22,Titulos de Deuda en Dolar Estadounidense,16
+e,Bonos Rep Argentina AL35,Soberano,Tesoro Nacional,USD,3.6,320605.5694,3.39,0.21,Titulos de Deuda en Dolar Estadounidense,33
+e,Bono Bopreal 2027 Serie 1 Clase B BPOB7,BCRA,BCRA,USD,3.46,308137.575,3.43,0.03,Titulos de Deuda en Dolar Estadounidense,13
+e,ON Vaca Muerta C1,ON,Vaca Muerta,USD,3.33,296560.1517,3.35,-0.02,Titulos de Deuda en Dolar Estadounidense,47
+e,ON Pampa Energia C22,ON,Pampa Energia,USD,2.82,251141.0293,2.84,-0.02,Titulos de Deuda en Dolar Estadounidense,19
+e,ON Central Puerto Clase E,ON,Central Puerto,USD,2.8,249359.8873,2.81,-0.01,Titulos de Deuda en Dolar Estadounidense,31
+e,ON Tecpetrol C9,ON,Tecpetrol,USD,2.66,236891.8929,2.67,-0.01,Titulos de Deuda en Dolar Estadounidense,8
+e,ON Pan American C35,ON,Pan American,USD,2.34,208393.6201,2.34,0,Titulos de Deuda en Dolar Estadounidense,21
+e,ON YPF Clase 42,ON,YPF,USD,2.32,206612.478,2.32,0,Titulos de Deuda en Dolar Estadounidense,48
+e,ON Vista Energy 33,ON,Vista Energy,USD,2.26,201269.0519,2.26,0,Titulos de Deuda en Dolar Estadounidense,15
+e,ON Arcor C5,ON,Arcor,USD,2.25,200378.4808,2.22,0.03,Titulos de Deuda en Dolar Estadounidense,11
+e,ON Pampa Energia C29,ON,Pampa Energia,USD,2.24,199487.9098,2.26,-0.02,Titulos de Deuda en Dolar Estadounidense,28
+e,ON Central Puerto Clase F,ON,Central Puerto,USD,2.18,194144.4837,2.25,-0.07,Titulos de Deuda en Dolar Estadounidense,16
+e,FCI IAM Liquidez en Dólares - Clase B,FCI,IAM Liquidez en Dólares,USD,1.81,161193.3557,1.82,-0.01,Certificados de Participacion Argentina,13
+e,Bono Bopreal 2027 Serie 1 Clase C BPOC7,BCRA,BCRA,USD,1.73,154068.7875,1.71,0.02,Titulos de Deuda en Dolar Estadounidense,38
+e,FCI Megaqm Liquidez Dólar - Clase B,FCI,Megaqm Liquidez Dólar,USD,1.69,150506.5034,1.7,-0.01,Certificados de Participacion Argentina,19
+e,Bono Bopreal 2028 Serie 4 Clase B BPOB8,BCRA,BCRA,USD,1.61,143381.9352,1.56,0.05,Titulos de Deuda en Dolar Estadounidense,14
+e,ON Tecpetrol C13,ON,Tecpetrol,USD,1.14,101525.097,1.1,0.04,Titulos de Deuda en Dolar Estadounidense,22
+e,ON Banco Prov Clase 8,ON,Banco Provincia,USD,1.13,100634.5259,1.14,-0.01,Titulos de Deuda en Dolar Estadounidense,12
+e,Bono Bopreal 2028 Serie 4 Clase A BPOA8,BCRA,BCRA,USD,0.74,65902.2559,0.71,0.03,Titulos de Deuda en Dolar Estadounidense,5
+e,ON Edenor Clase 5,ON,Edenor,USD,0.73,65011.6849,0.72,0.01,Titulos de Deuda en Dolar Estadounidense,6
+e,ON YPF Energia Electrica C21,ON,YPF Energia Electrica,USD,0.68,60558.8298,0.7,-0.02,Titulos de Deuda en Dolar Estadounidense,17
+e,ON Pampa Energia C27,ON,Pampa Energia,USD,0.56,49871.9775,0.57,-0.01,Titulos de Deuda en Dolar Estadounidense,31
+e,Bonos Rep Argentina GD46,Soberano,Tesoro Nacional,USD,0.54,48090.8354,0.52,0.02,Titulos de Deuda en Dolar Estadounidense,6
+e,ON Loma Negra C6,ON,Loma Negra,USD,0.46,40966.2672,0.46,0,Titulos de Deuda en Dolar Estadounidense,18
+p,Novus Capital,Novus,RM y Otros USD,38.724,0.7283,10,,,,
+p,MEGAQM Ahorro Dólares,MegaQM,RF USD Disc,35.4432,0.6062,6,,,,
+p,FBA Renta Fija Dólar Plus I,BBVA,RF USD Disc,33.1162,0.7387,5,,,,
+p,Ualintec Cobertura,Ualá,RF USD Linked,31.4924,0.6951,4,,,,
+p,Novus Income Dólares,Novus,RF USD Disc,31.0013,0.5835,6,,,,
+p,Allaria Dólar Performance II,Allaria,RF USD Disc,30.43,0.4707,4,,,,
+p,Pellegrini Renta Dolares,Pellegrini,RF USD Disc,30.2195,0.4783,6,,,,
+p,Superfondo Renta Fija Dólares,Santander,RF USD GL Inc ARG,27.3182,0.5456,8,,,,

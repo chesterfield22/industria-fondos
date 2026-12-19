@@ -1,0 +1,71 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Stonex Global V,,,,,,,,
+m,gerente,StoneX Asset Management S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,RM y Otros ARS,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-27,,,,,,,,
+m,dias,21,,,,,,,,
+m,fecha_anterior,2026-11-20,,,,,,,,
+m,pn,8339253648,,,,,,,,
+m,aum_planilla,8339253648,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-16 06:07,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/85432,,,,,,,,
+m,n_especies,15,,,,,,,,
+m,activos_pn,100.19,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,8.27,,,,,,,,
+m,top1,25.47,,,,,,,,
+m,top5,70.99,,,,,,,,
+m,top10,91.58,,,,,,,,
+m,hhi_especies,1306.8889,,,,,,,,
+m,n_emisores,12,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,63.37,,,,,,,,
+m,hhi_emisores,4186.0571,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,63.37,4,,,,,,,
+t,Cedear,17.96,6,,,,,,,
+t,ETF,9.37,3,,,,,,,
+t,Caución,7.19,1,,,,,,,
+t,Acción,1.22,1,,,,,,,
+c,ARS,89.74,,,,,,,,
+c,sin dato,9.37,,,,,,,,
+r,Disponibilidades,1.08,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,63.37,,,,,,,,
+r,Operaciones a Plazo en Peso Argentina,7.19,,,,,,,,
+r,Participaciones Accionarias Argentina,25.47,,,,,,,,
+r,Participaciones Accionarias Estados Unidos,3.08,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.19,,,,,,,,
+e,Letra Tesoro Nac D31M7,Soberano,Tesoro Nacional,ARS,25.47,2124007904,25.45,0.02,Titulos de Deuda en Peso Argentina,35
+e,Letra Tesoro Nac D15E7,Soberano,Tesoro Nacional,ARS,14.47,1206690003,,14.47,Titulos de Deuda en Peso Argentina,109
+e,Bono del Tesoro Nacional AN29,Soberano,Tesoro Nacional,ARS,13.13,1094944004,13.76,-0.63,Titulos de Deuda en Peso Argentina,25
+e,Bonos Rep Argentina AE38,Soberano,Tesoro Nacional,ARS,10.3,858943126,10.07,0.23,Titulos de Deuda en Peso Argentina,66
+e,Cedear Facebook,Cedear,Facebook,ARS,7.62,635451128,6.99,0.63,Participaciones Accionarias Argentina,17
+e,Caucion Colocadora $ BYMA,Caución,Caución BYMA,ARS,7.19,599592337,12.04,-4.85,Operaciones a Plazo en Peso Argentina,60
+e,Cedear Amazon,Cedear,Amazon,ARS,4.03,336071922,3.99,0.04,Participaciones Accionarias Argentina,17
+e,Cedear Utilities Select Sectar SPDR Fund,ETF,Cedear Utilities Select Sectar SPDR Fund,,3.31,276029296,3.33,-0.02,Participaciones Accionarias Argentina,8
+e,Cedear Invesco QQQ,ETF,Cedear Invesco QQQ,,3.08,256849012,2.98,0.1,Participaciones Accionarias Estados Unidos,11
+e,Cedear FCI SPDR Gold Trust,ETF,Cedear FCI SPDR Gold Trust,,2.98,248509759,2.94,0.04,Participaciones Accionarias Argentina,10
+e,Cedear Taiwan Semiconduct,Cedear,Taiwan Semiconduct,ARS,2.89,241004430,2.7,0.19,Participaciones Accionarias Argentina,4
+e,Cedear Google,Cedear,Google,ARS,2.01,167618998,1.98,0.03,Participaciones Accionarias Argentina,28
+e,Ternium Argentina S.A.,Acción,Ternium Argentina,ARS,1.22,101738895,1.22,0,Participaciones Accionarias Argentina,83
+e,Cedear NU Holdings Ltd,Cedear,NU Holdings Ltd,ARS,0.93,77555059,0.83,0.1,Participaciones Accionarias Argentina,32
+e,Cedear Mercado Libre,Cedear,Mercado Libre,ARS,0.48,40028418,0.43,0.05,Participaciones Accionarias Argentina,46
+b,Lelink D30N6,21.84,Soberano,,,,,,,
+p,Compass Renta Mixta VI,Investis,RM y Otros ARS,41.9173,0.3264,12,,,,
+p,Wise Capital Hedge,Wise,RM y Otros ARS,40.2987,0.6765,2,,,,
+p,Allaria Agro,Allaria,RF MULT Disc,40.2987,0.6363,2,,,,
+p,Allaria Gestión Dinámica,Allaria,RF MULT Disc,40.2987,0.6225,2,,,,
+p,Adcap Balanceado IV,Adcap,RF USD Linked,37.6649,0.4807,2,,,,
+p,Max Cobertura,Max Capital,RF USD Linked,34.0384,0.5442,2,,,,
+p,Delta Gestion XI,Delta,RF MULT Corp,32.2571,0.4771,2,,,,
+p,Blacktoro Cobertura,BlackToro,RF USD Linked,32.0124,0.4886,2,,,,

@@ -1,0 +1,95 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,MAF Renta,,,,,,,,
+m,gerente,Mariva Asset Management S.A.U.S.G.F.C.I.,,,,,,,,
+m,depositaria,Banco Mariva S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RM y Otros ARS,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-27,,,,,,,,
+m,dias,21,,,,,,,,
+m,fecha_anterior,2026-11-20,,,,,,,,
+m,pn,13685761923,,,,,,,,
+m,aum_planilla,13685762558,,,,,,,,
+m,dif_pn_aum,-0,,,,,,,,
+m,relevado,2026-12-16 12:07,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63587,,,,,,,,
+m,n_especies,34,,,,,,,,
+m,activos_pn,106.66,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,4.38,,,,,,,,
+m,top1,10.24,,,,,,,,
+m,top5,38.35,,,,,,,,
+m,top10,67.7,,,,,,,,
+m,hhi_especies,584.2512,,,,,,,,
+m,n_emisores,17,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,67.46,,,,,,,,
+m,hhi_emisores,4690.1794,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,67.46,15,,,,,,,
+t,ON,16.67,9,,,,,,,
+t,Acción,8.68,3,,,,,,,
+t,Caución,4.38,1,,,,,,,
+t,FCI,4.2,2,,,,,,,
+t,Subsoberano,3.72,2,,,,,,,
+t,Cedear,1.55,2,,,,,,,
+c,ARS,97.45,,,,,,,,
+c,USD,5.01,,,,,,,,
+c,sin dato,4.2,,,,,,,,
+r,Disponibilidades,,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,82.84,,,,,,,,
+r,Operaciones a Plazo en Peso Argentina,4.38,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,5.01,,,,,,,,
+r,Participaciones Accionarias Argentina,10.23,,,,,,,,
+r,Certificados de Participacion Argentina,4.2,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),6.66,,,,,,,,
+e,Letra Tesoro Nac T30A7,Soberano,Tesoro Nacional,ARS,10.24,1401422021,9.91,0.33,Titulos de Deuda en Peso Argentina,114
+e,Bonos Rep Argentina GD41,Soberano,Tesoro Nacional,ARS,7.78,1064752278,7.45,0.33,Titulos de Deuda en Peso Argentina,36
+e,Bono Boncer TXMJ9,Soberano,Tesoro Nacional,ARS,6.95,951160454,6.62,0.33,Titulos de Deuda en Peso Argentina,53
+e,Bono Boncer 2027 TZXM7,Soberano,Tesoro Nacional,ARS,6.72,919683201,6.51,0.21,Titulos de Deuda en Peso Argentina,179
+e,Bono Boncer TZX28,Soberano,Tesoro Nacional,ARS,6.66,911471744,6.43,0.23,Titulos de Deuda en Peso Argentina,126
+e,Bono Dual TXMD8,Soberano,Tesoro Nacional,ARS,6.31,863571577,6.1,0.21,Titulos de Deuda en Peso Argentina,64
+e,Pampa Energia S.A.,Acción,Pampa Energia,ARS,6,821145715,5.64,0.36,Participaciones Accionarias Argentina,125
+e,Bonos Rep Argentina GD35,Soberano,Tesoro Nacional,ARS,5.95,814302834,5.73,0.22,Titulos de Deuda en Peso Argentina,53
+e,Letra Tesoro Nac D15E7,Soberano,Tesoro Nacional,ARS,5.8,793774192,5.58,0.22,Titulos de Deuda en Peso Argentina,109
+e,Bono Boncer TZXD6,Soberano,Tesoro Nacional,ARS,5.29,723976806,,5.29,Titulos de Deuda en Peso Argentina,161
+e,Caucion Colocadora $ BYMA,Caución,Caución BYMA,ARS,4.38,599436372,,4.38,Operaciones a Plazo en Peso Argentina,60
+e,ON Tarj Naranja C66 S1,ON,Tarj Naranja,ARS,3.93,537850444,3.8,0.13,Titulos de Deuda en Peso Argentina,17
+e,FCI Schroder Liquidez - Clase B,FCI,Schroder Liquidez,,3.65,499530310,,3.65,Certificados de Participacion Argentina,54
+e,ON CGC C 39,ON,CGC,ARS,3.6,492687429,3.42,0.18,Titulos de Deuda en Peso Argentina,34
+e,ON Vista Gas y Oil Arg C18,ON,Vista Gas y Oil Arg,ARS,3.24,443418686,3.08,0.16,Titulos de Deuda en Peso Argentina,42
+e,Boncer TZXY7,Soberano,Tesoro Nacional,ARS,2.84,388675639,,2.84,Titulos de Deuda en Peso Argentina,93
+e,Banco Macro S.A.,Acción,Banco Macro,ARS,2.36,322983981,2.23,0.13,Participaciones Accionarias Argentina,91
+e,Lecap S30N6,Soberano,Tesoro Nacional,ARS,2.28,312035372,2.2,0.08,Titulos de Deuda en Peso Argentina,153
+e,ON Edenor C11,ON,Edenor,USD,2.24,306561067,2.27,-0.03,Titulos de Deuda en Dolar Estadounidense,32
+e,Bono Prov Cordoba 030235,Subsoberano,Prov. Cordoba,ARS,2.01,275083815,2.08,-0.07,Titulos de Deuda en Peso Argentina,31
+e,Bono Prov Cordoba 2032,Subsoberano,Prov. Cordoba,ARS,1.71,234026529,1.73,-0.02,Titulos de Deuda en Peso Argentina,16
+e,ON Central Dock Sud C1,ON,Central Dock Sud,USD,1.53,209392157,1.52,0.01,Titulos de Deuda en Dolar Estadounidense,12
+e,ON Pan American C33,ON,Pan American,ARS,1.15,157386262,1.1,0.05,Titulos de Deuda en Peso Argentina,36
+e,Cedear Micron Technology,Cedear,Micron Technology,ARS,0.91,124540433,0.83,0.08,Participaciones Accionarias Argentina,11
+e,Cedear Microsoft,Cedear,Microsoft,ARS,0.64,87588876,0.62,0.02,Participaciones Accionarias Argentina,11
+e,ON Edesa Clase 4,ON,Edesa,USD,0.63,86220300,0.62,0.01,Titulos de Deuda en Dolar Estadounidense,10
+e,FCI Champaquí Fondo Inmediato - Clase B,FCI,Champaquí Fondo Inmediato,,0.55,75271691,,0.55,Certificados de Participacion Argentina,15
+e,Bonos Rep Argentina 2030,Soberano,Tesoro Nacional,USD,0.42,57480200,0.4,0.02,Titulos de Deuda en Dolar Estadounidense,71
+e,Central Puerto S.A.,Acción,Central Puerto,ARS,0.32,43794438,0.29,0.03,Participaciones Accionarias Argentina,101
+e,ON Vista Gas y Oil Arg C19,ON,Vista Gas y Oil Arg,ARS,0.22,30108676,0.21,0.01,Titulos de Deuda en Peso Argentina,10
+e,Bono del Tesoro Nacional AO28,Soberano,Tesoro Nacional,USD,0.19,26002948,0.19,0,Titulos de Deuda en Dolar Estadounidense,74
+e,ON Pan American C26,ON,Pan American,ARS,0.13,17791490,0.12,0.01,Titulos de Deuda en Peso Argentina,40
+e,Bonos Rep Argentina GD38,Soberano,Tesoro Nacional,ARS,0.02,2737152,0.02,0,Titulos de Deuda en Peso Argentina,37
+e,Bonos Rep Argentina GD30,Soberano,Tesoro Nacional,ARS,0.01,1368576,0.01,0,Titulos de Deuda en Peso Argentina,37
+b,FCI IAM Ahorro Pesos C B,7.11,FCI,,,,,,,
+b,FCI Toronto T Ahorro B,6.31,FCI,,,,,,,
+p,MAF Renta Balanceada,Mariva,RM y Otros ARS,34.9954,0.3655,12,,,,
+p,Alpha Renta Fija Serie 7,ICBC,RF ARS Disc,33.6209,0.5503,5,,,,
+p,Balanz Performance XI,Balanz,RF ARS Disc,33.4727,0.4745,6,,,,
+p,Schroder Renta Global Dos,Schroder,RF MULT Disc,29.4198,0.4594,8,,,,
+p,SBS Balanceado,SBS,RM y Otros ARS,28.1763,0.4007,5,,,,
+p,MAF Estrategia,Mariva,RM y Otros ARS,26.4309,0.2953,9,,,,
+p,Blacktoro Gestion Calificado I,BlackToro,RF ARS Disc,25.661,0.3921,5,,,,
+p,Crecer Renta Plus,Ciudad,RF ARS Disc,25.4916,0.374,5,,,,

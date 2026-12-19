@@ -1,0 +1,72 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Delta Crecimiento Infraestructura,,,,,,,,
+m,gerente,Delta Asset Management S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,INFRA,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-27,,,,,,,,
+m,dias,21,,,,,,,,
+m,fecha_anterior,2026-11-20,,,,,,,,
+m,pn,5138079311,,,,,,,,
+m,aum_planilla,5138079311,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-16 06:07,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63669,,,,,,,,
+m,n_especies,19,,,,,,,,
+m,activos_pn,100.22,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.15,,,,,,,,
+m,top1,21.23,,,,,,,,
+m,top5,73.71,,,,,,,,
+m,top10,89.51,,,,,,,,
+m,hhi_especies,1303.0433,,,,,,,,
+m,n_emisores,18,,,,,,,,
+m,emisor_top,Oldelval,,,,,,,,
+m,emisor_top_pct,21.23,,,,,,,,
+m,hhi_emisores,1352.8373,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,ON,82.99,10,,,,,,,
+t,Fideicomiso financiero,5.72,3,,,,,,,
+t,Subsoberano,5.53,2,,,,,,,
+t,Soberano,3.33,1,,,,,,,
+t,FCI,2.48,3,,,,,,,
+c,ARS,91.85,,,,,,,,
+c,sin dato,8.2,,,,,,,,
+r,Disponibilidades,0.15,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,91.87,,,,,,,,
+r,Certificados de Participacion Argentina,8.2,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.22,,,,,,,,
+e,ON Oldelval Clase 2,ON,Oldelval,ARS,21.23,1090814238,15.64,5.59,Titulos de Deuda en Peso Argentina,19
+e,ON Vista Gas y Oil Arg C25,ON,Vista Gas y Oil Arg,ARS,19.71,1012715432,19.6,0.11,Titulos de Deuda en Peso Argentina,19
+e,ON Telecom C14 TLCFO,ON,Telecom,ARS,15.77,810275107,15.68,0.09,Titulos de Deuda en Peso Argentina,23
+e,ON Pan Amer. Energy C 13,ON,Pan Amer. Energy,ARS,9.65,495824654,9.59,0.06,Titulos de Deuda en Peso Argentina,11
+e,ON CGC C 27,ON,CGC,ARS,7.35,377648829,7.28,0.07,Titulos de Deuda en Peso Argentina,3
+e,FF Sion Conecta Infraestructura Privada S1,Fideicomiso financiero,Sion Conecta Infraestructura Privada,,4.1,210661252,4.15,-0.05,Certificados de Participacion Argentina,14
+e,Boncer Mendoza C1,Soberano,Tesoro Nacional,ARS,3.33,171098041,3.35,-0.02,Titulos de Deuda en Peso Argentina,49
+e,ON Genneia Clase 39,ON,Genneia,ARS,2.84,145921452,8.42,-5.58,Titulos de Deuda en Peso Argentina,13
+e,Bono CABA 2028 BDC28,Subsoberano,Prov. CABA,ARS,2.82,144893837,2.84,-0.02,Titulos de Deuda en Peso Argentina,21
+e,Bono Prov Cordoba Clase 6,Subsoberano,Prov. Cordoba,ARS,2.71,139241949,2.75,-0.04,Titulos de Deuda en Peso Argentina,36
+e,ON Pan Amer. Energy C 17,ON,Pan Amer. Energy,ARS,2.58,132562446,2.56,0.02,Titulos de Deuda en Peso Argentina,14
+e,ON Pan American C26,ON,Pan American,ARS,2.04,104816818,2.03,0.01,Titulos de Deuda en Peso Argentina,40
+e,FF Proyecto VIDA CP,Fideicomiso financiero,Proyecto VIDA CP,,1.42,72960726,1.45,-0.03,Certificados de Participacion Argentina,9
+e,ON Refi Pampa S3 B,ON,Refi Pampa,ARS,1.1,56518872,1.12,-0.02,Titulos de Deuda en Peso Argentina,11
+e,FCI Terrazas del Volcan Inmobiliario FCIC,FCI,Terrazas del Volcan Inmobiliario FCIC,,0.99,50866985,1,-0.01,Certificados de Participacion Argentina,5
+e,FCI Dracma FCIC Inmobiliario - Clase B,FCI,Dracma FCIC Inmobiliario,,0.91,46756522,0.92,-0.01,Certificados de Participacion Argentina,7
+e,ON P. Aconcagua Energia C21,ON,P. Aconcagua Energia,ARS,0.72,36994171,0.71,0.01,Titulos de Deuda en Peso Argentina,63
+e,FCI Gainvest Pesos - Clase B,FCI,Gainvest Pesos,,0.58,29800860,0.67,-0.09,Certificados de Participacion Argentina,35
+e,FF Nasa Clase 4,Fideicomiso financiero,Nasa,,0.2,10276159,0.2,0,Certificados de Participacion Argentina,5
+p,Ciclo Nova Estructurado II,Ciclo Nova,RM y Otros ARS,35.0018,0.4835,5,,,,
+p,GSS Energia,Grupo SS,RF MULT Corp,34.3322,0.5758,7,,,,
+p,Delta Gestion IX,Delta,RF USD Linked,25.1623,0.3891,8,,,,
+p,Chaco FCI Abierto Infraestructura,Chaco,INFRA,21.2426,0.2481,5,,,,
+p,Alpha Infraestructura,ICBC,INFRA,20.6414,0.3712,7,,,,
+p,GSS Cobertura,Grupo SS,RF USD Linked,20.1209,0.2904,3,,,,
+p,Fima Cartera Sustentable FCI ASG,Galicia,ASG,18.6007,0.2398,2,,,,
+p,Superfondo Sustentable ASG,Santander,ASG,14.397,0.1717,1,,,,

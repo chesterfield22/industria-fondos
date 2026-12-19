@@ -1,0 +1,62 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Novus Renta Fija,,,,,,,,
+m,gerente,Novus Asset Management S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF MULT Disc,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-27,,,,,,,,
+m,dias,21,,,,,,,,
+m,fecha_anterior,2026-11-20,,,,,,,,
+m,pn,2912654396,,,,,,,,
+m,aum_planilla,2912654396,,,,,,,,
+m,dif_pn_aum,-0,,,,,,,,
+m,relevado,2026-12-15 21:31,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/85876,,,,,,,,
+m,n_especies,10,,,,,,,,
+m,activos_pn,100.19,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.97,,,,,,,,
+m,top1,32.79,,,,,,,,
+m,top5,79.1,,,,,,,,
+m,top10,99.22,,,,,,,,
+m,hhi_especies,1723.1842,,,,,,,,
+m,n_emisores,3,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,43.14,,,,,,,,
+m,hhi_emisores,1912.8718,,,,,,,,
+m,sin_emisor_pct,45.96,,,,,,,,
+t,Pagaré,45.96,4,,,,,,,
+t,Soberano,43.14,4,,,,,,,
+t,BCRA,5.61,1,,,,,,,
+t,FCI,4.51,1,,,,,,,
+c,ARS,94.71,,,,,,,,
+c,sin dato,4.51,,,,,,,,
+r,Disponibilidades,0.97,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,94.71,,,,,,,,
+r,Certificados de Participacion Argentina,4.51,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.19,,,,,,,,
+e,Pagare #MAV011260047,Pagaré,,ARS,32.79,955059376,32.78,0.01,Titulos de Deuda en Peso Argentina,1
+e,Bono del Tesoro Nacional T15E7,Soberano,Tesoro Nacional,ARS,13.01,378936337,13.01,0,Titulos de Deuda en Peso Argentina,135
+e,Lecer X29E7,Soberano,Tesoro Nacional,ARS,12.99,378353806,13.01,-0.02,Titulos de Deuda en Peso Argentina,106
+e,Letra Tamar TEM TMF27,Soberano,Tesoro Nacional,ARS,12.98,378062541,13.02,-0.04,Titulos de Deuda en Peso Argentina,154
+e,Pagare #MAV161260071,Pagaré,,ARS,7.33,213497567,7.33,0,Titulos de Deuda en Peso Argentina,1
+e,Bono Bopreal 2027 Serie 1 Clase B BPOB7,BCRA,BCRA,ARS,5.61,163399912,5.65,-0.04,Titulos de Deuda en Peso Argentina,13
+e,FCI Fima Premium Clase B,FCI,Fima Premium,,4.51,131360713,4.48,0.03,Certificados de Participacion Argentina,80
+e,Bonos Rep Argentina AE38,Soberano,Tesoro Nacional,ARS,4.16,121166423,4.07,0.09,Titulos de Deuda en Peso Argentina,66
+e,Pagare #MAV161260060,Pagaré,,ARS,3.82,111263398,3.82,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV011260048,Pagaré,,ARS,2.02,58835619,2.02,0,Titulos de Deuda en Peso Argentina,1
+p,Pionero Renta Balanceado,Macro,RF ARS CER,29.464,0.3169,3,,,,
+p,Alpha Renta Fija Serie 1,ICBC,RF MULT Disc,28.9923,0.2504,3,,,,
+p,CMA Proteccion,Capital Mark..,T+1,28.4667,0.3255,3,,,,
+p,Supergestion Mix VI,Santander,T+1,27.4428,0.311,3,,,,
+p,1810 Mas Ahorro,Proahorro,RF ARS Lecap,26.9169,0.2637,3,,,,
+p,Argenfunds Financiamiento Pesos II,Argenfunds,INFRA,26.1943,0.325,2,,,,
+p,Schroder Crecimiento Tres,Schroder,RF ARS Lecap,26.1943,0.2792,2,,,,
+p,BAVSA Ahorro Plus,BAVSA,RF ARS Lecap,26.1742,0.3297,2,,,,

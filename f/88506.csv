@@ -1,0 +1,71 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,BAVSA Renta Balanceado XI,,,,,,,,
+m,gerente,BAVSA Fondos S.A.,,,,,,,,
+m,depositaria,Banco Comafi S.A.,,,,,,,,
+m,clasificacion,Renta Variable,,,,,,,,
+m,subtipo,RV ARG Otros,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-27,,,,,,,,
+m,dias,21,,,,,,,,
+m,fecha_anterior,2026-11-20,,,,,,,,
+m,pn,3282954377,,,,,,,,
+m,aum_planilla,3282954377,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-15 21:31,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/88506,,,,,,,,
+m,n_especies,18,,,,,,,,
+m,activos_pn,100.17,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.19,,,,,,,,
+m,top1,29.71,,,,,,,,
+m,top5,90.03,,,,,,,,
+m,top10,98.88,,,,,,,,
+m,hhi_especies,2062.2502,,,,,,,,
+m,n_emisores,5,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,47.55,,,,,,,,
+m,hhi_emisores,3332.43,,,,,,,,
+m,sin_emisor_pct,2.82,,,,,,,,
+t,Soberano,47.55,3,,,,,,,
+t,Subsoberano,42.48,2,,,,,,,
+t,ON,3.92,1,,,,,,,
+t,FCI,3.21,1,,,,,,,
+t,Cheque,2.82,11,,,,,,,
+c,ARS,96.77,,,,,,,,
+c,sin dato,3.21,,,,,,,,
+r,Disponibilidades,0.19,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,96.77,,,,,,,,
+r,Certificados de Participacion Argentina,3.21,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.17,,,,,,,,
+e,Bono Muni Guaymallen S1,Subsoberano,Muni. Guaymallen,ARS,29.71,975365745,29.56,0.15,Titulos de Deuda en Peso Argentina,10
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,28.24,927106316,28.51,-0.27,Titulos de Deuda en Peso Argentina,249
+e,Letra Prov Bs As PBA27,Subsoberano,Prov. Buenos Aires,ARS,12.77,419233274,12.69,0.08,Titulos de Deuda en Peso Argentina,37
+e,Bono Boncer 2027 TZXM7,Soberano,Tesoro Nacional,ARS,11.33,371958731,11.32,0.01,Titulos de Deuda en Peso Argentina,179
+e,Bono Boncer TZXS7,Soberano,Tesoro Nacional,ARS,7.98,261979759,7.92,0.06,Titulos de Deuda en Peso Argentina,154
+e,ON 3D Latinoamerica 160129,ON,3D Latinoamerica,ARS,3.92,128691812,3.93,-0.01,Titulos de Deuda en Peso Argentina,5
+e,FCI Zofingen Pesos Ya - Clase A,FCI,Zofingen Pesos Ya,,3.21,105382835,3.2,0.01,Certificados de Participacion Argentina,15
+e,Cheque E *MOV200200082,Cheque,,ARS,0.83,27248521,0.82,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV230200072,Cheque,,ARS,0.57,18712840,0.57,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV080200049,Cheque,,ARS,0.32,10505454,0.32,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV090200058,Cheque,,ARS,0.22,7222500,0.21,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV090200061,Cheque,,ARS,0.14,4596136,0.14,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV080200048,Cheque,,ARS,0.14,4596136,0.14,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV100200074,Cheque,,ARS,0.12,3939545,0.12,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV110100050,Cheque,,ARS,0.12,3939545,0.12,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV110100051,Cheque,,ARS,0.12,3939545,0.12,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV090200059,Cheque,,ARS,0.12,3939545,0.12,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV090200060,Cheque,,ARS,0.12,3939545,0.12,0,Titulos de Deuda en Peso Argentina,1
+p,Lombard Renta Fija,Patagonia,RF USD Linked,45.7392,0.5503,3,,,,
+p,1810 Renta Fija Argentina,Proahorro,RF MULT Disc,42.771,0.5682,3,,,,
+p,Novus Performance,Novus,RF MULT Disc,41.9332,0.525,3,,,,
+p,ACA Valores Retorno Total,Schroder,RF MULT Disc,39.3319,0.4925,3,,,,
+p,SBS Capital Plus,SBS,RF USD Linked,39.2501,0.5175,2,,,,
+p,Novus Retorno Total,Novus,RF MULT Disc,38.9863,0.5191,2,,,,
+p,SBS Patrimonio VIII,SBS,RF ARS Disc,37.5864,0.5555,3,,,,
+p,IAM Renta Balanceada,BIND,RF USD Linked,37.4988,0.5659,2,,,,

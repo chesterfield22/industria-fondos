@@ -1,0 +1,89 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Axis Estrategia 21,,,,,,,,
+m,gerente,Axis S.G.F.C.I.S.A.,,,,,,,,
+m,depositaria,Banco Comafi S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,RV ARG Rofex 20,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-27,,,,,,,,
+m,dias,21,,,,,,,,
+m,fecha_anterior,2026-11-20,,,,,,,,
+m,pn,2571030447,,,,,,,,
+m,aum_planilla,2571030447,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-15 21:31,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/86658,,,,,,,,
+m,n_especies,32,,,,,,,,
+m,activos_pn,132.3,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.03,,,,,,,,
+m,top1,16.54,,,,,,,,
+m,top5,67.73,,,,,,,,
+m,top10,99.43,,,,,,,,
+m,hhi_especies,1249.9094,,,,,,,,
+m,n_emisores,32,,,,,,,,
+m,emisor_top,Grupo Financiero Galicia,,,,,,,,
+m,emisor_top_pct,16.54,,,,,,,,
+m,hhi_emisores,1249.9094,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Acción,83.07,13,,,,,,,
+t,ON,29.99,5,,,,,,,
+t,Cedear,8.33,6,,,,,,,
+t,Fideicomiso financiero,7.03,3,,,,,,,
+t,ETF,3.84,5,,,,,,,
+c,ARS,111.45,,,,,,,,
+c,sin dato,10.87,,,,,,,,
+c,USD,9.94,,,,,,,,
+r,Disponibilidades,0.03,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,20.06,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,9.94,,,,,,,,
+r,Participaciones Accionarias Argentina,94.9,,,,,,,,
+r,Participaciones Accionarias Estados Unidos,0.34,,,,,,,,
+r,Certificados de Participacion Argentina,7.03,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),32.3,,,,,,,,
+e,Grupo Financiero Galicia S.A.,Acción,Grupo Financiero Galicia,ARS,16.54,425248436,15.81,0.73,Participaciones Accionarias Argentina,117
+e,Pampa Energia S.A.,Acción,Pampa Energia,ARS,16.03,412136181,16.23,-0.2,Participaciones Accionarias Argentina,125
+e,YPF S.A.,Acción,YPF,ARS,13.77,354030893,14.4,-0.63,Participaciones Accionarias Argentina,125
+e,ON Pyme Rosario Bus S1,ON,Pyme Rosario Bus,ARS,11.45,294382986,,11.45,Titulos de Deuda en Peso Argentina,5
+e,ON Edesa Clase 3,ON,Edesa,USD,9.94,255560426,10.24,-0.3,Titulos de Deuda en Dolar Estadounidense,21
+e,Loma Negra S.A.,Acción,Loma Negra,ARS,7.41,190513356,7.17,0.24,Participaciones Accionarias Argentina,81
+e,BBVA Argentina S.A.,Acción,BBVA Argentina,ARS,6.66,171230628,6.82,-0.16,Participaciones Accionarias Argentina,84
+e,Cedear Facebook,Cedear,Facebook,ARS,6.58,169173803,6.29,0.29,Participaciones Accionarias Argentina,17
+e,Banco Macro S.A.,Acción,Banco Macro,ARS,5.63,144749014,5.74,-0.11,Participaciones Accionarias Argentina,91
+e,Bolsas y Mercados Argentinos S.A.,Acción,Bolsas y Mercados Argentinos,ARS,5.42,139349850,5.77,-0.35,Participaciones Accionarias Argentina,74
+e,ON Pyme Halpern S1,ON,Pyme Halpern,ARS,4.29,110297206,4.47,-0.18,Titulos de Deuda en Peso Argentina,7
+e,FF Chaye Hnos S2 CA,Fideicomiso financiero,Chaye Hnos,,4.1,105412248,4.24,-0.14,Certificados de Participacion Argentina,6
+e,ON Pyme Sola y Brusa 051128,ON,Pyme Sola y Brusa,ARS,3.97,102069909,4.14,-0.17,Titulos de Deuda en Peso Argentina,9
+e,Central Puerto S.A.,Acción,Central Puerto,ARS,3.96,101812806,3.86,0.1,Participaciones Accionarias Argentina,101
+e,Telecom Argentina S.A.,Acción,Telecom Argentina,ARS,3.31,85101108,3.23,0.08,Participaciones Accionarias Argentina,41
+e,FF Crucianelli S1 CA,Fideicomiso financiero,Crucianelli,,2.38,61190525,2.41,-0.03,Certificados de Participacion Argentina,10
+e,Transportadora Gas del Sur S.A.,Acción,Transportadora Gas del Sur,ARS,2.31,59390803,2.28,0.03,Participaciones Accionarias Argentina,102
+e,Cedear FCI SPDR Gold Trust,ETF,Cedear FCI SPDR Gold Trust,,1.77,45507239,1.82,-0.05,Participaciones Accionarias Argentina,10
+e,Edenor S.A.,Acción,Edenor,ARS,1.32,33937602,1.31,0.01,Participaciones Accionarias Argentina,47
+e,Cedear Spdr SyP 500 ETF,ETF,Cedear Spdr SyP 500 ETF,,0.77,19796934,0.78,-0.01,Participaciones Accionarias Argentina,13
+e,Cedear Shares MSCI Brazil ETF,ETF,Cedear Shares MSCI Brazil ETF,,0.69,17740110,0.64,0.05,Participaciones Accionarias Argentina,21
+e,Cedear Microsoft,Cedear,Microsoft,ARS,0.61,15683286,0.64,-0.03,Participaciones Accionarias Argentina,11
+e,Sociedad Comercial del Plata S.A.,Acción,Sociedad Comercial del Plata,ARS,0.56,14397771,0.53,0.03,Participaciones Accionarias Argentina,27
+e,FF Individual Inmobiliario RUS Futuro,Fideicomiso financiero,Individual Inmobiliario RUS Futuro,,0.55,14140667,0.56,-0.01,Certificados de Participacion Argentina,2
+e,Cedear Tesla,Cedear,Tesla,ARS,0.39,10027019,0.36,0.03,Participaciones Accionarias Argentina,5
+e,ON Agroideas 4,ON,Agroideas,ARS,0.34,8741504,0.35,-0.01,Titulos de Deuda en Peso Argentina,8
+e,Cedear Invesco QQQ,ETF,Cedear Invesco QQQ,,0.34,8741504,0.34,0,Participaciones Accionarias Estados Unidos,11
+e,Cedear Mercado Libre,Cedear,Mercado Libre,ARS,0.31,7970194,0.29,0.02,Participaciones Accionarias Argentina,46
+e,Cedear Vista Oil Gas,Cedear,Vista Oil Gas,ARS,0.28,7198885,0.28,0,Participaciones Accionarias Argentina,48
+e,Cedear Ishares Bitcoin Trust,ETF,Cedear Ishares Bitcoin Trust,,0.27,6941782,0.28,-0.01,Participaciones Accionarias Argentina,3
+e,Cedear The Coca Cola,Cedear,The Coca Cola,ARS,0.16,4113649,0.17,-0.01,Participaciones Accionarias Argentina,12
+e,Grupo Supervielle S.A.,Acción,Grupo Supervielle,ARS,0.15,3856546,0.14,0.01,Participaciones Accionarias Argentina,59
+p,Alpha Acciones,ICBC,RV ARG Merval,59.0551,0.7939,13,,,,
+p,Allaria Acciones,Allaria,RV ARG Merval,58.3195,0.8209,13,,,,
+p,1810 Renta Variable Argentina,Proahorro,RV ARG Merval,58.0168,0.8039,14,,,,
+p,Argenfunds Renta Variable,Argenfunds,RV ARG Merval,57.9813,0.8143,13,,,,
+p,Champaquí Renta Variable,Bancor,RV ARG Rofex 20,57.752,0.8115,13,,,,
+p,Novus Renta Variable,Novus,RV ARG Merval,57.6943,0.8092,13,,,,
+p,MP Empresas Argentinas,Mercado Pago,RV ARG Rofex 20,57.5124,0.8087,13,,,,
+p,Premier Renta Variable,Supervielle,RV ARG Merval,57.3981,0.8098,12,,,,
