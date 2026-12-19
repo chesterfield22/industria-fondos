@@ -1,0 +1,39 @@
+name: probar-benchmarks-alertas
+
+# Prueba rápida (1-2 min) de las fuentes de benchmarks de mercado de las alertas (Merval y plazo fijo en dólares), sin
+# correr el pipeline ni publicar nada. Muestra en el registro qué fuente funcionó.
+on:
+  workflow_dispatch:
+    inputs:
+      rama:
+        description: "Rama con el código a probar (vacío = main)"
+        required: false
+
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.inputs.rama }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Benchmarks
+        env:
+          IOL_USER: ${{ secrets.IOL_USER }}
+          IOL_PASS: ${{ secrets.IOL_PASS }}
+        run: |
+          python - <<'PY'
+          import sys, pandas as pd
+          sys.path.insert(0, 'pipeline')
+          import alertas as A
+          p = A.parametros('ref')
+          m = A.merval(p, pd.Timestamp.today().normalize())
+          print(m.tail(3) if m is not None else 'Merval: ninguna fuente')
+          f = A.pf_usd(None)
+          print(f.head(15).to_string() if f is not None else 'PF USD: sin datos', '\nbancos:', (f.entidad.nunique() if f is not None else 0))
+          PY
