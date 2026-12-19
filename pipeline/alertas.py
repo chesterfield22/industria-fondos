@@ -25,7 +25,7 @@ Salidas (rama data):
   bench_pf_usd.csv         tasas de plazo fijo en dólares por banco (BCRA, Régimen de Transparencia; respaldo ArgentinaDatos).
   alertas_*.csv de ref/    copia de la configuración, para que la planilla lea las mismas reglas.
 """
-import os, sys, json, glob, shutil, datetime as dt, urllib.request
+import os, sys, json, glob, shutil, datetime as dt, urllib.request, urllib.parse
 import numpy as np, pandas as pd, duckdb
 
 sys.path.insert(0, os.path.dirname(__file__))
@@ -273,24 +273,50 @@ def calcular(base_dir, ref, r, ad_dir=None):
 
 
 # ------------------------------------------------------------------------------------------------------ benchmarks de mercado
+def _byma_hist(simbolo, d0, d1):
+    """Serie diaria de BYMA (open.bymadata, gráfico histórico) con el símbolo tal cual (sin plazo de liquidación)."""
+    from titulos import BYMA_HIST
+    t0 = int(dt.datetime.combine(d0, dt.time(3)).replace(tzinfo=dt.timezone.utc).timestamp())
+    t1 = int(dt.datetime.combine(d1, dt.time(3)).replace(tzinfo=dt.timezone.utc).timestamp()) + 86400
+    q = urllib.parse.urlencode({'symbol': simbolo, 'resolution': 'D', 'from': t0, 'to': t1})
+    req = urllib.request.Request(f'{BYMA_HIST}?{q}', headers={**UA, 'User-Agent': 'Mozilla/5.0'})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        j = json.loads(r.read())
+    if not isinstance(j, dict) or j.get('s') != 'ok' or not j.get('t'):
+        return pd.DataFrame()
+    return pd.DataFrame({'fecha': [pd.Timestamp(dt.datetime.fromtimestamp(t - 3 * 3600, dt.timezone.utc).date()) for t in j['t']],
+                         'precio': [float(c) for c in j['c']]})
+
+
 def merval(p, T):
-    user, pwd = os.environ.get('IOL_USER'), os.environ.get('IOL_PASS')
-    if not (user and pwd):
-        log('Merval: sin IOL_USER / IOL_PASS, no se publica'); return None
-    try:
-        from titulos import IOLApi
-        s = IOLApi(user, pwd).serie(p['merval_simbolo'], (T - pd.Timedelta(days=p['merval_dias'])).date(), T.date())
-        if s.empty:
-            log('Merval: la API no devolvió serie'); return None
+    """Cierre diario del Merval. Prueba las fuentes de merval_fuentes en orden y usa la primera con datos."""
+    d0, d1 = (T - pd.Timedelta(days=p['merval_dias'])).date(), T.date()
+    api = None
+    for fuente in str(p['merval_fuentes']).split('|'):
+        tipo, sim = fuente.split(':', 1)
+        try:
+            if tipo == 'iol':
+                user, pwd = os.environ.get('IOL_USER'), os.environ.get('IOL_PASS')
+                if not (user and pwd):
+                    log('Merval: sin IOL_USER / IOL_PASS, se saltea', fuente); continue
+                from titulos import IOLApi
+                api = api or IOLApi(user, pwd)
+                s = api.serie(sim, d0, d1)
+            else:
+                s = _byma_hist(sim, d0, d1)
+        except Exception as e:
+            log('Merval:', fuente, 'error', e); continue
+        if s is None or s.empty or len(s) < 20:
+            log('Merval:', fuente, 'sin datos'); continue
         s = s[['fecha', 'precio']].rename(columns={'precio': 'cierre'}).sort_values('fecha')
         # cambio de base del índice (p. ej. S&P Merval -> MSCI Merval, base 100.000): se marca el primer dato de la base
         # nueva; la planilla no mide rendimientos a través de esa fecha
         s['quiebre'] = (s.cierre.pct_change().abs() > p['indice_quiebre_umbral']).astype(int)
         if s.quiebre.any():
             log('Merval: cambio de base el', [str(x.date()) for x in s.loc[s.quiebre.eq(1), 'fecha']])
-        return s.assign(fuente='API IOL')
-    except Exception as e:
-        log('Merval: error', e); return None
+        log('Merval: fuente', fuente, '|', len(s), 'ruedas | último', s.fecha.max().date())
+        return s.assign(fuente=fuente)
+    return None
 
 
 BCRA_PF = 'https://api.bcra.gob.ar/transparencia/v1.0/PlazosFijos'
@@ -305,8 +331,12 @@ def pf_usd(ad_dir):
             j = json.loads(rsp.read())
         res = j.get('results') or []
         D = pd.DataFrame(res)
-        if len(D) and 'denominacion' in D:
-            D = D[D.denominacion.fillna('').str.contains('lar', case=False)]
+        if len(D):
+            log('PF USD: BCRA devolvió', len(D), 'productos | denominaciones:',
+                D.get('denominacion', pd.Series(dtype=str)).fillna('(vacía)').value_counts().to_dict())
+            txt = (D.get('denominacion', '').fillna('') + ' ' + D.get('nombreCompleto', '').fillna('') + ' ' +
+                   D.get('nombreCorto', '').fillna('')).str.lower()
+            D = D[txt.str.contains(r'd[oó]lar|\busd\b|u\$s|moneda extranjera', regex=True)]
             if len(D):
                 o = pd.DataFrame(dict(entidad=D.descripcionEntidad, tea=pd.to_numeric(D.tasaEfectivaAnualMinima, errors='coerce') / 100,
                                       plazo_min_dias=D.get('plazoMinimoInvertirDias'), canal=D.get('canalConstitucion'),

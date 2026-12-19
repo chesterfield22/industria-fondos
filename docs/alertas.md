@@ -1,8 +1,8 @@
 # Alertas de rendimiento de los FCI IOL en Slack
 
-Mensaje diario a **#alerta-fci-iol** con el rendimiento de IOL Cash Management, IOL Portafolio Potenciado e IOL Dólar
+Mensaje diario a **#alertas-fci-iol** con el rendimiento de IOL Cash Management, IOL Portafolio Potenciado e IOL Dólar
 Ahorro Plus. Tiene dos partes: **Sugerido para canales** (sólo lo que cumple las reglas, en tono comercial) y
-**Solo para vos** (la foto completa y los controles). Por ahora todo va únicamente a #alerta-fci-iol; vos elegís qué
+**Solo para vos** (la foto completa y los controles). Por ahora todo va únicamente a #alertas-fci-iol; vos elegís qué
 reenviar.
 
 ## Cómo está armado
@@ -52,7 +52,7 @@ en `alertas_subtipos.csv`.
 1. Entrá a <https://api.slack.com/apps> con tu usuario de IOL y elegí **Create New App → From scratch**. Nombre:
    `Alertas FCI IOL`; workspace: el de IOL.
 2. En el menú de la app, **Incoming Webhooks** → activá **Activate Incoming Webhooks**.
-3. Abajo, **Add New Webhook to Workspace** → elegí **#alerta-fci-iol** → **Allow**. Si el workspace exige aprobación,
+3. Abajo, **Add New Webhook to Workspace** → elegí **#alertas-fci-iol** → **Allow**. Si el workspace exige aprobación,
    Slack muestra **Request to Install**: lo aprueba un administrador.
 4. Copiá la **Webhook URL** (`https://hooks.slack.com/services/...`). Es una credencial: quien la tenga puede publicar
    en el canal. No la pegues en el chat, en la planilla ni en el repo.
