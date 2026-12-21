@@ -122,4 +122,10 @@ t('bloques dentro de los límites de Slack', () => {
   assert(/Cierre del viernes 18\/12\/2026/.test(msg));
   assert(/pueden diferir del ranking de 1816/.test(msg), 'nota sobre 1816 al pie');
 });
+t('moneda de cada fondo, tomada del CSV; el pie no usa #palabra (Slack la convierte en canal)', () => {
+  assert(/\*IOL Cash Management\*  ·  _rendimientos en ARS_/.test(msg));
+  assert(/\*IOL Dólar Ahorro Plus\*  ·  _rendimientos en USD_/.test(msg));
+  assert(/Clase E  ·  RF USD Disc  ·  en USD/.test(msg));
+  assert(!/#[a-z]/i.test(M.blocks[M.blocks.length - 1].elements[0].text), 'el pie no debe tener #texto');
+});
 console.log(`\n${ok} pruebas ok\n\n----- MENSAJE -----\n${msg}`);

@@ -330,9 +330,10 @@ function armarMensaje_(ctx) {
       campos.push('*' + HZ_CORTO_[h] + '*  ' + ev.valor + '  `#' + f.pos + '/' + f.n + '`\n' +
         'mediana ' + med + (esTna ? '  ·  ' + f.dias_dev + ' días dev.' : '') + (bs.length ? '\n' + bs.join('  ·  ') : ''));
     });
-    if (dest.length) sug.push({ fondo: fo, lineas: dest });
+    var mon = ff[0].moneda ? String(ff[0].moneda).trim() : '';
+    if (dest.length) sug.push({ fondo: fo, moneda: mon, lineas: dest });
     var conv = ff[0].convencion === 'proximo_habil' ? 'devenga hasta el próximo hábil' : ff[0].convencion === 'dia' ? 'devenga al día' : '';
-    priv.push({ fondo: fo, sub: ff[0].clase.replace(fo, '').replace(/^\s*-\s*/, '') + '  ·  ' + ff[0].subtipo + '  ·  ' +
+    priv.push({ fondo: fo, sub: ff[0].clase.replace(fo, '').replace(/^\s*-\s*/, '') + '  ·  ' + ff[0].subtipo + (mon ? '  ·  en ' + mon : '') + '  ·  ' +
       (esTna ? 'TNA sobre días devengados' + (conv ? ' (' + conv + ')' : '') : 'rendimiento directo'), campos: campos, ctrl: ctrl });
   });
   ctx.sugerido = sug.map(function (x) { return x.fondo + '\n' + x.lineas.join('\n'); }).join('\n\n');
@@ -345,7 +346,7 @@ function armarMensaje_(ctx) {
   B.push({ type: 'divider' });
   B.push(seccion_(':mega:  *PARA COMPARTIR*'));
   if (sug.length) {
-    sug.forEach(function (x) { B.push(seccion_('*' + x.fondo + '*\n' + x.lineas.map(function (l) { return '>' + l; }).join('\n'))); });
+    sug.forEach(function (x) { B.push(seccion_('*' + x.fondo + '*' + (x.moneda ? '  ·  _rendimientos en ' + x.moneda + '_' : '') + '\n' + x.lineas.map(function (l) { return '>' + l; }).join('\n'))); });
     B.push(contexto_txt_('_' + p.leyenda + '_'));
   } else {
     B.push(seccion_('_Hoy no hay nada que cumpla las reglas para compartir._'));
@@ -357,7 +358,7 @@ function armarMensaje_(ctx) {
     if (x.ctrl.length) B.push(contexto_txt_(':warning: ' + x.ctrl.join('\n:warning: ')));
   });
   B.push({ type: 'divider' });
-  B.push(contexto_txt_('`#pos/n`: posición entre fondos del mismo subtipo con AUM ≥ ARS ' + (p.aum_min_fondo_ars / 1e9).toFixed(0) +
+  B.push(contexto_txt_('`#4/69`: puesto 4 entre 69 fondos del mismo subtipo con AUM ≥ ARS ' + (p.aum_min_fondo_ars / 1e9).toFixed(0) +
     '.000 M que informaron el corte.  Caución: VWAP próximo hábil, capitalizada en los días devengados del fondo y neta de ' +
     pct_(ctx.costos.caucion_ars_neta || 0, 2) + ' anual de costos (comisión IOL + derechos BYMA, con IVA).' +
     (ctx.pfUsd ? '  ' + cap_(etiq_(ctx, 'pf_usd')) + ': mediana de la TEA de ' + ctx.pfUsd.n + ' bancos (' + ctx.pfUsd.fuente + '); mejor ' +
