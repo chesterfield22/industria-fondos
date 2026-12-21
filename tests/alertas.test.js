@@ -94,4 +94,18 @@ t('controles: cambio de base del Merval informado; ventanas cortas del DAP no se
   assert(/cambio de base del índice/.test(msg));
   assert(!/pf_usd: sin dato/.test(msg));
 });
+t('envío: 9:30 hábil con el preliminar; corrección sólo si la revisada cambia lo sugerido', () => {
+  const base = { corte: '2026-12-18', estado: 'preliminar', dia: 1, hora: '09:31', hora_envio: '09:30', dias_envio: '1-5',
+    correccion: 'si', enviado: '2026-12-17', sugeridoPrev: 'a', corregido: '', sugerido: 'b' };
+  assert.strictEqual(A.decidirEnvio_(base), 'enviar');
+  assert.strictEqual(A.decidirEnvio_({ ...base, hora: '09:29' }), '', 'antes de hora');
+  assert.strictEqual(A.decidirEnvio_({ ...base, dia: 6 }), '', 'sábado');
+  const ya = { ...base, enviado: '2026-12-18', sugeridoPrev: 'b' };
+  assert.strictEqual(A.decidirEnvio_(ya), '', 'ya mandado, sigue preliminar');
+  assert.strictEqual(A.decidirEnvio_({ ...ya, estado: 'definitivo' }), '', 'revisada sin cambios en lo sugerido');
+  assert.strictEqual(A.decidirEnvio_({ ...ya, estado: 'definitivo', sugerido: 'c' }), 'corregir');
+  assert.strictEqual(A.decidirEnvio_({ ...ya, estado: 'definitivo', sugerido: 'c', corregido: '2026-12-18' }), '', 'una sola corrección');
+  assert.strictEqual(A.decidirEnvio_({ ...ya, estado: 'definitivo', sugerido: 'c', correccion: 'no' }), '');
+  assert.strictEqual(A.horaTxt_('9:30'), '09:30');
+});
 console.log(`\n${ok} pruebas ok\n\n----- MENSAJE -----\n${msg}`);

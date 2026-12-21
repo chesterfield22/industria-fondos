@@ -72,12 +72,19 @@ base 100.000, desde el 19/10/2026) se detectan solos.
    pegá el contenido de `sheets/alertas.gs`.
 2. **Configuración del proyecto (engranaje) → Propiedades del script → Agregar**: `SLACK_WEBHOOK_URL` = la URL del paso 1.
 3. En el editor, elegí la función **alertasInstalar** y **Ejecutar**. Google pide permisos (planillas, conexiones
-   externas, disparadores): aceptalos. Crea la hoja oculta `_alertas_cfg` y un disparador cada 30 minutos.
+   externas, disparadores): aceptalos. Crea la hoja oculta `_alertas_cfg` y un disparador cada 15 minutos.
 4. Ejecutá **alertasProbar**: arma el mensaje sin mandarlo y lo muestra en el registro de ejecución.
-5. Ejecutá **alertasEnviarAhora** para probar el webhook (manda aunque el corte sea preliminar).
+5. Ejecutá **alertasEnviarAhora** para probar el webhook (manda el corte publicado aunque ya se haya mandado; no cambia
+   lo que se registró como enviado).
 
-Desde ahí, el disparador manda el mensaje una vez por fecha de corte, cuando la CNV publica la planilla revisada
-(`envio_estado = definitivo` en `_alertas_cfg`; con `cualquiera` también manda el corte preliminar de la noche).
+Desde ahí, el disparador (cada 15 minutos) manda la alerta los días hábiles desde las **9:30** con el último corte
+publicado: el **preliminar** de la noche anterior (~85-90% del AUM con dato del día; lo dice el mensaje). Cuando la CNV
+publica la planilla revisada (13 a 16 hs), si cambió lo que se sugiere para canales, manda **una corrección**; si no
+cambió, no manda nada. Todo se ajusta en `_alertas_cfg`: `hora_envio`, `dias_envio`, `correccion_definitivo`,
+`frecuencia_min`.
+
+Si la hoja `_alertas_cfg` ya existía de una instalación anterior, agregale estas filas (o borrala y volvé a correr
+`alertasInstalar`).
 
 ## Pruebas
 

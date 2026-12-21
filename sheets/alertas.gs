@@ -14,7 +14,8 @@
  *   3. Calcula cada benchmark en la MISMA ventana de cada rendimiento (para la caución: capitalizada en los días
  *      devengados del fondo y neta de la comisión de IOL y los derechos de mercado de BYMA, con IVA).
  *   4. Arma el mensaje: "Sugerido para canales" (sólo lo que cumple las reglas) y "Solo para vos" (la foto completa y
- *      los controles), y lo manda por webhook. Una sola vez por fecha de corte y estado.
+ *      los controles), y lo manda por webhook: los días hábiles a la mañana (hora_envio) con el último corte publicado
+ *      (el preliminar de la noche anterior), y una corrección a la tarde sólo si la planilla revisada cambia lo sugerido.
  *
  * Nada de criterio está escrito acá: reglas y parámetros vienen de los CSV del repo (ref/alertas_*.csv) y de la hoja
  * _alertas_cfg (dónde están las series propias). El webhook va en Propiedades del script (SLACK_WEBHOOK_URL), nunca en
@@ -313,6 +314,7 @@ function armarMensaje_(ctx) {
     priv.push('*' + fo + '* — ' + ff[0].clase + ' · ' + ff[0].subtipo + (conv ? ' · ' + conv : '') +
       ' · ' + (ff[0].metrica === 'tna' ? 'TNA sobre días devengados' : 'rendimiento directo') + '\n```\n' + tab.join('\n') + '\n```');
   });
+  ctx.sugerido = sug.join('\n\n');
   var cab = '*' + p.titulo + ' · cierre ' + fechaTxt_(corte) + '*' + (estado === 'preliminar' ? '  _(corte CNV preliminar)_' : '');
   var txt = cab + '\n\n:outbox_tray: *Sugerido para canales*\n';
   txt += sug.length ? sug.join('\n\n') + '\n_' + p.leyenda + '_' : '_Hoy no hay nada que cumpla las reglas._';
@@ -382,27 +384,65 @@ function alertasProbar() {
   return txt;
 }
 
-/** Lo que corre el disparador: manda una vez por fecha de corte (y estado, si envio_estado = 'cualquiera'). */
+/**
+ * Decide qué hacer en cada corrida del disparador (función pura, probada en tests/alertas.test.js).
+ * o: {corte, estado, dia (1 = lunes ... 7 = domingo), hora ('HH:mm'), hora_envio, dias_envio ('1-5'), correccion ('si'/'no'),
+ *     enviado (último corte mandado), sugeridoPrev (lo sugerido que se mandó para ese corte), corregido (corte ya corregido),
+ *     sugerido (lo sugerido ahora)}
+ * Devuelve 'enviar' (primer mensaje del corte, aunque sea preliminar), 'corregir' (la planilla revisada cambió lo
+ * sugerido) o '' (nada).
+ */
+function decidirEnvio_(o) {
+  var d = String(o.dias_envio || '1-5').split('-').map(Number);
+  if (o.dia < d[0] || o.dia > (d[1] || d[0])) return '';
+  if (String(o.hora) < String(o.hora_envio || '09:30')) return '';
+  if (o.enviado !== o.corte) return 'enviar';
+  if (String(o.correccion) === 'si' && o.estado === 'definitivo' && o.corregido !== o.corte && o.sugerido !== o.sugeridoPrev) return 'corregir';
+  return '';
+}
+
+function postSlack_(url, txt) {
+  var r = UrlFetchApp.fetch(url, { method: 'post', contentType: 'application/json', payload: JSON.stringify({ text: txt }), muteHttpExceptions: true });
+  if (r.getResponseCode() !== 200) throw new Error('Slack respondió ' + r.getResponseCode() + ': ' + r.getContentText());
+}
+
+/**
+ * Lo que corre el disparador. Días hábiles (dias_envio) desde hora_envio: manda una vez el último corte publicado
+ * (a la mañana es el preliminar de la noche anterior). Si después la CNV publica la planilla revisada y cambia lo
+ * sugerido para canales, manda una corrección (correccion_definitivo = si). forzar = true manda igual (para probar).
+ */
 function alertasEnviar(forzar) {
   var lock = LockService.getScriptLock();
   if (!lock.tryLock(30000)) return;
   try {
     var x = contexto_(), ctx = x.ctx, c = x.cfg;
     if (!ctx.filas.length) return;
-    var estado = ctx.filas[0].estado_corte, corte = ctx.filas[0].fecha_corte;
-    if (String(c.envio_estado) === 'definitivo' && estado !== 'definitivo' && forzar !== true) return;
-    var clave = corte + '|' + (String(c.envio_estado) === 'definitivo' ? 'definitivo' : estado);
     var props = PropertiesService.getScriptProperties();
-    if (props.getProperty('alertas_ultimo') === clave && forzar !== true) return;
     var url = props.getProperty('SLACK_WEBHOOK_URL');
     if (!url) throw new Error('Falta la propiedad del script SLACK_WEBHOOK_URL');
+    var corte = ctx.filas[0].fecha_corte, estado = ctx.filas[0].estado_corte;
     var txt = armarMensaje_(ctx);
-    var r = UrlFetchApp.fetch(url, { method: 'post', contentType: 'application/json', payload: JSON.stringify({ text: txt }), muteHttpExceptions: true });
-    if (r.getResponseCode() !== 200) throw new Error('Slack respondió ' + r.getResponseCode() + ': ' + r.getContentText());
-    props.setProperty('alertas_ultimo', clave);
+    var ahora = Utilities.formatDate(new Date(), String(c.zona_horaria || 'America/Argentina/Buenos_Aires'), 'u HH:mm').split(' ');
+    var accion = forzar === true ? 'enviar' : decidirEnvio_({
+      corte: corte, estado: estado, dia: Number(ahora[0]), hora: ahora[1], hora_envio: horaTxt_(c.hora_envio),
+      dias_envio: c.dias_envio, correccion: c.correccion_definitivo, enviado: props.getProperty('alertas_ultimo'),
+      sugeridoPrev: props.getProperty('alertas_sugerido'), corregido: props.getProperty('alertas_corregido'), sugerido: ctx.sugerido
+    });
+    if (!accion) return;
+    if (accion === 'corregir') txt = ':arrows_counterclockwise: *Corrección: la CNV publicó la planilla revisada y cambió lo sugerido.*\n' + txt;
+    postSlack_(url, txt);
+    if (forzar === true) return;
+    props.setProperties({ alertas_ultimo: corte, alertas_sugerido: ctx.sugerido, alertas_corregido: accion === 'corregir' ? corte : '' });
   } finally {
     lock.releaseLock();
   }
+}
+
+/** '9:30', '09:30' o una hora de Sheets (Date) -> 'HH:mm'. */
+function horaTxt_(v) {
+  if (Object.prototype.toString.call(v) === '[object Date]') return ('0' + v.getHours()).slice(-2) + ':' + ('0' + v.getMinutes()).slice(-2);
+  var m = String(v || '09:30').match(/(\d{1,2}):(\d{2})/);
+  return m ? ('0' + m[1]).slice(-2) + ':' + m[2] : '09:30';
 }
 
 /** Manda el mensaje del corte actual aunque sea preliminar o ya se haya mandado (para probar el webhook). */
@@ -413,7 +453,7 @@ function alertasInstalar() {
   var ss = SpreadsheetApp.getActive();
   if (!ss.getSheetByName('_alertas_cfg')) {
     var sh = ss.insertSheet('_alertas_cfg');
-    sh.getRange(1, 1, 17, 3).setValues([
+    sh.getRange(1, 1, 21, 3).setValues([
       ['clave', 'valor', 'nota'],
       ['url_base', "=_cfg!B1", 'Rama data del repo (misma URL que usa el resto de la planilla)'],
       ['tasas_hoja', '_tasas', 'Hoja con caución y TAMAR (IMPORTRANGE de Analisis)'],
@@ -423,7 +463,11 @@ function alertasInstalar() {
       ['cer_planilla_id', '1sz9BAL8JD3DgjEhxuPnUUeZbo-fOJ23YsbS8eE4wb8g', 'Planilla Curva Pesos'],
       ['cer_hoja', 'CER', 'Hoja del CER en Curva Pesos'],
       ['cer_col', 'CER real (BCRA)', 'Columna del CER publicado por el BCRA'],
-      ['envio_estado', 'definitivo', "'definitivo' = manda cuando la CNV publica la planilla revisada; 'cualquiera' = también el preliminar"],
+      ['hora_envio', "'09:30", 'Hora desde la que se manda la alerta del día (con el corte publicado a esa hora: el preliminar de la noche anterior)'],
+      ['dias_envio', "'1-5", 'Días de la semana en que se manda (1 = lunes ... 7 = domingo)'],
+      ['correccion_definitivo', 'si', "'si' = cuando llega la planilla revisada, manda una corrección sólo si cambió lo sugerido para canales"],
+      ['zona_horaria', 'America/Argentina/Buenos_Aires', 'Zona horaria de hora_envio'],
+      ['frecuencia_min', 15, 'Cada cuántos minutos revisa el disparador (1, 5, 10, 15 o 30); cambiarlo requiere correr alertasInstalar de nuevo'],
       ['titulo', 'Rendimientos FCI IOL', 'Título del mensaje'],
       ['leyenda', 'Rendimientos pasados no garantizan rendimientos futuros.', 'Leyenda al pie de lo sugerido'],
       ['margen_benchmark_pp', 0, 'Diferencia mínima (en puntos porcentuales) para destacar contra un benchmark'],
@@ -435,11 +479,12 @@ function alertasInstalar() {
     sh.hideSheet();
   }
   ScriptApp.getProjectTriggers().forEach(function (t) { if (t.getHandlerFunction() === 'alertasEnviar') ScriptApp.deleteTrigger(t); });
-  ScriptApp.newTrigger('alertasEnviar').timeBased().everyMinutes(30).create();
+  var f = Number(cfgAlertas_().frecuencia_min) || 15;
+  ScriptApp.newTrigger('alertasEnviar').timeBased().everyMinutes([1, 5, 10, 15, 30].indexOf(f) >= 0 ? f : 15).create();
 }
 
 if (typeof module !== 'undefined') module.exports = {
   parseCsv_: parseCsv_, tabla_: tabla_, aNum_: aNum_, aFecha_: aFecha_, sumarDias_: sumarDias_, difDias_: difDias_, valorAl_: valorAl_,
   serieDeHoja_: serieDeHoja_, costosAnuales_: costosAnuales_, caucionVentana_: caucionVentana_, promedioTasa_: promedioTasa_,
-  rendIndice_: rendIndice_, marcarQuiebres_: marcarQuiebres_, pfUsdResumen_: pfUsdResumen_, evaluar_: evaluar_, construirBench_: construirBench_, armarMensaje_: armarMensaje_
+  decidirEnvio_: decidirEnvio_, horaTxt_: horaTxt_, rendIndice_: rendIndice_, marcarQuiebres_: marcarQuiebres_, pfUsdResumen_: pfUsdResumen_, evaluar_: evaluar_, construirBench_: construirBench_, armarMensaje_: armarMensaje_
 };
