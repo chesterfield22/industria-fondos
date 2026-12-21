@@ -361,7 +361,7 @@ function armarMensaje_(ctx) {
     '.000 M que informaron el corte.  Caución: VWAP próximo hábil, capitalizada en los días devengados del fondo y neta de ' +
     pct_(ctx.costos.caucion_ars_neta || 0, 2) + ' anual de costos (comisión IOL + derechos BYMA, con IVA).' +
     (ctx.pfUsd ? '  ' + cap_(etiq_(ctx, 'pf_usd')) + ': mediana de la TEA de ' + ctx.pfUsd.n + ' bancos (' + ctx.pfUsd.fuente + '); mejor ' +
-      pct_(ctx.pfUsd.mejor.tea, 1) + ', ' + ctx.pfUsd.mejor.entidad + '.' : '')));
+      pct_(ctx.pfUsd.mejor.tea, 1) + ', ' + ctx.pfUsd.mejor.entidad + '.' : '') + (p.nota_pie ? '  ' + p.nota_pie : '')));
 
   var plano = B.map(function (b) {
     var t = b.text ? b.text.text : '';
