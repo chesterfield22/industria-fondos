@@ -186,7 +186,7 @@ function fechaTxt_(f) { return f.slice(8, 10) + '/' + f.slice(5, 7) + '/' + f.sl
  * bench: {nombre -> función(fila) -> {valor comparable, texto}}. Devuelve {destacados:[texto], controles:[texto], bench:{}}.
  */
 function evaluar_(fila, regla, ctx) {
-  var p = ctx.param, res = { valor: '', destacados: [], aparte: [], controles: [], bench: {} };
+  var p = ctx.param, res = { valor: '', rank: '', destacados: [], aparte: [], controles: [], bench: {} };
   var valor = aNum_(fila.valor), rend = aNum_(fila.rend), tna = aNum_(fila.tna), pos = aNum_(fila.pos), n = aNum_(fila.n);
   var esTna = fila.metrica === 'tna', h = fila.horizonte;
   if (!isFinite(valor)) { res.controles.push('sin dato'); return res; }
@@ -196,14 +196,14 @@ function evaluar_(fila, regla, ctx) {
   res.valor = esTna ? pct_(tna, 1) + ' TNA' : pct_(rend);
   String(regla.criterios).split('|').forEach(function (c) {
     if (c === 'ranking') {
-      if (publicable && isFinite(pos) && (pos <= p.top_n || pos / n <= p.top_cuartil)) res.destacados.push('#' + pos + ' de ' + n);
+      if (publicable && isFinite(pos) && (pos <= p.top_n || pos / n <= p.top_cuartil)) res.rank = (pos === 1 ? ':first_place_medal:' : ':medal:') + ' #' + pos + ' de ' + n;
     } else if (c === 'sobre_mediana') {
       var med = aNum_(fila.mediana);
       if (publicable && valor > med) res.destacados.push('sobre la mediana de comparables (' + pct_(med) + ')');
     } else if (c === 'vol_baja') {
       var pv = aNum_(fila.pos_vol), nv = aNum_(fila.n_vol);
       if (h === ctx.hzVol && isFinite(pv) && pv / nv <= p.top_cuartil)
-        res.aparte.push('Volatilidad 90 días: ' + pct_(aNum_(fila.vol_90d)) + ', la #' + pv + ' más baja de ' + nv + ' comparables');
+        res.aparte.push('*Volatilidad 90 días*   ' + pct_(aNum_(fila.vol_90d)) + '  ·  :shield: la #' + pv + ' más baja de ' + nv);
     } else if (ctx.bench[c]) {
       var b = ctx.bench[c](fila);
       if (!b || b.omitir) return;
@@ -217,22 +217,28 @@ function evaluar_(fila, regla, ctx) {
   return res;
 }
 
+function etiq_(ctx, id) {
+  var d = (ctx.benchDef || []).filter(function (b) { return b.benchmark === id; })[0];
+  return d ? (d.etiqueta || d.nombre) : id;
+}
+
 function construirBench_(ctx) {
   var B = {};
   B.caucion_neta = function (f) {
     if (f.metrica !== 'tna' || !ctx.caucion) return null;
     var c = caucionVentana_(ctx.caucion.tasa, ctx.caucion.plazo, aFecha_(f.dev_desde), aFecha_(f.dev_hasta), ctx.costos.caucion_ars_neta || 0);
-    var o = { nombre: 'caución neta', valor: c.tna, comparar: aNum_(f.tna) };
+    var o = { nombre: etiq_(ctx, 'caucion_neta'), valor: c.tna, comparar: aNum_(f.tna) };
     if (c.cubiertos < c.dias) o.incompleto = 'faltan ' + (c.dias - c.cubiertos) + ' días de caución en la ventana';
-    o.frase = function (d) { return pp_(d) + ' sobre la caución neta de costos (' + pct_(c.tna, 1) + ')'; };
+    o.frase = function (d) { return pp_(d) + ' vs ' + o.nombre + ' (' + pct_(c.tna, 1) + ')'; };
     return o;
   };
   B.tamar = function (f) {
     if (f.metrica !== 'tna' || !ctx.tamar) return null;
     var t = promedioTasa_(ctx.tamar, aFecha_(f.dev_desde), aFecha_(f.dev_hasta));
     if (!t) return null;
-    return { nombre: 'TAMAR', valor: t.tna, comparar: aNum_(f.tna),
-      frase: function (d) { return pp_(d) + ' sobre la TAMAR del período (' + pct_(t.tna, 1) + ')'; } };
+    var nom = etiq_(ctx, 'tamar');
+    return { nombre: nom, valor: t.tna, comparar: aNum_(f.tna),
+      frase: function (d) { return pp_(d) + ' vs ' + nom + ' (' + pct_(t.tna, 1) + ')'; } };
   };
   function indice(nombre, serie) {
     return function (f) {
@@ -241,7 +247,7 @@ function construirBench_(ctx) {
       if (!r) return null;
       if (r.quiebre) return { nombre: nombre, sinDato: 'cambio de base del índice el ' + fechaTxt_(r.quiebre) + ', no se compara' };
       var o = { nombre: nombre, valor: r.rend, comparar: aNum_(f.rend),
-        frase: function (d) { return pp_(d) + ' sobre ' + nombre + ' (' + pct_(r.rend) + ')'; } };
+        frase: function (d) { return pp_(d) + ' vs ' + nombre + ' (' + pct_(r.rend) + ')'; } };
       if (r.f1 < aFecha_(f.fecha_fin)) o.incompleto = 'último dato de ' + nombre + ' al ' + fechaTxt_(r.f1);
       return o;
     };
@@ -252,7 +258,7 @@ function construirBench_(ctx) {
   Object.keys(comp).forEach(function (k) {
     if (B[k]) return;
     var partes = comp[k];
-    if (partes.length === 1 && series[partes[0].componente] !== undefined) { B[k] = indice(partes[0].nombre, series[partes[0].componente]); return; }
+    if (partes.length === 1 && series[partes[0].componente] !== undefined) { B[k] = indice(etiq_(ctx, k), series[partes[0].componente]); return; }
     if (partes.every(function (x) { return series[x.componente] !== undefined; })) {
       B[k] = function (f) {
         var s = 0, inc = [];
@@ -263,9 +269,9 @@ function construirBench_(ctx) {
           if (o.incompleto) inc.push(o.incompleto);
           s += aNum_(partes[i].peso) * o.valor;
         }
-        var nom = partes[0].nombre;
+        var nom = etiq_(ctx, k);
         return { nombre: nom, valor: s, comparar: aNum_(f.rend), incompleto: inc.join('; '),
-          frase: function (d) { return pp_(d) + ' sobre el benchmark ' + nom + ' (' + pct_(s) + ')'; } };
+          frase: function (d) { return pp_(d) + ' vs ' + nom + ' (' + pct_(s) + ')'; } };
       };
     }
   });
@@ -274,55 +280,96 @@ function construirBench_(ctx) {
     var dias = aNum_(f.dias_corridos);
     if (!(dias >= ctx.param.pf_usd_min_dias)) return { omitir: true };    // anualizar ventanas cortas no tiene sentido
     var tea = Math.pow(1 + aNum_(f.rend), 365 / dias) - 1, pf = ctx.pfUsd;
-    return { nombre: 'plazo fijo USD', valor: pf.mediana, comparar: tea,
+    var nom = etiq_(ctx, 'pf_usd');
+    return { nombre: nom, valor: pf.mediana, comparar: tea,
       frase: function (d) {
-        return pct_(tea, 1) + ' anual, contra ' + pct_(pf.mediana, 1) + ' del plazo fijo en dólares (mediana de ' + pf.n +
-          ' bancos; mejor tasa ' + pct_(pf.mejor.tea, 1) + ', ' + pf.mejor.entidad + ')';
+        return pct_(tea, 1) + ' anual vs ' + pct_(pf.mediana, 1) + ' del ' + nom;
       } };
   };
   return B;
 }
 
-/** Arma el texto del mensaje (mrkdwn de Slack). */
+var DIAS_ = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
+var HZ_CORTO_ = { '1d': 'Día', '7d': '7 días', 'MTD': 'Mes', '30d': '30 días', '90d': '90 días', 'YTD': 'Año', '365d': '365 días' };
+
+function mk_(t) { return { type: 'mrkdwn', text: t }; }
+function seccion_(t, campos) { var b = { type: 'section', text: mk_(t) }; if (campos && campos.length) b.fields = campos.map(mk_); return b; }
+function contexto_txt_(t) { return { type: 'context', elements: [mk_(t)] }; }
+
+/**
+ * Arma el mensaje en bloques de Slack (Block Kit). Devuelve {text, blocks, plano}: text es el aviso de la notificación,
+ * plano el contenido entero en texto (para pruebas). Deja en ctx.sugerido lo que se sugiere compartir (para detectar
+ * cambios con la planilla revisada).
+ */
 function armarMensaje_(ctx) {
   var filas = ctx.filas, reglas = ctx.reglas, p = ctx.param;
   var fondos = [];
   filas.forEach(function (f) { if (fondos.indexOf(f.fondo) < 0) fondos.push(f.fondo); });
   var corte = aFecha_(filas[0].fecha_corte), estado = filas[0].estado_corte;
-  var sug = [], priv = [], ctrl = [];
+  var dia = DIAS_[new Date(corte + 'T12:00:00Z').getUTCDay()];
+  var sug = [], priv = [];
   fondos.forEach(function (fo) {
     var ff = filas.filter(function (f) { return f.fondo === fo; });
     var regla = reglas[ff[0].subtipo];
     if (!regla) return;
     var hz = String(regla.horizontes_diario).split('|');
-    var dest = [], tab = [];
+    var esTna = ff[0].metrica === 'tna';
+    var dest = [], campos = [], ctrl = [];
     ctx.hzVol = hz.indexOf('30d') >= 0 ? '30d' : hz[hz.length - 1];    // la vol 90d se informa una sola vez por fondo
     hz.forEach(function (h) {
       var f = ff.filter(function (x) { return x.horizonte === h; })[0];
       if (!f) return;
       var ev = evaluar_(f, regla, ctx);
-      if (ev.destacados.length) dest.push('• ' + cap_(HZ_TXT_[h]) + ': ' + ev.valor + ' — ' + ev.destacados.join(' · '));
-      ev.aparte.forEach(function (d) { dest.push('• ' + d); });
-      ev.controles.forEach(function (c) { ctrl.push(fo + ' ' + h + ': ' + c); });
-      var val = f.metrica === 'tna' ? pct_(aNum_(f.tna), 1) : pct_(aNum_(f.rend));
-      var bs = Object.keys(ev.bench).map(function (k) { var b = ev.bench[k]; return k + ' ' + pp_(b.comparar - b.valor); }).join(' · ');
-      tab.push((pad_(h, 5) + pad_(val, 9) + pad_('#' + f.pos + '/' + f.n, 8) + pad_('med ' + (f.metrica === 'tna' ? pct_(aNum_(f.mediana), 1) : pct_(aNum_(f.mediana))), 13) +
-        (f.metrica === 'tna' ? pad_(f.dias_dev + 'd dev', 8) : '') + bs).replace(/\s+$/, ''));
+      if (ev.rank || ev.destacados.length)
+        dest.push('*' + HZ_CORTO_[h] + '*   ' + ev.valor + (ev.rank ? '   ' + ev.rank : '') +
+          (ev.destacados.length ? '\n      ↳ ' + ev.destacados.join('  ·  ') : ''));
+      ev.aparte.forEach(function (d) { dest.push(d); });
+      ev.controles.forEach(function (c) { ctrl.push(HZ_CORTO_[h] + ': ' + c); });
+      var med = esTna ? pct_(aNum_(f.mediana), 1) : pct_(aNum_(f.mediana));
+      var bs = Object.keys(ev.bench).map(function (k) { var b = ev.bench[k]; return b.nombre + ' ' + pp_(b.comparar - b.valor); });
+      campos.push('*' + HZ_CORTO_[h] + '*  ' + ev.valor + '  `#' + f.pos + '/' + f.n + '`\n' +
+        'mediana ' + med + (esTna ? '  ·  ' + f.dias_dev + ' días dev.' : '') + (bs.length ? '\n' + bs.join('  ·  ') : ''));
     });
-    if (dest.length) sug.push('*' + fo + '*\n' + dest.join('\n'));
+    if (dest.length) sug.push({ fondo: fo, lineas: dest });
     var conv = ff[0].convencion === 'proximo_habil' ? 'devenga hasta el próximo hábil' : ff[0].convencion === 'dia' ? 'devenga al día' : '';
-    priv.push('*' + fo + '* — ' + ff[0].clase + ' · ' + ff[0].subtipo + (conv ? ' · ' + conv : '') +
-      ' · ' + (ff[0].metrica === 'tna' ? 'TNA sobre días devengados' : 'rendimiento directo') + '\n```\n' + tab.join('\n') + '\n```');
+    priv.push({ fondo: fo, sub: ff[0].clase.replace(fo, '').replace(/^\s*-\s*/, '') + '  ·  ' + ff[0].subtipo + '  ·  ' +
+      (esTna ? 'TNA sobre días devengados' + (conv ? ' (' + conv + ')' : '') : 'rendimiento directo'), campos: campos, ctrl: ctrl });
   });
-  ctx.sugerido = sug.join('\n\n');
-  var cab = '*' + p.titulo + ' · cierre ' + fechaTxt_(corte) + '*' + (estado === 'preliminar' ? '  _(corte CNV preliminar)_' : '');
-  var txt = cab + '\n\n:outbox_tray: *Sugerido para canales*\n';
-  txt += sug.length ? sug.join('\n\n') + '\n_' + p.leyenda + '_' : '_Hoy no hay nada que cumpla las reglas._';
-  txt += '\n\n:lock: *Solo para vos*\n' + priv.join('\n');
-  if (ctrl.length) txt += '\n:warning: *Controles*\n' + ctrl.map(function (c) { return '• ' + c; }).join('\n');
-  txt += '\n_Comparables: fondos del mismo subtipo con AUM ≥ ARS ' + (p.aum_min_fondo_ars / 1e9).toFixed(0) + '.000 M que informaron el corte. ' +
-    'Caución: VWAP próximo hábil neta de ' + pct_(ctx.costos.caucion_ars_neta || 0, 2) + ' anual de costos (comisión IOL + derechos BYMA, con IVA)._';
-  return txt;
+  ctx.sugerido = sug.map(function (x) { return x.fondo + '\n' + x.lineas.join('\n'); }).join('\n\n');
+
+  var B = [];
+  B.push({ type: 'header', text: { type: 'plain_text', text: ':bar_chart:  ' + p.titulo, emoji: true } });
+  B.push(contexto_txt_('*Cierre del ' + dia + ' ' + fechaTxt_(corte) + '*   ·   ' + (estado === 'preliminar'
+    ? ':hourglass_flowing_sand: corte CNV preliminar; si la planilla revisada cambia lo sugerido, llega una corrección'
+    : ':white_check_mark: planilla revisada de la CNV')));
+  B.push({ type: 'divider' });
+  B.push(seccion_(':mega:  *PARA COMPARTIR*'));
+  if (sug.length) {
+    sug.forEach(function (x) { B.push(seccion_('*' + x.fondo + '*\n' + x.lineas.map(function (l) { return '>' + l; }).join('\n'))); });
+    B.push(contexto_txt_('_' + p.leyenda + '_'));
+  } else {
+    B.push(seccion_('_Hoy no hay nada que cumpla las reglas para compartir._'));
+  }
+  B.push({ type: 'divider' });
+  B.push(seccion_(':lock:  *SOLO PARA VOS*'));
+  priv.forEach(function (x) {
+    B.push(seccion_('*' + x.fondo + '*\n_' + x.sub + '_', x.campos.slice(0, 10)));
+    if (x.ctrl.length) B.push(contexto_txt_(':warning: ' + x.ctrl.join('\n:warning: ')));
+  });
+  B.push({ type: 'divider' });
+  B.push(contexto_txt_('`#pos/n`: posición entre fondos del mismo subtipo con AUM ≥ ARS ' + (p.aum_min_fondo_ars / 1e9).toFixed(0) +
+    '.000 M que informaron el corte.  Caución: VWAP próximo hábil, capitalizada en los días devengados del fondo y neta de ' +
+    pct_(ctx.costos.caucion_ars_neta || 0, 2) + ' anual de costos (comisión IOL + derechos BYMA, con IVA).' +
+    (ctx.pfUsd ? '  ' + cap_(etiq_(ctx, 'pf_usd')) + ': mediana de la TEA de ' + ctx.pfUsd.n + ' bancos (' + ctx.pfUsd.fuente + '); mejor ' +
+      pct_(ctx.pfUsd.mejor.tea, 1) + ', ' + ctx.pfUsd.mejor.entidad + '.' : '')));
+
+  var plano = B.map(function (b) {
+    var t = b.text ? b.text.text : '';
+    if (b.fields) t += '\n' + b.fields.map(function (f) { return f.text; }).join('\n');
+    if (b.elements) t += b.elements.map(function (e) { return e.text; }).join('\n');
+    return t;
+  }).join('\n');
+  return { text: p.titulo + ' · cierre ' + fechaTxt_(corte) + (estado === 'preliminar' ? ' (preliminar)' : ''), blocks: B, plano: plano };
 }
 
 function pad_(s, n) { s = String(s); return s.length >= n ? s + ' ' : s + new Array(n - s.length + 1).join(' '); }
@@ -379,9 +426,10 @@ function contexto_() {
 /** Arma el mensaje y lo muestra en el registro, sin mandarlo. */
 function alertasProbar() {
   var x = contexto_();
-  var txt = armarMensaje_(x.ctx);
-  Logger.log(txt);
-  return txt;
+  var msg = armarMensaje_(x.ctx);
+  Logger.log(msg.plano);
+  Logger.log(JSON.stringify({ blocks: msg.blocks }));   // pegable en https://app.slack.com/block-kit-builder para verlo
+  return msg;
 }
 
 /**
@@ -401,8 +449,8 @@ function decidirEnvio_(o) {
   return '';
 }
 
-function postSlack_(url, txt) {
-  var r = UrlFetchApp.fetch(url, { method: 'post', contentType: 'application/json', payload: JSON.stringify({ text: txt }), muteHttpExceptions: true });
+function postSlack_(url, msg) {
+  var r = UrlFetchApp.fetch(url, { method: 'post', contentType: 'application/json', payload: JSON.stringify({ text: msg.text, blocks: msg.blocks }), muteHttpExceptions: true });
   if (r.getResponseCode() !== 200) throw new Error('Slack respondió ' + r.getResponseCode() + ': ' + r.getContentText());
 }
 
@@ -421,7 +469,7 @@ function alertasEnviar(forzar) {
     var url = props.getProperty('SLACK_WEBHOOK_URL');
     if (!url) throw new Error('Falta la propiedad del script SLACK_WEBHOOK_URL');
     var corte = ctx.filas[0].fecha_corte, estado = ctx.filas[0].estado_corte;
-    var txt = armarMensaje_(ctx);
+    var msg = armarMensaje_(ctx);
     var ahora = Utilities.formatDate(new Date(), String(c.zona_horaria || 'America/Argentina/Buenos_Aires'), 'u HH:mm').split(' ');
     var accion = forzar === true ? 'enviar' : decidirEnvio_({
       corte: corte, estado: estado, dia: Number(ahora[0]), hora: ahora[1], hora_envio: horaTxt_(c.hora_envio),
@@ -429,8 +477,11 @@ function alertasEnviar(forzar) {
       sugeridoPrev: props.getProperty('alertas_sugerido'), corregido: props.getProperty('alertas_corregido'), sugerido: ctx.sugerido
     });
     if (!accion) return;
-    if (accion === 'corregir') txt = ':arrows_counterclockwise: *Corrección: la CNV publicó la planilla revisada y cambió lo sugerido.*\n' + txt;
-    postSlack_(url, txt);
+    if (accion === 'corregir') {
+      msg.blocks.unshift(seccion_(':arrows_counterclockwise:  *Corrección:* la CNV publicó la planilla revisada y cambió lo sugerido para compartir.'));
+      msg.text = 'Corrección · ' + msg.text;
+    }
+    postSlack_(url, msg);
     if (forzar === true) return;
     props.setProperties({ alertas_ultimo: corte, alertas_sugerido: ctx.sugerido, alertas_corregido: accion === 'corregir' ? corte : '' });
   } finally {
