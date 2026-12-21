@@ -68,7 +68,7 @@ jobs:
           git clone --depth 1 --filter=blob:none --no-checkout https://github.com/enzonotario/esjs-argentina-datos-api ad
           cd ad
           git sparse-checkout init --cone
-          git sparse-checkout set datos/v1/finanzas/fci/fondos datos/v1/cotizaciones/dolares/bolsa datos/v1/cotizaciones/dolares/contadoconliqui datos/v1/cotizaciones/dolares/mayorista
+          git sparse-checkout set datos/v1/finanzas/fci/fondos datos/v1/cotizaciones/dolares/bolsa datos/v1/cotizaciones/dolares/contadoconliqui datos/v1/cotizaciones/dolares/mayorista datos/v1/feriados-bancarios datos/v1/finanzas/tasas/plazoFijoUsd
           git checkout main
 
       - name: Pipeline (CNV fuente principal)
@@ -76,6 +76,8 @@ jobs:
         env:
           PREV_BASE: prevdata/base
           PREV_META: prevdata/meta.csv
+          IOL_USER: ${{ secrets.IOL_USER }}     # API de IOL: serie del Merval para las alertas (si faltan, se omite)
+          IOL_PASS: ${{ secrets.IOL_PASS }}
         run: python pipeline/run.py ad/datos/v1 base salida ${{ github.event.inputs.fecha_corte }}
 
       - name: Salida de prueba en rama prueba (corridas con publicar = no; no toca la rama data)
