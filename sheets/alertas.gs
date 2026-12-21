@@ -346,15 +346,16 @@ function armarMensaje_(ctx) {
   B.push({ type: 'divider' });
   B.push(seccion_(':mega:  *PARA COMPARTIR*'));
   if (sug.length) {
-    sug.forEach(function (x) { B.push(seccion_('*' + x.fondo + '*' + (x.moneda ? '  ·  _rendimientos en ' + x.moneda + '_' : '') + '\n' + x.lineas.map(function (l) { return '>' + l; }).join('\n'))); });
+    sug.forEach(function (x, i) { if (i) B.push({ type: 'divider' }); B.push(seccion_(':small_blue_diamond: *' + x.fondo + '*' + (x.moneda ? '  ·  _rendimientos en ' + x.moneda + '_' : '') + '\n' + x.lineas.map(function (l) { return '>' + l; }).join('\n'))); });
     B.push(contexto_txt_('_' + p.leyenda + '_'));
   } else {
     B.push(seccion_('_Hoy no hay nada que cumpla las reglas para compartir._'));
   }
   B.push({ type: 'divider' });
   B.push(seccion_(':lock:  *SOLO PARA VOS*'));
-  priv.forEach(function (x) {
-    B.push(seccion_('*' + x.fondo + '*\n_' + x.sub + '_', x.campos.slice(0, 10)));
+  priv.forEach(function (x, i) {
+    if (i) B.push({ type: 'divider' });
+    B.push(seccion_(':small_blue_diamond: *' + x.fondo + '*\n_' + x.sub + '_', x.campos.slice(0, 10)));
     if (x.ctrl.length) B.push(contexto_txt_(':warning: ' + x.ctrl.join('\n:warning: ')));
   });
   B.push({ type: 'divider' });
