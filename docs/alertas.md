@@ -23,7 +23,7 @@ Los datos de clientes (Databricks, Power BI) **no pasan por este repo**: es púb
 | Qué se mide y destaca en cada subtipo, y qué horizontes salen | `ref/alertas_subtipos.csv` |
 | Benchmarks y sus componentes (p. ej. 50% CER + 50% Merval) | `ref/alertas_benchmarks.csv` |
 | Costos de la caución (comisión IOL, derechos BYMA, IVA) con su fuente y vigencia | `ref/alertas_costos.csv` |
-| Dónde están las series propias, título, leyenda, cuándo se manda | hoja oculta `_alertas_cfg` de la planilla |
+| Dónde están las series propias, título, leyenda, nota al pie (p. ej. la diferencia con el ranking de 1816), cuándo se manda | hoja oculta `_alertas_cfg` de la planilla |
 | Webhook de Slack | Propiedades del script (`SLACK_WEBHOOK_URL`) |
 
 Un fondo IOL nuevo entra solo (se detecta por el nombre `IOL ...` de Adcap). Si cae en un subtipo nuevo, basta una fila

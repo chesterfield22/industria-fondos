@@ -71,24 +71,27 @@ t('plazo fijo USD: una tasa por banco (su plazo mínimo)', () => {
 // mensaje completo
 const param = {};
 A.tabla_(REF('alertas_parametros.csv')).forEach((r) => { const n = A.aNum_(r.valor); param[r.clave] = isFinite(n) && !/\|/.test(r.valor) ? n : r.valor; });
-Object.assign(param, { titulo: 'Rendimientos FCI IOL', leyenda: 'Rendimientos pasados no garantizan rendimientos futuros.', margen_benchmark: 0, pf_usd_min_dias: 30 });
+Object.assign(param, { titulo: 'Rendimientos FCI IOL', leyenda: 'Rendimientos pasados no garantizan rendimientos futuros.', margen_benchmark: 0, pf_usd_min_dias: 30,
+  nota_pie: 'Las posiciones pueden diferir del ranking de 1816: cada uno arma sus segmentos con su propio criterio sobre qué fondos incluye en cada uno.' });
 const reglas = {}; A.tabla_(REF('alertas_subtipos.csv')).forEach((r) => { reglas[r.subtipo] = r; });
 const ctx = { param, reglas, filas: A.tabla_(R('fixtures/alertas_fondos.csv')), benchDef: A.tabla_(REF('alertas_benchmarks.csv')),
   costos, caucion, tamar, cer, merval, pfUsd: pf };
 ctx.bench = A.construirBench_(ctx);
-const msg = A.armarMensaje_(ctx);
+const M = A.armarMensaje_(ctx), msg = M.plano;
 if (process.env.VER) console.log(msg);
+if (process.env.JSON) console.log(JSON.stringify({ blocks: M.blocks }));
+const compartir = msg.split('SOLO PARA VOS')[0];
 
 t('Cash: 7 días se destaca (#4 de 69 y sobre la caución neta de costos)', () => {
-  assert(/IOL Cash Management\*\n[^*]*• 7 días: 37,4% TNA — #4 de 69 · \+17,0 pp sobre la caución neta de costos \(20,4%\)/.test(msg), 'ranking y caución 7d');
+  assert(/\*7 días\*   37,4% TNA   :medal: #4 de 69\n      ↳ \+17,0 pp vs caución neta \(20,4%\)/.test(compartir), 'ranking y caución 7d');
 });
 t('Potenciado: 7 días #11 de 142; contra Merval no se destaca (perdió)', () => {
-  assert(/• 7 días: 5,74% — #11 de 142/.test(msg));
-  assert(!/sobre S&P Merval/.test(msg.split(':lock:')[0]), 'no debe destacar Merval');
+  assert(/\*7 días\*   5,74%   :medal: #11 de 142/.test(compartir));
+  assert(!/vs Merval/.test(compartir), 'no debe destacar Merval');
 });
 t('Dólar Ahorro Plus: año #13 de 54 y sobre la mediana; nada de 7 días (rinde abajo de la mediana)', () => {
-  assert(/• El año: 4,18% — #13 de 54 · sobre la mediana de comparables/.test(msg));
-  assert(!/IOL Dólar Ahorro Plus\*\n[^*]*• 7 días/.test(msg.split(':lock:')[0]));
+  assert(/\*Año\*   4,18%   :medal: #13 de 54\n      ↳ sobre la mediana de comparables/.test(compartir));
+  assert(!/IOL Dólar Ahorro Plus\*\n[^*]*\*7 días\*/.test(compartir));
 });
 t('controles: cambio de base del Merval informado; ventanas cortas del DAP no se comparan con plazo fijo', () => {
   assert(/cambio de base del índice/.test(msg));
@@ -107,5 +110,22 @@ t('envío: 9:30 hábil con el preliminar; corrección sólo si la revisada cambi
   assert.strictEqual(A.decidirEnvio_({ ...ya, estado: 'definitivo', sugerido: 'c', corregido: '2026-12-18' }), '', 'una sola corrección');
   assert.strictEqual(A.decidirEnvio_({ ...ya, estado: 'definitivo', sugerido: 'c', correccion: 'no' }), '');
   assert.strictEqual(A.horaTxt_('9:30'), '09:30');
+});
+t('bloques dentro de los límites de Slack', () => {
+  const B = M.blocks;
+  assert(B.length <= 50, 'bloques: ' + B.length);
+  assert(B[0].type === 'header' && B[0].text.text.length <= 150);
+  B.forEach((b) => {
+    if (b.text) assert(b.text.text.length <= 3000, 'sección larga');
+    if (b.fields) { assert(b.fields.length <= 10); b.fields.forEach((f) => assert(f.text.length <= 2000)); }
+  });
+  assert(/Cierre del viernes 18\/12\/2026/.test(msg));
+  assert(/pueden diferir del ranking de 1816/.test(msg), 'nota sobre 1816 al pie');
+});
+t('moneda de cada fondo, tomada del CSV; el pie no usa #palabra (Slack la convierte en canal)', () => {
+  assert(/:small_blue_diamond: \*IOL Cash Management\*  ·  _rendimientos en ARS_/.test(msg));
+  assert(/:small_blue_diamond: \*IOL Dólar Ahorro Plus\*  ·  _rendimientos en USD_/.test(msg));
+  assert(/Clase E  ·  RF USD Disc  ·  en USD/.test(msg));
+  assert(!/#[a-z]/i.test(M.blocks[M.blocks.length - 1].elements[0].text), 'el pie no debe tener #texto');
 });
 console.log(`\n${ok} pruebas ok\n\n----- MENSAJE -----\n${msg}`);
