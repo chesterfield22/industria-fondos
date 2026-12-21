@@ -290,7 +290,7 @@ function construirBench_(ctx) {
 }
 
 var DIAS_ = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
-var HZ_CORTO_ = { '1d': 'Día', '7d': '7 días', 'MTD': 'Mes', '30d': '30 días', '90d': '90 días', 'YTD': 'Año', '365d': '365 días' };
+var HZ_CORTO_ = { '1d': 'Día', '7d': '7 días', 'MTD': 'Month to date', '30d': '30 días', '90d': '90 días', 'YTD': 'Año', '365d': '365 días' };
 
 function mk_(t) { return { type: 'mrkdwn', text: t }; }
 function seccion_(t, campos) { var b = { type: 'section', text: mk_(t) }; if (campos && campos.length) b.fields = campos.map(mk_); return b; }
