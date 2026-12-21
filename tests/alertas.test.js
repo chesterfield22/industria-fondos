@@ -71,7 +71,8 @@ t('plazo fijo USD: una tasa por banco (su plazo mínimo)', () => {
 // mensaje completo
 const param = {};
 A.tabla_(REF('alertas_parametros.csv')).forEach((r) => { const n = A.aNum_(r.valor); param[r.clave] = isFinite(n) && !/\|/.test(r.valor) ? n : r.valor; });
-Object.assign(param, { titulo: 'Rendimientos FCI IOL', leyenda: 'Rendimientos pasados no garantizan rendimientos futuros.', margen_benchmark: 0, pf_usd_min_dias: 30 });
+Object.assign(param, { titulo: 'Rendimientos FCI IOL', leyenda: 'Rendimientos pasados no garantizan rendimientos futuros.', margen_benchmark: 0, pf_usd_min_dias: 30,
+  nota_pie: 'Las posiciones pueden diferir del ranking de 1816: cada uno arma sus segmentos con su propio criterio sobre qué fondos incluye en cada uno.' });
 const reglas = {}; A.tabla_(REF('alertas_subtipos.csv')).forEach((r) => { reglas[r.subtipo] = r; });
 const ctx = { param, reglas, filas: A.tabla_(R('fixtures/alertas_fondos.csv')), benchDef: A.tabla_(REF('alertas_benchmarks.csv')),
   costos, caucion, tamar, cer, merval, pfUsd: pf };
@@ -119,5 +120,6 @@ t('bloques dentro de los límites de Slack', () => {
     if (b.fields) { assert(b.fields.length <= 10); b.fields.forEach((f) => assert(f.text.length <= 2000)); }
   });
   assert(/Cierre del viernes 18\/12\/2026/.test(msg));
+  assert(/pueden diferir del ranking de 1816/.test(msg), 'nota sobre 1816 al pie');
 });
 console.log(`\n${ok} pruebas ok\n\n----- MENSAJE -----\n${msg}`);

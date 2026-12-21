@@ -396,7 +396,7 @@ function contexto_() {
   var meta = {}; tabla_(bajar_(base, 'meta.csv')).forEach(function (r) { meta[r.clave] = r.valor; });
   var param = {};
   tabla_(bajar_(base, 'alertas_parametros.csv')).forEach(function (r) { var n = aNum_(r.valor); param[r.clave] = isFinite(n) && !/\|/.test(r.valor) ? n : r.valor; });
-  ['titulo', 'leyenda'].forEach(function (k) { param[k] = c[k]; });
+  ['titulo', 'leyenda', 'nota_pie'].forEach(function (k) { param[k] = c[k]; });
   param.margen_benchmark = aNum_(c.margen_benchmark_pp) / 100 || 0;
   param.pf_usd_min_dias = aNum_(c.pf_usd_min_dias) || 30;
   var reglas = {}; tabla_(bajar_(base, 'alertas_subtipos.csv')).forEach(function (r) { reglas[r.subtipo] = r; });
@@ -504,7 +504,7 @@ function alertasInstalar() {
   var ss = SpreadsheetApp.getActive();
   if (!ss.getSheetByName('_alertas_cfg')) {
     var sh = ss.insertSheet('_alertas_cfg');
-    sh.getRange(1, 1, 21, 3).setValues([
+    sh.getRange(1, 1, 22, 3).setValues([
       ['clave', 'valor', 'nota'],
       ['url_base', "=_cfg!B1", 'Rama data del repo (misma URL que usa el resto de la planilla)'],
       ['tasas_hoja', '_tasas', 'Hoja con caución y TAMAR (IMPORTRANGE de Analisis)'],
@@ -521,6 +521,7 @@ function alertasInstalar() {
       ['frecuencia_min', 15, 'Cada cuántos minutos revisa el disparador (1, 5, 10, 15 o 30); cambiarlo requiere correr alertasInstalar de nuevo'],
       ['titulo', 'Rendimientos FCI IOL', 'Título del mensaje'],
       ['leyenda', 'Rendimientos pasados no garantizan rendimientos futuros.', 'Leyenda al pie de lo sugerido'],
+      ['nota_pie', 'Las posiciones pueden diferir del ranking de 1816: cada uno arma sus segmentos con su propio criterio sobre qué fondos incluye en cada uno.', 'Nota al pie del mensaje'],
       ['margen_benchmark_pp', 0, 'Diferencia mínima (en puntos porcentuales) para destacar contra un benchmark'],
       ['pf_usd_min_dias', 30, 'Ventana mínima (días) para comparar el Dólar Ahorro Plus anualizado contra el plazo fijo en USD'],
       ['merval_planilla_id', '', 'Opcional: planilla con el cierre diario del Merval (si está vacío, se usa bench_merval.csv del pipeline)'],
