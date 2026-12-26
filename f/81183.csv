@@ -1,0 +1,71 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Ciclo Nova Renta Fija,,,,,,,,
+m,gerente,Ciclo Nova Asset Management S.A.,,,,,,,,
+m,depositaria,Banco Comafi S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF USD Linked,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-11,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-27,,,,,,,,
+m,pn,12527939737,,,,,,,,
+m,aum_planilla,12527939737,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-26 14:59,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/81183,,,,,,,,
+m,n_especies,15,,,,,,,,
+m,activos_pn,87.61,,,,,,,,
+m,pasivos_cnv,12.39,,,,,,,,
+m,liquidez,0.08,,,,,,,,
+m,top1,15.2,,,,,,,,
+m,top5,59.78,,,,,,,,
+m,top10,83.01,,,,,,,,
+m,hhi_especies,876.7163,,,,,,,,
+m,n_emisores,9,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,51.8,,,,,,,,
+m,hhi_emisores,2896.5048,,,,,,,,
+m,sin_emisor_pct,1.91,,,,,,,,
+t,Soberano,51.8,4,,,,,,,
+t,ON,17.05,7,,,,,,,
+t,FCI,15.32,2,,,,,,,
+t,Pagaré,1.91,1,,,,,,,
+t,Fideicomiso financiero,1.47,1,,,,,,,
+c,ARS,68.85,,,,,,,,
+c,sin dato,16.79,,,,,,,,
+c,USD,1.91,,,,,,,,
+r,Disponibilidades,0.08,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,68.83,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,1.91,,,,,,,,
+r,Certificados de Participacion Argentina,16.79,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,12.39,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),-12.39,,,,,,,,
+e,Bono del Tesoro 2.5% 2031,Soberano,Tesoro Nacional,ARS,15.2,1904246840,15.94,-0.74,Titulos de Deuda en Peso Argentina,21
+e,Bono del Tesoro Nacional TY30P,Soberano,Tesoro Nacional,ARS,13.65,1710063774,14.29,-0.64,Titulos de Deuda en Peso Argentina,39
+e,Lelink D29E7,Soberano,Tesoro Nacional,ARS,12.52,1568498055,13.24,-0.72,Titulos de Deuda en Peso Argentina,134
+e,Letra Tamar TEM TMF27,Soberano,Tesoro Nacional,ARS,10.43,1306664115,10.9,-0.47,Titulos de Deuda en Peso Argentina,148
+e,FCI Zofingen Pesos Ya - Clase A,FCI,Zofingen Pesos Ya,,7.98,999729591,,7.98,Certificados de Participacion Argentina,13
+e,FCI IAM Ahorro Pesos C B,FCI,IAM Ahorro Pesos C B,,7.34,919550777,14.35,-7.01,Certificados de Participacion Argentina,14
+e,ON GEMSA y CTR C43,ON,GEMSA y CTR,ARS,5.9,739148445,6.13,-0.23,Titulos de Deuda en Peso Argentina,50
+e,ON P. Aconcagua Energia C19,ON,P. Aconcagua Energia,ARS,4.4,551229348,4.57,-0.17,Titulos de Deuda en Peso Argentina,54
+e,ON Generacion Litoral C1,ON,Generacion Litoral,ARS,2.99,374585398,3.16,-0.17,Titulos de Deuda en Peso Argentina,12
+e,ON P. Aconcagua Energia C21,ON,P. Aconcagua Energia,ARS,2.6,325726433,2.7,-0.1,Titulos de Deuda en Peso Argentina,65
+e,Pagare #UMV010370061,Pagaré,,USD,1.91,239283649,,1.91,Titulos de Deuda en Dolar Estadounidense,1
+e,FF Proyecto VIDA CP,Fideicomiso financiero,Proyecto VIDA CP,,1.47,184160714,1.54,-0.07,Certificados de Participacion Argentina,9
+e,ON Red Surcos S10 Clase A,ON,Red Surcos,ARS,0.67,83937196,0.7,-0.03,Titulos de Deuda en Peso Argentina,7
+e,ON Celulosa Argentina C21,ON,Celulosa Argentina,ARS,0.33,41342201,0.35,-0.02,Titulos de Deuda en Peso Argentina,5
+e,ON Red Surcos S12 Clase A,ON,Red Surcos,ARS,0.16,20044704,0.17,-0.01,Titulos de Deuda en Peso Argentina,6
+b,Pagare #UMV301160088,2.71,Pagaré,,,,,,,
+p,Balanz Long Pesos,Balanz,RF ARS Disc,31.6619,0.4307,2,,,,
+p,BAVSA Global II,BAVSA,RF ARS CER,27.5043,0.4548,2,,,,
+p,Max Dinamico V,Max Capital,RF MULT Disc,26.2136,0.5334,2,,,,
+p,Max Estrategico I,Max Capital,RM y Otros ARS,26.2136,0.455,2,,,,
+p,Max Dinamico III,Max Capital,RM y Otros ARS,26.2136,0.3604,2,,,,
+p,Balanz Opportunity,Balanz,RF MULT Disc,24.6211,0.3421,2,,,,
+p,Parakeet Multimercado,Parakeet,RF MULT Disc,24.3844,0.3359,2,,,,
+p,Adcap Gestión Estratégica III,Adcap,RF MULT Disc,23.275,0.3299,2,,,,

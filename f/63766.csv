@@ -1,0 +1,125 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Superfondo Renta Fija Dólares,,,,,,,,
+m,gerente,Santander Asset Management G.F.C.I.S.A.,,,,,,,,
+m,depositaria,Banco Santander Argentina S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF USD GL Inc ARG,,,,,,,,
+m,moneda_fondo,Dolar Estadounidense Billete,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-11,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-27,,,,,,,,
+m,pn,349018583,,,,,,,,
+m,aum_planilla,349018583,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-23 21:24,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63766,,,,,,,,
+m,n_especies,65,,,,,,,,
+m,activos_pn,100.95,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,23.16,,,,,,,,
+m,top1,11.34,,,,,,,,
+m,top5,41.5,,,,,,,,
+m,top10,54.77,,,,,,,,
+m,hhi_especies,437.8594,,,,,,,,
+m,n_emisores,38,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,16.07,,,,,,,,
+m,hhi_emisores,728.2048,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,ON,25.51,46,,,,,,,
+t,Soberano,16.07,2,,,,,,,
+t,BCRA,14.65,2,,,,,,,
+t,Caución,10.78,1,,,,,,,
+t,Soberano exterior,8.4,3,,,,,,,
+t,Plazo fijo,5.75,3,,,,,,,
+t,FCI,4.52,4,,,,,,,
+t,Corporativo exterior,2.9,4,,,,,,,
+c,sin dato,56.23,,,,,,,,
+c,USD,32.35,,,,,,,,
+r,Disponibilidades,12.38,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense Billete,56.22,,,,,,,,
+r,Operaciones a Plazo en Dolar Estadounidense Billete,16.53,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,11.3,,,,,,,,
+r,Certificados de Participacion Argentina,4.52,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.95,,,,,,,,
+e,Bono del Tesoro Nacional AO27,Soberano,Tesoro Nacional,,11.34,39578707,11.24,0.1,Titulos de Deuda en Dolar Estadounidense Billete,92
+e,Caucion Colocadora U$S Merval,Caución,Caución Merval,USD,10.78,37624203,11.64,-0.86,Operaciones a Plazo en Dolar Estadounidense Billete,45
+e,Bono Bopreal 2027 Serie 1 Clase D BPOD7,BCRA,BCRA,,7.5,26176394,7.42,0.08,Titulos de Deuda en Dolar Estadounidense Billete,20
+e,Bono Bopreal 2027 Serie 1 Clase C BPOC7,BCRA,BCRA,,7.15,24954829,7.15,0,Titulos de Deuda en Dolar Estadounidense Billete,34
+e,Bono del Tesoro Nacional AO28,Soberano,Tesoro Nacional,,4.73,16508579,4.61,0.12,Titulos de Deuda en Dolar Estadounidense Billete,71
+e,US Treasury Bill 030927,Soberano exterior,Tesoro EE.UU.,USD,3.33,11622319,3.35,-0.02,Titulos de Deuda en Dolar Estadounidense,1
+e,Pzo Fi U$S Bco Patagonia,Plazo fijo,Banco Patagonia,USD,2.87,10016833,2.89,-0.02,Operaciones a Plazo en Dolar Estadounidense Billete,21
+e,US Treasury Bill 250327,Soberano exterior,Tesoro EE.UU.,USD,2.83,9877226,2.84,-0.01,Titulos de Deuda en Dolar Estadounidense,1
+e,US Treasury Bill 100627,Soberano exterior,Tesoro EE.UU.,USD,2.24,7818016,2.25,-0.01,Titulos de Deuda en Dolar Estadounidense,4
+e,FCI Allaria Dólar Ahorro - Clase B,FCI,Allaria Dólar Ahorro,USD,2,6980372,2.01,-0.01,Certificados de Participacion Argentina,36
+e,Pzo Fi U$S Bco Supervielle,Plazo fijo,Banco Supervielle,USD,1.44,5025868,1.44,0,Operaciones a Plazo en Dolar Estadounidense Billete,28
+e,Pzo Fi U$S Bco Nacion,Plazo fijo,Banco Nacion,USD,1.44,5025868,2.31,-0.87,Operaciones a Plazo en Dolar Estadounidense Billete,42
+e,BC Corporacion Nacional del Cobre 3.625% 010827,Corporativo exterior,Corporacion Nacional del Cobre,USD,1.29,4502340,,1.29,Titulos de Deuda en Dolar Estadounidense,26
+e,FCI Max Money Market Dólares - Clase B,FCI,Max Money Market Dólares,USD,1.29,4502340,1.3,-0.01,Certificados de Participacion Argentina,9
+e,ON YPF Clase 38,ON,YPF,,1.17,4083517,1.2,-0.03,Titulos de Deuda en Dolar Estadounidense Billete,27
+e,ON Oldelval Clase 5,ON,Oldelval,,1.13,3943910,1.18,-0.05,Titulos de Deuda en Dolar Estadounidense Billete,34
+e,ON BBVA Frances Cl 44,ON,BBVA Frances,,1,3490186,1,0,Titulos de Deuda en Dolar Estadounidense Billete,25
+e,FCI Megaqm Liquidez Dólar - Clase B,FCI,Megaqm Liquidez Dólar,USD,0.94,3280775,0.95,-0.01,Certificados de Participacion Argentina,24
+e,ON Banco de Galicia 33 BYZ1O,ON,Banco de Galicia,,0.87,3036462,0.87,0,Titulos de Deuda en Dolar Estadounidense Billete,18
+e,ON ICBC Clase 6 220527,ON,ICBC,,0.87,3036462,0.86,0.01,Titulos de Deuda en Dolar Estadounidense Billete,19
+e,ON BBVA Frances Cl 50,ON,BBVA Frances,,0.87,3036462,0.87,0,Titulos de Deuda en Dolar Estadounidense Billete,28
+e,ON YPF Clase 42,ON,YPF,,0.87,3036462,0.88,-0.01,Titulos de Deuda en Dolar Estadounidense Billete,48
+e,ON Banco Hipotecario C16,ON,Banco Hipotecario,,0.86,3001560,0.86,0,Titulos de Deuda en Dolar Estadounidense Billete,19
+e,ON YPF Luz C23,ON,YPF Luz,,0.86,3001560,0.88,-0.02,Titulos de Deuda en Dolar Estadounidense Billete,17
+e,ON ICBC Clase 9 280827,ON,ICBC,,0.86,3001560,0.86,0,Titulos de Deuda en Dolar Estadounidense Billete,13
+e,ON Banco Nacion Argentina Clase 7,ON,Banco Nacion Argentina,,0.85,2966658,0.86,-0.01,Titulos de Deuda en Dolar Estadounidense Billete,17
+e,ON Tecpetrol C11,ON,Tecpetrol,,0.82,2861952,0.82,0,Titulos de Deuda en Dolar Estadounidense Billete,23
+e,ON Oiltanking S3,ON,Oiltanking,,0.74,2582738,0.74,0,Titulos de Deuda en Dolar Estadounidense Billete,15
+e,ON Pampa Energia C22,ON,Pampa Energia,,0.72,2512934,0.72,0,Titulos de Deuda en Dolar Estadounidense Billete,19
+e,ON YPF Energia Electrica C21,ON,YPF Energia Electrica,,0.72,2512934,0.71,0.01,Titulos de Deuda en Dolar Estadounidense Billete,17
+e,ON Oldelval Clase 6,ON,Oldelval,,0.64,2233719,0.67,-0.03,Titulos de Deuda en Dolar Estadounidense Billete,43
+e,ON YPF Clase 41,ON,YPF,,0.64,2233719,0.66,-0.02,Titulos de Deuda en Dolar Estadounidense Billete,9
+e,ON Pluspetrol Clase 1,ON,Pluspetrol,,0.62,2163915,0.62,0,Titulos de Deuda en Dolar Estadounidense Billete,13
+e,ON Cresud Clase 51,ON,Cresud,,0.59,2059210,0.59,0,Titulos de Deuda en Dolar Estadounidense Billete,12
+e,ON BBVA Frances Cl 40,ON,BBVA Frances,,0.59,2059210,0.59,0,Titulos de Deuda en Dolar Estadounidense Billete,21
+e,ON Tarj Naranja C67 S2,ON,Tarj Naranja,,0.58,2024308,0.58,0,Titulos de Deuda en Dolar Estadounidense Billete,21
+e,BC Bradesco 2027,Corporativo exterior,Bradesco,USD,0.58,2024308,0.58,0,Titulos de Deuda en Dolar Estadounidense,9
+e,ON CT Barragan C10,ON,CT Barragan,,0.58,2024308,0.58,0,Titulos de Deuda en Dolar Estadounidense Billete,8
+e,ON Telecom C29,ON,Telecom,,0.58,2024308,0.58,0,Titulos de Deuda en Dolar Estadounidense Billete,7
+e,ON Banco de Galicia 34 BY34O,ON,Banco de Galicia,,0.57,1989406,0.58,-0.01,Titulos de Deuda en Dolar Estadounidense Billete,11
+e,ON Bco Patagonia Cl 5,ON,Banco Patagonia,,0.57,1989406,0.57,0,Titulos de Deuda en Dolar Estadounidense Billete,11
+e,BC Cel Arauco 110227,Corporativo exterior,Cel Arauco,USD,0.57,1989406,0.57,0,Titulos de Deuda en Dolar Estadounidense,7
+e,ON YPF Clase 40,ON,YPF,,0.57,1989406,0.57,0,Titulos de Deuda en Dolar Estadounidense Billete,11
+e,ON Pluspetrol Clase 6,ON,Pluspetrol,,0.49,1710191,0.49,0,Titulos de Deuda en Dolar Estadounidense Billete,43
+e,ON Banco de Galicia 32 BYY2O,ON,Banco de Galicia,,0.48,1675289,0.5,-0.02,Titulos de Deuda en Dolar Estadounidense Billete,14
+e,BC Banco Santander Chile 3.177% 271031,Corporativo exterior,Banco Santander Chile,USD,0.46,1605485,0.46,0,Titulos de Deuda en Dolar Estadounidense,7
+e,ON BBVA Frances Cl 45,ON,BBVA Frances,,0.43,1500780,0.43,0,Titulos de Deuda en Dolar Estadounidense Billete,11
+e,ON Pluspetrol Clase 3,ON,Pluspetrol,,0.4,1396074,0.4,0,Titulos de Deuda en Dolar Estadounidense Billete,20
+e,ON Pan American C42,ON,Pan American,,0.36,1256467,0.36,0,Titulos de Deuda en Dolar Estadounidense Billete,14
+e,ON YPF Clase 32,ON,YPF,,0.3,1047056,0.29,0.01,Titulos de Deuda en Dolar Estadounidense Billete,16
+e,ON Banco Hipotecario C15,ON,Banco Hipotecario,,0.29,1012154,0.29,0,Titulos de Deuda en Dolar Estadounidense Billete,16
+e,ON Supervielle Clase V,ON,Supervielle,,0.29,1012154,0.29,0,Titulos de Deuda en Dolar Estadounidense Billete,11
+e,ON Cresud Clase 52,ON,Cresud,,0.29,1012154,0.29,0,Titulos de Deuda en Dolar Estadounidense Billete,12
+e,ON Banco de Galicia 31 BYCXO,ON,Banco de Galicia,,0.29,1012154,0.59,-0.3,Titulos de Deuda en Dolar Estadounidense Billete,7
+e,ON Supervielle Clase X,ON,Supervielle,,0.29,1012154,0.29,0,Titulos de Deuda en Dolar Estadounidense Billete,21
+e,Premier Corto Plazo en Dólares - Clase B,FCI,ier Corto Plazo en Dólares,USD,0.29,1012154,0.29,0,Certificados de Participacion Argentina,2
+e,ON Banco Comafi C26,ON,Banco Comafi,,0.29,1012154,0.29,0,Titulos de Deuda en Dolar Estadounidense Billete,10
+e,ON Pan American C38,ON,Pan American,,0.27,942350.1737,0.27,0,Titulos de Deuda en Dolar Estadounidense Billete,13
+e,ON YPF Luz C20,ON,YPF Luz,,0.27,942350.1737,0.27,0,Titulos de Deuda en Dolar Estadounidense Billete,18
+e,ON Irsa Clase 25,ON,Irsa,,0.26,907448.3155,0.26,0,Titulos de Deuda en Dolar Estadounidense Billete,9
+e,ON Oiltanking S4 C1,ON,Oiltanking,,0.24,837644.5989,0.24,0,Titulos de Deuda en Dolar Estadounidense Billete,10
+e,ON Cresud S31 C47,ON,Cresud,,0.19,663135.3075,0.19,0,Titulos de Deuda en Dolar Estadounidense Billete,18
+e,ON John Deere Cia. Fin C16,ON,John Deere Cia. Fin,,0.14,488626.016,0.14,0,Titulos de Deuda en Dolar Estadounidense Billete,11
+e,ON Aluar Serie 8,ON,Aluar,,0.11,383920.4412,0.11,0,Titulos de Deuda en Dolar Estadounidense Billete,5
+e,ON Supervielle Clase T,ON,Supervielle,,0.09,314116.7246,0.09,0,Titulos de Deuda en Dolar Estadounidense Billete,11
+b,Bono Corporativo 3.625% 010827,1.3,Otro título de deuda,,,,,,,
+b,ON Supervielle Clase U,0.59,ON,,,,,,,
+p,Balanz Capital Estrategia I USD,Balanz,RF USD CP,47.1031,0.5805,46,,,,
+p,Allaria Dólar Performance II,Allaria,RF USD Disc,36.8549,0.7219,4,,,,
+p,IOL Dólar Ahorro Plus,Adcap,RF USD Disc,35.0174,0.6612,12,,,,
+p,Novus Ahorro Dólares,Novus,RF USD Disc,32.251,0.7442,5,,,,
+p,Superfondo Estrategico,Santander,RF USD Disc,30.5182,0.3756,19,,,,
+p,1810 Renta Dólar,Proahorro,RF USD corp loc,30.3714,0.3617,34,,,,
+p,Pionero Dólar Gestión,Macro,RF USD Disc,28.2662,0.5849,13,,,,
+p,Alpha Renta Fija Corporativa Dólar,ICBC,RF USD corp loc,27.2819,0.4413,29,,,,

@@ -1,0 +1,95 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Pellegrini Proteccion,,,,,,,,
+m,gerente,Pellegrini S.A.S.G.F.C.I.,,,,,,,,
+m,depositaria,Banco de La Nacion Argentina,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF USD Linked,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-11,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-27,,,,,,,,
+m,pn,115424181641,,,,,,,,
+m,aum_planilla,115424181641,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-23 20:50,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/81642,,,,,,,,
+m,n_especies,35,,,,,,,,
+m,activos_pn,99.38,,,,,,,,
+m,pasivos_cnv,0.62,,,,,,,,
+m,liquidez,4.83,,,,,,,,
+m,top1,18.3,,,,,,,,
+m,top5,65.86,,,,,,,,
+m,top10,84.16,,,,,,,,
+m,hhi_especies,1108.8914,,,,,,,,
+m,n_emisores,22,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,69.73,,,,,,,,
+m,hhi_emisores,4983.7636,,,,,,,,
+m,sin_emisor_pct,0.28,,,,,,,,
+t,Soberano,69.73,7,,,,,,,
+t,ON,22.59,18,,,,,,,
+t,Caución,4.33,1,,,,,,,
+t,FCI,1.68,3,,,,,,,
+t,Pagaré,0.28,5,,,,,,,
+t,Fideicomiso financiero,0.25,1,,,,,,,
+c,ARS,78.56,,,,,,,,
+c,USD,18.37,,,,,,,,
+c,sin dato,1.93,,,,,,,,
+r,Disponibilidades,0.5,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,74.25,,,,,,,,
+r,Operaciones a Plazo en Peso Argentina,4.33,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,18.37,,,,,,,,
+r,Certificados de Participacion Argentina,1.93,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,0.62,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),-0.62,,,,,,,,
+e,Lelink D29E7,Soberano,Tesoro Nacional,ARS,18.3,21122625240,10.47,7.83,Titulos de Deuda en Peso Argentina,134
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,17.7,20430080151,18.82,-1.12,Titulos de Deuda en Peso Argentina,255
+e,Letra Tesoro Nac D15E7,Soberano,Tesoro Nacional,ARS,16.87,19472059443,20.87,-4,Titulos de Deuda en Peso Argentina,125
+e,ON Capex C10,ON,Capex,ARS,6.83,7883471606,7.24,-0.41,Titulos de Deuda en Peso Argentina,18
+e,Bono del Tesoro Nacional AO28,Soberano,Tesoro Nacional,USD,6.16,7110129589,6.46,-0.3,Titulos de Deuda en Dolar Estadounidense,71
+e,Bono del Tesoro Nacional AN29,Soberano,Tesoro Nacional,USD,5.61,6475296590,6,-0.39,Titulos de Deuda en Dolar Estadounidense,25
+e,Caucion Colocadora $ BYMA,Caución,Caución BYMA,ARS,4.33,4997867065,,4.33,Operaciones a Plazo en Peso Argentina,64
+e,ON Telecom C14 TLCFO,ON,Telecom,ARS,3.27,3774370740,3.44,-0.17,Titulos de Deuda en Peso Argentina,22
+e,Bonos Rep Argentina AL35,Soberano,Tesoro Nacional,USD,2.88,3324216431,3.11,-0.23,Titulos de Deuda en Dolar Estadounidense,32
+e,Bono del Tesoro Nacional D10Y7,Soberano,Tesoro Nacional,ARS,2.21,2550874414,,2.21,Titulos de Deuda en Peso Argentina,7
+e,ON Capex C7,ON,Capex,ARS,1.94,2239229124,2.06,-0.12,Titulos de Deuda en Peso Argentina,20
+e,ON Pan American C26,ON,Pan American,ARS,1.86,2146889779,1.94,-0.08,Titulos de Deuda en Peso Argentina,38
+e,ON BBVA Frances Cl 51,ON,BBVA Frances,USD,1.5,1731362725,1.61,-0.11,Titulos de Deuda en Dolar Estadounidense,15
+e,ON Arcor C7,ON,Arcor,USD,1.47,1696735470,1.6,-0.13,Titulos de Deuda en Dolar Estadounidense,8
+e,ON P. Aconcagua Energia C21,ON,P. Aconcagua Energia,ARS,1.12,1292750834,1.15,-0.03,Titulos de Deuda en Peso Argentina,65
+e,ON Futuros y Opciones.com S4 CB,ON,Futuros y Opciones.com,ARS,1.04,1200411489,1.1,-0.06,Titulos de Deuda en Peso Argentina,7
+e,FCI MEGAQM Pesos - Clase B,FCI,MEGAQM Pesos,,0.84,969563126,0.68,0.16,Certificados de Participacion Argentina,81
+e,ON YPF Luz Clase 14,ON,YPF Luz,ARS,0.84,969563126,0.9,-0.06,Titulos de Deuda en Peso Argentina,8
+e,FCI Allaria Ahorro - Clase C,FCI,Allaria Ahorro,,0.83,958020708,1.7,-0.87,Certificados de Participacion Argentina,112
+e,ON CNH Arg. C12,ON,CNH Arg,USD,0.75,865681362,0.82,-0.07,Titulos de Deuda en Dolar Estadounidense,9
+e,ON Cresud Clase 40,ON,Cresud,ARS,0.48,554036072,0.51,-0.03,Titulos de Deuda en Peso Argentina,7
+e,ON Pan American C33,ON,Pan American,ARS,0.4,461696727,0.42,-0.02,Titulos de Deuda en Peso Argentina,35
+e,ON CGC C 27,ON,CGC,ARS,0.4,461696727,0.51,-0.11,Titulos de Deuda en Peso Argentina,3
+e,ON Celulosa Argentina C21,ON,Celulosa Argentina,ARS,0.34,392442218,0.37,-0.03,Titulos de Deuda en Peso Argentina,5
+e,FF Metalcred 15A,Fideicomiso financiero,Metalcred,,0.25,288560454,0.26,-0.01,Certificados de Participacion Argentina,10
+e,ON Aluar Serie 6,ON,Aluar,ARS,0.18,207763527,0.18,0,Titulos de Deuda en Peso Argentina,29
+e,ON GEMSA 17,ON,GEMSA,ARS,0.13,150051436,0.14,-0.01,Titulos de Deuda en Peso Argentina,6
+e,Pagare #UMV290370030,Pagaré,,ARS,0.06,69254509,0.07,-0.01,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UMV290370029,Pagaré,,ARS,0.06,69254509,0.07,-0.01,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UMV290370034,Pagaré,,ARS,0.06,69254509,0.07,-0.01,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UMV290370031,Pagaré,,ARS,0.06,69254509,0.07,-0.01,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UMV290370025,Pagaré,,ARS,0.04,46169673,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,ON Red Surcos S9 Clase A,ON,Red Surcos,ARS,0.03,34627254,0.03,0,Titulos de Deuda en Peso Argentina,9
+e,ON Vista Gas y Oil Arg C21,ON,Vista Gas y Oil Arg,ARS,0.01,11542418,0.01,0,Titulos de Deuda en Peso Argentina,29
+e,FCI Adcap Ahorro Pesos - Clase I,FCI,Adcap Ahorro Pesos,,0.01,11542418,0.01,0,Certificados de Participacion Argentina,60
+b,Lelink D30N6,8.32,Soberano,,,,,,,
+b,ON Vista Gas y Oil Arg C17,0.75,ON,,,,,,,
+b,ON PCR Clase K,0.1,ON,,,,,,,
+p,Allaria Renta Mixta II,Allaria,RF USD Linked,59.7107,0.9183,4,,,,
+p,MEGAQM Retorno Total,MegaQM,RF ARS Disc,58.3719,0.8309,4,,,,
+p,Stonex Renta Fija Proteccion Plus,StoneX,RF USD Linked,58.1125,0.9095,5,,,,
+p,Schroder Patrimonio Dos,Schroder,RF MULT Disc,54.3294,0.8902,5,,,,
+p,Zofingen Dollar Linked,Zofingen Inv.,RF MULT Disc,53.904,0.8142,4,,,,
+p,First Renta Mixta III,First Cap Mkts,RF USD Linked,53.5001,0.8561,4,,,,
+p,Bull Market Ahorro Plus,Bull Market,Sin clasificar,53.4797,0.899,3,,,,
+p,BAVSA Cobertura,BAVSA,RF USD Linked,53.4797,0.8814,3,,,,

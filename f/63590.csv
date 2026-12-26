@@ -1,0 +1,93 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Schroder Renta Global Dos,,,,,,,,
+m,gerente,Schroder S.A.S.G.F.C.I.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,RF MULT Disc,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-11,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-27,,,,,,,,
+m,pn,86701834557,,,,,,,,
+m,aum_planilla,86696586658,,,,,,,,
+m,dif_pn_aum,0.0001,,,,,,,,
+m,relevado,2026-12-26 16:00,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63590,,,,,,,,
+m,n_especies,39,,,,,,,,
+m,activos_pn,106.6,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.72,,,,,,,,
+m,top1,10.67,,,,,,,,
+m,top5,45.41,,,,,,,,
+m,top10,70.77,,,,,,,,
+m,hhi_especies,629.6724,,,,,,,,
+m,n_emisores,14,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,79.47,,,,,,,,
+m,hhi_emisores,6432.1658,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,79.47,22,,,,,,,
+t,ON,13.24,8,,,,,,,
+t,Soberano exterior,7.58,1,,,,,,,
+t,Subsoberano,3.43,7,,,,,,,
+t,FCI,2.18,1,,,,,,,
+c,ARS,103.72,,,,,,,,
+c,sin dato,2.18,,,,,,,,
+r,Disponibilidades,0.72,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,103.7,,,,,,,,
+r,Certificados de Participacion Argentina,2.18,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),6.6,,,,,,,,
+e,Bono Boncer 2027 TZXM7,Soberano,Tesoro Nacional,ARS,10.67,9251085747,10.72,-0.05,Titulos de Deuda en Peso Argentina,176
+e,Bono Boncer TZXD7,Soberano,Tesoro Nacional,ARS,9.96,8635502722,10.06,-0.1,Titulos de Deuda en Peso Argentina,165
+e,Letra Tesoro Nac T30A7,Soberano,Tesoro Nacional,ARS,9.01,7811835294,9,0.01,Titulos de Deuda en Peso Argentina,106
+e,Bono Boncer TZXD6,Soberano,Tesoro Nacional,ARS,8.19,7100880250,8.2,-0.01,Titulos de Deuda en Peso Argentina,151
+e,CL Rep Chile 2027,Soberano exterior,Chile (soberano),ARS,7.58,6571999059,7.54,0.04,Titulos de Deuda en Peso Argentina,23
+e,Lecap S29E7,Soberano,Tesoro Nacional,ARS,6.87,5956416034,,6.87,Titulos de Deuda en Peso Argentina,143
+e,Bono Boncer TZX28,Soberano,Tesoro Nacional,ARS,6.84,5930405484,6.86,-0.02,Titulos de Deuda en Peso Argentina,113
+e,Bono Dual TTD26,Soberano,Tesoro Nacional,ARS,4.17,3615466501,4.18,-0.01,Titulos de Deuda en Peso Argentina,90
+e,ON YPF Clase 28,ON,YPF,ARS,3.84,3329350447,3.79,0.05,Titulos de Deuda en Peso Argentina,14
+e,Bono del Tesoro Nacional T31Y7,Soberano,Tesoro Nacional,ARS,3.64,3155946778,3.64,0,Titulos de Deuda en Peso Argentina,69
+e,Bono Dual TXMD9,Soberano,Tesoro Nacional,ARS,3.6,3121266044,3.58,0.02,Titulos de Deuda en Peso Argentina,39
+e,Bono Boncer TZXS8,Soberano,Tesoro Nacional,ARS,3.45,2991213292,3.47,-0.02,Titulos de Deuda en Peso Argentina,67
+e,ON Vista Gas y Oil Arg C27,ON,Vista Gas y Oil Arg,ARS,2.78,2410311001,2.89,-0.11,Titulos de Deuda en Peso Argentina,15
+e,Bono Dual TXMJ0,Soberano,Tesoro Nacional,ARS,2.57,2228237148,2.54,0.03,Titulos de Deuda en Peso Argentina,20
+e,Bono Disc ARS Ley AR DICP,Soberano,Tesoro Nacional,ARS,2.35,2037493112,2.34,0.01,Titulos de Deuda en Peso Argentina,59
+e,Bonos Rep Argentina GD35,Soberano,Tesoro Nacional,ARS,2.23,1933450911,2.23,0,Titulos de Deuda en Peso Argentina,51
+e,FCI Fima Premium - Clase C,FCI,Fima Premium,,2.18,1890099993,1.36,0.82,Certificados de Participacion Argentina,3
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,1.75,1517282105,1.73,0.02,Titulos de Deuda en Peso Argentina,255
+e,ON Oldelval Clase 3,ON,Oldelval,ARS,1.58,1369888986,1.56,0.02,Titulos de Deuda en Peso Argentina,40
+e,Boncer Mendoza C2,Soberano,Tesoro Nacional,ARS,1.4,1213825684,1.4,0,Titulos de Deuda en Peso Argentina,13
+e,ON Vista Gas y Oil Arg C21,ON,Vista Gas y Oil Arg,ARS,1.4,1213825684,1.37,0.03,Titulos de Deuda en Peso Argentina,29
+e,ON Pampa Energia C26,ON,Pampa Energia,ARS,1.02,884358712,1.02,0,Titulos de Deuda en Peso Argentina,35
+e,ON Vista Gas y Oil Arg C29,ON,Vista Gas y Oil Arg,ARS,0.99,858348162,1.03,-0.04,Titulos de Deuda en Peso Argentina,52
+e,Bono Prov Mendoza 2029,Subsoberano,Prov. Mendoza,ARS,0.95,823667428,0.94,0.01,Titulos de Deuda en Peso Argentina,16
+e,Bonos Rep Argentina GD30,Soberano,Tesoro Nacional,ARS,0.93,806327061,0.92,0.01,Titulos de Deuda en Peso Argentina,37
+e,ON Genneia Clase 39,ON,Genneia,ARS,0.9,780316511,0.89,0.01,Titulos de Deuda en Peso Argentina,12
+e,Bono Boncer TX28,Soberano,Tesoro Nacional,ARS,0.82,710955043,0.84,-0.02,Titulos de Deuda en Peso Argentina,38
+e,Bono Prov San Juan SJO35,Subsoberano,Prov. San Juan,ARS,0.79,684944493,0.79,0,Titulos de Deuda en Peso Argentina,35
+e,ON YPF 210727,ON,YPF,ARS,0.73,632923392,0.73,0,Titulos de Deuda en Peso Argentina,14
+e,Bono Boncer 2028 TZXM8,Soberano,Tesoro Nacional,ARS,0.61,528881191,0.61,0,Titulos de Deuda en Peso Argentina,73
+e,Bono Prov Santa Fe 8.1% 111234,Subsoberano,Prov. Santa Fe,ARS,0.53,459519723,0.56,-0.03,Titulos de Deuda en Peso Argentina,33
+e,Bono Prov Cordoba 030235,Subsoberano,Prov. Cordoba,ARS,0.53,459519723,0.53,0,Titulos de Deuda en Peso Argentina,30
+e,Bono Ciudad Bs As 261133,Subsoberano,Prov. Ciudad Bs As,ARS,0.4,346807338,0.4,0,Titulos de Deuda en Peso Argentina,15
+e,Bono Prov Santa Fe 2027 SF27D,Subsoberano,Prov. Santa Fe,ARS,0.21,182073853,0.21,0,Titulos de Deuda en Peso Argentina,19
+e,Bonos Rep Argentina GD29,Soberano,Tesoro Nacional,ARS,0.16,138722935,0.16,0,Titulos de Deuda en Peso Argentina,10
+e,Bonos Rep Argentina 2030,Soberano,Tesoro Nacional,ARS,0.12,104042201,0.12,0,Titulos de Deuda en Peso Argentina,70
+e,Bono Boncer MDZ C II,Soberano,Tesoro Nacional,ARS,0.12,104042201,0.25,-0.13,Titulos de Deuda en Peso Argentina,3
+e,Bono CABA 2028 BDC28,Subsoberano,Prov. CABA,ARS,0.02,17340367,0.02,0,Titulos de Deuda en Peso Argentina,20
+e,Bonos Rep Argentina 2029,Soberano,Tesoro Nacional,ARS,0.01,8670183,0.01,0,Titulos de Deuda en Peso Argentina,23
+b,ON PCR Clase K,0.89,ON,,,,,,,
+p,Schroder Capital Renta Fija,Schroder,RF MULT Disc,53.8933,0.5532,30,,,,
+p,Consultatio Renta Mixta,Consultatio,RF MULT Disc,38.656,0.5345,13,,,,
+p,Alpha Renta Fija Serie 7,ICBC,RF ARS Disc,38.3025,0.5916,7,,,,
+p,Compass Ahorro,Investis,T+1,37.8487,0.5464,6,,,,
+p,Alpha Planeamiento Conservador,ICBC,RF ARS Disc,36.7541,0.5457,11,,,,
+p,Parakeet Multimercado III,Parakeet,RM y Otros ARS,36.4684,0.6639,6,,,,
+p,Alpha Renta Capital Pesos,ICBC,RF ARS CER,36.2884,0.5442,10,,,,
+p,Pellegrini Renta Fija III,Pellegrini,T+1,34.7629,0.4844,7,,,,

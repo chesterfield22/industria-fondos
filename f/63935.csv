@@ -1,0 +1,93 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Allaria Estructurado,,,,,,,,
+m,gerente,Allaria Fondos Administrados S.G.F.C.I.S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,RF ARS Disc,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-11,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-27,,,,,,,,
+m,pn,106793940184,,,,,,,,
+m,aum_planilla,106793940184,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-26 16:00,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63935,,,,,,,,
+m,n_especies,31,,,,,,,,
+m,activos_pn,100.06,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,2.34,,,,,,,,
+m,top1,27.52,,,,,,,,
+m,top5,75.34,,,,,,,,
+m,top10,93.37,,,,,,,,
+m,hhi_especies,1458.4843,,,,,,,,
+m,n_emisores,4,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,90.45,,,,,,,,
+m,hhi_emisores,8187.0194,,,,,,,,
+m,sin_emisor_pct,6.65,,,,,,,,
+t,Soberano,90.45,8,,,,,,,
+t,Cheque,6.39,19,,,,,,,
+t,Caución,2.34,1,,,,,,,
+t,FCI,0.58,1,,,,,,,
+t,Pagaré,0.26,1,,,,,,,
+t,ON,0.07,1,,,,,,,
+c,ARS,100.09,,,,,,,,
+r,Disponibilidades,,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,97.14,,,,,,,,
+r,Operaciones a Plazo en Peso Argentina,2.34,,,,,,,,
+r,Certificados de Participacion Argentina,0.58,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.06,,,,,,,,
+e,Bono del Tesoro Nacional TML27,Soberano,Tesoro Nacional,ARS,27.52,29389692339,27.71,-0.19,Titulos de Deuda en Peso Argentina,124
+e,Bono Boncer 2027 TZXM7,Soberano,Tesoro Nacional,ARS,14.81,15816182541,14.98,-0.17,Titulos de Deuda en Peso Argentina,176
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,14.07,15025907384,14.05,0.02,Titulos de Deuda en Peso Argentina,255
+e,Letra Tamar TEM TMF27,Soberano,Tesoro Nacional,ARS,9.53,10177462499,9.59,-0.06,Titulos de Deuda en Peso Argentina,148
+e,Bono Boncer TZXD7,Soberano,Tesoro Nacional,ARS,9.41,10049309771,9.56,-0.15,Titulos de Deuda en Peso Argentina,165
+e,Bono del Tesoro Nacional T31Y7,Soberano,Tesoro Nacional,ARS,8.67,9259034614,8.72,-0.05,Titulos de Deuda en Peso Argentina,69
+e,Letra Tamar TEM M30A7,Soberano,Tesoro Nacional,ARS,3.61,3855261241,3.35,0.26,Titulos de Deuda en Peso Argentina,106
+e,Bono Dual TTD26,Soberano,Tesoro Nacional,ARS,2.83,3022268507,,2.83,Titulos de Deuda en Peso Argentina,90
+e,Caucion Colocadora $ Merval,Caución,Caución Merval,ARS,2.34,2498978200,,2.34,Operaciones a Plazo en Peso Argentina,160
+e,FCI Premier Renta CP $ CC,FCI,Premier Renta CP $ CC,ARS,0.58,619404853,,0.58,Certificados de Participacion Argentina,29
+e,Cheque #MAV080170046,Cheque,,ARS,0.57,608725459,,0.57,Titulos de Deuda en Peso Argentina,1
+e,Cheque #MAV111260043,Cheque,,ARS,0.54,576687277,0.54,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque #MAV070170057,Cheque,,ARS,0.53,566007883,,0.53,Titulos de Deuda en Peso Argentina,1
+e,Cheque #MAV060170051,Cheque,,ARS,0.41,437855155,,0.41,Titulos de Deuda en Peso Argentina,1
+e,Cheque #MAV121260004,Cheque,,ARS,0.35,373778791,0.35,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque #MAV211260075,Cheque,,ARS,0.34,363099397,0.34,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque #MAV181260036,Cheque,,ARS,0.34,363099397,0.34,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque #MAV231260028,Cheque,,ARS,0.34,363099397,0.34,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque #MAV291260074,Cheque,,ARS,0.33,352420003,0.33,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque #MAV040170065,Cheque,,ARS,0.33,352420003,0.33,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque #MAV301260041,Cheque,,ARS,0.32,341740609,0.32,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque #MAV281260056,Cheque,,ARS,0.32,341740609,0.32,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque #MAV231260030,Cheque,,ARS,0.3,320381821,0.3,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque #MAV120170067,Cheque,,ARS,0.28,299023033,,0.28,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV111260032,Pagaré,,ARS,0.26,277664244,,0.26,Titulos de Deuda en Peso Argentina,1
+e,Cheque #MAV281260052,Cheque,,ARS,0.25,266984850,0.25,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque #MAV120170068,Cheque,,ARS,0.23,245626062,,0.23,Titulos de Deuda en Peso Argentina,1
+e,Cheque #MAV050170102,Cheque,,ARS,0.23,245626062,,0.23,Titulos de Deuda en Peso Argentina,1
+e,Cheque #MAV120170069,Cheque,,ARS,0.23,245626062,,0.23,Titulos de Deuda en Peso Argentina,1
+e,Cheque #MAV110170054,Cheque,,ARS,0.15,160190910,,0.15,Titulos de Deuda en Peso Argentina,1
+e,ON Pyme Gar Milkynet S1,ON,Pyme Gar Milkynet,ARS,0.07,74755758,0.07,0,Titulos de Deuda en Peso Argentina,7
+b,FCI Unico Liquidez Pesos - Clase B,6.06,FCI,,,,,,,
+b,Boncer Mendoza C1,0.9,Soberano,,,,,,,
+b,Cheque #MAV271160030,0.32,Cheque,,,,,,,
+b,Cheque #MAV011260040,0.32,Cheque,,,,,,,
+b,Cheque #MAV301160075,0.32,Cheque,,,,,,,
+b,Cheque #MAV021260030,0.3,Cheque,,,,,,,
+b,Cheque #MAV031260111,0.23,Cheque,,,,,,,
+b,Cheque #MAV041260039,0.16,Cheque,,,,,,,
+p,Novus Gestion,Novus,RF ARS Disc,63.0947,0.861,6,,,,
+p,Toronto Trust Estrategico,Investis,RF ARS Disc,59.1341,0.6989,6,,,,
+p,Allaria Estrategico,Allaria,RM y Otros ARS,54.735,0.755,4,,,,
+p,MEGAQM Estrategia 7,MegaQM,RF ARS Disc,52.3844,0.7082,6,,,,
+p,Fima Retorno Total,Galicia,RF ARS Disc,44.4311,0.6802,4,,,,
+p,Pionero Crecimiento,Macro,RF MULT Disc,43.9953,0.6696,5,,,,
+p,MEGAQM Estrategia 2,MegaQM,RF MULT Disc,43.1664,0.5628,5,,,,
+p,Pellegrini Renta Fija II,Pellegrini,T+1,42.9024,0.6005,6,,,,

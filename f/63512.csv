@@ -1,0 +1,63 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Compass Ahorro,,,,,,,,
+m,gerente,Investis Asset Management S.A.S.G.F.C.I.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,T+1,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-11,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-27,,,,,,,,
+m,pn,37802292803,,,,,,,,
+m,aum_planilla,37802292803,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-23 20:20,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63512,,,,,,,,
+m,n_especies,10,,,,,,,,
+m,activos_pn,100.11,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0,,,,,,,,
+m,top1,21.34,,,,,,,,
+m,top5,79.02,,,,,,,,
+m,top10,100.1,,,,,,,,
+m,hhi_especies,1468.9874,,,,,,,,
+m,n_emisores,2,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,100.01,,,,,,,,
+m,hhi_emisores,10002.0082,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,100.01,9,,,,,,,
+t,FCI,0.09,1,,,,,,,
+c,ARS,100.01,,,,,,,,
+c,sin dato,0.09,,,,,,,,
+r,Disponibilidades,,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,100.02,,,,,,,,
+r,Certificados de Participacion Argentina,0.09,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.11,,,,,,,,
+e,Lecer X29E7,Soberano,Tesoro Nacional,ARS,21.34,8067009284,20.22,1.12,Titulos de Deuda en Peso Argentina,106
+e,Bono Boncer 2027 TZXM7,Soberano,Tesoro Nacional,ARS,18.42,6963182334,17.51,0.91,Titulos de Deuda en Peso Argentina,176
+e,Letra Tesoro Nac T30A7,Soberano,Tesoro Nacional,ARS,16.9,6388587484,15.94,0.96,Titulos de Deuda en Peso Argentina,106
+e,Lecap S29E7,Soberano,Tesoro Nacional,ARS,11.88,4490912385,11.26,0.62,Titulos de Deuda en Peso Argentina,143
+e,Lecap S16L7,Soberano,Tesoro Nacional,ARS,10.48,3961680286,9.86,0.62,Titulos de Deuda en Peso Argentina,22
+e,Bono Boncer TZXD6,Soberano,Tesoro Nacional,ARS,9.42,3560975982,11.68,-2.26,Titulos de Deuda en Peso Argentina,151
+e,Bono del Tesoro Nacional TML27,Soberano,Tesoro Nacional,ARS,5.49,2075345875,5.19,0.3,Titulos de Deuda en Peso Argentina,124
+e,Bono Dual TXMJ0,Soberano,Tesoro Nacional,ARS,3.46,1307959331,3.23,0.23,Titulos de Deuda en Peso Argentina,20
+e,Bono Boncer TZXS8,Soberano,Tesoro Nacional,ARS,2.62,990420071,2.49,0.13,Titulos de Deuda en Peso Argentina,67
+e,FCI Fima Premium Clase B,FCI,Fima Premium,,0.09,34022064,0.18,-0.09,Certificados de Participacion Argentina,82
+b,Lecer X30N6,6.66,Soberano,,,,,,,
+b,Lecap S30N6,3.28,Soberano,,,,,,,
+b,Caucion Colocadora $ Merval,2.55,Caución,,,,,,,
+p,Adcap Balance Multiactivo,Adcap,RF ARS Disc,60.9899,0.75,5,,,,
+p,ConoSur Ahorro,Cono Sur,T+1,56.6034,0.8106,3,,,,
+p,Adcap Gestion Estrategica VIII,Adcap,RM y Otros ARS,53.8884,0.7324,5,,,,
+p,Champaquí Cobertura,Bancor,RF ARS CER,49.1309,0.667,3,,,,
+p,Consultatio Renta y Capital,Consultatio,RM y Otros ARS,48.9487,0.6002,5,,,,
+p,MAF Ahorro Pesos,Mariva,RF ARS CER,48.6539,0.6584,4,,,,
+p,Puente Ahorro Pesos,Puente,T+1,48.4827,0.7089,3,,,,
+p,Alpha Renta Fija Serie 7,ICBC,RF ARS Disc,48.022,0.5631,6,,,,

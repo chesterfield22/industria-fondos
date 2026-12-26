@@ -1,0 +1,166 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Premier Abierto Pymes,,,,,,,,
+m,gerente,Supervielle Asset Management S.A.,,,,,,,,
+m,depositaria,Banco Supervielle S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,PYME,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-11,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-27,,,,,,,,
+m,pn,17646365395,,,,,,,,
+m,aum_planilla,17646365395,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-26 16:00,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63545,,,,,,,,
+m,n_especies,102,,,,,,,,
+m,activos_pn,101.08,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,8,,,,,,,,
+m,top1,8.6,,,,,,,,
+m,top5,29.24,,,,,,,,
+m,top10,41.88,,,,,,,,
+m,hhi_especies,293.8072,,,,,,,,
+m,n_emisores,61,,,,,,,,
+m,emisor_top,Comafi Leasing,,,,,,,,
+m,emisor_top_pct,9.83,,,,,,,,
+m,hhi_emisores,367.3236,,,,,,,,
+m,sin_emisor_pct,3.62,,,,,,,,
+t,ON,67.15,61,,,,,,,
+t,Fideicomiso financiero,12.45,9,,,,,,,
+t,Soberano,8.6,1,,,,,,,
+t,Caución,7.99,1,,,,,,,
+t,Cheque,3.62,29,,,,,,,
+t,FCI,1.05,1,,,,,,,
+c,ARS,86.6,,,,,,,,
+c,sin dato,12.45,,,,,,,,
+c,USD,1.81,,,,,,,,
+r,Disponibilidades,0.01,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,77.59,,,,,,,,
+r,Operaciones a Plazo en Peso Argentina,7.99,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,1.81,,,,,,,,
+r,Participaciones Accionarias Argentina,,,,,,,,,
+r,Certificados de Participacion Argentina,13.5,,,,,,,,
+r,Otros Activos,0.18,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),1.08,,,,,,,,
+e,Letra Tamar TEM M10Y7,Soberano,Tesoro Nacional,ARS,8.6,1517587424,,8.6,Titulos de Deuda en Peso Argentina,52
+e,Caucion Colocadora $ Merval,Caución,Caución Merval,ARS,7.99,1409944595,6.23,1.76,Operaciones a Plazo en Peso Argentina,160
+e,FF Comafi Leasing 19 Cl A,Fideicomiso financiero,Comafi Leasing,,4.91,866436541,4.83,0.08,Certificados de Participacion Argentina,17
+e,FF Comafi Leasing 20 Cl A,Fideicomiso financiero,Comafi Leasing,,4.46,787027897,4.38,0.08,Certificados de Participacion Argentina,10
+e,ON Bajo Impacto Vitalcan S1,ON,Bajo Impacto Vitalcan,ARS,3.28,578800785,3.33,-0.05,Titulos de Deuda en Peso Argentina,8
+e,ON BI Georgalos S2 C1,ON,BI Georgalos,ARS,2.85,502921414,2.89,-0.04,Titulos de Deuda en Peso Argentina,8
+e,ON BI Georgalos S1 C1,ON,BI Georgalos,ARS,2.74,483510412,2.79,-0.05,Titulos de Deuda en Peso Argentina,13
+e,ON PyMe Gar Cheek S1,ON,PyMe Gar Cheek,ARS,2.48,437629862,2.52,-0.04,Titulos de Deuda en Peso Argentina,10
+e,ON Pyme Calico S1,ON,Pyme Calico,ARS,2.29,404101768,2.32,-0.03,Titulos de Deuda en Peso Argentina,9
+e,ON C&C Medicals S2,ON,C&C Medicals,ARS,2.28,402337131,2.31,-0.03,Titulos de Deuda en Peso Argentina,8
+e,ON Pyme SOS S1,ON,Pyme SOS,ARS,2.22,391749312,2.25,-0.03,Titulos de Deuda en Peso Argentina,8
+e,ON Latamly S2,ON,Latamly,ARS,2.13,375867583,2.15,-0.02,Titulos de Deuda en Peso Argentina,8
+e,ON Elcor S1,ON,Elcor,USD,1.81,319399214,1.78,0.03,Titulos de Deuda en Dolar Estadounidense,7
+e,ON Ratto Hnos S1 C1 110228,ON,Ratto Hnos,ARS,1.74,307046758,1.76,-0.02,Titulos de Deuda en Peso Argentina,13
+e,ON PyME Sion Serie 13 UVA,ON,PyME Sion,ARS,1.7,299988212,1.68,0.02,Titulos de Deuda en Peso Argentina,9
+e,ON Remonda S1 C1,ON,Remonda,ARS,1.69,298223575,1.71,-0.02,Titulos de Deuda en Peso Argentina,11
+e,ON Pyme RDA Renting S3 C1,ON,Pyme RDA Renting,ARS,1.68,296458939,1.71,-0.03,Titulos de Deuda en Peso Argentina,8
+e,ON Gastaldi Hermanos S1 C2,ON,Gastaldi Hermanos,ARS,1.66,292929666,1.52,0.14,Titulos de Deuda en Peso Argentina,7
+e,ON Lodiser S1,ON,Lodiser,ARS,1.61,284106483,1.63,-0.02,Titulos de Deuda en Peso Argentina,7
+e,ON Pedrolga S2,ON,Pedrolga,ARS,1.59,280577210,1.71,-0.12,Titulos de Deuda en Peso Argentina,8
+e,Cheque E *ACI150300476,Cheque,,ARS,1.58,278812573,1.56,0.02,Titulos de Deuda en Peso Argentina,1
+e,ON Intercon S2 C1,ON,Intercon,ARS,1.42,250578389,1.44,-0.02,Titulos de Deuda en Peso Argentina,6
+e,ON Peduzzi S1,ON,Peduzzi,ARS,1.36,239990569,1.46,-0.1,Titulos de Deuda en Peso Argentina,7
+e,ON PyMe Gar Agropecuaria Sur S1,ON,PyMe Gar Agropecuaria Sur,ARS,1.31,231167387,1.32,-0.01,Titulos de Deuda en Peso Argentina,11
+e,ON Pyme DeRentas S1,ON,Pyme DeRentas,ARS,1.25,220579567,1.33,-0.08,Titulos de Deuda en Peso Argentina,16
+e,ON Pyme Gar.Jauregui Serie 1,ON,Pyme Gar.Jauregui,ARS,1.25,220579567,1.26,-0.01,Titulos de Deuda en Peso Argentina,7
+e,ON Madero Harbour S1 C1 161027,ON,Madero Harbour,ARS,1.23,217050294,1.24,-0.01,Titulos de Deuda en Peso Argentina,7
+e,ON Pyme Gar Gruas San Blas S1,ON,Pyme Gar Gruas San Blas,ARS,1.15,202933202,1.16,-0.01,Titulos de Deuda en Peso Argentina,12
+e,ON PyMe Gar AutoFerro S1,ON,PyMe Gar AutoFerro,ARS,1.13,199403929,1.15,-0.02,Titulos de Deuda en Peso Argentina,8
+e,ON Armoraut S1,ON,Armoraut,ARS,1.1,194110019,1.18,-0.08,Titulos de Deuda en Peso Argentina,10
+e,ON Pyme Gar Rafaela Alimentos S1 C1,ON,Pyme Gar Rafaela Alimentos,ARS,1.09,192345383,1.18,-0.09,Titulos de Deuda en Peso Argentina,9
+e,ON Pyme Rosario Bus S1,ON,Pyme Rosario Bus,ARS,1.08,190580746,1.08,0,Titulos de Deuda en Peso Argentina,6
+e,ON Pyme Tostex S1,ON,Pyme Tostex,ARS,1.08,190580746,1.16,-0.08,Titulos de Deuda en Peso Argentina,6
+e,FCI Lombard Renta en $,FCI,Lombard Renta en $,ARS,1.05,185286837,0.26,0.79,Certificados de Participacion Argentina,30
+e,ON Liliana S3,ON,Liliana,ARS,0.99,174699017,0.99,0,Titulos de Deuda en Peso Argentina,15
+e,Cheque E *ACI270100344,Cheque,,ARS,0.97,171169744,,0.97,Titulos de Deuda en Peso Argentina,1
+e,ON Lancioni S1,ON,Lancioni,ARS,0.9,158817289,0.9,0,Titulos de Deuda en Peso Argentina,17
+e,FF Inverlease FSA S2 CA,Fideicomiso financiero,Inverlease FSA,,0.88,155288015,0.87,0.01,Certificados de Participacion Argentina,13
+e,ON Pyme Anesthesia C1,ON,Pyme Anesthesia,ARS,0.83,146464833,0.82,0.01,Titulos de Deuda en Peso Argentina,9
+e,ON Materia Hermanos S1 221227,ON,Materia Hermanos,ARS,0.83,146464833,0.83,0,Titulos de Deuda en Peso Argentina,8
+e,ON Hogar y Tecnologia S2 221227,ON,Hogar y Tecnologia,ARS,0.83,146464833,0.83,0,Titulos de Deuda en Peso Argentina,7
+e,ON Bramix 080528,ON,Bramix,ARS,0.83,146464833,0.85,-0.02,Titulos de Deuda en Peso Argentina,6
+e,ON Pyme Franklin Boglich S1,ON,Pyme Franklin Boglich,ARS,0.83,146464833,0.89,-0.06,Titulos de Deuda en Peso Argentina,8
+e,ON P. Aconcagua Energia C19,ON,P. Aconcagua Energia,ARS,0.8,141170923,0.74,0.06,Titulos de Deuda en Peso Argentina,54
+e,ON Hogar y Tecnología S1 131027,ON,Hogar y Tecnología,ARS,0.8,141170923,0.81,-0.01,Titulos de Deuda en Peso Argentina,7
+e,ON Arbitra C1,ON,Arbitra,ARS,0.78,137641650,0.78,0,Titulos de Deuda en Peso Argentina,8
+e,FF Venturino S3 A,Fideicomiso financiero,Venturino,,0.78,137641650,0.78,0,Certificados de Participacion Argentina,8
+e,ON Pyme RDA Renting S2,ON,Pyme RDA Renting,ARS,0.68,119995285,0.68,0,Titulos de Deuda en Peso Argentina,14
+e,ON Pedrolga S1,ON,Pedrolga,ARS,0.65,114701375,0.66,-0.01,Titulos de Deuda en Peso Argentina,11
+e,ON Gar PyMe Segufer S1,ON,Gar PyMe Segufer,ARS,0.63,111172102,0.63,0,Titulos de Deuda en Peso Argentina,10
+e,ON Yacopini Sud S1,ON,Yacopini Sud,ARS,0.57,100584283,0.57,0,Titulos de Deuda en Peso Argentina,6
+e,ON Argensun C2,ON,Argensun,ARS,0.57,100584283,0.57,0,Titulos de Deuda en Peso Argentina,7
+e,ON Pyme Alma S1,ON,Pyme Alma,ARS,0.57,100584283,0.58,-0.01,Titulos de Deuda en Peso Argentina,11
+e,Cheque E *ACI301200533,Cheque,,ARS,0.56,98819646,0.55,0.01,Titulos de Deuda en Peso Argentina,1
+e,ON Pyme Prigioni Agro S2 C1,ON,Pyme Prigioni Agro,ARS,0.56,98819646,0.57,-0.01,Titulos de Deuda en Peso Argentina,9
+e,ON Eskabe S1,ON,Eskabe,ARS,0.55,97055010,0.56,-0.01,Titulos de Deuda en Peso Argentina,12
+e,ON Serviaut S1,ON,Serviaut,ARS,0.55,97055010,0.56,-0.01,Titulos de Deuda en Peso Argentina,12
+e,FF Grupo GEP Colservice S1 CA,Fideicomiso financiero,Grupo GEP Colservice,,0.54,95290373,0.49,0.05,Certificados de Participacion Argentina,11
+e,ON Pyme Gar ENTRE S1,ON,Pyme Gar ENTRE,ARS,0.54,95290373,0.55,-0.01,Titulos de Deuda en Peso Argentina,7
+e,ON Club Atletico River Plate S1,ON,Club Atletico River Plate,ARS,0.52,91761100,0.52,0,Titulos de Deuda en Peso Argentina,18
+e,ON Metallo S1 C1,ON,Metallo,ARS,0.5,88231827,0.5,0,Titulos de Deuda en Peso Argentina,10
+e,ON Sumatoria C8,ON,Sumatoria,ARS,0.49,86467190,0.49,0,Titulos de Deuda en Peso Argentina,11
+e,ON P. Aconcagua Energia C21,ON,P. Aconcagua Energia,ARS,0.46,81173281,0.43,0.03,Titulos de Deuda en Peso Argentina,65
+e,FF Comafi Leasing 18 Cl A,Fideicomiso financiero,Comafi Leasing,,0.46,81173281,0.46,0,Certificados de Participacion Argentina,14
+e,ON Latamly S1,ON,Latamly,ARS,0.45,79408644,0.45,0,Titulos de Deuda en Peso Argentina,15
+e,ON Matias Ruiz S1,ON,Matias Ruiz,ARS,0.39,68820825,0.39,0,Titulos de Deuda en Peso Argentina,11
+e,ON Pyme Prigioni Agro S1 C1,ON,Pyme Prigioni Agro,ARS,0.34,59997642,0.34,0,Titulos de Deuda en Peso Argentina,9
+e,ON Pyme RDA Renting S1,ON,Pyme RDA Renting,ARS,0.33,58233006,0.53,-0.2,Titulos de Deuda en Peso Argentina,8
+e,ON Pyme Garantizada Collins S1,ON,Pyme Garantizada Collins,ARS,0.3,52939096,0.3,0,Titulos de Deuda en Peso Argentina,7
+e,ON Pallets Jáuregui S2,ON,Pallets Jáuregui,ARS,0.28,49409823,,0.28,Titulos de Deuda en Peso Argentina,9
+e,ON Interconnect S1,ON,Interconnect,ARS,0.27,47645187,0.27,0,Titulos de Deuda en Peso Argentina,9
+e,ON Sumatoria C9,ON,Sumatoria,ARS,0.2,35292731,0.2,0,Titulos de Deuda en Peso Argentina,7
+e,FF Metalcred 15A,Fideicomiso financiero,Metalcred,,0.19,33528094,0.19,0,Certificados de Participacion Argentina,10
+e,FF Metalcred 17A,Fideicomiso financiero,Metalcred,,0.16,28234185,0.16,0,Certificados de Participacion Argentina,8
+e,ON Ruta 3 Automotores C3,ON,Ruta,ARS,0.13,22940275,0.28,-0.15,Titulos de Deuda en Peso Argentina,9
+e,FF Metalcred 13A,Fideicomiso financiero,Metalcred,,0.07,12352456,0.07,0,Certificados de Participacion Argentina,8
+e,Cheque E *ACI140500254,Cheque,,ARS,0.05,8823183,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ACI130500282,Cheque,,ARS,0.05,8823183,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ACI080200186,Cheque,,ARS,0.05,8823183,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ACI120200317,Cheque,,ARS,0.05,8823183,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ACI180500183,Cheque,,ARS,0.05,8823183,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ACI170500201,Cheque,,ARS,0.05,8823183,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ACI200400422,Cheque,,ARS,0.02,3529273,,0.02,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ACI180200272,Cheque,,ARS,0.01,1764637,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ACI210400257,Cheque,,ARS,0.01,1764637,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ACI220400252,Cheque,,ARS,0.01,1764637,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ACI060500250,Cheque,,ARS,0.01,1764637,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ACI050500299,Cheque,,ARS,0.01,1764637,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ACI010400257,Cheque,,ARS,0.01,1764637,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ACI311200348,Cheque,,ARS,0.01,1764637,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ACI310100790,Cheque,,ARS,0.01,1764637,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV191201282,Cheque,,ARS,0.01,1764637,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ACI140400265,Cheque,,ARS,0.01,1764637,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ACI150400474,Cheque,,ARS,0.01,1764637,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ACI310300496,Cheque,,ARS,0.01,1764637,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ACI290400261,Cheque,,ARS,0.01,1764637,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ACI280400347,Cheque,,ARS,0.01,1764637,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ACI240300129,Cheque,,ARS,0.01,1764637,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ACI070400234,Cheque,,ARS,0.01,1764637,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ACI080400247,Cheque,,ARS,0.01,1764637,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ACI100300367,Cheque,,ARS,0.01,1764637,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ACI120500276,Cheque,,ARS,0.01,1764637,0.01,0,Titulos de Deuda en Peso Argentina,1
+b,Bono Dual TXMJ0,8.45,Soberano,,,,,,,
+b,Cheque E *ACI301100663,0.56,Cheque,,,,,,,
+b,ON Prats S2,0.41,ON,,,,,,,
+b,ON Pyme Garantizada Peduzzi S1 C1,0.21,ON,,,,,,,
+b,Cheque E *ACI301100592,0.12,Cheque,,,,,,,
+b,Cheque E *ACI301100594,0.01,Cheque,,,,,,,
+p,1822 Raices Abierto Pymes,Provinfondos,PYME,41.2901,0.3822,41,,,,
+p,Premier Commodities,Supervielle,RM y Otros ARS,17.4896,0.3057,3,,,,
+p,BAVSA Global III,BAVSA,RF MULT Disc,16.4485,0.3002,2,,,,
+p,Cocos Pesos Plus,Cocos,RF ARS Disc,13.8358,0.4004,2,,,,
+p,Crecer Renta Plus,Ciudad,RF ARS Disc,13.3802,0.2748,2,,,,
+p,Mills Renta Fija Pesos,Mills Capital,RF ARS Disc,12.7252,0.225,2,,,,
+p,Mills M1000 Balanceado Pesos,Mills Capital,RM y Otros ARS,11.8246,0.225,2,,,,
+p,Axis Capital 1,Axis,RF MULT Disc,10.4967,0.2441,3,,,,

@@ -1,0 +1,88 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,MAF Renta Argentina,,,,,,,,
+m,gerente,Mariva Asset Management S.A.U.S.G.F.C.I.,,,,,,,,
+m,depositaria,Banco Mariva S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF USD Linked,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-11,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-27,,,,,,,,
+m,pn,25325767444,,,,,,,,
+m,aum_planilla,25325767436,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-26 16:00,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63644,,,,,,,,
+m,n_especies,28,,,,,,,,
+m,activos_pn,105.68,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.2,,,,,,,,
+m,top1,37.69,,,,,,,,
+m,top5,79.61,,,,,,,,
+m,top10,92.3,,,,,,,,
+m,hhi_especies,2034.0818,,,,,,,,
+m,n_emisores,12,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,78.52,,,,,,,,
+m,hhi_emisores,6229.0335,,,,,,,,
+m,sin_emisor_pct,6.95,,,,,,,,
+t,Soberano,78.52,7,,,,,,,
+t,ON,10.16,10,,,,,,,
+t,Pagaré,6.95,8,,,,,,,
+t,BCRA,5.09,2,,,,,,,
+t,FCI,4.74,1,,,,,,,
+c,ARS,78.55,,,,,,,,
+c,USD,22.17,,,,,,,,
+c,sin dato,4.74,,,,,,,,
+r,Disponibilidades,0.2,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,78.58,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,22.16,,,,,,,,
+r,Certificados de Participacion Argentina,4.74,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),5.68,,,,,,,,
+e,Lelink D29E7,Soberano,Tesoro Nacional,ARS,37.69,9545281750,31.76,5.93,Titulos de Deuda en Peso Argentina,134
+e,Bono del Tesoro Nacional AO27,Soberano,Tesoro Nacional,USD,19.18,4857482196,17.31,1.87,Titulos de Deuda en Dolar Estadounidense,92
+e,Letra Tesoro Nac D15E7,Soberano,Tesoro Nacional,ARS,11.21,2839018530,9.01,2.2,Titulos de Deuda en Peso Argentina,125
+e,Bono Boncer TZXD6,Soberano,Tesoro Nacional,ARS,6.52,1651240037,6.63,-0.11,Titulos de Deuda en Peso Argentina,151
+e,Bono Bopreal 2027 Serie 1 Clase B BPOB7,BCRA,BCRA,ARS,5.01,1268820949,5.05,-0.04,Titulos de Deuda en Peso Argentina,13
+e,FCI Champaquí Fondo Inmediato - Clase B,FCI,Champaquí Fondo Inmediato,,4.74,1200441377,,4.74,Certificados de Participacion Argentina,16
+e,ON CGC C 39,ON,CGC,ARS,2.41,610350995,2.43,-0.02,Titulos de Deuda en Peso Argentina,34
+e,Letra Tesoro Nac D31M7,Soberano,Tesoro Nacional,ARS,2.29,579960074,2.31,-0.02,Titulos de Deuda en Peso Argentina,33
+e,ON Central Dock Sud C1,ON,Central Dock Sud,USD,1.66,420407740,1.69,-0.03,Titulos de Deuda en Dolar Estadounidense,12
+e,Pagare #UBS040270001,Pagaré,,ARS,1.59,402679702,1.61,-0.02,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UBS180270001,Pagaré,,ARS,1.59,402679702,1.6,-0.01,Titulos de Deuda en Peso Argentina,1
+e,Bonos Rep Argentina GD35,Soberano,Tesoro Nacional,ARS,1.35,341897860,1.36,-0.01,Titulos de Deuda en Peso Argentina,51
+e,ON Bco Serv Transac C31,ON,Banco Serv Transac,USD,1.33,336832707,1.36,-0.03,Titulos de Deuda en Dolar Estadounidense,18
+e,ON Capex C10,ON,Capex,ARS,1.27,321637247,1.28,-0.01,Titulos de Deuda en Peso Argentina,18
+e,ON Oldelval Clase 3,ON,Oldelval,ARS,1.26,319104670,1.27,-0.01,Titulos de Deuda en Peso Argentina,40
+e,Pagare #UPO310870010,Pagaré,,ARS,1.15,291246326,,1.15,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UBI110870001,Pagaré,,ARS,0.93,235529637,0.94,-0.01,Titulos de Deuda en Peso Argentina,1
+e,ON P. Aconcagua Energia C19,ON,P. Aconcagua Energia,ARS,0.73,184878102,0.72,0.01,Titulos de Deuda en Peso Argentina,54
+e,Pagare #UPO200670002,Pagaré,,ARS,0.68,172215219,0.69,-0.01,Titulos de Deuda en Peso Argentina,1
+e,ON Pan American C33,ON,Pan American,ARS,0.61,154487181,0.62,-0.01,Titulos de Deuda en Peso Argentina,35
+e,Pagare #UDO140570001,Pagaré,,ARS,0.45,113965953,0.45,0,Titulos de Deuda en Peso Argentina,1
+e,ON P. Aconcagua Energia C21,ON,P. Aconcagua Energia,ARS,0.38,96237916,0.38,0,Titulos de Deuda en Peso Argentina,65
+e,Pagare #UBI300670004,Pagaré,,ARS,0.31,78509879,0.31,0,Titulos de Deuda en Peso Argentina,1
+e,Bono Boncer 2027 TZXM7,Soberano,Tesoro Nacional,ARS,0.28,70912149,0.29,-0.01,Titulos de Deuda en Peso Argentina,176
+e,ON Pan Amer. Energy C 18,ON,Pan Amer. Energy,ARS,0.26,65846995,0.26,0,Titulos de Deuda en Peso Argentina,14
+e,ON Petroqui C Rivadavia PQCOO,ON,Petroqui C Rivadavia PQCOO,ARS,0.25,63314419,0.26,-0.01,Titulos de Deuda en Peso Argentina,14
+e,Pagare #UBI080370002,Pagaré,,ARS,0.25,63314419,0.26,-0.01,Titulos de Deuda en Peso Argentina,1
+e,Bono Bopreal 2027 Serie 1 Clase C BPOC7,BCRA,BCRA,ARS,0.08,20260614,0.09,-0.01,Titulos de Deuda en Peso Argentina,34
+b,Lelink D30N6,18.04,Soberano,,,,,,,
+b,Lecap S30N6,10.31,Soberano,,,,,,,
+b,FCI Schroder Liquidez - Clase B,4.05,FCI,,,,,,,
+b,Lecer X30N6,4.01,Soberano,,,,,,,
+b,ON Vista Gas y Oil Arg C17,0.35,ON,,,,,,,
+p,Megainver Renta Global,MegaQM,RF ARS Disc,60.3698,0.8322,4,,,,
+p,DXA Multicobertura,Dracma,RM y Otros ARS,51.2601,0.774,3,,,,
+p,MAF Renta Fija Cobertura,Mariva,RF MULT Disc,48.6597,0.6208,11,,,,
+p,Max Retorno Total Pesos III,Max Capital,RF MULT Disc,46.3683,0.8078,2,,,,
+p,Pionero Soja,Macro,RM y Otros ARS,46.3683,0.7365,2,,,,
+p,Allaria Agro,Allaria,RF MULT Disc,45.7032,0.6578,3,,,,
+p,Max Dinamico IV,Max Capital,RF USD Linked,45.0826,0.7296,3,,,,
+p,Tango Multiestrategia,Tango,RF MULT Corp,43.903,0.6286,2,,,,

@@ -1,0 +1,72 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Consultatio ST Fondo Comun De Inversión ASG,,,,,,,,
+m,gerente,Consultatio Asset Management S.G.F.C.I.S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,ASG,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-11,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-27,,,,,,,,
+m,pn,4319791021,,,,,,,,
+m,aum_planilla,4319791021,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-26 09:25,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/83698,,,,,,,,
+m,n_especies,20,,,,,,,,
+m,activos_pn,100.04,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,3.16,,,,,,,,
+m,top1,15.99,,,,,,,,
+m,top5,50.13,,,,,,,,
+m,top10,76.67,,,,,,,,
+m,hhi_especies,758.7185,,,,,,,,
+m,n_emisores,14,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,27.13,,,,,,,,
+m,hhi_emisores,1365.3815,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,ON,67.62,14,,,,,,,
+t,Soberano,27.13,4,,,,,,,
+t,FCI,2.12,2,,,,,,,
+c,ARS,94.75,,,,,,,,
+c,sin dato,2.12,,,,,,,,
+r,Disponibilidades,3.16,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,94.76,,,,,,,,
+r,Certificados de Participacion Argentina,2.12,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.04,,,,,,,,
+e,ON Genneia Clase 39,ON,Genneia,ARS,15.99,690734584,15.9,0.09,Titulos de Deuda en Peso Argentina,12
+e,Lecap S26F7,Soberano,Tesoro Nacional,ARS,9.54,412108063,9.56,-0.02,Titulos de Deuda en Peso Argentina,80
+e,ON Banco de Galicia 32 BYY1O,ON,Banco de Galicia,ARS,8.72,376685777,9.34,-0.62,Titulos de Deuda en Peso Argentina,44
+e,ON BBVA Frances Cl 47,ON,BBVA Frances,ARS,8.14,351630989,8.71,-0.57,Titulos de Deuda en Peso Argentina,42
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,7.74,334351825,7.69,0.05,Titulos de Deuda en Peso Argentina,255
+e,ON Telecom C18 TLCJO,ON,Telecom,ARS,6.41,276898604,6.41,0,Titulos de Deuda en Peso Argentina,11
+e,ON YPF Clase 34,ON,YPF,ARS,5.73,247524025,5.67,0.06,Titulos de Deuda en Peso Argentina,42
+e,Bono del Tesoro Nacional TY30P,Soberano,Tesoro Nacional,ARS,5.12,221173300,5.13,-0.01,Titulos de Deuda en Peso Argentina,39
+e,Lecer X29E7,Soberano,Tesoro Nacional,ARS,4.73,204326115,4.75,-0.02,Titulos de Deuda en Peso Argentina,106
+e,ON YPF Energia Electrica C21,ON,YPF Energia Electrica,ARS,4.55,196550491,4.57,-0.02,Titulos de Deuda en Peso Argentina,17
+e,ON Banco Hipotecario C13,ON,Banco Hipotecario,ARS,3.93,169767787,3.93,0,Titulos de Deuda en Peso Argentina,16
+e,ON Supervielle Clase X,ON,Supervielle,ARS,3.9,168471850,3.92,-0.02,Titulos de Deuda en Peso Argentina,21
+e,ON YPF Clase 43,ON,YPF,ARS,3.87,167175913,3.81,0.06,Titulos de Deuda en Peso Argentina,34
+e,ON YPF Luz C18 YFCJO,ON,YPF Luz,ARS,3.86,166743933,3.82,0.04,Titulos de Deuda en Peso Argentina,42
+e,FCI Argenfunds Liquidez - Clase B,FCI,Argenfunds Liquidez,,1.74,75164364,,1.74,Certificados de Participacion Argentina,51
+e,ON BBVA Frances Cl 40,ON,BBVA Frances,ARS,1.58,68252698,1.59,-0.01,Titulos de Deuda en Peso Argentina,21
+e,ON Sumatoria C7 S2,ON,Sumatoria,ARS,0.59,25486767,0.6,-0.01,Titulos de Deuda en Peso Argentina,13
+e,FCI GMC Money Market - Clase C,FCI,GMC Money Market,,0.38,16415206,0.39,-0.01,Certificados de Participacion Argentina,18
+e,ON Red Surcos S9 Clase A,ON,Red Surcos,ARS,0.2,8639582,0.2,0,Titulos de Deuda en Peso Argentina,9
+e,ON Red Surcos S14 Clase A,ON,Red Surcos,ARS,0.15,6479687,0.15,0,Titulos de Deuda en Peso Argentina,6
+b,ON BBVA Frances Cl 39,2.81,ON,,,,,,,
+p,Fima Cartera Sustentable FCI ASG,Galicia,ASG,24.64,0.3943,2,,,,
+p,Consultatio Infraestructura,Consultatio,INFRA,23.8355,0.2123,5,,,,
+p,Consultatio SMSV Renta en Pesos,Consultatio,RF MULT Disc,22.9982,0.2933,4,,,,
+p,Blacktoro Total Return,BlackToro,RF ARS Disc,22.275,0.3011,3,,,,
+p,Consultatio Crecimiento,Consultatio,RF MULT Disc,21.1412,0.2609,4,,,,
+p,Consultatio Renta y Capital,Consultatio,RM y Otros ARS,20.0965,0.3615,4,,,,
+p,Schroder Balanceado,Schroder,RM y Otros ARS,17.8383,0.2885,2,,,,
+p,Quiron Pesos Estrategia,Quiron,T+1,17.8383,0.2652,2,,,,

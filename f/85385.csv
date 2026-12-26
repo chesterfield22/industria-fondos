@@ -1,0 +1,81 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Ciclo Nova Multiestrategia V,,,,,,,,
+m,gerente,Ciclo Nova Asset Management S.A.,,,,,,,,
+m,depositaria,Banco Comafi S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,RF ARS Disc,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-11,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-27,,,,,,,,
+m,pn,28422417887,,,,,,,,
+m,aum_planilla,28422417887,,,,,,,,
+m,dif_pn_aum,-0,,,,,,,,
+m,relevado,2026-12-26 16:00,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/85385,,,,,,,,
+m,n_especies,16,,,,,,,,
+m,activos_pn,100.07,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.02,,,,,,,,
+m,top1,24.74,,,,,,,,
+m,top5,67.79,,,,,,,,
+m,top10,93.5,,,,,,,,
+m,hhi_especies,1287.1219,,,,,,,,
+m,n_emisores,8,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,53.53,,,,,,,,
+m,hhi_emisores,2976.7303,,,,,,,,
+m,sin_emisor_pct,23.8,,,,,,,,
+t,Soberano,53.53,3,,,,,,,
+t,Pagaré,16.93,5,,,,,,,
+t,ON,10.29,3,,,,,,,
+t,Plazo fijo,7.25,1,,,,,,,
+t,Cheque,6.87,1,,,,,,,
+t,FCI,5.18,3,,,,,,,
+c,ARS,92.05,,,,,,,,
+c,sin dato,5.18,,,,,,,,
+c,USD,2.82,,,,,,,,
+r,Disponibilidades,0.02,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,84.8,,,,,,,,
+r,Operaciones a Plazo en Peso Argentina,7.25,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,2.82,,,,,,,,
+r,Certificados de Participacion Argentina,5.18,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.07,,,,,,,,
+e,Bono Dual TTD26,Soberano,Tesoro Nacional,ARS,24.74,7031706185,,24.74,Titulos de Deuda en Peso Argentina,90
+e,Letra Tamar TEM TMF27,Soberano,Tesoro Nacional,ARS,15.15,4305996310,9.16,5.99,Titulos de Deuda en Peso Argentina,148
+e,Bono Boncer TZXD6,Soberano,Tesoro Nacional,ARS,13.64,3876817800,,13.64,Titulos de Deuda en Peso Argentina,151
+e,Pzo Fi $ Bco BBVA,Plazo fijo,Banco BBVA,ARS,7.25,2060625297,15.77,-8.52,Operaciones a Plazo en Peso Argentina,39
+e,Pagare #MAV151260070,Pagaré,,ARS,7.01,1992411494,6.1,0.91,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV130170021,Pagaré,,ARS,6.87,1952620109,5.97,0.9,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV110101341,Cheque,,ARS,6.87,1952620109,5.97,0.9,Titulos de Deuda en Peso Argentina,1
+e,ON Toyota Clase 40,ON,Toyota,ARS,5.92,1682607139,5.15,0.77,Titulos de Deuda en Peso Argentina,5
+e,FCI Adcap Ahorro Pesos - Clase I,FCI,Adcap Ahorro Pesos,,3.52,1000469110,,3.52,Certificados de Participacion Argentina,60
+e,ON Rombo Cia Fciera S68,ON,Rombo Cia Fciera,ARS,2.53,719087173,2.2,0.33,Titulos de Deuda en Peso Argentina,3
+e,Pagare #UMV290170025,Pagaré,,USD,1.98,562763874,1.71,0.27,Titulos de Deuda en Dolar Estadounidense,1
+e,ON Pyme Urbano Express Argentina S1,ON,Pyme Urbano Express Argentina,ARS,1.84,522972489,1.6,0.24,Titulos de Deuda en Peso Argentina,19
+e,FCI IAM Ahorro Pesos C B,FCI,IAM Ahorro Pesos C B,,1.06,301277630,7.1,-6.04,Certificados de Participacion Argentina,14
+e,Pagare #UMV010370062,Pagaré,,USD,0.84,238748310,,0.84,Titulos de Deuda en Dolar Estadounidense,1
+e,FCI Max Money Market - Clase B,FCI,Max Money Market,,0.6,170534507,,0.6,Certificados de Participacion Argentina,17
+e,Pagare *MAV221201481,Pagaré,,ARS,0.23,65371561,0.2,0.03,Titulos de Deuda en Peso Argentina,1
+b,Bono del Tesoro Nacional TZXO7,14.74,Soberano,,,,,,,
+b,Bono Boncer TZXD7,14.45,Soberano,,,,,,,
+b,Bono Boncer TZXS7,8.85,Soberano,,,,,,,
+b,Bono Boncer TXMJ9,8.46,Soberano,,,,,,,
+b,Pzo Fi $ Bco Bibank,6.3,Plazo fijo,,,,,,,
+b,Letra Prov Rio Negro S1 031226,4.13,Subsoberano,,,,,,,
+b,Cheque E *MAV301102935,2.2,Cheque,,,,,,,
+b,Pagare #UMV301160114,1.49,Pagaré,,,,,,,
+p,Ciclo Nova Ahorro Plus,Ciclo Nova,T+1,47.9703,0.8412,7,,,,
+p,BAVSA Global II,BAVSA,RF ARS CER,39.8701,0.6454,2,,,,
+p,MAF Ahorro Plus,Mariva,T+1,39.4203,0.76,3,,,,
+p,SBS Pesos Plus,SBS,RF ARS Lecap,39.392,0.5953,3,,,,
+p,Argenfunds Ahorro Pesos,Argenfunds,T+1,39.1188,0.6503,3,,,,
+p,Consultatio Multimercado VIII,Consultatio,T+1,38.3608,0.6155,2,,,,
+p,Consultatio Multimercado VI,Consultatio,T+1,37.9553,0.5623,2,,,,
+p,Galileo Renta,Delta,RM y Otros ARS,37.3158,0.6068,3,,,,

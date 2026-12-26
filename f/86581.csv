@@ -1,0 +1,71 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Adcap Balanceado XX,,,,,,,,
+m,gerente,Adcap Asset Management S.G.F.C.I.S.A.,,,,,,,,
+m,depositaria,Banco Comafi S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF MULT Disc,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-11,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-27,,,,,,,,
+m,pn,67334429568,,,,,,,,
+m,aum_planilla,67334429568,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-26 16:00,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/86581,,,,,,,,
+m,n_especies,17,,,,,,,,
+m,activos_pn,99.18,,,,,,,,
+m,pasivos_cnv,0.82,,,,,,,,
+m,liquidez,0,,,,,,,,
+m,top1,16.82,,,,,,,,
+m,top5,56.23,,,,,,,,
+m,top10,91.38,,,,,,,,
+m,hhi_especies,971.505,,,,,,,,
+m,n_emisores,7,,,,,,,,
+m,emisor_top,Allaria Ahorro,,,,,,,,
+m,emisor_top_pct,5.02,,,,,,,,
+m,hhi_emisores,55.0688,,,,,,,,
+m,sin_emisor_pct,86.36,,,,,,,,
+t,Pagaré,86.36,9,,,,,,,
+t,ON,7.78,5,,,,,,,
+t,FCI,5.04,3,,,,,,,
+c,ARS,53.34,,,,,,,,
+c,USD,40.8,,,,,,,,
+c,sin dato,5.04,,,,,,,,
+r,Disponibilidades,,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,53.34,,,,,,,,
+r,Titulos de Deuda en Dolar 3500 BCRA,40.8,,,,,,,,
+r,Certificados de Participacion Argentina,5.04,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,0.82,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),-0.82,,,,,,,,
+e,Pagare #UMV220170004,Pagaré,,USD,16.82,11325651053,16.75,0.07,Titulos de Deuda en Dolar 3500 BCRA,1
+e,Pagare #UMV250170067,Pagaré,,USD,12.01,8086864991,11.96,0.05,Titulos de Deuda en Dolar 3500 BCRA,1
+e,Pagare #UMV170270025,Pagaré,,USD,11.97,8059931219,11.92,0.05,Titulos de Deuda en Dolar 3500 BCRA,1
+e,Pagare #MAV200170034,Pagaré,,ARS,7.75,5218418291,7.79,-0.04,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV310170004,Pagaré,,ARS,7.68,5171284191,7.71,-0.03,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV180270018,Pagaré,,ARS,7.57,5097216318,7.61,-0.04,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV250270028,Pagaré,,ARS,7.55,5083749432,7.59,-0.04,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV190370017,Pagaré,,ARS,7.53,5070282546,7.56,-0.03,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV300370022,Pagaré,,ARS,7.48,5036615332,7.51,-0.03,Titulos de Deuda en Peso Argentina,1
+e,FCI Allaria Ahorro - Clase C,FCI,Allaria Ahorro,,5.02,3380188364,4.98,0.04,Certificados de Participacion Argentina,112
+e,ON San Miguel Serie 13 CA,ON,San Miguel,ARS,4.4,2962714901,4.36,0.04,Titulos de Deuda en Peso Argentina,19
+e,ON Rizobacter S 11 CA,ON,Rizobacter,ARS,3.24,2181635518,3.28,-0.04,Titulos de Deuda en Peso Argentina,5
+e,ON Refi Pampa S3 B,ON,Refi Pampa,ARS,0.09,60600987,0.09,0,Titulos de Deuda en Peso Argentina,11
+e,ON Agrofina Clase 11,ON,Agrofina,ARS,0.04,26933772,0.04,0,Titulos de Deuda en Peso Argentina,9
+e,ON Agrofina Clase 12,ON,Agrofina,ARS,0.01,6733443,0.01,0,Titulos de Deuda en Peso Argentina,10
+e,FCI Balanz Capital Money Market - Clase B,FCI,Balanz Capital Money Market,,0.01,6733443,,0.01,Certificados de Participacion Argentina,11
+e,FCI Gainvest Pesos - Clase B,FCI,Gainvest Pesos,,0.01,6733443,0.05,-0.04,Certificados de Participacion Argentina,43
+b,FCI SBS Ahorro Pesos Cl B,0.15,FCI,,,,,,,
+p,Consultatio Infraestructura,Consultatio,INFRA,8.0812,0.1194,2,,,,
+p,Special Situations Fund,CMF,RM y Otros ARS,7.7032,0.0716,2,,,,
+p,CMA Performance,Capital Mark..,RF USD Linked,6.5546,0.0232,2,,,,
+p,Cocos Premium Equity,Cocos,RM y Otros ARS,5.0615,0.1611,1,,,,
+p,Consultatio Estrategia V,Consultatio,RF USD Disc,5.0615,0.1611,1,,,,
+p,GMC Retorno Total VI,GMC,RF ARS Disc,5.0615,0.0753,1,,,,
+p,Adcap Financiamiento 1,Adcap,RF ARS Disc,5.0615,0.0586,1,,,,
+p,Tandem Pesos Ahorro Plus,Tandem Capi..,RF ARS Disc,5.0615,0.0347,1,,,,

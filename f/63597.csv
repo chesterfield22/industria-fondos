@@ -1,0 +1,98 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,SBS Desarrollo Infraestructura,,,,,,,,
+m,gerente,SBS Asset Management S.A.S.G.F.C.I.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,INFRA,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-11,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-27,,,,,,,,
+m,pn,44134147206,,,,,,,,
+m,aum_planilla,44134147206,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-23 20:20,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63597,,,,,,,,
+m,n_especies,43,,,,,,,,
+m,activos_pn,98.88,,,,,,,,
+m,pasivos_cnv,1.12,,,,,,,,
+m,liquidez,0.21,,,,,,,,
+m,top1,12.59,,,,,,,,
+m,top5,36.58,,,,,,,,
+m,top10,56.26,,,,,,,,
+m,hhi_especies,454.0543,,,,,,,,
+m,n_emisores,30,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,14.7,,,,,,,,
+m,hhi_emisores,656.1359,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,ON,59.56,24,,,,,,,
+t,Soberano,14.7,3,,,,,,,
+t,Fideicomiso financiero,14.11,6,,,,,,,
+t,FCI,7.53,8,,,,,,,
+t,Subsoberano,2.75,2,,,,,,,
+c,ARS,77.01,,,,,,,,
+c,sin dato,21.64,,,,,,,,
+r,Disponibilidades,0.21,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,77.03,,,,,,,,
+r,Certificados de Participacion Argentina,21.64,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,1.12,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),-1.12,,,,,,,,
+e,ON Aluar Serie 6,ON,Aluar,ARS,12.59,5556489133,12.41,0.18,Titulos de Deuda en Peso Argentina,29
+e,ON Pan American C26,ON,Pan American,ARS,6.76,2983468351,6.61,0.15,Titulos de Deuda en Peso Argentina,38
+e,Bono Boncer TZXS7,Soberano,Tesoro Nacional,ARS,6.52,2877546398,6.58,-0.06,Titulos de Deuda en Peso Argentina,163
+e,ON Cresud S30 C46,ON,Cresud,ARS,5.45,2405311023,5.42,0.03,Titulos de Deuda en Peso Argentina,7
+e,FF Udaondo Bs As Tramo I,Fideicomiso financiero,Udaondo Bs As Tramo I,,5.26,2321456143,5.42,-0.16,Certificados de Participacion Argentina,1
+e,Bono Boncer TZXS8,Soberano,Tesoro Nacional,ARS,4.5,1986036624,4.52,-0.02,Titulos de Deuda en Peso Argentina,67
+e,ON Capex C11,ON,Capex,ARS,3.98,1756539059,4.14,-0.16,Titulos de Deuda en Peso Argentina,20
+e,FF Proyecto VIDA CP,Fideicomiso financiero,Proyecto VIDA CP,,3.88,1712404912,3.77,0.11,Certificados de Participacion Argentina,9
+e,Lecap S29E7,Soberano,Tesoro Nacional,ARS,3.68,1624136617,3.69,-0.01,Titulos de Deuda en Peso Argentina,143
+e,ON Oldelval Clase 3,ON,Oldelval,ARS,3.64,1606482958,3.61,0.03,Titulos de Deuda en Peso Argentina,40
+e,FCI Pellegrini I FCIC - Clase U,FCI,Pellegrini I FCIC,,2.91,1284303684,2.95,-0.04,Certificados de Participacion Argentina,11
+e,ON Rombo Cia Fciera S66,ON,Rombo Cia Fciera,ARS,2.63,1160728072,,2.63,Titulos de Deuda en Peso Argentina,15
+e,ON Vista Gas y Oil Arg C25,ON,Vista Gas y Oil Arg,ARS,2.03,895923188,2.02,0.01,Titulos de Deuda en Peso Argentina,20
+e,ON Oiltanking S4 C2,ON,Oiltanking,ARS,2.01,887096359,2.08,-0.07,Titulos de Deuda en Peso Argentina,7
+e,ON Oiltanking S4 C1,ON,Oiltanking,ARS,2.01,887096359,2.05,-0.04,Titulos de Deuda en Peso Argentina,10
+e,ON Oldelval Clase 5,ON,Oldelval,ARS,1.99,878269529,2.13,-0.14,Titulos de Deuda en Peso Argentina,34
+e,FF Nasa Clase 4 Tramo III,Fideicomiso financiero,Nasa,,1.98,873856115,1.96,0.02,Certificados de Participacion Argentina,3
+e,ON Pluspetrol Clase 6,ON,Pluspetrol,ARS,1.95,860615871,2.01,-0.06,Titulos de Deuda en Peso Argentina,43
+e,ON Crown Point Energy C10,ON,Crown Point Energy,ARS,1.95,860615871,2.04,-0.09,Titulos de Deuda en Peso Argentina,4
+e,ON Vista Gas y Oil Arg C18,ON,Vista Gas y Oil Arg,ARS,1.84,812068309,1.83,0.01,Titulos de Deuda en Peso Argentina,40
+e,FF Nasa Clase 4 Tramo II,Fideicomiso financiero,Nasa,,1.83,807654894,1.81,0.02,Certificados de Participacion Argentina,4
+e,ON YPF Clase 31,ON,YPF,ARS,1.79,790001235,1.81,-0.02,Titulos de Deuda en Peso Argentina,46
+e,Bono Prov Cordoba Clase 6,Subsoberano,Prov. Cordoba,ARS,1.54,679665867,1.62,-0.08,Titulos de Deuda en Peso Argentina,37
+e,ON GEMSA 17,ON,GEMSA,ARS,1.5,662012208,1.51,-0.01,Titulos de Deuda en Peso Argentina,6
+e,ON Generacion Litoral C3,ON,Generacion Litoral,ARS,1.41,622291476,1.43,-0.02,Titulos de Deuda en Peso Argentina,2
+e,FCI Wise Capital Money Markets - Clase D,FCI,Wise Capital Money Markets,,1.31,578157328,0.89,0.42,Certificados de Participacion Argentina,10
+e,ON GEMSA y CTR C43,ON,GEMSA y CTR,ARS,1.23,542850011,1.21,0.02,Titulos de Deuda en Peso Argentina,50
+e,Bono Prov Cordoba Clase 4,Subsoberano,Prov. Cordoba,ARS,1.21,534023181,1.28,-0.07,Titulos de Deuda en Peso Argentina,38
+e,ON Capex C13,ON,Capex,ARS,1.12,494302449,1.2,-0.08,Titulos de Deuda en Peso Argentina,12
+e,ON YPF Luz C24,ON,YPF Luz,ARS,1.11,489889034,1.15,-0.04,Titulos de Deuda en Peso Argentina,16
+e,FF Infraestructura Elec 14,Fideicomiso financiero,Infraestructura Elec,,1.08,476648790,1.08,0,Certificados de Participacion Argentina,9
+e,FCI Adblick Granos Plus FCIC,FCI,Adblick Granos Plus FCIC,,0.9,397207325,0.9,0,Certificados de Participacion Argentina,3
+e,ON Profertil C3,ON,Profertil,ARS,0.85,375140251,0.9,-0.05,Titulos de Deuda en Peso Argentina,31
+e,ON Generacion Litoral C1,ON,Generacion Litoral,ARS,0.82,361900007,0.81,0.01,Titulos de Deuda en Peso Argentina,12
+e,FCI Terrazas del Volcan Inmobiliario FCIC,FCI,Terrazas del Volcan Inmobiliario FCIC,,0.81,357486592,0.82,-0.01,Certificados de Participacion Argentina,5
+e,FCI Schroder Liquidez - Clase B,FCI,Schroder Liquidez,,0.73,322179275,2.33,-1.6,Certificados de Participacion Argentina,47
+e,FCI Tango Money Market Dinámico - Clase A,FCI,Tango Money Market Dinámico,,0.48,211843907,0.48,0,Certificados de Participacion Argentina,7
+e,ON Capex C7,ON,Capex,ARS,0.45,198603662,0.45,0,Titulos de Deuda en Peso Argentina,20
+e,ON Oldelval Clase 2,ON,Oldelval,ARS,0.39,172123174,0.39,0,Titulos de Deuda en Peso Argentina,20
+e,FCI MEGAQM Pesos - Clase B,FCI,MEGAQM Pesos,,0.21,92681709,0.74,-0.53,Certificados de Participacion Argentina,81
+e,FCI Novus Liquidez Fondo de Dinero - Clase D,FCI,Novus Liquidez Fondo de Dinero,,0.18,79441465,0.18,0,Certificados de Participacion Argentina,1
+e,FF Nasa Clase 4,Fideicomiso financiero,Nasa,,0.08,35307318,0.08,0,Certificados de Participacion Argentina,5
+e,ON Vista Gas y Oil Arg C21,ON,Vista Gas y Oil Arg,ARS,0.06,26480488,0.06,0,Titulos de Deuda en Peso Argentina,29
+b,Letra Prov Chaco BL2D6,1.16,Subsoberano,,,,,,,
+b,Caucion Colocadora $ Merval,0.62,Caución,,,,,,,
+p,Ciclo Nova Estructurado II,Ciclo Nova,RM y Otros ARS,21.6726,0.3872,3,,,,
+p,Pellegrini Desarrollo Arg. Infraest.,Pellegrini,INFRA,20.9062,0.395,18,,,,
+p,SBS Renta Fija Total,SBS,RF MULT Corp,19.211,0.3544,6,,,,
+p,Galileo Premium,Delta,RF USD Linked,19.1688,0.3503,5,,,,
+p,Toronto Trust Infraestructura,Investis,INFRA,18.9775,0.2876,7,,,,
+p,Galileo Multimercado V,Delta,RF MULT Corp,18.8397,0.3722,6,,,,
+p,Balanz Excalibur Regisseur,Balanz,RM y Otros ARS,17.131,0.2652,6,,,,
+p,Supergestion,Santander,RM y Otros ARS,16.581,0.2613,7,,,,

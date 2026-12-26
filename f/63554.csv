@@ -1,0 +1,80 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Consultatio Estrategico,,,,,,,,
+m,gerente,Consultatio Asset Management S.G.F.C.I.S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF MULT Disc,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-11,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-27,,,,,,,,
+m,pn,26601629445,,,,,,,,
+m,aum_planilla,26601629445,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-26 16:00,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63554,,,,,,,,
+m,n_especies,24,,,,,,,,
+m,activos_pn,100.01,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.13,,,,,,,,
+m,top1,25.93,,,,,,,,
+m,top5,66,,,,,,,,
+m,top10,83.64,,,,,,,,
+m,hhi_especies,1281.5,,,,,,,,
+m,n_emisores,12,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,65.66,,,,,,,,
+m,hhi_emisores,4500.6333,,,,,,,,
+m,sin_emisor_pct,5.77,,,,,,,,
+t,Soberano,65.66,7,,,,,,,
+t,ON,19.44,8,,,,,,,
+t,Subsoberano,8.6,4,,,,,,,
+t,Pagaré,5.77,4,,,,,,,
+t,FCI,0.43,1,,,,,,,
+c,ARS,98.53,,,,,,,,
+c,USD,0.94,,,,,,,,
+c,sin dato,0.43,,,,,,,,
+r,Disponibilidades,0.13,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,98.52,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense Billete,0.93,,,,,,,,
+r,Certificados de Participacion Argentina,0.43,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.01,,,,,,,,
+e,Bono Boncer TZXD7,Soberano,Tesoro Nacional,ARS,25.93,6897802515,26.02,-0.09,Titulos de Deuda en Peso Argentina,165
+e,Bono del Tesoro Nacional TZXO7,Soberano,Tesoro Nacional,ARS,19.15,5094212039,19.24,-0.09,Titulos de Deuda en Peso Argentina,96
+e,Bono Boncer TZXS7,Soberano,Tesoro Nacional,ARS,8.56,2277099480,8.59,-0.03,Titulos de Deuda en Peso Argentina,163
+e,ON P. Aconcagua Energia C19,ON,P. Aconcagua Energia,ARS,6.83,1816891291,6.85,-0.02,Titulos de Deuda en Peso Argentina,54
+e,Bono Disc ARS Ley AR DICP,Soberano,Tesoro Nacional,ARS,5.53,1471070108,5.5,0.03,Titulos de Deuda en Peso Argentina,59
+e,ON P. Aconcagua Energia C21,ON,P. Aconcagua Energia,ARS,4.94,1314120495,4.99,-0.05,Titulos de Deuda en Peso Argentina,65
+e,Bono Prov Cordoba Clase 4,Subsoberano,Prov. Cordoba,ARS,4.34,1154510718,4.52,-0.18,Titulos de Deuda en Peso Argentina,38
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,3.53,939037519,3.48,0.05,Titulos de Deuda en Peso Argentina,255
+e,Pagare #MAV210170030,Pagaré,,ARS,2.46,654400084,2.45,0.01,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV040370015,Pagaré,,ARS,2.37,630458618,,2.37,Titulos de Deuda en Peso Argentina,1
+e,Boncer Mendoza C1,Soberano,Tesoro Nacional,ARS,2.26,601196825,2.24,0.02,Titulos de Deuda en Peso Argentina,46
+e,ON Generacion Litoral C1,ON,Generacion Litoral,ARS,2.01,534692752,1.98,0.03,Titulos de Deuda en Peso Argentina,12
+e,ON Pampa Energia C23 (RegS),ON,Pampa Energia,ARS,1.64,436266723,1.64,0,Titulos de Deuda en Peso Argentina,35
+e,ON Telecom C24,ON,Telecom,ARS,1.6,425626071,1.57,0.03,Titulos de Deuda en Peso Argentina,32
+e,Bono Prov Cordoba Clase 6,Subsoberano,Prov. Cordoba,ARS,1.56,414985419,1.62,-0.06,Titulos de Deuda en Peso Argentina,37
+e,Bono Prov San Juan SJO35,Subsoberano,Prov. San Juan,ARS,1.5,399024442,1.46,0.04,Titulos de Deuda en Peso Argentina,35
+e,ON Bco Ciudad C23,ON,Banco Ciudad,ARS,1.27,337840694,1.28,-0.01,Titulos de Deuda en Peso Argentina,16
+e,Bono Prov Mendoza TAMAR C2,Subsoberano,Prov. Mendoza TAMAR,ARS,1.2,319219553,1.2,0,Titulos de Deuda en Peso Argentina,25
+e,ON Banco de Galicia 32 BYY1O,ON,Banco de Galicia,ARS,1.13,300598413,1.21,-0.08,Titulos de Deuda en Peso Argentina,44
+e,Bonos Rep Argentina 2030,Soberano,Tesoro Nacional,ARS,0.7,186211406,0.68,0.02,Titulos de Deuda en Peso Argentina,70
+e,Pagare #UMV181260001,Pagaré,,USD,0.55,146308962,0.54,0.01,Titulos de Deuda en Dolar Estadounidense Billete,1
+e,FCI Argenfunds Liquidez - Clase B,FCI,Argenfunds Liquidez,,0.43,114387007,0.02,0.41,Certificados de Participacion Argentina,51
+e,Pagare #UMV250670001,Pagaré,,USD,0.39,103746355,0.38,0.01,Titulos de Deuda en Dolar Estadounidense Billete,1
+e,ON Red Surcos S11,ON,Red Surcos,ARS,0.02,5320326,0.02,0,Titulos de Deuda en Peso Argentina,6
+b,Pagare #MAV011260016,2.36,Pagaré,,,,,,,
+p,Consultatio Deuda Argentina,Consultatio,RF ARS CER,63.0086,0.8626,8,,,,
+p,Consultatio Tactico,Consultatio,RF MULT Disc,62.6105,0.8762,5,,,,
+p,Consultatio Global,Consultatio,RF MULT Disc,61.1668,0.8933,6,,,,
+p,Consultatio One Ahorro,Consultatio,RF ARS CER,57.386,0.7816,6,,,,
+p,Consultatio Renta Dolares,Consultatio,RM y Otros ARS,56.174,0.8153,11,,,,
+p,Superfondo Renta $,Santander,RF ARS Disc,53.8324,0.8246,4,,,,
+p,Fima Renta Pesos,Galicia,RF ARS CER,53.6937,0.8095,3,,,,
+p,Fima Renta Plus,Galicia,RF ARS CER,53.6937,0.7355,3,,,,

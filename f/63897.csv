@@ -1,0 +1,83 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Galileo Income,,,,,,,,
+m,gerente,Delta Asset Management S.A.,,,,,,,,
+m,depositaria,Banco Comafi S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF USD GL Ex ARG,,,,,,,,
+m,moneda_fondo,Dolar Estadounidense,,,,,,,,
+m,region,Global,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-11,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-27,,,,,,,,
+m,pn,66830483,,,,,,,,
+m,aum_planilla,66830483,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-23 21:24,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63897,,,,,,,,
+m,n_especies,27,,,,,,,,
+m,activos_pn,100.37,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,3.93,,,,,,,,
+m,top1,6.63,,,,,,,,
+m,top5,30.09,,,,,,,,
+m,top10,51.95,,,,,,,,
+m,hhi_especies,413.0624,,,,,,,,
+m,n_emisores,20,,,,,,,,
+m,emisor_top,Tesoro EE.UU.,,,,,,,,
+m,emisor_top_pct,24.91,,,,,,,,
+m,hhi_emisores,1017.035,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano exterior,45.11,10,,,,,,,
+t,Corporativo exterior,43.68,14,,,,,,,
+t,Acción,3.94,1,,,,,,,
+t,FCI,3.63,2,,,,,,,
+c,sin dato,92.88,,,,,,,,
+c,USD,3.48,,,,,,,,
+r,Disponibilidades,3.93,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense Cable,88.77,,,,,,,,
+r,Participaciones Accionarias Chile,3.94,,,,,,,,
+r,Certificados de Participacion Argentina,3.48,,,,,,,,
+r,Certificados de Participacion Irlanda,0.15,,,,,,,,
+r,Otros Activos,0.1,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.37,,,,,,,,
+e,US Treasury Bill 150928,Soberano exterior,Tesoro EE.UU.,,6.63,4430861,6.63,0,Titulos de Deuda en Dolar Estadounidense Cable,1
+e,US Treasury Bill 150529,Soberano exterior,Tesoro EE.UU.,,6.62,4424178,6.62,0,Titulos de Deuda en Dolar Estadounidense Cable,1
+e,US Treasury Note 151029,Soberano exterior,Tesoro EE.UU.,,6.43,4297200,6.43,0,Titulos de Deuda en Dolar Estadounidense Cable,2
+e,US Treasury Bill 151127,Soberano exterior,Tesoro EE.UU.,,5.23,3495234,5.22,0.01,Titulos de Deuda en Dolar Estadounidense Cable,2
+e,BC Bco Credito e Inv 2027,Corporativo exterior,Banco Credito e Inv,,5.18,3461819,5.18,0,Titulos de Deuda en Dolar Estadounidense Cable,18
+e,BC Bradesco 2027,Corporativo exterior,Bradesco,,4.97,3321475,4.97,0,Titulos de Deuda en Dolar Estadounidense Cable,9
+e,BR Rep Brasil 28,Soberano exterior,Brasil (soberano),,4.91,3281377,4.92,-0.01,Titulos de Deuda en Dolar Estadounidense Cable,11
+e,BC Enel Chile 160628,Corporativo exterior,Enel Chile,,4.07,2720001,4.17,-0.1,Titulos de Deuda en Dolar Estadounidense Cable,11
+e,BC Corporacion Nacional del Cobre 3.625% 010827,Corporativo exterior,Corporacion Nacional del Cobre,,3.97,2653170,,3.97,Titulos de Deuda en Dolar Estadounidense Cable,26
+e,Banco de Chile,Acción,Banco de Chile,,3.94,2633121,3.99,-0.05,Participaciones Accionarias Chile,11
+e,CL Rep Chile 2027,Soberano exterior,Chile (soberano),,3.76,2512826,3.76,0,Titulos de Deuda en Dolar Estadounidense Cable,23
+e,BC Inversiones CMPC 2027,Corporativo exterior,Inversiones CMPC,,3.76,2512826,3.76,0,Titulos de Deuda en Dolar Estadounidense Cable,8
+e,CL Rep Chile 2031,Soberano exterior,Chile (soberano),,3.59,2399214,,3.59,Titulos de Deuda en Dolar Estadounidense Cable,2
+e,Chile 4.85%,Soberano exterior,Chile (soberano),,3.54,2365799,3.55,-0.01,Titulos de Deuda en Dolar Estadounidense Cable,14
+e,FCI Megaqm Liquidez Dólar - Clase B,FCI,Megaqm Liquidez Dólar,USD,3.48,2325701,3.48,0,Certificados de Participacion Argentina,24
+e,BC Itau Unibanco 270230,Corporativo exterior,Itau Unibanco,,3.06,2045013,3.04,0.02,Titulos de Deuda en Dolar Estadounidense Cable,6
+e,BC BTG 080429,Corporativo exterior,BTG,,3.01,2011598,3,0.01,Titulos de Deuda en Dolar Estadounidense Cable,13
+e,BR Brasil 300529,Soberano exterior,Brasil (soberano),,2.92,1951450,2.93,-0.01,Titulos de Deuda en Dolar Estadounidense Cable,4
+e,BC Banco Santander Chile 201130,Corporativo exterior,Banco Santander Chile,,2.87,1918035,2.87,0,Titulos de Deuda en Dolar Estadounidense Cable,7
+e,BC Colbun 30,Corporativo exterior,Colbun,,2.79,1864570,2.79,0,Titulos de Deuda en Dolar Estadounidense Cable,6
+e,BC Mercado Libre 2031,Corporativo exterior,Mercado Libre,,2.7,1804423,2.7,0,Titulos de Deuda en Dolar Estadounidense Cable,7
+e,BC Cencosud 5.95%,Corporativo exterior,Cencosud,,2.61,1744276,2.6,0.01,Titulos de Deuda en Dolar Estadounidense Cable,16
+e,BC Banco BTG Pactual 270131,Corporativo exterior,Banco BTG Pactual,,2.19,1463588,2.21,-0.02,Titulos de Deuda en Dolar Estadounidense Cable,4
+e,CL Rep Chile 28,Soberano exterior,Chile (soberano),,1.48,989091.148,1.48,0,Titulos de Deuda en Dolar Estadounidense Cable,18
+e,BC Sociedad Quimica y Min 2029,Corporativo exterior,Sociedad Quimica y Min,,1.45,969042.0031,1.44,0.01,Titulos de Deuda en Dolar Estadounidense Cable,4
+e,BC Codelco 2030,Corporativo exterior,Codelco,,1.05,701720.0712,1.75,-0.7,Titulos de Deuda en Dolar Estadounidense Cable,5
+e,FCI Deutsche Managed Dol,FCI,Deutsche Managed Dol,,0.15,100245.7245,0.15,0,Certificados de Participacion Irlanda,1
+b,Bono Corporativo 3.625% 010827,3.96,Otro título de deuda,,,,,,,
+b,BC Brasil 110630,2.97,Soberano exterior,,,,,,,
+p,Consultatio Income Fund,Consultatio,RF USD GL Ex ARG,34.9987,0.4526,11,,,,
+p,Lombard Renta Fija en Dolares,Patagonia,RF USD GL Ex ARG,34.313,0.5092,9,,,,
+p,MEGAQM Renta Fija LATAM,MegaQM,RF USD GL Ex ARG,33.1927,0.386,12,,,,
+p,Compass Renta Fija,Investis,RF USD GL Ex ARG,31.2803,0.2681,11,,,,
+p,Alpha Renta Fija Global,ICBC,RF USD GL Ex ARG,30.6637,0.4105,12,,,,
+p,Schroder Income,Schroder,RF USD GL Ex ARG,27.9739,0.3612,10,,,,
+p,Toronto Trust Liquidez Dólar,Investis,RF USD GL Ex ARG,27.7436,0.3944,7,,,,
+p,Max Renta Fija Latam,Max Capital,RF USD GL Ex ARG,27.719,0.3426,8,,,,

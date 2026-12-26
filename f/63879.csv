@@ -1,0 +1,73 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Argenfunds Renta Crecimiento,,,,,,,,
+m,gerente,Argenfunds S.A.,,,,,,,,
+m,depositaria,Banco Macro S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF USD Disc,,,,,,,,
+m,moneda_fondo,Dolar Estadounidense,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-11,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-27,,,,,,,,
+m,pn,7186724,,,,,,,,
+m,aum_planilla,7186724,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-26 14:59,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63879,,,,,,,,
+m,n_especies,20,,,,,,,,
+m,activos_pn,100.05,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,11.83,,,,,,,,
+m,top1,19.1,,,,,,,,
+m,top5,56.78,,,,,,,,
+m,top10,81.48,,,,,,,,
+m,hhi_especies,910.1476,,,,,,,,
+m,n_emisores,14,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,19.11,,,,,,,,
+m,hhi_emisores,1050.6714,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,ON,57.08,15,,,,,,,
+t,Soberano,19.11,2,,,,,,,
+t,Caución,11.83,1,,,,,,,
+t,BCRA,7.27,1,,,,,,,
+t,FCI,4.77,1,,,,,,,
+c,USD,100.06,,,,,,,,
+r,Disponibilidades,,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,83.45,,,,,,,,
+r,Operaciones a Plazo en Dolar Estadounidense,11.83,,,,,,,,
+r,Certificados de Participacion Argentina,4.77,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.05,,,,,,,,
+e,Bono del Tesoro Nacional AO27,Soberano,Tesoro Nacional,USD,19.1,1372664,19.08,0.02,Titulos de Deuda en Dolar Estadounidense,92
+e,Caucion Colocadora U$S BYMA,Caución,Caución BYMA,USD,11.83,850189.4859,,11.83,Operaciones a Plazo en Dolar Estadounidense,26
+e,ON YPF Clase 38,ON,YPF,USD,11.53,828629.3129,17.03,-5.5,Titulos de Deuda en Dolar Estadounidense,27
+e,Bono Bopreal 2027 Serie 1 Clase B BPOB7,BCRA,BCRA,USD,7.27,522474.8573,10.41,-3.14,Titulos de Deuda en Dolar Estadounidense,13
+e,ON Supervielle Clase X,ON,Supervielle,USD,7.05,506664.0639,,7.05,Titulos de Deuda en Dolar Estadounidense,21
+e,ON Arcor Clase 26,ON,Arcor,USD,5.7,409643.2857,8.2,-2.5,Titulos de Deuda en Dolar Estadounidense,16
+e,ON Banco de Galicia 33 BYZ1O,ON,Banco de Galicia,USD,5.64,405331.2511,8.1,-2.46,Titulos de Deuda en Dolar Estadounidense,18
+e,FCI IEB Corto Plazo Dólar - Clase B,FCI,IEB Corto Plazo Dólar,USD,4.77,342806.7496,5.97,-1.2,Certificados de Participacion Argentina,12
+e,ON Telecom C25,ON,Telecom,USD,4.34,311903.8351,6.24,-1.9,Titulos de Deuda en Dolar Estadounidense,13
+e,ON YPF Clase 41,ON,YPF,USD,4.25,305435.7832,,4.25,Titulos de Deuda en Dolar Estadounidense,9
+e,ON Tecpetrol C11,ON,Tecpetrol,USD,4.18,300405.0762,6.04,-1.86,Titulos de Deuda en Dolar Estadounidense,23
+e,ON Banco Hipotecario C16,ON,Banco Hipotecario,USD,2.79,200509.6082,4.01,-1.22,Titulos de Deuda en Dolar Estadounidense,19
+e,ON Pan American C42,ON,Pan American,USD,2.57,184698.8148,3.69,-1.12,Titulos de Deuda en Dolar Estadounidense,14
+e,ON Pan American C34,ON,Pan American,USD,2.13,153077.2278,3.06,-0.93,Titulos de Deuda en Dolar Estadounidense,9
+e,ON Banco Hipotecario C14,ON,Banco Hipotecario,USD,1.42,102051.4852,2.05,-0.63,Titulos de Deuda en Dolar Estadounidense,19
+e,ON YPF Energia Electrica C21,ON,YPF Energia Electrica,USD,1.42,102051.4852,2.04,-0.62,Titulos de Deuda en Dolar Estadounidense,17
+e,ON BBVA Frances Cl 49,ON,BBVA Frances,USD,1.41,101332.8128,2.03,-0.62,Titulos de Deuda en Dolar Estadounidense,8
+e,ON Supervielle Clase V,ON,Supervielle,USD,1.4,100614.1403,2.02,-0.62,Titulos de Deuda en Dolar Estadounidense,11
+e,ON BBVA Frances Cl 40,ON,BBVA Frances,USD,1.25,89834.0539,,1.25,Titulos de Deuda en Dolar Estadounidense,21
+e,Bonos Rep Argentina GD30,Soberano,Tesoro Nacional,USD,0.01,718.6724,0.02,-0.01,Titulos de Deuda en Dolar Estadounidense,37
+p,MEGAQM Renta Dólares,MegaQM,RF USD CP,45.7704,0.7054,6,,,,
+p,Pionero Dólar Gestión,Macro,RF USD Disc,35.1551,0.652,5,,,,
+p,Wise Capital Global Markets,Wise,RF USD GL Inc ARG,26.1343,0.5208,2,,,,
+p,Allaria Dólar Performance II,Allaria,RF USD Disc,24.9102,0.3574,2,,,,
+p,1822 Raices Renta en Dolares,Provinfondos,RF USD corp loc,23.638,0.4196,4,,,,
+p,Schroder Retorno Total Cuatro,Schroder,RF USD CP,22.9535,0.225,5,,,,
+p,MAF Renta Argentina,Mariva,RF USD Linked,22.9376,0.296,2,,,,
+p,Toronto Trust Ahorro Dólar,Investis,RF USD CP,21.9112,0.3747,3,,,,

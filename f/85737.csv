@@ -1,0 +1,74 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Argenfunds Gestión Pesos,,,,,,,,
+m,gerente,Argenfunds S.A.,,,,,,,,
+m,depositaria,Banco Macro S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF ARS Disc,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-11,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-27,,,,,,,,
+m,pn,60563793957,,,,,,,,
+m,aum_planilla,60563793957,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-23 20:50,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/85737,,,,,,,,
+m,n_especies,19,,,,,,,,
+m,activos_pn,100.1,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,2.69,,,,,,,,
+m,top1,20.21,,,,,,,,
+m,top5,67.48,,,,,,,,
+m,top10,89.54,,,,,,,,
+m,hhi_especies,1208.5223,,,,,,,,
+m,n_emisores,7,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,66.06,,,,,,,,
+m,hhi_emisores,4728.9655,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,66.06,13,,,,,,,
+t,Subsoberano,16.86,1,,,,,,,
+t,ON,9.44,3,,,,,,,
+t,FCI,5.02,1,,,,,,,
+t,Caución,2.69,1,,,,,,,
+c,ARS,95.05,,,,,,,,
+c,sin dato,5.02,,,,,,,,
+r,Disponibilidades,,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,92.39,,,,,,,,
+r,Operaciones a Plazo en Peso Argentina,2.69,,,,,,,,
+r,Certificados de Participacion Argentina,5.02,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.1,,,,,,,,
+e,Bono Par ARS Ley AR PARP,Soberano,Tesoro Nacional,ARS,20.21,12239942759,21.97,-1.76,Titulos de Deuda en Peso Argentina,18
+e,Bono Boncer 2028 TZXM8,Soberano,Tesoro Nacional,ARS,17.8,10780355324,19.49,-1.69,Titulos de Deuda en Peso Argentina,73
+e,Letra Prov Bs As PBA28,Subsoberano,Prov. Buenos Aires,ARS,16.86,10211055661,18.59,-1.73,Titulos de Deuda en Peso Argentina,29
+e,ON Arcor C3,ON,Arcor,ARS,6.64,4021435919,,6.64,Titulos de Deuda en Peso Argentina,34
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,5.97,3615658499,6.43,-0.46,Titulos de Deuda en Peso Argentina,255
+e,Boncer Mendoza C1,Soberano,Tesoro Nacional,ARS,5.07,3070584354,5.48,-0.41,Titulos de Deuda en Peso Argentina,46
+e,FCI Max Money Market - Clase B,FCI,Max Money Market,,5.02,3040302457,,5.02,Certificados de Participacion Argentina,17
+e,Bono Boncer 2027 TZXM7,Soberano,Tesoro Nacional,ARS,4.96,3003964180,5.41,-0.45,Titulos de Deuda en Peso Argentina,176
+e,Bono del Tesoro 2.5% 2031,Soberano,Tesoro Nacional,ARS,4.32,2616355899,4.65,-0.33,Titulos de Deuda en Peso Argentina,21
+e,Caucion Colocadora $ BYMA,Caución,Caución BYMA,ARS,2.69,1629166057,1.57,1.12,Operaciones a Plazo en Peso Argentina,64
+e,Bonos Rep Argentina AE38,Soberano,Tesoro Nacional,ARS,2.58,1562545884,2.82,-0.24,Titulos de Deuda en Peso Argentina,64
+e,ON Banco Nacion Argentina Clase 1,ON,Banco Nacion Argentina,ARS,1.81,1096204671,1.98,-0.17,Titulos de Deuda en Peso Argentina,58
+e,Bono Disc ARS Ley AR DICP,Soberano,Tesoro Nacional,ARS,1.62,981133462,1.75,-0.13,Titulos de Deuda en Peso Argentina,59
+e,Bono del Tesoro Nacional TML27,Soberano,Tesoro Nacional,ARS,1.62,981133462,1.76,-0.14,Titulos de Deuda en Peso Argentina,124
+e,Letra Tesoro Nac D31M7,Soberano,Tesoro Nacional,ARS,1.06,641976216,1.15,-0.09,Titulos de Deuda en Peso Argentina,33
+e,ON Banco Prov Clase 6,ON,Banco Provincia,ARS,0.99,599581560,1.15,-0.16,Titulos de Deuda en Peso Argentina,40
+e,Bono Boncer TX28,Soberano,Tesoro Nacional,ARS,0.74,448172075,0.82,-0.08,Titulos de Deuda en Peso Argentina,38
+e,Bono del Tesoro Nacional TMG27,Soberano,Tesoro Nacional,ARS,0.1,60563794,0.11,-0.01,Titulos de Deuda en Peso Argentina,61
+e,Bono Dual TTD26,Soberano,Tesoro Nacional,ARS,0.01,6056379,0.01,0,Titulos de Deuda en Peso Argentina,90
+b,FCI 1822 Raices Ahorro Pesos,4.98,FCI,,,,,,,
+p,Argenfunds Renta Argentina,Argenfunds,RF MULT Disc,47.7903,0.6677,10,,,,
+p,Argenfunds Renta Dinamica,Argenfunds,RF MULT Disc,29.249,0.3089,11,,,,
+p,1810 Renta Mixta,Proahorro,RM y Otros ARS,27.1149,0.3926,5,,,,
+p,Argenfunds Renta Fija II,Argenfunds,RF MULT Disc,26.9753,0.4461,11,,,,
+p,Chaco Fondos Renta Fija I,Chaco,RF ARS Disc,23.7534,0.3314,2,,,,
+p,Delta Gestion V,Delta,RM y Otros ARS,23.4323,0.194,5,,,,
+p,Pellegrini Retorno Total,Pellegrini,RF MULT Disc,22.4846,0.2554,2,,,,
+p,Argenfunds Inversión Pesos,Argenfunds,RF ARS Disc,20.2819,0.2287,9,,,,

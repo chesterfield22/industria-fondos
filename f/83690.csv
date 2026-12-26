@@ -1,0 +1,111 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Stonex Balanceado III,,,,,,,,
+m,gerente,StoneX Asset Management S.A.,,,,,,,,
+m,depositaria,Banco Comafi S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,RM y Otros ARS,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-11,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-27,,,,,,,,
+m,pn,16933625997,,,,,,,,
+m,aum_planilla,16933625997,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-26 16:00,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/83690,,,,,,,,
+m,n_especies,44,,,,,,,,
+m,activos_pn,100.1,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,20.07,,,,,,,,
+m,top1,18.01,,,,,,,,
+m,top5,55.78,,,,,,,,
+m,top10,71.9,,,,,,,,
+m,hhi_especies,827.5648,,,,,,,,
+m,n_emisores,29,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,36.15,,,,,,,,
+m,hhi_emisores,1541.1152,,,,,,,,
+m,sin_emisor_pct,29.54,,,,,,,,
+t,Soberano,36.15,13,,,,,,,
+t,Pagaré,18.01,1,,,,,,,
+t,Caución,14.94,1,,,,,,,
+t,Cheque,11.53,1,,,,,,,
+t,Cedear,6.17,12,,,,,,,
+t,ETF,3.84,4,,,,,,,
+t,Acción,2.64,6,,,,,,,
+t,ON,0.85,2,,,,,,,
+t,Fideicomiso financiero,0.7,2,,,,,,,
+t,FCI,0.13,2,,,,,,,
+c,ARS,89.04,,,,,,,,
+c,sin dato,5.1,,,,,,,,
+c,USD,0.82,,,,,,,,
+r,Disponibilidades,5.13,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,65.73,,,,,,,,
+r,Operaciones a Plazo en Peso Argentina,14.94,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,0.82,,,,,,,,
+r,Participaciones Accionarias Argentina,12.22,,,,,,,,
+r,Participaciones Accionarias Brasil,0.43,,,,,,,,
+r,Certificados de Participacion Argentina,0.83,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.1,,,,,,,,
+e,Pagare #MAV050270030,Pagaré,,ARS,18.01,3049746042,,18.01,Titulos de Deuda en Peso Argentina,1
+e,Caucion Colocadora $ BYMA,Caución,Caución BYMA,ARS,14.94,2529883724,,14.94,Operaciones a Plazo en Peso Argentina,64
+e,Cheque E *MAV110101336,Cheque,,ARS,11.53,1952447078,11.44,0.09,Titulos de Deuda en Peso Argentina,1
+e,Bono Boncer TZXS7,Soberano,Tesoro Nacional,ARS,6.84,1158260018,3.91,2.93,Titulos de Deuda en Peso Argentina,163
+e,Bono del Tesoro Nacional TZXO7,Soberano,Tesoro Nacional,ARS,4.46,755239719,4.47,-0.01,Titulos de Deuda en Peso Argentina,96
+e,Bono Boncer 2027 TZXM7,Soberano,Tesoro Nacional,ARS,4.36,738306093,4.35,0.01,Titulos de Deuda en Peso Argentina,176
+e,Bono del Tesoro Nacional AO28,Soberano,Tesoro Nacional,ARS,4.05,685811853,3.94,0.11,Titulos de Deuda en Peso Argentina,71
+e,Bono del Tesoro Nacional TMG27,Soberano,Tesoro Nacional,ARS,2.97,502928692,,2.97,Titulos de Deuda en Peso Argentina,61
+e,Bono Capitalizable T30J7,Soberano,Tesoro Nacional,ARS,2.82,477528253,2.79,0.03,Titulos de Deuda en Peso Argentina,17
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,1.92,325125619,1.88,0.04,Titulos de Deuda en Peso Argentina,255
+e,Bono Dual TXMJ8,Soberano,Tesoro Nacional,ARS,1.86,314965444,1.85,0.01,Titulos de Deuda en Peso Argentina,44
+e,Bonos Rep Argentina GD41,Soberano,Tesoro Nacional,ARS,1.78,301418543,1.77,0.01,Titulos de Deuda en Peso Argentina,33
+e,Bono Disc ARS Ley AR DICP,Soberano,Tesoro Nacional,ARS,1.77,299725180,1.74,0.03,Titulos de Deuda en Peso Argentina,59
+e,Cedear Global X Uranium ETF,ETF,Cedear Global X Uranium ETF,,1.63,276018104,1.67,-0.04,Participaciones Accionarias Argentina,2
+e,Bonos Rep Argentina GD35,Soberano,Tesoro Nacional,ARS,1.37,231990676,1.36,0.01,Titulos de Deuda en Peso Argentina,51
+e,Bonos Rep Argentina GD38,Soberano,Tesoro Nacional,ARS,1.13,191349974,1.13,0,Titulos de Deuda en Peso Argentina,34
+e,Pampa Energia S.A.,Acción,Pampa Energia,ARS,1.02,172722985,1.03,-0.01,Participaciones Accionarias Argentina,125
+e,YPF S.A.,Acción,YPF,ARS,0.98,165949535,0.99,-0.01,Participaciones Accionarias Argentina,126
+e,Cedear Shares MSCI Brazil ETF,ETF,Cedear Shares MSCI Brazil ETF,,0.91,154095997,1,-0.09,Participaciones Accionarias Argentina,21
+e,Cedear Mercado Libre,Cedear,Mercado Libre,ARS,0.9,152402634,0.94,-0.04,Participaciones Accionarias Argentina,43
+e,Bono Bonar 2029 AO29,Soberano,Tesoro Nacional,USD,0.82,138855733,0.77,0.05,Titulos de Deuda en Dolar Estadounidense,36
+e,Cedear Barrick Gold,Cedear,Barrick Gold,ARS,0.8,135469008,0.83,-0.03,Participaciones Accionarias Argentina,3
+e,Cedear Spdr SyP 500 ETF,ETF,Cedear Spdr SyP 500 ETF,,0.76,128695558,0.78,-0.02,Participaciones Accionarias Argentina,13
+e,Cedear Vista Oil Gas,Cedear,Vista Oil Gas,ARS,0.63,106681844,0.7,-0.07,Participaciones Accionarias Argentina,48
+e,Cedear Eli Lilly,Cedear,Eli Lilly,ARS,0.6,101601756,0.61,-0.01,Participaciones Accionarias Argentina,1
+e,ON Aluar Serie 7,ON,Aluar,ARS,0.55,93134943,0.55,0,Titulos de Deuda en Peso Argentina,14
+e,Cedear ADR Itau Unibanco Holding,Cedear,ADR Itau Unibanco Holding,ARS,0.55,93134943,0.62,-0.07,Participaciones Accionarias Argentina,6
+e,FF Comafi Leasing 17 Cl A,Fideicomiso financiero,Comafi Leasing,,0.55,93134943,0.54,0.01,Certificados de Participacion Argentina,16
+e,Cedear SPDR Dow Jones Industrial,ETF,Cedear SPDR Dow Jones Industrial,,0.54,91441580,0.56,-0.02,Participaciones Accionarias Argentina,4
+e,Cedear Banco Bradesco,Cedear,Banco Bradesco,ARS,0.51,86361493,0.61,-0.1,Participaciones Accionarias Argentina,10
+e,Cedear Google,Cedear,Google,ARS,0.49,82974767,0.51,-0.02,Participaciones Accionarias Argentina,31
+e,Petroleo Brasileiro S.A.,Acción,Petroleo Brasileiro,,0.43,72814592,0.48,-0.05,Participaciones Accionarias Brasil,5
+e,Cedear JP Morgan,Cedear,JP Morgan,ARS,0.43,72814592,0.46,-0.03,Participaciones Accionarias Argentina,9
+e,Cedear Cameco,Cedear,Cameco,ARS,0.41,69427867,0.42,-0.01,Participaciones Accionarias Argentina,1
+e,Cedear Amazon,Cedear,Amazon,ARS,0.38,64347779,0.39,-0.01,Participaciones Accionarias Argentina,16
+e,Cedear The Coca Cola,Cedear,The Coca Cola,ARS,0.33,55880966,0.34,-0.01,Participaciones Accionarias Argentina,11
+e,ON Club Atletico River Plate S1,ON,Club Atletico River Plate,ARS,0.3,50800878,0.3,0,Titulos de Deuda en Peso Argentina,18
+e,FF Comafi Leasing 18 Cl A,Fideicomiso financiero,Comafi Leasing,,0.15,25400439,0.15,0,Certificados de Participacion Argentina,14
+e,Cedear Microsoft,Cedear,Microsoft,ARS,0.14,23707076,0.16,-0.02,Participaciones Accionarias Argentina,11
+e,Bolsas y Mercados Argentinos S.A.,Acción,Bolsas y Mercados Argentinos,ARS,0.11,18626989,0.09,0.02,Participaciones Accionarias Argentina,74
+e,FCI Adcap Ahorro Pesos - Clase I,FCI,Adcap Ahorro Pesos,,0.1,16933626,0.1,0,Certificados de Participacion Argentina,60
+e,Central Puerto S.A.,Acción,Central Puerto,ARS,0.09,15240263,0.09,0,Participaciones Accionarias Argentina,100
+e,FCI Allaria Ahorro - Clase C,FCI,Allaria Ahorro,,0.03,5080088,0.03,0,Certificados de Participacion Argentina,112
+e,Ternium Argentina S.A.,Acción,Ternium Argentina,ARS,0.01,1693363,0.01,0,Participaciones Accionarias Argentina,84
+b,Pagare #MAV221260056,17.91,Pagaré,,,,,,,
+b,Cheque E *MAV301103285,11.57,Cheque,,,,,,,
+b,Pagare #MAV101260102,5.87,Pagaré,,,,,,,
+b,Cheque E *MAV091202276,3.43,Cheque,,,,,,,
+p,SBS Patrimonio,SBS,RM y Otros ARS,22.1896,0.3104,8,,,,
+p,Pellegrini Renta Fija III,Pellegrini,T+1,21.5477,0.2477,7,,,,
+p,Toronto Trust Estrategico,Investis,RF ARS Disc,21.2089,0.2718,5,,,,
+p,SBS Desarrollo Infraestructura II,SBS,INFRA,20.5034,0.1909,6,,,,
+p,Puente Retorno Pesos,Puente,RF ARS Disc,20.377,0.3138,5,,,,
+p,Adcap Cobertura,Adcap,RF ARS CER,20.2282,0.1941,5,,,,
+p,Supergestion,Santander,RM y Otros ARS,19.8413,0.2443,18,,,,
+p,Stonex Crecimiento II,StoneX,RM y Otros ARS,19.502,0.2267,7,,,,

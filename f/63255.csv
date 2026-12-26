@@ -1,0 +1,79 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Fima PB Acciones,,,,,,,,
+m,gerente,Galicia Asset Management S.A.U.,,,,,,,,
+m,depositaria,Banco de Galicia y Buenos Aires S.A.,,,,,,,,
+m,clasificacion,Renta Variable,,,,,,,,
+m,subtipo,RV ARG Merval,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-11,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-27,,,,,,,,
+m,pn,44858809527,,,,,,,,
+m,aum_planilla,44858809527,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-23 20:20,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63255,,,,,,,,
+m,n_especies,27,,,,,,,,
+m,activos_pn,99.97,,,,,,,,
+m,pasivos_cnv,0.03,,,,,,,,
+m,liquidez,0.06,,,,,,,,
+m,top1,15.21,,,,,,,,
+m,top5,63.95,,,,,,,,
+m,top10,87.82,,,,,,,,
+m,hhi_especies,992.6361,,,,,,,,
+m,n_emisores,27,,,,,,,,
+m,emisor_top,Grupo Financiero Galicia,,,,,,,,
+m,emisor_top_pct,15.21,,,,,,,,
+m,hhi_emisores,992.6361,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Acción,93.36,21,,,,,,,
+t,Cedear,5.86,5,,,,,,,
+t,FCI,0.69,1,,,,,,,
+c,ARS,99.22,,,,,,,,
+c,sin dato,0.69,,,,,,,,
+r,Disponibilidades,0.06,,,,,,,,
+r,Participaciones Accionarias Argentina,99.22,,,,,,,,
+r,Certificados de Participacion Argentina,0.69,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,0.03,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),-0.03,,,,,,,,
+e,Grupo Financiero Galicia S.A.,Acción,Grupo Financiero Galicia,ARS,15.21,6823024929,14.99,0.22,Participaciones Accionarias Argentina,121
+e,Pampa Energia S.A.,Acción,Pampa Energia,ARS,14.54,6522470905,15.25,-0.71,Participaciones Accionarias Argentina,125
+e,YPF S.A.,Acción,YPF,ARS,14.21,6374436834,14.95,-0.74,Participaciones Accionarias Argentina,126
+e,Banco Macro S.A.,Acción,Banco Macro,ARS,12.2,5472774762,11.72,0.48,Participaciones Accionarias Argentina,90
+e,Transportadora Gas del Sur S.A.,Acción,Transportadora Gas del Sur,ARS,7.79,3494501262,7.7,0.09,Participaciones Accionarias Argentina,106
+e,Central Puerto S.A.,Acción,Central Puerto,ARS,6.86,3077314334,6.95,-0.09,Participaciones Accionarias Argentina,100
+e,Bolsas y Mercados Argentinos S.A.,Acción,Bolsas y Mercados Argentinos,ARS,4.94,2216025191,4.65,0.29,Participaciones Accionarias Argentina,74
+e,BBVA Argentina S.A.,Acción,BBVA Argentina,ARS,4.66,2090420524,4.82,-0.16,Participaciones Accionarias Argentina,85
+e,Ternium Argentina S.A.,Acción,Ternium Argentina,ARS,4.6,2063505238,4.54,0.06,Participaciones Accionarias Argentina,84
+e,Cedear Petrobras,Cedear,Petrobras,ARS,2.81,1260532548,1.7,1.11,Participaciones Accionarias Argentina,10
+e,Transener S.A.,Acción,Transener,ARS,2.27,1018294976,2.23,0.04,Participaciones Accionarias Argentina,74
+e,Grupo Supervielle S.A.,Acción,Grupo Supervielle,ARS,2.26,1013809095,2.27,-0.01,Participaciones Accionarias Argentina,60
+e,Cedear Lithium Americas (Argentina) Corp,Cedear,Lithium Americas (Argentina) Corp,ARS,1.27,569706881,2.29,-1.02,Participaciones Accionarias Argentina,1
+e,Cedear Vista Oil Gas,Cedear,Vista Oil Gas,ARS,1.13,506904548,1.25,-0.12,Participaciones Accionarias Argentina,48
+e,Transportadora de Gas del Norte S.A.,Acción,Transportadora de Gas del Norte,ARS,0.82,367842238,0.8,0.02,Participaciones Accionarias Argentina,77
+e,Distribuidora de Gas del Centro S.A.,Acción,Distribuidora de Gas del Centro,ARS,0.73,327469310,0.62,0.11,Participaciones Accionarias Argentina,75
+e,Cresud S.A.,Acción,Cresud,ARS,0.72,322983429,0.76,-0.04,Participaciones Accionarias Argentina,41
+e,FCI Pionero Pesos - Clase A,FCI,Pionero Pesos,,0.69,309525786,0.61,0.08,Certificados de Participacion Argentina,13
+e,Metrogas S.A.,Acción,Metrogas,ARS,0.52,233265810,0.43,0.09,Participaciones Accionarias Argentina,55
+e,Aluar Aluminio Argentino S.A.I.C.,Acción,Aluar Aluminio Argentino S.A.I.C,ARS,0.48,215322286,0.47,0.01,Participaciones Accionarias Argentina,56
+e,Cedear Globant,Cedear,Globant,ARS,0.38,170463476,0.44,-0.06,Participaciones Accionarias Argentina,3
+e,Edenor S.A.,Acción,Edenor,ARS,0.29,130090548,0.27,0.02,Participaciones Accionarias Argentina,54
+e,Cedear Adecoagro,Cedear,Adecoagro,ARS,0.27,121118786,0.28,-0.01,Participaciones Accionarias Argentina,9
+e,Capex S.A.,Acción,Capex,ARS,0.21,94203500,0.22,-0.01,Participaciones Accionarias Argentina,8
+e,Inversiones y Representaciones S.A. (IRSA),Acción,Inversiones y Representaciones S.A. (IRSA),ARS,0.02,8971762,0.02,0,Participaciones Accionarias Argentina,37
+e,Loma Negra S.A.,Acción,Loma Negra,ARS,0.02,8971762,0.02,0,Participaciones Accionarias Argentina,81
+e,Distribuidora de Gas Cuyana S.A.,Acción,Distribuidora de Gas Cuyana,ARS,0.01,4485881,0.01,0,Participaciones Accionarias Argentina,8
+b,Cedear Lithium Americas Corp.,0.18,Cedear,,,,,,,
+p,Fima Acciones,Galicia,RV ARG Merval,89.8861,0.9869,21,,,,
+p,gForce MSCI MERVAL FCIA ETF,Galicia,RV ARG Merval,88.4042,0.9828,18,,,,
+p,Crecer Acciones,Ciudad,RV ARG Merval,87.1429,0.98,18,,,,
+p,Puente Acciones Argentinas,Puente,RV ARG Merval,86.5765,0.9752,16,,,,
+p,SBS Acciones Argentina,SBS,RV ARG Merval,86.3202,0.9816,12,,,,
+p,Alpha Acciones,ICBC,RV ARG Merval,86.0847,0.9765,18,,,,
+p,Max Acciones Argentinas,Max Capital,RV ARG Merval,85.8303,0.978,18,,,,
+p,Premier Renta Variable,Supervielle,RV ARG Merval,85.8094,0.9758,17,,,,

@@ -1,0 +1,79 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Delta Recursos Naturales,,,,,,,,
+m,gerente,Delta Asset Management S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Variable,,,,,,,,
+m,subtipo,RV ARG Otros,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-11,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-27,,,,,,,,
+m,pn,17213731272,,,,,,,,
+m,aum_planilla,17213731272,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-26 16:00,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63470,,,,,,,,
+m,n_especies,23,,,,,,,,
+m,activos_pn,100.23,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.48,,,,,,,,
+m,top1,19.46,,,,,,,,
+m,top5,70.43,,,,,,,,
+m,top10,89.38,,,,,,,,
+m,hhi_especies,1139.8534,,,,,,,,
+m,n_emisores,21,,,,,,,,
+m,emisor_top,Pampa Energia,,,,,,,,
+m,emisor_top_pct,19.46,,,,,,,,
+m,hhi_emisores,1141.5734,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Acción,81.72,16,,,,,,,
+t,Cedear,16.16,3,,,,,,,
+t,Soberano,1.82,3,,,,,,,
+t,FCI,0.04,1,,,,,,,
+c,ARS,98.62,,,,,,,,
+c,sin dato,1.12,,,,,,,,
+r,Disponibilidades,0.48,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,0.77,,,,,,,,
+r,Participaciones Accionarias Argentina,98.84,,,,,,,,
+r,Participaciones Accionarias Chile,0.08,,,,,,,,
+r,Participaciones Accionarias Canada,0.02,,,,,,,,
+r,Participaciones Accionarias Estados Unidos,,,,,,,,,
+r,Certificados de Participacion Argentina,0.04,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.23,,,,,,,,
+e,Pampa Energia S.A.,Acción,Pampa Energia,ARS,19.46,3349792105,19.77,-0.31,Participaciones Accionarias Argentina,125
+e,YPF S.A.,Acción,YPF,ARS,16.15,2780017600,16.74,-0.59,Participaciones Accionarias Argentina,126
+e,Cedear Vista Oil Gas,Cedear,Vista Oil Gas,ARS,13.11,2256720170,14.46,-1.35,Participaciones Accionarias Argentina,48
+e,Central Puerto S.A.,Acción,Central Puerto,ARS,11.06,1903838679,11.18,-0.12,Participaciones Accionarias Argentina,100
+e,Transportadora Gas del Sur S.A.,Acción,Transportadora Gas del Sur,ARS,10.65,1833262380,10.49,0.16,Participaciones Accionarias Argentina,106
+e,Transener S.A.,Acción,Transener,ARS,5.35,920934623,4.58,0.77,Participaciones Accionarias Argentina,74
+e,Transportadora de Gas del Norte S.A.,Acción,Transportadora de Gas del Norte,ARS,4.6,791831638,4.46,0.14,Participaciones Accionarias Argentina,77
+e,Distribuidora de Gas del Centro S.A.,Acción,Distribuidora de Gas del Centro,ARS,3.28,564610386,2.77,0.51,Participaciones Accionarias Argentina,75
+e,Cedear Adecoagro,Cedear,Adecoagro,ARS,2.97,511247819,3.14,-0.17,Participaciones Accionarias Argentina,9
+e,Loma Negra S.A.,Acción,Loma Negra,ARS,2.75,473377610,2.6,0.15,Participaciones Accionarias Argentina,81
+e,Camuzzi Gas Pampeana S.A.,Acción,Camuzzi Gas Pampeana,ARS,2.45,421736416,2.19,0.26,Participaciones Accionarias Argentina,6
+e,Sociedad Comercial del Plata S.A.,Acción,Sociedad Comercial del Plata,ARS,1.96,337389133,1.71,0.25,Participaciones Accionarias Argentina,26
+e,Edenor S.A.,Acción,Edenor,ARS,1.48,254763223,1.39,0.09,Participaciones Accionarias Argentina,54
+e,Ledesma S.A.,Soberano,Tesoro Nacional,,1.06,182465551,1.12,-0.06,Participaciones Accionarias Argentina,3
+e,Inversora Juramento S.A.,Acción,Inversora Juramento,ARS,1.01,173858686,0.92,0.09,Participaciones Accionarias Argentina,6
+e,Capex S.A.,Acción,Capex,ARS,0.87,149759462,0.9,-0.03,Participaciones Accionarias Argentina,8
+e,Bonos Rep Argentina GD35,Soberano,Tesoro Nacional,ARS,0.68,117053373,0.68,0,Titulos de Deuda en Peso Argentina,51
+e,Metrogas S.A.,Acción,Metrogas,ARS,0.62,106725134,0.52,0.1,Participaciones Accionarias Argentina,55
+e,Bonos Rep Argentina GD30,Soberano,Tesoro Nacional,ARS,0.08,13770985,0.08,0,Titulos de Deuda en Peso Argentina,37
+e,Cedear Geopark,Cedear,Geopark,ARS,0.08,13770985,0.08,0,Participaciones Accionarias Chile,3
+e,FCI Gainvest Pesos - Clase B,FCI,Gainvest Pesos,,0.04,6885493,,0.04,Certificados de Participacion Argentina,43
+e,Centaurus Energy,Acción,Centaurus Energy,,0.02,3442746,0.02,0,Participaciones Accionarias Canada,2
+e,Ovoprot International S.A.,Acción,Ovoprot International,ARS,0.01,1721373,0.01,0,Participaciones Accionarias Argentina,2
+p,Parakeet Capital Plus,Parakeet,RV ARG Merval,61.351,0.7859,10,,,,
+p,Adcap ASB Multiactivo,Adcap,RV ARG Otros,59.5167,0.7479,6,,,,
+p,Ualintec Renta Variable Pesos,Ualá,RV ARG Rofex 20,58.1585,0.7566,10,,,,
+p,Axis Estrategia 1,Axis,RM y Otros ARS,58.1189,0.7921,5,,,,
+p,Stonex Renta Variable,StoneX,RV ARG Otros,58.026,0.7544,7,,,,
+p,1810 Renta Variable Argentina,Proahorro,RV ARG Merval,55.3682,0.7407,12,,,,
+p,Pellegrini Acciones,Pellegrini,RV ARG Merval,54.9873,0.6851,11,,,,
+p,Pionero Acciones,Macro,RV ARG Merval,54.9224,0.7001,12,,,,

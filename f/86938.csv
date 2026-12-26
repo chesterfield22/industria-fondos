@@ -1,0 +1,78 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Ualintec Retorno Total,,,,,,,,
+m,gerente,Ualá Fondos S.A.U.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,RM y Otros ARS,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-11,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-27,,,,,,,,
+m,pn,1715448599,,,,,,,,
+m,aum_planilla,1715448599,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-26 09:25,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/86938,,,,,,,,
+m,n_especies,25,,,,,,,,
+m,activos_pn,164.57,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.26,,,,,,,,
+m,top1,28.34,,,,,,,,
+m,top5,110.58,,,,,,,,
+m,top10,140.67,,,,,,,,
+m,hhi_especies,2920.2567,,,,,,,,
+m,n_emisores,22,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,101.05,,,,,,,,
+m,hhi_emisores,10537.9297,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,101.05,4,,,,,,,
+t,Acción,30.54,11,,,,,,,
+t,Cedear,30.33,9,,,,,,,
+t,FCI,2.39,1,,,,,,,
+c,ARS,161.92,,,,,,,,
+c,sin dato,2.39,,,,,,,,
+r,Disponibilidades,0.26,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,101.05,,,,,,,,
+r,Participaciones Accionarias Argentina,60.87,,,,,,,,
+r,Certificados de Participacion Argentina,2.39,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),64.57,,,,,,,,
+e,Lelink D29E7,Soberano,Tesoro Nacional,ARS,28.34,486158133,27.4,0.94,Titulos de Deuda en Peso Argentina,134
+e,Bono Boncer TZX28,Soberano,Tesoro Nacional,ARS,26.71,458196321,26.15,0.56,Titulos de Deuda en Peso Argentina,113
+e,Bonos Rep Argentina AE38,Soberano,Tesoro Nacional,ARS,26.07,447217450,25.49,0.58,Titulos de Deuda en Peso Argentina,64
+e,Bono del Tesoro Nacional AO28,Soberano,Tesoro Nacional,ARS,19.93,341888906,18.97,0.96,Titulos de Deuda en Peso Argentina,71
+e,Distribuidora de Gas del Centro S.A.,Acción,Distribuidora de Gas del Centro,ARS,9.53,163482251,7.89,1.64,Participaciones Accionarias Argentina,75
+e,Cedear NU Holdings Ltd,Cedear,NU Holdings Ltd,ARS,7.76,133118811,7.91,-0.15,Participaciones Accionarias Argentina,31
+e,Cedear Nvidia Corp.,Cedear,Nvidia Corp.,ARS,7.67,131574908,8.83,-1.16,Participaciones Accionarias Argentina,24
+e,Grupo Financiero Galicia S.A.,Acción,Grupo Financiero Galicia,ARS,5.54,95035852,5.51,0.03,Participaciones Accionarias Argentina,121
+e,Cedear Micron Technology,Cedear,Micron Technology,ARS,5.06,86801699,4.24,0.82,Participaciones Accionarias Argentina,12
+e,YPF S.A.,Acción,YPF,ARS,4.06,69647213,4.03,0.03,Participaciones Accionarias Argentina,126
+e,Cedear Google,Cedear,Google,ARS,2.62,44944753,4.08,-1.46,Participaciones Accionarias Argentina,31
+e,FCI MEGAQM Pesos - Clase B,FCI,MEGAQM Pesos,,2.39,40999222,1.27,1.12,Certificados de Participacion Argentina,81
+e,Autopistas del Sol S.A.,Acción,Autopistas del Sol,ARS,2.15,36882145,1.71,0.44,Participaciones Accionarias Argentina,12
+e,Cedear Adobe System,Cedear,Adobe System,ARS,1.93,33108158,3.01,-1.08,Participaciones Accionarias Argentina,2
+e,Transportadora de Gas del Norte S.A.,Acción,Transportadora de Gas del Norte,ARS,1.92,32936613,1.82,0.1,Participaciones Accionarias Argentina,77
+e,Cedear Uber,Cedear,Uber,ARS,1.87,32078889,2.02,-0.15,Participaciones Accionarias Argentina,5
+e,Cedear Broadcom Inc,Cedear,Broadcom Inc,ARS,1.84,31564254,1.62,0.22,Participaciones Accionarias Argentina,7
+e,Edenor S.A.,Acción,Edenor,ARS,1.72,29505716,1.58,0.14,Participaciones Accionarias Argentina,54
+e,Transener S.A.,Acción,Transener,ARS,1.69,28991081,1.41,0.28,Participaciones Accionarias Argentina,74
+e,Matba Rofex S.A.,Acción,Matba Rofex,ARS,1.59,27275633,1.48,0.11,Participaciones Accionarias Argentina,8
+e,Cedear Facebook,Cedear,Facebook,ARS,1.47,25217094,2.91,-1.44,Participaciones Accionarias Argentina,17
+e,Ternium Argentina S.A.,Acción,Ternium Argentina,ARS,1.26,21614652,1.21,0.05,Participaciones Accionarias Argentina,84
+e,Banco Patagonia S.A.,Acción,Banco Patagonia,ARS,0.57,9778057,0.53,0.04,Participaciones Accionarias Argentina,5
+e,Banco Hipotecario S.A.,Acción,Banco Hipotecario,ARS,0.51,8748788,0.49,0.02,Participaciones Accionarias Argentina,7
+e,Cedear Western Corporation,Cedear,Western Corporation,ARS,0.11,1886993,0.11,0,Participaciones Accionarias Argentina,1
+p,Ualintec Renta Fija Pesos,Ualá,RF ARS Disc,47.0878,0.7005,4,,,,
+p,Ualintec Cobertura,Ualá,RF USD Linked,29.4504,0.4943,3,,,,
+p,Ualintec Renta Dólares,Ualá,RF USD Disc,27.9959,0.5153,2,,,,
+p,Pionero Recovery,Macro,RM y Otros ARS,27.89,0.3903,8,,,,
+p,Pionero Renta Mixta I,Macro,RM y Otros ARS,27.8164,0.4431,5,,,,
+p,Allaria Renta Mixta II,Allaria,RF USD Linked,26.7842,0.3392,2,,,,
+p,Compass Renta Mixta VI,Investis,RM y Otros ARS,26.3799,0.4685,8,,,,
+p,Balanz Acciones,Balanz,RV ARG Merval,25.8543,0.34,8,,,,

@@ -1,0 +1,73 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,MEGAQM Latam Corporativo,,,,,,,,
+m,gerente,MEGA QM S.A.,,,,,,,,
+m,depositaria,Banco Comafi S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF USD GL Ex ARG,,,,,,,,
+m,moneda_fondo,Dolar Estadounidense,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-11,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-27,,,,,,,,
+m,pn,7966590,,,,,,,,
+m,aum_planilla,8209016,,,,,,,,
+m,dif_pn_aum,-0.0295,,,,,,,,
+m,relevado,2026-12-26 15:30,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/80634,,,,,,,,
+m,n_especies,19,,,,,,,,
+m,activos_pn,99.89,,,,,,,,
+m,pasivos_cnv,0.11,,,,,,,,
+m,liquidez,18.64,,,,,,,,
+m,top1,18.2,,,,,,,,
+m,top5,46.09,,,,,,,,
+m,top10,73.72,,,,,,,,
+m,hhi_especies,779.8991,,,,,,,,
+m,n_emisores,19,,,,,,,,
+m,emisor_top,Caución BYMA,,,,,,,,
+m,emisor_top_pct,18.2,,,,,,,,
+m,hhi_emisores,779.8991,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Corporativo exterior,76.58,15,,,,,,,
+t,Caución,18.58,2,,,,,,,
+t,FCI,4.69,2,,,,,,,
+c,USD,99.85,,,,,,,,
+r,Disponibilidades,0.06,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,76.56,,,,,,,,
+r,Operaciones a Plazo en Dolar Estadounidense,18.58,,,,,,,,
+r,Certificados de Participacion Argentina,4.69,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,0.11,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),-0.11,,,,,,,,
+e,Caucion Colocadora U$S BYMA,Caución,Caución BYMA,USD,18.2,1449919,,18.2,Operaciones a Plazo en Dolar Estadounidense,26
+e,BC BTG 080429,Corporativo exterior,BTG,USD,7.34,584747.7412,7.38,-0.04,Titulos de Deuda en Dolar Estadounidense,13
+e,BC Corporacion Nacional del Cobre 3.625% 010827,Corporativo exterior,Corporacion Nacional del Cobre,USD,7.3,581561.105,,7.3,Titulos de Deuda en Dolar Estadounidense,26
+e,BC Bco Credito e Inv 2027,Corporativo exterior,Banco Credito e Inv,USD,7.03,560051.3107,7.08,-0.05,Titulos de Deuda en Dolar Estadounidense,18
+e,BC Enel Chile 160628,Corporativo exterior,Enel Chile,USD,6.22,495521.9279,6.42,-0.2,Titulos de Deuda en Dolar Estadounidense,11
+e,BC Banco BTG Pactual 270131,Corporativo exterior,Banco BTG Pactual,USD,6.13,488351.9964,6.17,-0.04,Titulos de Deuda en Dolar Estadounidense,4
+e,BC Banco Do Brasil 2029,Corporativo exterior,Banco Do Brasil,USD,5.98,476402.1107,6.01,-0.03,Titulos de Deuda en Dolar Estadounidense,16
+e,BC Cel Arauco 110227,Corporativo exterior,Cel Arauco,USD,5.95,474012.1336,5.99,-0.04,Titulos de Deuda en Dolar Estadounidense,7
+e,BC Celulosa Arauco y Constitución 4.25%,Corporativo exterior,Celulosa Arauco y Constitución,USD,4.8,382396.343,4.83,-0.03,Titulos de Deuda en Dolar Estadounidense,4
+e,BC Centrales Elec. Brasileras 2030,Corporativo exterior,Centrales Elec. Brasileras,USD,4.77,380006.3659,4.8,-0.03,Titulos de Deuda en Dolar Estadounidense,8
+e,FCI Adcap Ahorro Dólares - Clase E,FCI,Adcap Ahorro Dólares,USD,4.66,371243.1164,9.73,-5.07,Certificados de Participacion Argentina,37
+e,BC Petrobras 5.6% 2031,Corporativo exterior,Petrobras,USD,4.13,329020.1868,,4.13,Titulos de Deuda en Dolar Estadounidense,4
+e,BC Mercado Libre 2031,Corporativo exterior,Mercado Libre,USD,4.08,325036.8916,,4.08,Titulos de Deuda en Dolar Estadounidense,7
+e,BC Banco Santander Chile 3.177% 271031,Corporativo exterior,Banco Santander Chile,USD,3.96,315476.983,3.96,0,Titulos de Deuda en Dolar Estadounidense,7
+e,BC Bradesco 2030,Corporativo exterior,Bradesco,USD,3.88,309103.7106,3.91,-0.03,Titulos de Deuda en Dolar Estadounidense,6
+e,BC Banco Votorantim 5.875%,Corporativo exterior,Banco Votorantim,USD,2.53,201554.7391,2.55,-0.02,Titulos de Deuda en Dolar Estadounidense,5
+e,BC Enap 2029,Corporativo exterior,Enap,USD,2.48,197571.4439,2.5,-0.02,Titulos de Deuda en Dolar Estadounidense,10
+e,Caucion Colocadora U$S Cable,Caución,Caución Cable,USD,0.38,30273.0438,,0.38,Operaciones a Plazo en Dolar Estadounidense,5
+e,FCI IAM Liquidez en Dólares - Clase B,FCI,IAM Liquidez en Dólares,USD,0.03,2389.9771,12.69,-12.66,Certificados de Participacion Argentina,14
+b,Bono Corporativo 3.625% 010827,7.35,Otro título de deuda,,,,,,,
+b,BC Inversiones CMPC 2027,5.72,Corporativo exterior,,,,,,,
+b,BC Bradesco 2027,2.55,Corporativo exterior,,,,,,,
+p,Lombard Renta Fija en Dolares,Patagonia,RF USD GL Ex ARG,39.3928,0.4661,8,,,,
+p,MEGAQM Renta Fija LATAM,MegaQM,RF USD GL Ex ARG,36.6615,0.3732,15,,,,
+p,Compass Renta Fija,Investis,RF USD GL Ex ARG,31.3691,0.3078,9,,,,
+p,IAM Performance Americas,BIND,RF USD GL Ex ARG,30.4081,0.3847,5,,,,
+p,Superfondo Renta Fija Dólares II,Santander,RF USD GL Ex ARG,26.4659,0.2604,5,,,,
+p,Schroder Income,Schroder,RF USD GL Ex ARG,24.6922,0.2417,4,,,,
+p,Alpha Renta Fija Global,ICBC,RF USD GL Ex ARG,24.5395,0.3118,7,,,,
+p,Argenfunds Renta Capital,Argenfunds,RF USD GL Inc ARG,24.2908,0.2314,5,,,,

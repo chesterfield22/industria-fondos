@@ -1,0 +1,72 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Alpha Retorno Total,,,,,,,,
+m,gerente,ICBC Investments Argentina S.A.U.S.G.F.C.I.,,,,,,,,
+m,depositaria,ICBC (Arg) S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,RM y Otros ARS,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-11,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-27,,,,,,,,
+m,pn,15589424371,,,,,,,,
+m,aum_planilla,15588471480,,,,,,,,
+m,dif_pn_aum,0.0001,,,,,,,,
+m,relevado,2026-12-26 16:00,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63339,,,,,,,,
+m,n_especies,18,,,,,,,,
+m,activos_pn,100.2,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.64,,,,,,,,
+m,top1,20.41,,,,,,,,
+m,top5,58.87,,,,,,,,
+m,top10,87.32,,,,,,,,
+m,hhi_especies,1018.7475,,,,,,,,
+m,n_emisores,10,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,81.52,,,,,,,,
+m,hhi_emisores,6707.6285,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,81.52,9,,,,,,,
+t,Acción,6.91,6,,,,,,,
+t,Cedear,5.8,1,,,,,,,
+t,ETF,4.1,1,,,,,,,
+t,FCI,1.24,1,,,,,,,
+c,ARS,94.23,,,,,,,,
+c,sin dato,5.34,,,,,,,,
+r,Disponibilidades,0.64,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,81.51,,,,,,,,
+r,Participaciones Accionarias Argentina,16.81,,,,,,,,
+r,Certificados de Participacion Argentina,1.24,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.2,,,,,,,,
+e,Bono del Tesoro Nacional AO27,Soberano,Tesoro Nacional,ARS,20.41,3181801514,20.31,0.1,Titulos de Deuda en Peso Argentina,92
+e,Letra Tamar TEM TMF27,Soberano,Tesoro Nacional,ARS,15.12,2357120965,14.98,0.14,Titulos de Deuda en Peso Argentina,148
+e,Bono Boncer 2027 TZXM7,Soberano,Tesoro Nacional,ARS,8.1,1262743374,8.08,0.02,Titulos de Deuda en Peso Argentina,176
+e,Bono CER TZX27,Soberano,Tesoro Nacional,ARS,7.63,1189473080,7.6,0.03,Titulos de Deuda en Peso Argentina,35
+e,Letra Tesoro Nac T30A7,Soberano,Tesoro Nacional,ARS,7.61,1186355195,7.52,0.09,Titulos de Deuda en Peso Argentina,106
+e,Bono del Tesoro Nacional TML27,Soberano,Tesoro Nacional,ARS,6.66,1038255663,6.6,0.06,Titulos de Deuda en Peso Argentina,124
+e,Cedear Amazon,Cedear,Amazon,ARS,5.8,904186614,5.88,-0.08,Participaciones Accionarias Argentina,16
+e,Bono del Tesoro 2.5% 2031,Soberano,Tesoro Nacional,ARS,5.59,871448822,5.55,0.04,Titulos de Deuda en Peso Argentina,21
+e,Bono Boncer 2028 TZXM8,Soberano,Tesoro Nacional,ARS,5.31,827798434,5.3,0.01,Titulos de Deuda en Peso Argentina,73
+e,Letra Tamar TEM M30A7,Soberano,Tesoro Nacional,ARS,5.09,793501700,5.04,0.05,Titulos de Deuda en Peso Argentina,106
+e,Cedear Shares MSCI Brazil ETF,ETF,Cedear Shares MSCI Brazil ETF,,4.1,639166399,4.49,-0.39,Participaciones Accionarias Argentina,21
+e,Transener S.A.,Acción,Transener,ARS,2.01,313347430,1.72,0.29,Participaciones Accionarias Argentina,74
+e,Transportadora Gas del Sur S.A.,Acción,Transportadora Gas del Sur,ARS,1.79,279050696,1.76,0.03,Participaciones Accionarias Argentina,106
+e,FCI Pionero Pesos Plus - Clase B,FCI,Pionero Pesos Plus,,1.24,193308862,2.16,-0.92,Certificados de Participacion Argentina,42
+e,Distribuidora de Gas del Centro S.A.,Acción,Distribuidora de Gas del Centro,ARS,1.21,188632035,1.02,0.19,Participaciones Accionarias Argentina,75
+e,Edenor S.A.,Acción,Edenor,ARS,1.01,157453186,0.95,0.06,Participaciones Accionarias Argentina,54
+e,Metrogas S.A.,Acción,Metrogas,ARS,0.5,77947122,0.41,0.09,Participaciones Accionarias Argentina,55
+e,BBVA Argentina S.A.,Acción,BBVA Argentina,ARS,0.39,60798755,0.4,-0.01,Participaciones Accionarias Argentina,85
+p,MEGAQM Estrategia 2,MegaQM,RF MULT Disc,45.2995,0.6557,4,,,,
+p,BAVSA Pesos Plus,BAVSA,T+1,42.3209,0.5739,5,,,,
+p,Adcap Gestión Estratégica III,Adcap,RF MULT Disc,38.6823,0.6228,4,,,,
+p,Alpha Renta Fija Serie 7,ICBC,RF ARS Disc,35.3291,0.4343,6,,,,
+p,Stonex Global VIII,StoneX,RM y Otros ARS,32.1744,0.4421,4,,,,
+p,MAF Ahorro,Mariva,T+1,31.9671,0.3538,5,,,,
+p,Gainvest Renta Fija,StoneX,T+1,30.9631,0.4998,3,,,,
+p,1822 Raices Gestion,Provinfondos,RM y Otros ARS,30.0574,0.5283,10,,,,

@@ -1,0 +1,66 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,GSS Renta Fija Argentina,,,,,,,,
+m,gerente,Grupo SS S.A.S.G.F.C.I.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF ARS CER,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-11,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-27,,,,,,,,
+m,pn,89838725959,,,,,,,,
+m,aum_planilla,89838725959,,,,,,,,
+m,dif_pn_aum,-0,,,,,,,,
+m,relevado,2026-12-26 16:00,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63783,,,,,,,,
+m,n_especies,12,,,,,,,,
+m,activos_pn,94.88,,,,,,,,
+m,pasivos_cnv,5.12,,,,,,,,
+m,liquidez,0.02,,,,,,,,
+m,top1,20.02,,,,,,,,
+m,top5,75.99,,,,,,,,
+m,top10,94.72,,,,,,,,
+m,hhi_especies,1318.5407,,,,,,,,
+m,n_emisores,5,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,80.27,,,,,,,,
+m,hhi_emisores,6629.2195,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,80.27,8,,,,,,,
+t,Plazo fijo,13.61,1,,,,,,,
+t,ON,0.84,1,,,,,,,
+t,FCI,0.13,2,,,,,,,
+c,ARS,94.72,,,,,,,,
+c,sin dato,0.13,,,,,,,,
+r,Disponibilidades,0.02,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,81.12,,,,,,,,
+r,Operaciones a Plazo en Peso Argentina,13.61,,,,,,,,
+r,Certificados de Participacion Argentina,0.13,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,5.12,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),-5.12,,,,,,,,
+e,Bono Boncer 2027 TZXM7,Soberano,Tesoro Nacional,ARS,20.02,17985712937,20.16,-0.14,Titulos de Deuda en Peso Argentina,176
+e,Lecer X29E7,Soberano,Tesoro Nacional,ARS,19.02,17087325677,6.3,12.72,Titulos de Deuda en Peso Argentina,106
+e,Pzo Fi UVA $ Bco Galicia,Plazo fijo,UVA $ Bco Galicia,ARS,13.61,12227050603,13.76,-0.15,Operaciones a Plazo en Peso Argentina,5
+e,Bono Boncer TZXS7,Soberano,Tesoro Nacional,ARS,12.08,10852518096,12.21,-0.13,Titulos de Deuda en Peso Argentina,163
+e,Bono del Tesoro Nacional TZXO7,Soberano,Tesoro Nacional,ARS,11.26,10115840543,8.47,2.79,Titulos de Deuda en Peso Argentina,96
+e,Bono Boncer TZXD7,Soberano,Tesoro Nacional,ARS,6.41,5758662334,6.48,-0.07,Titulos de Deuda en Peso Argentina,165
+e,Bono Boncer TZXA7,Soberano,Tesoro Nacional,ARS,5.52,4959097673,5.52,0,Titulos de Deuda en Peso Argentina,25
+e,Boncer TZXY7,Soberano,Tesoro Nacional,ARS,4.98,4473968553,,4.98,Titulos de Deuda en Peso Argentina,111
+e,Bono del Tesoro Nacional T15E7,Soberano,Tesoro Nacional,ARS,0.98,880419514,0.98,0,Titulos de Deuda en Peso Argentina,118
+e,ON GEMSA 18,ON,GEMSA,ARS,0.84,754645298,0.85,-0.01,Titulos de Deuda en Peso Argentina,9
+e,FCI Fima Premium Clase B,FCI,Fima Premium,,0.08,71870981,0.13,-0.05,Certificados de Participacion Argentina,82
+e,FCI BM Smart Money Market - Clase B,FCI,BM Smart Money Market,,0.05,44919363,0.06,-0.01,Certificados de Participacion Argentina,34
+b,Bono Boncer TZXD6,20.16,Soberano,,,,,,,
+p,GSS III,Grupo SS,RF ARS Disc,76.5325,0.8908,10,,,,
+p,Champaquí Cobertura,Bancor,RF ARS CER,61.5302,0.7905,5,,,,
+p,Superfondo Renta Fija,Santander,RF ARS CER,58.0673,0.7432,7,,,,
+p,Stonex Balanceado,StoneX,RF ARS CER,55.7242,0.7453,4,,,,
+p,Schroder Renta Performance,Schroder,RF ARS CER,54.2168,0.632,5,,,,
+p,FBA Cobertura Pesos,BBVA,RF ARS CER,53.9159,0.6717,7,,,,
+p,MAF Ahorro Pesos,Mariva,RF ARS CER,52.4107,0.6981,4,,,,
+p,Pionero Renta Balanceado,Macro,RF ARS CER,51.6995,0.7286,5,,,,

@@ -1,0 +1,72 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Intervalores Total Return,,,,,,,,
+m,gerente,Allaria Fondos Administrados S.G.F.C.I.S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,,,,,,,,,
+m,moneda_fondo,Dolar Estadounidense,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-11,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-27,,,,,,,,
+m,pn,14340642,,,,,,,,
+m,aum_planilla,,,,,,,,,
+m,dif_pn_aum,,,,,,,,,
+m,relevado,2026-12-26 16:00,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,No vinculado a la planilla diaria (nombre distinto): sin subtipo ni control de patrimonio.,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63994,,,,,,,,
+m,n_especies,16,,,,,,,,
+m,activos_pn,100.05,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.5,,,,,,,,
+m,top1,28.28,,,,,,,,
+m,top5,78.77,,,,,,,,
+m,top10,94.66,,,,,,,,
+m,hhi_especies,1582.9335,,,,,,,,
+m,n_emisores,10,,,,,,,,
+m,emisor_top,BCRA,,,,,,,,
+m,emisor_top_pct,28.28,,,,,,,,
+m,hhi_emisores,1589.9791,,,,,,,,
+m,sin_emisor_pct,3.34,,,,,,,,
+t,Soberano exterior,30.97,2,,,,,,,
+t,BCRA,28.28,1,,,,,,,
+t,Corporativo exterior,23.15,4,,,,,,,
+t,Soberano,7.87,1,,,,,,,
+t,ON,3.96,2,,,,,,,
+t,Pagaré,3.34,5,,,,,,,
+t,FCI,1.98,1,,,,,,,
+c,USD,99.55,,,,,,,,
+r,Disponibilidades,0.5,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,97.57,,,,,,,,
+r,Certificados de Participacion Argentina,1.98,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.05,,,,,,,,
+e,Bono Bopreal 2027 Serie 1 Clase C BPOC7,BCRA,BCRA,USD,28.28,4055534,28.21,0.07,Titulos de Deuda en Dolar Estadounidense,34
+e,US Treasury Note 310131,Soberano exterior,Tesoro EE.UU.,USD,19.02,2727590,18.99,0.03,Titulos de Deuda en Dolar Estadounidense,1
+e,BR Brasil 2036,Soberano exterior,Brasil (soberano),USD,11.95,1713707,12.07,-0.12,Titulos de Deuda en Dolar Estadounidense,2
+e,BC Banco do Brasil 231031,Corporativo exterior,Banco do Brasil,USD,11.39,1633399,11.29,0.1,Titulos de Deuda en Dolar Estadounidense,1
+e,BC Petrobras 5.6% 2031,Corporativo exterior,Petrobras,USD,8.13,1165894,8.13,0,Titulos de Deuda en Dolar Estadounidense,4
+e,Bono del Tesoro Nacional AO28,Soberano,Tesoro Nacional,USD,7.87,1128609,,7.87,Titulos de Deuda en Dolar Estadounidense,71
+e,ON Codelco 080134,ON,Codelco,USD,2.23,319796.3217,2.23,0,Titulos de Deuda en Dolar Estadounidense,1
+e,BC Codelco 300929,Corporativo exterior,Codelco,USD,2.08,298285.3584,2.08,0,Titulos de Deuda en Dolar Estadounidense,9
+e,FCI Adcap Ahorro Dólares - Clase E,FCI,Adcap Ahorro Dólares,USD,1.98,283944.7162,2.22,-0.24,Certificados de Participacion Argentina,37
+e,ON Vista Gas y Oil Arg C29,ON,Vista Gas y Oil Arg,USD,1.73,248093.1106,1.73,0,Titulos de Deuda en Dolar Estadounidense,52
+e,BC Vale Overseas Limited 3.75%,Corporativo exterior,Vale Overseas Limited,USD,1.55,222279.9546,1.55,0,Titulos de Deuda en Dolar Estadounidense,7
+e,Pagare #UMV070970011,Pagaré,,USD,0.67,96082.3029,0.67,0,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UMV140970004,Pagaré,,USD,0.67,96082.3029,0.67,0,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UMV210970008,Pagaré,,USD,0.67,96082.3029,0.67,0,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UMV240970006,Pagaré,,USD,0.67,96082.3029,0.67,0,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UMV300970008,Pagaré,,USD,0.66,94648.2387,0.67,-0.01,Titulos de Deuda en Dolar Estadounidense,1
+b,Bono del Tesoro Nacional AO27,4.9,Soberano,,,,,,,
+b,Bonos Rep Argentina AL41,2.92,Soberano,,,,,,,
+p,Allaria Dólar Performance II,Allaria,RF USD Disc,37.2353,0.5582,3,,,,
+p,Allaria Dólar Retorno Total,Allaria,RM y Otros USD,35.3825,0.549,3,,,,
+p,Novus Ahorro Dólares,Novus,RF USD Disc,28.4078,0.3961,1,,,,
+p,Tandem Global III,Tandem Capi..,RF USD Disc,22.8516,0.5518,1,,,,
+p,Allaria Gestión Dinámica,Allaria,RF MULT Disc,20.8982,0.2948,1,,,,
+p,CYC Renta Fija en Dolares,CYC,RF MULT Disc,20.7145,0.3916,1,,,,
+p,Allaria Calificado II,Allaria,RM y Otros ARS,20.3792,0.2042,2,,,,
+p,Allaria Dólar Global,Allaria,RF USD Disc,18.4699,0.2798,2,,,,

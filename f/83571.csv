@@ -1,0 +1,74 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,CYC Pesos Renta Fija,,,,,,,,
+m,gerente,C y C Administradora de Fondos S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF ARS Disc,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-11,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-27,,,,,,,,
+m,pn,15405934740,,,,,,,,
+m,aum_planilla,15405934740,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-26 16:00,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/83571,,,,,,,,
+m,n_especies,22,,,,,,,,
+m,activos_pn,100.77,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,1.05,,,,,,,,
+m,top1,14.92,,,,,,,,
+m,top5,50.35,,,,,,,,
+m,top10,79.4,,,,,,,,
+m,hhi_especies,770.286,,,,,,,,
+m,n_emisores,7,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,67.33,,,,,,,,
+m,hhi_emisores,5068.21,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,67.33,15,,,,,,,
+t,Subsoberano,30.74,3,,,,,,,
+t,ON,1.65,3,,,,,,,
+t,Caución,1.02,1,,,,,,,
+c,ARS,100.74,,,,,,,,
+r,Disponibilidades,0.03,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,99.72,,,,,,,,
+r,Operaciones a Plazo en Peso Argentina,1.02,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.77,,,,,,,,
+e,Letra Prov Bs As PBA27,Subsoberano,Prov. Buenos Aires,ARS,14.92,2298565463,14.21,0.71,Titulos de Deuda en Peso Argentina,37
+e,Bono del Tesoro Nacional TMG28,Soberano,Tesoro Nacional,ARS,10.28,1583730091,9.85,0.43,Titulos de Deuda en Peso Argentina,47
+e,Letra Prov Chubut S124 C1,Subsoberano,Prov. Chubut,ARS,9.9,1525187539,9.39,0.51,Titulos de Deuda en Peso Argentina,18
+e,Lecap S29E7,Soberano,Tesoro Nacional,ARS,7.67,1181635195,6.72,0.95,Titulos de Deuda en Peso Argentina,143
+e,Letra Tamar TEM TMF27,Soberano,Tesoro Nacional,ARS,7.58,1167769853,7.23,0.35,Titulos de Deuda en Peso Argentina,148
+e,Bono del Tesoro Nacional TMG27,Soberano,Tesoro Nacional,ARS,7.32,1127714423,6.94,0.38,Titulos de Deuda en Peso Argentina,61
+e,Bono Boncer TXMJ9,Soberano,Tesoro Nacional,ARS,6.06,933599645,5.73,0.33,Titulos de Deuda en Peso Argentina,47
+e,Letra Prov Bs As PBA28,Subsoberano,Prov. Buenos Aires,ARS,5.92,912031337,5.74,0.18,Titulos de Deuda en Peso Argentina,29
+e,Bono Dual TXMD8,Soberano,Tesoro Nacional,ARS,5.92,912031337,5.66,0.26,Titulos de Deuda en Peso Argentina,70
+e,Bono del Tesoro Nacional TML27,Soberano,Tesoro Nacional,ARS,3.83,590047301,3.65,0.18,Titulos de Deuda en Peso Argentina,124
+e,Letra Tamar TEM M30A7,Soberano,Tesoro Nacional,ARS,3.31,509936440,3.16,0.15,Titulos de Deuda en Peso Argentina,106
+e,Bono Dual TXMD9,Soberano,Tesoro Nacional,ARS,3.26,502233473,5.69,-2.43,Titulos de Deuda en Peso Argentina,39
+e,Bono Dual TTD26,Soberano,Tesoro Nacional,ARS,3.08,474502790,2.95,0.13,Titulos de Deuda en Peso Argentina,90
+e,Letra Tamar TEM TMF28,Soberano,Tesoro Nacional,ARS,2.63,405176084,2.44,0.19,Titulos de Deuda en Peso Argentina,14
+e,Bono del Tesoro Nacional T15E7,Soberano,Tesoro Nacional,ARS,2.54,391310742,2.43,0.11,Titulos de Deuda en Peso Argentina,118
+e,Bono Dual TXMJ0,Soberano,Tesoro Nacional,ARS,1.83,281928606,3.86,-2.03,Titulos de Deuda en Peso Argentina,20
+e,Bono Boncer TZXD7,Soberano,Tesoro Nacional,ARS,1.36,209520712,1.31,0.05,Titulos de Deuda en Peso Argentina,165
+e,ON Vista Gas y Oil Arg C18,ON,Vista Gas y Oil Arg,ARS,1.19,183330623,1.12,0.07,Titulos de Deuda en Peso Argentina,40
+e,Caucion Colocadora $ Merval,Caución,Caución Merval,ARS,1.02,157140534,0.41,0.61,Operaciones a Plazo en Peso Argentina,160
+e,Letra Tamar TEM M10Y7,Soberano,Tesoro Nacional,ARS,0.66,101679169,,0.66,Titulos de Deuda en Peso Argentina,52
+e,ON Telecom C14 TLCFO,ON,Telecom,ARS,0.27,41596024,0.26,0.01,Titulos de Deuda en Peso Argentina,22
+e,ON ICBC Clase 5 110327,ON,ICBC,ARS,0.19,29271276,0.2,-0.01,Titulos de Deuda en Peso Argentina,35
+b,Lecap S30N6,1.12,Soberano,,,,,,,
+p,Galileo Multimercado VII,Delta,RF ARS Disc,43.4072,0.5398,11,,,,
+p,Pellegrini Renta Fija III,Pellegrini,T+1,37.8719,0.3896,10,,,,
+p,Alpha Renta Plus,ICBC,RF ARS Disc,32.7769,0.4184,10,,,,
+p,Axis Estrategia 28,Axis,RF ARS Disc,32.4358,0.5577,5,,,,
+p,Mills M1000 Balanceado Pesos,Mills Capital,RM y Otros ARS,31.1835,0.3535,8,,,,
+p,Crecer Renta Plus,Ciudad,RF ARS Disc,30.3987,0.3186,8,,,,
+p,Novus Liquidez Plus,Novus,T+1,30.0389,0.5967,4,,,,
+p,Parakeet Renta Pesos,Parakeet,T+1,28.2807,0.4368,4,,,,

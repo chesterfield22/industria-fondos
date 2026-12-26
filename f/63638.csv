@@ -1,0 +1,74 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Pellegrini Crecimiento,,,,,,,,
+m,gerente,Pellegrini S.A.S.G.F.C.I.,,,,,,,,
+m,depositaria,Banco de La Nacion Argentina,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF ARS CER,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-11,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-27,,,,,,,,
+m,pn,355512213223,,,,,,,,
+m,aum_planilla,355512213223,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-24 04:42,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63638,,,,,,,,
+m,n_especies,20,,,,,,,,
+m,activos_pn,99.82,,,,,,,,
+m,pasivos_cnv,0.18,,,,,,,,
+m,liquidez,0,,,,,,,,
+m,top1,19.27,,,,,,,,
+m,top5,64.71,,,,,,,,
+m,top10,90.33,,,,,,,,
+m,hhi_especies,1102.6186,,,,,,,,
+m,n_emisores,5,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,99,,,,,,,,
+m,hhi_emisores,9801.2494,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,99,15,,,,,,,
+t,ON,0.35,1,,,,,,,
+t,Subsoberano,0.34,2,,,,,,,
+t,FCI,0.15,2,,,,,,,
+c,ARS,99.69,,,,,,,,
+c,sin dato,0.15,,,,,,,,
+r,Disponibilidades,,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,99.67,,,,,,,,
+r,Certificados de Participacion Argentina,0.15,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,0.18,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),-0.18,,,,,,,,
+e,Bono Boncer TZXD7,Soberano,Tesoro Nacional,ARS,19.27,68507203488,19.24,0.03,Titulos de Deuda en Peso Argentina,165
+e,Bono Boncer TZX28,Soberano,Tesoro Nacional,ARS,15.2,54037856410,15.11,0.09,Titulos de Deuda en Peso Argentina,113
+e,Bono Boncer 2027 TZXM7,Soberano,Tesoro Nacional,ARS,14.55,51727027024,14.79,-0.24,Titulos de Deuda en Peso Argentina,176
+e,Bono Boncer TZXS7,Soberano,Tesoro Nacional,ARS,8.39,29827474689,8.38,0.01,Titulos de Deuda en Peso Argentina,163
+e,Boncer TZXY7,Soberano,Tesoro Nacional,ARS,7.3,25952391565,1.82,5.48,Titulos de Deuda en Peso Argentina,111
+e,Bono Boncer 2028 TZXM8,Soberano,Tesoro Nacional,ARS,7.07,25134713475,7.34,-0.27,Titulos de Deuda en Peso Argentina,73
+e,Bono Boncer TXMJ9,Soberano,Tesoro Nacional,ARS,6.63,23570459737,6.55,0.08,Titulos de Deuda en Peso Argentina,47
+e,Bono Dual TXMD8,Soberano,Tesoro Nacional,ARS,4.59,16318010587,4.55,0.04,Titulos de Deuda en Peso Argentina,70
+e,Bono Dual TXMD9,Soberano,Tesoro Nacional,ARS,3.82,13580566545,3.75,0.07,Titulos de Deuda en Peso Argentina,39
+e,Bono del Tesoro Nacional TZXO7,Soberano,Tesoro Nacional,ARS,3.51,12478478684,3.51,0,Titulos de Deuda en Peso Argentina,96
+e,Bono del Tesoro Nacional TMG28,Soberano,Tesoro Nacional,ARS,3.1,11020878610,3.07,0.03,Titulos de Deuda en Peso Argentina,47
+e,Bono Boncer TZXS8,Soberano,Tesoro Nacional,ARS,2.79,9918790749,2.77,0.02,Titulos de Deuda en Peso Argentina,67
+e,Bono Boncer TZXD8,Soberano,Tesoro Nacional,ARS,2.28,8105678461,2.24,0.04,Titulos de Deuda en Peso Argentina,9
+e,Bono del Tesoro Nacional TY30P,Soberano,Tesoro Nacional,ARS,0.37,1315395189,0.36,0.01,Titulos de Deuda en Peso Argentina,39
+e,ON Telecom C18 TLCJO,ON,Telecom,ARS,0.35,1244292746,0.35,0,Titulos de Deuda en Peso Argentina,11
+e,Bono Prov Cordoba Clase 6,Subsoberano,Prov. Cordoba,ARS,0.19,675473205,0.2,-0.01,Titulos de Deuda en Peso Argentina,37
+e,Bono Prov Cordoba 2027 COY27,Subsoberano,Prov. Cordoba,ARS,0.15,533268320,0.15,0,Titulos de Deuda en Peso Argentina,25
+e,Bono Boncer 2029 TZXM9,Soberano,Tesoro Nacional,ARS,0.13,462165877,0.13,0,Titulos de Deuda en Peso Argentina,3
+e,FCI Cocos Ahorro - Clase C,FCI,Cocos Ahorro,,0.08,284409771,0.15,-0.07,Certificados de Participacion Argentina,34
+e,FCI Allaria Ahorro - Clase C,FCI,Allaria Ahorro,,0.07,248858549,0.21,-0.14,Certificados de Participacion Argentina,112
+b,Lecap S30N6,1.1,Soberano,,,,,,,
+b,FCI MEGAQM Pesos - Clase B,0.01,FCI,,,,,,,
+p,Parakeet Multimercado III,Parakeet,RM y Otros ARS,65.3669,0.7854,6,,,,
+p,Pellegrini Renta Fija II,Pellegrini,T+1,63.6297,0.8156,10,,,,
+p,Alpha Renta Capital Pesos,ICBC,RF ARS CER,57.844,0.8078,9,,,,
+p,Superfondo Renta Fija,Santander,RF ARS CER,57.3436,0.786,8,,,,
+p,Argenfunds Renta Balanceada,Argenfunds,RF ARS CER,57.0436,0.6948,6,,,,
+p,1810 Ahorros Activos,Proahorro,RF ARS CER,55.0966,0.7335,6,,,,
+p,Pionero Renta,Macro,RF ARS CER,53.556,0.6439,9,,,,
+p,SBS Renta Pesos,SBS,RF ARS Disc,53.1288,0.7076,12,,,,

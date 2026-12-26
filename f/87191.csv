@@ -1,0 +1,71 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Cocos Medalla,,,,,,,,
+m,gerente,Cocos Asset Management S.A.,,,,,,,,
+m,depositaria,Banco Comafi S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RM y Otros ARS,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-11,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-27,,,,,,,,
+m,pn,1876039664,,,,,,,,
+m,aum_planilla,1876039664,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-26 09:25,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/87191,,,,,,,,
+m,n_especies,14,,,,,,,,
+m,activos_pn,103.3,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.64,,,,,,,,
+m,top1,16.59,,,,,,,,
+m,top5,65.58,,,,,,,,
+m,top10,95.54,,,,,,,,
+m,hhi_especies,1123.4857,,,,,,,,
+m,n_emisores,8,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,69.86,,,,,,,,
+m,hhi_emisores,5160.1245,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,69.86,7,,,,,,,
+t,Cedear,17.96,2,,,,,,,
+t,Acción,13.81,3,,,,,,,
+t,ETF,1,1,,,,,,,
+t,FCI,0.04,1,,,,,,,
+c,ARS,101.63,,,,,,,,
+c,sin dato,1.04,,,,,,,,
+r,Disponibilidades,0.64,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,69.85,,,,,,,,
+r,Participaciones Accionarias Argentina,32.77,,,,,,,,
+r,Certificados de Participacion Argentina,0.04,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),3.3,,,,,,,,
+e,Bono del Tesoro Nacional TML27,Soberano,Tesoro Nacional,ARS,16.59,311234980,16.09,0.5,Titulos de Deuda en Peso Argentina,124
+e,Bono Boncer TZXD6,Soberano,Tesoro Nacional,ARS,16.24,304668841,,16.24,Titulos de Deuda en Peso Argentina,151
+e,Cedear Google,Cedear,Google,ARS,13.36,250638899,13.44,-0.08,Participaciones Accionarias Argentina,31
+e,Bono del Tesoro Nacional AO28,Soberano,Tesoro Nacional,ARS,10.93,205051135,10.4,0.53,Titulos de Deuda en Peso Argentina,71
+e,Bono Boncer 2027 TZXM7,Soberano,Tesoro Nacional,ARS,8.46,158712956,8.25,0.21,Titulos de Deuda en Peso Argentina,176
+e,Boncer TZXY7,Soberano,Tesoro Nacional,ARS,8.32,156086500,8.12,0.2,Titulos de Deuda en Peso Argentina,111
+e,Ternium Argentina S.A.,Acción,Ternium Argentina,ARS,7.72,144830262,7.33,0.39,Participaciones Accionarias Argentina,84
+e,Letra Tamar TEM M10Y7,Soberano,Tesoro Nacional,ARS,5.41,101493746,,5.41,Titulos de Deuda en Peso Argentina,52
+e,Cedear Mercado Libre,Cedear,Mercado Libre,ARS,4.6,86297825,4.68,-0.08,Participaciones Accionarias Argentina,43
+e,Bonos Rep Argentina AL41,Soberano,Tesoro Nacional,ARS,3.91,73353151,3.81,0.1,Titulos de Deuda en Peso Argentina,14
+e,Grupo Financiero Galicia S.A.,Acción,Grupo Financiero Galicia,ARS,3.72,69788676,3.73,-0.01,Participaciones Accionarias Argentina,121
+e,Pampa Energia S.A.,Acción,Pampa Energia,ARS,2.37,44462140,2.37,0,Participaciones Accionarias Argentina,125
+e,Cedear Spdr SyP 500 ETF,ETF,Cedear Spdr SyP 500 ETF,,1,18760397,1.01,-0.01,Participaciones Accionarias Argentina,13
+e,FCI Adcap Ahorro Pesos - Clase I,FCI,Adcap Ahorro Pesos,,0.04,750415.8656,0.04,0,Certificados de Participacion Argentina,60
+b,Lecap S30N6,6.78,Soberano,,,,,,,
+b,Lecap S26F7,5.34,Soberano,,,,,,,
+b,FCI Allaria Ahorro - Clase C,1.91,FCI,,,,,,,
+p,Fima Retorno Total,Galicia,RF ARS Disc,43.0708,0.6347,4,,,,
+p,Fima Ahorro Plus,Galicia,T+1,40.9608,0.5973,5,,,,
+p,Allaria Calificado II,Allaria,RM y Otros ARS,35.0443,0.5479,3,,,,
+p,Quiron Pesos Estrategia,Quiron,T+1,34.6135,0.4251,4,,,,
+p,MEGAQM Acciones Latam,MegaQM,RF ARS Disc,32.1613,0.4921,3,,,,
+p,Parakeet Multimercado III,Parakeet,RM y Otros ARS,32.1613,0.4307,3,,,,
+p,Lombard Abierto Plus,Patagonia,RF ARS CER,32.1613,0.4233,3,,,,
+p,Pionero Crecimiento,Macro,RF MULT Disc,32.1137,0.3744,3,,,,

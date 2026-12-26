@@ -1,0 +1,76 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Novus Performance,,,,,,,,
+m,gerente,Novus Asset Management S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,RF MULT Disc,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-11,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-27,,,,,,,,
+m,pn,37923959488,,,,,,,,
+m,aum_planilla,37923959488,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-23 20:20,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/85874,,,,,,,,
+m,n_especies,19,,,,,,,,
+m,activos_pn,101.08,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.08,,,,,,,,
+m,top1,22.53,,,,,,,,
+m,top5,80.26,,,,,,,,
+m,top10,97.16,,,,,,,,
+m,hhi_especies,1500.1962,,,,,,,,
+m,n_emisores,10,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,83.28,,,,,,,,
+m,hhi_emisores,7112.132,,,,,,,,
+m,sin_emisor_pct,0.54,,,,,,,,
+t,Soberano,83.28,9,,,,,,,
+t,Subsoberano,13.18,1,,,,,,,
+t,ON,2.51,5,,,,,,,
+t,Fideicomiso financiero,1.46,2,,,,,,,
+t,Pagaré,0.54,1,,,,,,,
+t,FCI,0.03,1,,,,,,,
+c,ARS,98.97,,,,,,,,
+c,sin dato,1.49,,,,,,,,
+c,USD,0.54,,,,,,,,
+r,Disponibilidades,0.08,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,98.97,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,0.54,,,,,,,,
+r,Certificados de Participacion Argentina,1.49,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),1.08,,,,,,,,
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,22.53,8544268073,21.89,0.64,Titulos de Deuda en Peso Argentina,255
+e,Bono Boncer TZXS7,Soberano,Tesoro Nacional,ARS,17.92,6795973540,19.06,-1.14,Titulos de Deuda en Peso Argentina,163
+e,Bono Boncer TZXD7,Soberano,Tesoro Nacional,ARS,16.78,6363640402,17.34,-0.56,Titulos de Deuda en Peso Argentina,165
+e,Letra Prov Bs As PBA27,Subsoberano,Prov. Buenos Aires,ARS,13.18,4998377860,12.89,0.29,Titulos de Deuda en Peso Argentina,37
+e,Bono Boncer TZXS8,Soberano,Tesoro Nacional,ARS,9.85,3735510010,10.13,-0.28,Titulos de Deuda en Peso Argentina,67
+e,Bono Boncer TZX28,Soberano,Tesoro Nacional,ARS,9.69,3674831674,9.98,-0.29,Titulos de Deuda en Peso Argentina,113
+e,Bono Boncer TZXD8,Soberano,Tesoro Nacional,ARS,4.54,1721747761,4.62,-0.08,Titulos de Deuda en Peso Argentina,9
+e,FF Creditech S8 CA,Fideicomiso financiero,Creditech,,0.93,352692823,1.04,-0.11,Certificados de Participacion Argentina,9
+e,Bono Cuasipar ARS CUAP,Soberano,Tesoro Nacional,ARS,0.91,345108031,0.9,0.01,Titulos de Deuda en Peso Argentina,6
+e,ON Santander Rio S 32,ON,Santander Rio,ARS,0.83,314768864,0.82,0.01,Titulos de Deuda en Peso Argentina,42
+e,ON Morixe C4,ON,Morixe,ARS,0.82,310976468,0.8,0.02,Titulos de Deuda en Peso Argentina,10
+e,Bono Bocon 2029 PR17,Soberano,Tesoro Nacional,ARS,0.77,292014488,0.75,0.02,Titulos de Deuda en Peso Argentina,16
+e,Pagare #UMV310570067,Pagaré,,USD,0.54,204789381,0.53,0.01,Titulos de Deuda en Dolar Estadounidense,1
+e,FF Mercado Credito 51 CA,Fideicomiso financiero,Mercado Credito,,0.53,200996985,0.52,0.01,Certificados de Participacion Argentina,34
+e,ON PyME Sion Serie 2,ON,PyME Sion,ARS,0.42,159280630,0.41,0.01,Titulos de Deuda en Peso Argentina,8
+e,ON Hector Bertone Mediano Impacto S1 C1,ON,Hector Bertone Mediano Impacto,ARS,0.42,159280630,0.42,0,Titulos de Deuda en Peso Argentina,5
+e,Letra Tamar TEM M30A7,Soberano,Tesoro Nacional,ARS,0.29,109979483,0.29,0,Titulos de Deuda en Peso Argentina,106
+e,FCI Fima Premium Clase B,FCI,Fima Premium,,0.03,11377188,,0.03,Certificados de Participacion Argentina,82
+e,ON Epec C2,ON,Epec,ARS,0.02,7584792,0.02,0,Titulos de Deuda en Peso Argentina,12
+b,Lelink D30N6,0.03,Soberano,,,,,,,
+p,IAM Renta Plus,BIND,T+1,56.9961,0.7824,6,,,,
+p,Novus Estrategia,Novus,RF ARS CER,56.816,0.6681,6,,,,
+p,Superfondo Renta $,Santander,RF ARS Disc,54.4388,0.7206,4,,,,
+p,Consultatio One Ahorro,Consultatio,RF ARS CER,54.0985,0.7009,4,,,,
+p,SBS Patrimonio VIII,SBS,RF ARS Disc,51.9947,0.7283,4,,,,
+p,Optimum FAE (Fondo de Aplicaciones Especiales),SAM Arg,RF MULT Disc,51.2757,0.6112,5,,,,
+p,Axis Estrategia 15,Axis,RF MULT Disc,51.2397,0.5903,4,,,,
+p,1810 Ahorros Activos,Proahorro,RF ARS CER,50.6324,0.592,4,,,,

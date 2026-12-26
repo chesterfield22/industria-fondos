@@ -1,0 +1,75 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Consultatio Multiestrategia,,,,,,,,
+m,gerente,Consultatio Asset Management S.G.F.C.I.S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF MULT Corp,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-11,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-27,,,,,,,,
+m,pn,5458148953,,,,,,,,
+m,aum_planilla,5458148953,,,,,,,,
+m,dif_pn_aum,-0,,,,,,,,
+m,relevado,2026-12-26 09:25,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63906,,,,,,,,
+m,n_especies,20,,,,,,,,
+m,activos_pn,102.25,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.84,,,,,,,,
+m,top1,14.38,,,,,,,,
+m,top5,49.59,,,,,,,,
+m,top10,75.04,,,,,,,,
+m,hhi_especies,742.1349,,,,,,,,
+m,n_emisores,16,,,,,,,,
+m,emisor_top,Arcor,,,,,,,,
+m,emisor_top_pct,16.78,,,,,,,,
+m,hhi_emisores,992.1075,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,ON,62.36,12,,,,,,,
+t,Subsoberano,25.98,5,,,,,,,
+t,FCI,11.24,2,,,,,,,
+t,Fideicomiso financiero,1.83,1,,,,,,,
+c,ARS,88.34,,,,,,,,
+c,sin dato,13.07,,,,,,,,
+r,Disponibilidades,0.84,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,88.34,,,,,,,,
+r,Certificados de Participacion Argentina,13.07,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),2.25,,,,,,,,
+e,Bono Prov Mendoza TAMAR C2,Subsoberano,Prov. Mendoza TAMAR,ARS,14.38,784881819,15.03,-0.65,Titulos de Deuda en Peso Argentina,25
+e,FCI Adcap Ahorro Pesos - Clase I,FCI,Adcap Ahorro Pesos,,11.23,612950127,,11.23,Certificados de Participacion Argentina,60
+e,ON Arcor C4,ON,Arcor,ARS,9.3,507607853,9.72,-0.42,Titulos de Deuda en Peso Argentina,26
+e,ON Bco Ciudad C23,ON,Banco Ciudad,ARS,8.25,450297289,8.76,-0.51,Titulos de Deuda en Peso Argentina,16
+e,ON ICBC Clase 5 110327,ON,ICBC,ARS,6.43,350958978,7.19,-0.76,Titulos de Deuda en Peso Argentina,35
+e,ON BBVA Frances Cl 47,ON,BBVA Frances,ARS,5.92,323122418,6.61,-0.69,Titulos de Deuda en Peso Argentina,42
+e,ON Banco de Galicia 32 BYY1O,ON,Banco de Galicia,ARS,5.52,301289822,6.17,-0.65,Titulos de Deuda en Peso Argentina,44
+e,ON Santander Rio S 31,ON,Santander Rio,ARS,4.74,258716260,,4.74,Titulos de Deuda en Peso Argentina,39
+e,ON P. Aconcagua Energia C19,ON,P. Aconcagua Energia,ARS,4.67,254895556,4.92,-0.25,Titulos de Deuda en Peso Argentina,54
+e,ON ICBC Clase 10 261127,ON,ICBC,ARS,4.6,251074852,4.84,-0.24,Titulos de Deuda en Peso Argentina,26
+e,ON Arcor C9,ON,Arcor,ARS,4.58,249983222,,4.58,Titulos de Deuda en Peso Argentina,11
+e,Bono CABA 2028 BDC28,Subsoberano,Prov. CABA,ARS,3.43,187214509,3.61,-0.18,Titulos de Deuda en Peso Argentina,20
+e,Bono Prov Cordoba Clase 4,Subsoberano,Prov. Cordoba,ARS,3.33,181756360,3.64,-0.31,Titulos de Deuda en Peso Argentina,38
+e,ON Arcor C8,ON,Arcor,ARS,2.9,158286320,3.03,-0.13,Titulos de Deuda en Peso Argentina,21
+e,ON Banco Prov Clase 6,ON,Banco Provincia,ARS,2.76,150644911,3.08,-0.32,Titulos de Deuda en Peso Argentina,40
+e,Letra Muni Cordoba S54,Subsoberano,Muni. Cordoba,ARS,2.76,150644911,,2.76,Titulos de Deuda en Peso Argentina,25
+e,ON P. Aconcagua Energia C21,ON,P. Aconcagua Energia,ARS,2.69,146824207,2.85,-0.16,Titulos de Deuda en Peso Argentina,65
+e,Letra Muni Rosario 42993,Subsoberano,Muni. Rosario,ARS,2.08,113529498,2.17,-0.09,Titulos de Deuda en Peso Argentina,6
+e,FF Mercado Credito 54 CA,Fideicomiso financiero,Mercado Credito,,1.83,99884126,1.91,-0.08,Certificados de Participacion Argentina,28
+e,FCI Ciclo Nova Ahorro - Clase E,FCI,Ciclo Nova Ahorro,,0.01,545814.8953,,0.01,Certificados de Participacion Argentina,36
+b,FCI MEGAQM Pesos - Clase A,8.05,FCI,,,,,,,
+b,ON Plaza Logistica C1 ZPC1O,5.17,ON,,,,,,,
+b,FCI MAF Money Market - Clase B,0.01,FCI,,,,,,,
+p,GMC Retorno Total IV,GMC,RM y Otros ARS,28.6018,0.2491,7,,,,
+p,Toronto Trust Balanceado,Investis,RF ARS Disc,25.8149,0.4557,6,,,,
+p,GSS I,Grupo SS,RF ARS Disc,22.4747,0.15,5,,,,
+p,Adcap Balanceado XIII,Adcap,RF ARS Disc,21.804,0.2494,5,,,,
+p,GSS II,Grupo SS,RF ARS Disc,21.6691,0.1877,5,,,,
+p,Compass Opportunity,Investis,RF MULT Disc,20.7897,0.2399,5,,,,
+p,Cocos Rendimiento,Cocos,T+1,17.5437,0.2504,5,,,,
+p,Delta Ahorro,Delta,T+1,16.0878,0.1926,9,,,,

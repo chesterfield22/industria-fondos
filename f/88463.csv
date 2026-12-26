@@ -1,0 +1,70 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Toronto Trust Dinamico,,,,,,,,
+m,gerente,Investis Asset Management S.A.S.G.F.C.I.,,,,,,,,
+m,depositaria,Banco Credito y Securitizacion S.A. (BACS),,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF MULT Disc,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-11,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-27,,,,,,,,
+m,pn,36689099556,,,,,,,,
+m,aum_planilla,,,,,,,,,
+m,dif_pn_aum,,,,,,,,,
+m,relevado,2026-12-26 16:00,,,,,,,,
+m,estado,atipica,,,,,,,,
+m,aviso,"Datos atípicos: activos 215,30% del patrimonio. Se muestra como lo informa la CNV.",,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/88463,,,,,,,,
+m,n_especies,15,,,,,,,,
+m,activos_pn,215.3,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,19.08,,,,,,,,
+m,top1,73.44,,,,,,,,
+m,top5,185.58,,,,,,,,
+m,top10,206.26,,,,,,,,
+m,hhi_especies,9495.4878,,,,,,,,
+m,n_emisores,3,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,183.08,,,,,,,,
+m,hhi_emisores,33885.5728,,,,,,,,
+m,sin_emisor_pct,11.36,,,,,,,,
+t,Soberano,183.08,7,,,,,,,
+t,Caución,19.08,1,,,,,,,
+t,Cheque,11.36,6,,,,,,,
+t,FCI,1.8,1,,,,,,,
+c,ARS,213.52,,,,,,,,
+c,sin dato,1.8,,,,,,,,
+r,Disponibilidades,,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,194.42,,,,,,,,
+r,Operaciones a Plazo en Peso Argentina,19.08,,,,,,,,
+r,Certificados de Participacion Argentina,1.8,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),115.3,,,,,,,,
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,73.44,26944474714,83.05,-9.61,Titulos de Deuda en Peso Argentina,255
+e,Letra Tesoro Nac D15E7,Soberano,Tesoro Nacional,ARS,53.06,19467236225,,53.06,Titulos de Deuda en Peso Argentina,125
+e,Bono del Tesoro Nacional TZVD8,Soberano,Tesoro Nacional,ARS,20.26,7433211570,20.32,-0.06,Titulos de Deuda en Peso Argentina,56
+e,Bono Dual TXMD9,Soberano,Tesoro Nacional,ARS,19.74,7242428252,19.9,-0.16,Titulos de Deuda en Peso Argentina,39
+e,Caucion Colocadora $ Merval,Caución,Caución Merval,ARS,19.08,7000280195,,19.08,Operaciones a Plazo en Peso Argentina,160
+e,Letra Tamar TEM TMF27,Soberano,Tesoro Nacional,ARS,7.12,2612263888,7.22,-0.1,Titulos de Deuda en Peso Argentina,148
+e,Lecap S26F7,Soberano,Tesoro Nacional,ARS,5.62,2061927395,,5.62,Titulos de Deuda en Peso Argentina,80
+e,Lecap S29E7,Soberano,Tesoro Nacional,ARS,3.84,1408861423,6,-2.16,Titulos de Deuda en Peso Argentina,143
+e,Cheque E *MAV120101494,Cheque,,ARS,2.05,752126541,2.08,-0.03,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV120101496,Cheque,,ARS,2.05,752126541,2.08,-0.03,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV120101495,Cheque,,ARS,2.05,752126541,2.08,-0.03,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV120101497,Cheque,,ARS,2.05,752126541,2.08,-0.03,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV120101498,Cheque,,ARS,2.05,752126541,2.08,-0.03,Titulos de Deuda en Peso Argentina,1
+e,FCI Allaria Ahorro - Clase C,FCI,Allaria Ahorro,,1.8,660403792,0.04,1.76,Certificados de Participacion Argentina,112
+e,Cheque E *MAV121201612,Cheque,,ARS,1.11,407249005,1.13,-0.02,Titulos de Deuda en Peso Argentina,1
+b,ON Banco Nacion Argentina Clase 4,4.33,ON,,,,,,,
+b,Bono del Tesoro Nacional TMG28,3.36,Soberano,,,,,,,
+p,First Renta Mixta III,First Cap Mkts,RF USD Linked,57.5408,0.7888,3,,,,
+p,Schroder Patrimonio Dos,Schroder,RF MULT Disc,57.473,0.7411,5,,,,
+p,Bull Market Ahorro Plus,Bull Market,Sin clasificar,57.021,0.747,3,,,,
+p,Allaria Renta Mixta II,Allaria,RF USD Linked,54.3222,0.7591,2,,,,
+p,Zofingen Dollar Linked,Zofingen Inv.,RF MULT Disc,51.8803,0.7554,2,,,,
+p,MEGAQM Performance II,MegaQM,MM ARS Clásico,51.0427,0.6823,3,,,,
+p,SBS Capital Plus,SBS,RF USD Linked,51.0314,0.786,4,,,,
+p,First Renta Mixta VI,First Cap Mkts,RF MULT Disc,50.8738,0.6839,3,,,,

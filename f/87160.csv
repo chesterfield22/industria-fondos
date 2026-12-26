@@ -1,0 +1,83 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Wise Capital Equity,,,,,,,,
+m,gerente,Wise Capital Asset Management S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Variable,,,,,,,,
+m,subtipo,RV ARG Rofex 20,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-11,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-27,,,,,,,,
+m,pn,1360256595,,,,,,,,
+m,aum_planilla,1360256595,,,,,,,,
+m,dif_pn_aum,-0,,,,,,,,
+m,relevado,2026-12-26 09:25,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/87160,,,,,,,,
+m,n_especies,24,,,,,,,,
+m,activos_pn,100.23,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.02,,,,,,,,
+m,top1,20.34,,,,,,,,
+m,top5,43.07,,,,,,,,
+m,top10,52.07,,,,,,,,
+m,hhi_especies,726.7842,,,,,,,,
+m,n_emisores,24,,,,,,,,
+m,emisor_top,Wise Capital Total Return II,,,,,,,,
+m,emisor_top_pct,20.34,,,,,,,,
+m,hhi_emisores,726.7842,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Corporativo exterior,20.34,1,,,,,,,
+t,ETF,16.64,1,,,,,,,
+t,Acción,16.15,15,,,,,,,
+t,Cedear,4.19,3,,,,,,,
+t,FCI,2.29,3,,,,,,,
+t,Soberano,0.01,1,,,,,,,
+c,sin dato,39.27,,,,,,,,
+c,ARS,20.35,,,,,,,,
+r,Disponibilidades,0.02,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense Cable,20.34,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,0.01,,,,,,,,
+r,Participaciones Accionarias Argentina,36.98,,,,,,,,
+r,Certificados de Participacion Argentina,2.29,,,,,,,,
+r,Otros Activos,40.59,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.23,,,,,,,,
+e,BC Wise Capital Total Return II S528 Notes 2044,Corporativo exterior,Wise Capital Total Return II,,20.34,276676191,20.1,0.24,Titulos de Deuda en Dolar Estadounidense Cable,4
+e,Cedear Shares MSCI Brazil ETF,ETF,Cedear Shares MSCI Brazil ETF,,16.64,226346697,14.26,2.38,Participaciones Accionarias Argentina,21
+e,Cresud S.A.,Acción,Cresud,ARS,2.19,29789619,0.34,1.85,Participaciones Accionarias Argentina,41
+e,Edenor S.A.,Acción,Edenor,ARS,1.96,26661029,,1.96,Participaciones Accionarias Argentina,54
+e,Grupo Financiero Galicia S.A.,Acción,Grupo Financiero Galicia,ARS,1.94,26388978,,1.94,Participaciones Accionarias Argentina,121
+e,BBVA Argentina S.A.,Acción,BBVA Argentina,ARS,1.93,26252952,,1.93,Participaciones Accionarias Argentina,85
+e,Grupo Supervielle S.A.,Acción,Grupo Supervielle,ARS,1.92,26116927,,1.92,Participaciones Accionarias Argentina,60
+e,Transportadora Gas del Sur S.A.,Acción,Transportadora Gas del Sur,ARS,1.88,25572824,,1.88,Participaciones Accionarias Argentina,106
+e,Transportadora de Gas del Norte S.A.,Acción,Transportadora de Gas del Norte,ARS,1.76,23940516,,1.76,Participaciones Accionarias Argentina,77
+e,Cedear Embraer S.A.,Cedear,Embraer S.A.,ARS,1.51,20539875,1.4,0.11,Participaciones Accionarias Argentina,5
+e,Cedear Ambev Ord,Cedear,Ambev Ord,ARS,1.35,18363464,,1.35,Participaciones Accionarias Argentina,9
+e,Cedear Weg 1,Cedear,Weg 1,ARS,1.33,18091413,,1.33,Participaciones Accionarias Argentina,8
+e,FCI BM Smart Money Market - Clase B,FCI,BM Smart Money Market,,1.18,16051028,,1.18,Certificados de Participacion Argentina,34
+e,Distribuidora de Gas Cuyana S.A.,Acción,Distribuidora de Gas Cuyana,ARS,0.93,12650386,0.9,0.03,Participaciones Accionarias Argentina,8
+e,FCI Allaria Ahorro - Clase C,FCI,Allaria Ahorro,,0.89,12106284,,0.89,Certificados de Participacion Argentina,112
+e,Transener S.A.,Acción,Transener,ARS,0.6,8161540,0.5,0.1,Participaciones Accionarias Argentina,74
+e,YPF S.A.,Acción,YPF,ARS,0.59,8025514,0.58,0.01,Participaciones Accionarias Argentina,126
+e,FCI Toronto T Ahorro B,FCI,Toronto T Ahorro B,,0.22,2992565,,0.22,Certificados de Participacion Argentina,12
+e,Gas Natural Ban S.A.,Acción,Gas Natural Ban,ARS,0.17,2312436,0.16,0.01,Participaciones Accionarias Argentina,2
+e,Banco Macro S.A.,Acción,Banco Macro,ARS,0.14,1904359,0.13,0.01,Participaciones Accionarias Argentina,90
+e,Inversora Juramento S.A.,Acción,Inversora Juramento,ARS,0.08,1088205,0.08,0,Participaciones Accionarias Argentina,6
+e,Autopistas del Sol S.A.,Acción,Autopistas del Sol,ARS,0.04,544102.6381,0.03,0.01,Participaciones Accionarias Argentina,12
+e,Inversiones y Representaciones S.A. (IRSA),Acción,Inversiones y Representaciones S.A. (IRSA),ARS,0.02,272051.3191,0.02,0,Participaciones Accionarias Argentina,37
+e,Bonos Rep Argentina GD30,Soberano,Tesoro Nacional,ARS,0.01,136025.6595,0.01,0,Titulos de Deuda en Peso Argentina,37
+b,Letra Tesoro Nac T30A7,9.57,Soberano,,,,,,,
+b,Bono del Tesoro Nacional T31Y7,8.75,Soberano,,,,,,,
+b,Weg S.A.,1.41,Acción,,,,,,,
+p,Wise Capital Multistrategy,Wise,RM y Otros ARS,71.7914,0.8783,13,,,,
+p,Wise Capital Legacy,Wise,RM y Otros ARS,61.4969,0.5612,13,,,,
+p,Wise Capital Foreign Equity,Wise,RM y Otros ARS,37.2419,0.4113,11,,,,
+p,Alpha Mercosur,ICBC,RV Global,35.2683,0.4174,11,,,,
+p,Cocos Renta Dólar,Cocos,RM y Otros USD,24.5466,0.3108,1,,,,
+p,Wise Capital Global Markets,Wise,RF USD GL Inc ARG,22.0176,0.3819,1,,,,
+p,Lombard Acciones Lideres,Patagonia,RV ARG Merval,20.8685,0.0941,12,,,,
+p,Pionero Recovery,Macro,RM y Otros ARS,20.412,0.0822,10,,,,

@@ -1,0 +1,79 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Axis Efire Productivo Abierto Pymes,,,,,,,,
+m,gerente,Axis S.G.F.C.I.S.A.,,,,,,,,
+m,depositaria,Banco Comafi S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,PYME,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-11,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-27,,,,,,,,
+m,pn,153359718,,,,,,,,
+m,aum_planilla,153359718,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-26 01:51,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/87372,,,,,,,,
+m,n_especies,25,,,,,,,,
+m,activos_pn,100.1,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,9.54,,,,,,,,
+m,top1,15.9,,,,,,,,
+m,top5,49.36,,,,,,,,
+m,top10,72.36,,,,,,,,
+m,hhi_especies,719.7555,,,,,,,,
+m,n_emisores,3,,,,,,,,
+m,emisor_top,Caución Merval,,,,,,,,
+m,emisor_top_pct,7.73,,,,,,,,
+m,hhi_emisores,101.4734,,,,,,,,
+m,sin_emisor_pct,81.45,,,,,,,,
+t,Cheque,81.45,22,,,,,,,
+t,Caución,7.73,1,,,,,,,
+t,FCI,4.89,1,,,,,,,
+t,Soberano,4.22,1,,,,,,,
+c,ARS,93.4,,,,,,,,
+c,sin dato,4.89,,,,,,,,
+r,Disponibilidades,1.81,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,85.67,,,,,,,,
+r,Operaciones a Plazo en Peso Argentina,7.73,,,,,,,,
+r,Certificados de Participacion Argentina,4.89,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.1,,,,,,,,
+e,Cheque E *MAV181201987,Cheque,,ARS,15.9,24384195,20.57,-4.67,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FID210100036,Cheque,,ARS,12.62,19353996,16.38,-3.76,Titulos de Deuda en Peso Argentina,1
+e,Caucion Colocadora $ Merval,Caución,Caución Merval,ARS,7.73,11854706,,7.73,Operaciones a Plazo en Peso Argentina,160
+e,Cheque E *ARP181200388,Cheque,,ARS,6.79,10413125,8.81,-2.02,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *INP190100093,Cheque,,ARS,6.32,9692334,8.2,-1.88,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARP180200306,Cheque,,ARS,6.17,9462295,8.01,-1.84,Titulos de Deuda en Peso Argentina,1
+e,FCI MEGAQM Pesos - Clase B,FCI,MEGAQM Pesos,,4.89,7499290,3.5,1.39,Certificados de Participacion Argentina,81
+e,Cheque E *MAV100202079,Cheque,,ARS,4.57,7008539,,4.57,Titulos de Deuda en Peso Argentina,1
+e,Bono Boncer TZXD6,Soberano,Tesoro Nacional,ARS,4.22,6471780,5.48,-1.26,Titulos de Deuda en Peso Argentina,151
+e,Cheque E *INP210100070,Cheque,,ARS,3.15,4830831,4.09,-0.94,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *RES010200011,Cheque,,ARS,3.13,4800159,4.06,-0.93,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *INP100200086,Cheque,,ARS,3.11,4769487,4.04,-0.93,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ACI120200321,Cheque,,ARS,2.49,3818657,3.23,-0.74,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARP160100331,Cheque,,ARS,1.74,2668459,,1.74,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *RES281200023,Cheque,,ARS,1.61,2469091,,1.61,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *RES301200039,Cheque,,ARS,1.6,2453755,,1.6,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *RES311200025,Cheque,,ARS,1.6,2453755,,1.6,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARP050300274,Cheque,,ARS,1.53,2346404,,1.53,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARP270200346,Cheque,,ARS,1.53,2346404,,1.53,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARP060300242,Cheque,,ARS,1.53,2346404,,1.53,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARP080300235,Cheque,,ARS,1.53,2346404,,1.53,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ACI120300306,Cheque,,ARS,1.46,2239052,1.89,-0.43,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *INP050100055,Cheque,,ARS,1.28,1963004,1.66,-0.38,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *RES300100035,Cheque,,ARS,1.16,1778973,1.51,-0.35,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARP180100254,Cheque,,ARS,0.63,966166.2262,,0.63,Titulos de Deuda en Peso Argentina,1
+b,Lecap S30N6,8.59,Soberano,,,,,,,
+p,Ecopymes FCI Abierto Pymes,Axis,PYME,12.8396,0.2082,2,,,,
+p,Axis Estrategia 33,Axis,RM y Otros ARS,12.5709,0.1938,2,,,,
+p,Avantia Multiestrategia,Axis,RF ARS Disc,12.313,0.1941,2,,,,
+p,Balanz Performance XII,Balanz,T+1,12.1579,0.2667,2,,,,
+p,Super Ahorro Plus,Santander,MM ARS Dinámico,12.1579,0.2326,2,,,,
+p,Schroder Corto Plazo,Schroder,RF MULT Disc,12.1579,0.1824,2,,,,
+p,Champaquí Fondo Inmediato Plus,Bancor,MM ARS Dinámico,12.1579,0.1609,2,,,,
+p,Mills Renta Fija Pesos,Mills Capital,RF ARS Disc,10.9088,0.1505,2,,,,

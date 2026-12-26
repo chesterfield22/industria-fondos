@@ -1,0 +1,83 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Consultatio Infraestructura,,,,,,,,
+m,gerente,Consultatio Asset Management S.G.F.C.I.S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,INFRA,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-11,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-27,,,,,,,,
+m,pn,2185562215,,,,,,,,
+m,aum_planilla,2185562215,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-26 09:25,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/81659,,,,,,,,
+m,n_especies,17,,,,,,,,
+m,activos_pn,121.19,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.64,,,,,,,,
+m,top1,26.66,,,,,,,,
+m,top5,79.21,,,,,,,,
+m,top10,107.09,,,,,,,,
+m,hhi_especies,1620.3458,,,,,,,,
+m,n_emisores,11,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,42.3,,,,,,,,
+m,hhi_emisores,3046.042,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,FCI,45.72,3,,,,,,,
+t,Soberano,42.3,5,,,,,,,
+t,ON,32.52,9,,,,,,,
+c,ARS,69.05,,,,,,,,
+c,sin dato,45.72,,,,,,,,
+c,USD,5.77,,,,,,,,
+r,Disponibilidades,0.64,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,69.06,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,5.77,,,,,,,,
+r,Certificados de Participacion Argentina,45.72,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),21.19,,,,,,,,
+e,FCI Allaria Ahorro - Clase C,FCI,Allaria Ahorro,,26.66,582670887,,26.66,Certificados de Participacion Argentina,112
+e,FCI Ciclo Nova Ahorro - Clase E,FCI,Ciclo Nova Ahorro,,17.08,373294026,,17.08,Certificados de Participacion Argentina,36
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,12,262267466,5.21,6.79,Titulos de Deuda en Peso Argentina,255
+e,Lecap S26F7,Soberano,Tesoro Nacional,ARS,11.78,257459229,5.16,6.62,Titulos de Deuda en Peso Argentina,80
+e,Letra Tesoro Nac T30A7,Soberano,Tesoro Nacional,ARS,11.69,255492223,5.1,6.59,Titulos de Deuda en Peso Argentina,106
+e,ON Pampa Energia C21,ON,Pampa Energia,ARS,7.4,161731604,12.17,-4.77,Titulos de Deuda en Peso Argentina,32
+e,ON Pampa Energia C28,ON,Pampa Energia,USD,5.77,126106940,2.53,3.24,Titulos de Deuda en Dolar Estadounidense,15
+e,ON YPF Clase 31,ON,YPF,ARS,5.29,115616241,12.95,-7.66,Titulos de Deuda en Peso Argentina,46
+e,Bono del Tesoro Nacional TY30P,Soberano,Tesoro Nacional,ARS,5.2,113649235,2.28,2.92,Titulos de Deuda en Peso Argentina,39
+e,ON Pan American C43,ON,Pan American,ARS,4.22,92230725,1.85,2.37,Titulos de Deuda en Peso Argentina,5
+e,ON Vaca Muerta C1,ON,Vaca Muerta,ARS,3.76,82177139,1.67,2.09,Titulos de Deuda en Peso Argentina,45
+e,ON San Miguel Serie 13 CA,ON,San Miguel,ARS,3.64,79554465,1.58,2.06,Titulos de Deuda en Peso Argentina,19
+e,FCI Argenfunds Liquidez - Clase B,FCI,Argenfunds Liquidez,,1.98,43274132,0.27,1.71,Certificados de Participacion Argentina,51
+e,ON Pan Amer. Energy C 12,ON,Pan Amer. Energy,ARS,1.83,39995789,0.8,1.03,Titulos de Deuda en Peso Argentina,33
+e,Bono Boncer TZXD6,Soberano,Tesoro Nacional,ARS,1.63,35624664,0.71,0.92,Titulos de Deuda en Peso Argentina,151
+e,ON Red Surcos S11,ON,Red Surcos,ARS,0.47,10272142,0.2,0.27,Titulos de Deuda en Peso Argentina,6
+e,ON Red Surcos S9 Clase A,ON,Red Surcos,ARS,0.14,3059787,0.06,0.08,Titulos de Deuda en Peso Argentina,9
+b,ON Genneia Clase 39,6.11,ON,,,,,,,
+b,ON Vista Gas y Oil Arg C18,5.79,ON,,,,,,,
+b,ON Tecpetrol C12,5.66,ON,,,,,,,
+b,ON Aeropuertos 2000 Regs 2031,4.73,ON,,,,,,,
+b,ON Tecpetrol C10,4.17,ON,,,,,,,
+b,ON Pan Amer. Energy C 13,3.93,ON,,,,,,,
+b,ON CGC C 38,3.37,ON,,,,,,,
+b,ON Pan Amer. Energy C 17,3.21,ON,,,,,,,
+b,ON Pampa Energia C13,3.12,ON,,,,,,,
+b,ON Vista Gas y Oil Arg C25,3.06,ON,,,,,,,
+b,ON Genneia Clase 42,2.14,ON,,,,,,,
+b,ON P. Aconcagua Energia C19,1.1,ON,,,,,,,
+b,ON P. Aconcagua Energia C21,0.64,ON,,,,,,,
+p,Blacktoro Total Return,BlackToro,RF ARS Disc,26.1596,0.265,3,,,,
+p,Consultatio SMSV Renta en Pesos,Consultatio,RF MULT Disc,23.9918,0.2597,4,,,,
+p,Balanz Performance XI,Balanz,RF ARS Disc,23.7122,0.2441,3,,,,
+p,Consultatio Crecimiento,Consultatio,RF MULT Disc,22.1348,0.2246,4,,,,
+p,Cocos Premium Equity,Cocos,RM y Otros ARS,22.1171,0.6623,1,,,,
+p,Consultatio Estrategia V,Consultatio,RF USD Disc,22.1171,0.6623,1,,,,
+p,GMC Retorno Total VI,GMC,RF ARS Disc,22.1171,0.3099,1,,,,
+p,Schroder Balanceado,Schroder,RM y Otros ARS,21.0801,0.278,3,,,,

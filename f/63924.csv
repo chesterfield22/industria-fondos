@@ -1,0 +1,76 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,MEGAQM Gestión Dólares I,,,,,,,,
+m,gerente,MEGA QM S.A.,,,,,,,,
+m,depositaria,Banco Comafi S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF USD GL Inc ARG,,,,,,,,
+m,moneda_fondo,Dolar Estadounidense,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-11,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-27,,,,,,,,
+m,pn,30271990,,,,,,,,
+m,aum_planilla,30271990,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-23 20:20,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63924,,,,,,,,
+m,n_especies,17,,,,,,,,
+m,activos_pn,100,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,4.42,,,,,,,,
+m,top1,14.12,,,,,,,,
+m,top5,49.41,,,,,,,,
+m,top10,79.36,,,,,,,,
+m,hhi_especies,779.7309,,,,,,,,
+m,n_emisores,14,,,,,,,,
+m,emisor_top,Pampa Energia,,,,,,,,
+m,emisor_top_pct,15.86,,,,,,,,
+m,hhi_emisores,1004.4179,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,ON,50.85,8,,,,,,,
+t,ETF,17.59,2,,,,,,,
+t,Corporativo exterior,15.6,3,,,,,,,
+t,Soberano exterior,6.99,1,,,,,,,
+t,Acción,4.31,1,,,,,,,
+t,Caución,3.96,1,,,,,,,
+t,FCI,0.05,1,,,,,,,
+c,USD,77.45,,,,,,,,
+c,sin dato,21.9,,,,,,,,
+r,Disponibilidades,0.46,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,73.42,,,,,,,,
+r,Operaciones a Plazo en Dolar Estadounidense,3.96,,,,,,,,
+r,Participaciones Accionarias Chile,4.31,,,,,,,,
+r,Certificados de Participacion Estados Unidos,17.59,,,,,,,,
+r,Certificados de Participacion Argentina,0.05,,,,,,,,
+r,Otros Activos,0.21,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),-0,,,,,,,,
+e,ETF SPDR Bloomberg Barclays,ETF,ETF SPDR Bloomberg Barclays,,14.12,4274405,14.2,-0.08,Certificados de Participacion Estados Unidos,1
+e,ON Pampa Energia C21,ON,Pampa Energia,USD,11.8,3572095,11.82,-0.02,Titulos de Deuda en Dolar Estadounidense,32
+e,BC Corporacion Nacional del Cobre 3.625% 010827,Corporativo exterior,Corporacion Nacional del Cobre,USD,9.15,2769887,,9.15,Titulos de Deuda en Dolar Estadounidense,26
+e,ON Pluspetrol 8.5% 2032 (REGS),ON,Pluspetrol,USD,7.35,2224991,7.25,0.1,Titulos de Deuda en Dolar Estadounidense,31
+e,US Treasury Bill 280127,Soberano exterior,Tesoro EE.UU.,USD,6.99,2116012,,6.99,Titulos de Deuda en Dolar Estadounidense,8
+e,ON Tecpetrol C10,ON,Tecpetrol,USD,6.78,2052441,6.79,-0.01,Titulos de Deuda en Dolar Estadounidense,35
+e,ON YPF Clase 31,ON,YPF,USD,6.74,2040332,6.79,-0.05,Titulos de Deuda en Dolar Estadounidense,46
+e,ON Pluspetrol Clase 5,ON,Pluspetrol,USD,6.23,1885945,6.32,-0.09,Titulos de Deuda en Dolar Estadounidense,35
+e,ON Vista Gas y Oil Arg C29,ON,Vista Gas y Oil Arg,USD,5.14,1555980,5.37,-0.23,Titulos de Deuda en Dolar Estadounidense,52
+e,BC Banco Santander Chile 201130,Corporativo exterior,Banco Santander Chile,USD,5.06,1531763,5.07,-0.01,Titulos de Deuda en Dolar Estadounidense,7
+e,Banco de Chile,Acción,Banco de Chile,,4.31,1304723,4.39,-0.08,Participaciones Accionarias Chile,11
+e,ON Pampa Energia C26,ON,Pampa Energia,USD,4.06,1229043,4.14,-0.08,Titulos de Deuda en Dolar Estadounidense,35
+e,Caucion Colocadora U$S Cable,Caución,Caución Cable,USD,3.96,1198771,,3.96,Operaciones a Plazo en Dolar Estadounidense,5
+e,ETF Vanguard Short-Term Treasury,ETF,ETF Vanguard Short-Term Treasury,,3.47,1050438,3.49,-0.02,Certificados de Participacion Estados Unidos,1
+e,ON Tecpetrol C12,ON,Tecpetrol,USD,2.75,832479.7233,2.77,-0.02,Titulos de Deuda en Dolar Estadounidense,55
+e,BC Cel Arauco 110227,Corporativo exterior,Cel Arauco,USD,1.39,420780.6602,1.39,0,Titulos de Deuda en Dolar Estadounidense,7
+e,FCI Adcap Ahorro Dólares - Clase E,FCI,Adcap Ahorro Dólares,USD,0.05,15135.995,0.05,0,Certificados de Participacion Argentina,37
+b,Bono Corporativo 3.625% 010827,9.17,Otro título de deuda,,,,,,,
+p,Axis Rosental USD Strategic Income,Axis,RF USD Disc,27.5166,0.3887,7,,,,
+p,Consultatio Multimercado III,Consultatio,RF USD corp loc,22.9526,0.2925,6,,,,
+p,Balanz Ahorro en Dólares,Balanz,RF USD corp loc,22.0976,0.3138,6,,,,
+p,Balanz Capital Estrategia V USD,Balanz,RF USD corp loc,21.5917,0.2496,5,,,,
+p,Max Renta Fija Latam,Max Capital,RF USD GL Ex ARG,17.7335,0.185,3,,,,
+p,Pionero Ahorro Dólares,Macro,RF USD corp loc,17.0331,0.1666,4,,,,
+p,Balanz Capital Estrategia II USD,Balanz,RF USD Disc,16.253,0.1657,3,,,,
+p,Parakeet Income,Parakeet,RF USD corp loc,15.7969,0.2074,5,,,,

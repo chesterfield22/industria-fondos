@@ -1,0 +1,73 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,GSS I,,,,,,,,
+m,gerente,Grupo SS S.A.S.G.F.C.I.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF ARS Disc,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-11,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-27,,,,,,,,
+m,pn,14784373373,,,,,,,,
+m,aum_planilla,14784373373,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-26 16:00,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63450,,,,,,,,
+m,n_especies,18,,,,,,,,
+m,activos_pn,100.07,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.03,,,,,,,,
+m,top1,17.41,,,,,,,,
+m,top5,60.27,,,,,,,,
+m,top10,86.8,,,,,,,,
+m,hhi_especies,964.5627,,,,,,,,
+m,n_emisores,12,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,36,,,,,,,,
+m,hhi_emisores,1867.2215,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,ON,41.62,9,,,,,,,
+t,Soberano,36,3,,,,,,,
+t,Plazo fijo,19.31,2,,,,,,,
+t,FCI,3.06,2,,,,,,,
+t,Fideicomiso financiero,0.06,2,,,,,,,
+c,ARS,96.93,,,,,,,,
+c,sin dato,3.12,,,,,,,,
+r,Disponibilidades,0.03,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,77.62,,,,,,,,
+r,Operaciones a Plazo en Peso Argentina,19.3,,,,,,,,
+r,Certificados de Participacion Argentina,3.12,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.07,,,,,,,,
+e,Bono del Tesoro Nacional T15E7,Soberano,Tesoro Nacional,ARS,17.41,2573959404,17.46,-0.05,Titulos de Deuda en Peso Argentina,118
+e,Lecap S29E7,Soberano,Tesoro Nacional,ARS,13.88,2052071024,13.92,-0.04,Titulos de Deuda en Peso Argentina,143
+e,Pzo Fi $ Bco Galicia,Plazo fijo,Banco Galicia,ARS,11.44,1691332314,11.46,-0.02,Operaciones a Plazo en Peso Argentina,55
+e,ON Banco Nacion Argentina Clase 1,ON,Banco Nacion Argentina,ARS,9.67,1429648905,9.73,-0.06,Titulos de Deuda en Peso Argentina,58
+e,Pzo Fi $ Toyota Cia. Fin.,Plazo fijo,Toyota Cia. Fin,ARS,7.87,1163530184,7.88,-0.01,Operaciones a Plazo en Peso Argentina,2
+e,ON Banco de Galicia 32 BYY1O,ON,Banco de Galicia,ARS,6.08,898889901,6.54,-0.46,Titulos de Deuda en Peso Argentina,44
+e,ON BBVA Frances Cl 46,ON,BBVA Frances,ARS,5.8,857493656,5.84,-0.04,Titulos de Deuda en Peso Argentina,34
+e,ON BBVA Frances Cl 47,ON,BBVA Frances,ARS,5.77,853058344,6.2,-0.43,Titulos de Deuda en Peso Argentina,42
+e,Lecap S16F7,Soberano,Tesoro Nacional,ARS,4.71,696343986,,4.71,Titulos de Deuda en Peso Argentina,109
+e,ON Santander Rio S 31,ON,Santander Rio,ARS,4.17,616508370,4.19,-0.02,Titulos de Deuda en Peso Argentina,39
+e,ON ICBC Clase 5 110327,ON,ICBC,ARS,3.71,548500252,3.99,-0.28,Titulos de Deuda en Peso Argentina,35
+e,ON ICBC Clase 10 261127,ON,ICBC,ARS,3.39,501190257,3.42,-0.03,Titulos de Deuda en Peso Argentina,26
+e,FCI Fima Premium Clase B,FCI,Fima Premium,,2.81,415440892,1.42,1.39,Certificados de Participacion Argentina,82
+e,ON ICBC Clase 7 170627,ON,ICBC,ARS,2.29,338562150,2.3,-0.01,Titulos de Deuda en Peso Argentina,23
+e,ON Tarj Naranja C67 S1,ON,Tarj Naranja,ARS,0.74,109404363,0.75,-0.01,Titulos de Deuda en Peso Argentina,37
+e,FCI BM Smart Money Market - Clase B,FCI,BM Smart Money Market,,0.25,36960933,0.25,0,Certificados de Participacion Argentina,34
+e,FF Megabono 333 Clase A,Fideicomiso financiero,Megabono,,0.04,5913749,0.04,0,Certificados de Participacion Argentina,14
+e,FF Megabono 337 Clase A,Fideicomiso financiero,Megabono,,0.02,2956875,0.02,0,Certificados de Participacion Argentina,6
+b,Lecap S30N6,12.78,Soberano,,,,,,,
+p,GSS II,Grupo SS,RF ARS Disc,60.1673,0.6809,15,,,,
+p,Fima Ahorro Pesos,Galicia,T+1,40.2662,0.634,10,,,,
+p,Compass Renta Mixta III,Investis,RF ARS Lecap,38.7906,0.693,4,,,,
+p,Pionero Renta Pesos,Macro,RF ARS Lecap,37.2208,0.6632,4,,,,
+p,FBA Renta Fija Pesos I,BBVA,T+1,36.7042,0.534,9,,,,
+p,Alpha Renta Fija Serie 4,ICBC,RF ARS Lecap,35.982,0.6543,3,,,,
+p,Alpha Renta Crecimiento,ICBC,T+1,35.982,0.6392,3,,,,
+p,Adcap Balanceado XI,Adcap,RF ARS Disc,35.982,0.6296,3,,,,

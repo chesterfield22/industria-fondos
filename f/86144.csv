@@ -1,0 +1,72 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Max Renta Fija Latam,,,,,,,,
+m,gerente,Max Capital Asset Management S.A.,,,,,,,,
+m,depositaria,Banco Comafi S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF USD GL Ex ARG,,,,,,,,
+m,moneda_fondo,Dolar Estadounidense,,,,,,,,
+m,region,Latinoamerica,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-11,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-27,,,,,,,,
+m,pn,3815808,,,,,,,,
+m,aum_planilla,3815808,,,,,,,,
+m,dif_pn_aum,-0,,,,,,,,
+m,relevado,2026-12-26 09:25,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/86144,,,,,,,,
+m,n_especies,15,,,,,,,,
+m,activos_pn,100.17,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,3.62,,,,,,,,
+m,top1,10.38,,,,,,,,
+m,top5,43.58,,,,,,,,
+m,top10,77.02,,,,,,,,
+m,hhi_especies,715.8619,,,,,,,,
+m,n_emisores,15,,,,,,,,
+m,emisor_top,Enap,,,,,,,,
+m,emisor_top_pct,10.38,,,,,,,,
+m,hhi_emisores,715.8619,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Corporativo exterior,81.09,11,,,,,,,
+t,Soberano exterior,6.48,1,,,,,,,
+t,Acción,5.75,1,,,,,,,
+t,FCI,3.07,1,,,,,,,
+t,Caución,2.62,1,,,,,,,
+c,USD,93.26,,,,,,,,
+c,sin dato,5.75,,,,,,,,
+r,Disponibilidades,1,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,87.56,,,,,,,,
+r,Operaciones a Plazo en Dolar Estadounidense,2.62,,,,,,,,
+r,Participaciones Accionarias Chile,5.75,,,,,,,,
+r,Certificados de Participacion Argentina,3.07,,,,,,,,
+r,Otros Activos,0.17,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.17,,,,,,,,
+e,BC Enap 2029,Corporativo exterior,Enap,USD,10.38,396080.8268,10.77,-0.39,Titulos de Deuda en Dolar Estadounidense,10
+e,BC Falabella 150132,Corporativo exterior,Falabella,USD,9.35,356778.0087,4.87,4.48,Titulos de Deuda en Dolar Estadounidense,8
+e,BC Corporacion Nacional del Cobre 3.625% 010827,Corporativo exterior,Corporacion Nacional del Cobre,USD,8.22,313659.3831,,8.22,Titulos de Deuda en Dolar Estadounidense,26
+e,BC Inversiones CMPC 2027,Corporativo exterior,Inversiones CMPC,USD,7.91,301830.3796,8.21,-0.3,Titulos de Deuda en Dolar Estadounidense,8
+e,BC Cencosud 5.95%,Corporativo exterior,Cencosud,USD,7.72,294580.3452,5.42,2.3,Titulos de Deuda en Dolar Estadounidense,16
+e,BC Banco Santander Chile 201130,Corporativo exterior,Banco Santander Chile,USD,7.55,288093.4723,7.83,-0.28,Titulos de Deuda en Dolar Estadounidense,7
+e,BC Enel Chile 160628,Corporativo exterior,Enel Chile,USD,7.32,279317.1149,7.78,-0.46,Titulos de Deuda en Dolar Estadounidense,11
+e,US Treasury Bill 110327,Soberano exterior,Tesoro EE.UU.,USD,6.48,247264.3312,,6.48,Titulos de Deuda en Dolar Estadounidense,2
+e,BC Suzano 150131,Corporativo exterior,Suzano,USD,6.17,235435.3277,6.38,-0.21,Titulos de Deuda en Dolar Estadounidense,2
+e,BC Mercado Libre 2031,Corporativo exterior,Mercado Libre,USD,5.92,225895.8087,,5.92,Titulos de Deuda en Dolar Estadounidense,7
+e,Banco de Chile,Acción,Banco de Chile,,5.75,219408.9359,6.06,-0.31,Participaciones Accionarias Chile,11
+e,BC Entel 3.05,Corporativo exterior,Entel,USD,5.64,215211.5475,5.85,-0.21,Titulos de Deuda en Dolar Estadounidense,4
+e,BC Colbun 30,Corporativo exterior,Colbun,USD,4.91,187356.1522,5.09,-0.18,Titulos de Deuda en Dolar Estadounidense,6
+e,FCI Allaria Dólar Ahorro - Clase B,FCI,Allaria Dólar Ahorro,USD,3.07,117145.2927,3.3,-0.23,Certificados de Participacion Argentina,36
+e,Caucion Colocadora U$S Merval,Caución,Caución Merval,USD,2.62,99974.1586,2.72,-0.1,Operaciones a Plazo en Dolar Estadounidense,45
+b,US Treasury Bill 081226,16.32,Soberano exterior,,,,,,,
+b,Bono Corporativo 3.625% 010827,8.53,Otro título de deuda,,,,,,,
+p,Galileo Income,Delta,RF USD GL Ex ARG,27.719,0.3426,8,,,,
+p,Lombard Renta Fija en Dolares,Patagonia,RF USD GL Ex ARG,25.9156,0.3163,4,,,,
+p,Alpha Renta Fija Global,ICBC,RF USD GL Ex ARG,25.8161,0.4317,8,,,,
+p,Schroder Income,Schroder,RF USD GL Ex ARG,23.8036,0.2811,4,,,,
+p,Consultatio Income Fund,Consultatio,RF USD GL Ex ARG,20.6631,0.2389,5,,,,
+p,IAM Performance Americas,BIND,RF USD GL Ex ARG,20.1883,0.2027,3,,,,
+p,MEGAQM Latam Corporativo,MegaQM,RF USD GL Ex ARG,20.1102,0.208,4,,,,
+p,Allaria Dólar Latam,Allaria,RF USD GL Ex ARG,19.8869,0.3084,3,,,,

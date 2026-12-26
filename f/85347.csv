@@ -1,0 +1,76 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Pellegrini Renta Fija III,,,,,,,,
+m,gerente,Pellegrini S.A.S.G.F.C.I.,,,,,,,,
+m,depositaria,Banco de La Nacion Argentina,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,T+1,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-11,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-27,,,,,,,,
+m,pn,94044326703,,,,,,,,
+m,aum_planilla,94044326703,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-23 20:50,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/85347,,,,,,,,
+m,n_especies,20,,,,,,,,
+m,activos_pn,100.08,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,5.32,,,,,,,,
+m,top1,9.81,,,,,,,,
+m,top5,45.82,,,,,,,,
+m,top10,74.59,,,,,,,,
+m,hhi_especies,675.4363,,,,,,,,
+m,n_emisores,5,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,91.37,,,,,,,,
+m,hhi_emisores,8383.9037,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,91.37,16,,,,,,,
+t,Caución,5.32,1,,,,,,,
+t,FCI,3.38,3,,,,,,,
+c,ARS,96.69,,,,,,,,
+c,sin dato,3.38,,,,,,,,
+r,Disponibilidades,,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,91.38,,,,,,,,
+r,Operaciones a Plazo en Peso Argentina,5.32,,,,,,,,
+r,Certificados de Participacion Argentina,3.38,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.08,,,,,,,,
+e,Bono del Tesoro Nacional TML27,Soberano,Tesoro Nacional,ARS,9.81,9225748450,7.75,2.06,Titulos de Deuda en Peso Argentina,124
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,9.66,9084681960,5.05,4.61,Titulos de Deuda en Peso Argentina,255
+e,Lecap S29E7,Soberano,Tesoro Nacional,ARS,9.21,8661482489,7.3,1.91,Titulos de Deuda en Peso Argentina,143
+e,Bono Boncer TZXD7,Soberano,Tesoro Nacional,ARS,8.58,8069003231,9.13,-0.55,Titulos de Deuda en Peso Argentina,165
+e,Bono Boncer TZXS7,Soberano,Tesoro Nacional,ARS,8.56,8050194366,9.11,-0.55,Titulos de Deuda en Peso Argentina,163
+e,Letra Tesoro Nac T30A7,Soberano,Tesoro Nacional,ARS,8.3,7805679116,8.74,-0.44,Titulos de Deuda en Peso Argentina,106
+e,Bono Dual TXMD8,Soberano,Tesoro Nacional,ARS,5.66,5322908891,5.98,-0.32,Titulos de Deuda en Peso Argentina,70
+e,Caucion Colocadora $ BYMA,Caución,Caución BYMA,ARS,5.32,5003158181,,5.32,Operaciones a Plazo en Peso Argentina,64
+e,Bono Dual TXMD9,Soberano,Tesoro Nacional,ARS,4.81,4523532114,7.66,-2.85,Titulos de Deuda en Peso Argentina,39
+e,Bono del Tesoro Nacional TMG28,Soberano,Tesoro Nacional,ARS,4.68,4401274490,9.29,-4.61,Titulos de Deuda en Peso Argentina,47
+e,Bono del Tesoro Nacional TMG27,Soberano,Tesoro Nacional,ARS,3.99,3752368635,4.18,-0.19,Titulos de Deuda en Peso Argentina,61
+e,Bono Boncer 2027 TZXM7,Soberano,Tesoro Nacional,ARS,3.83,3601897713,4.06,-0.23,Titulos de Deuda en Peso Argentina,176
+e,Bono Boncer TXMJ9,Soberano,Tesoro Nacional,ARS,3.64,3423213492,3.83,-0.19,Titulos de Deuda en Peso Argentina,47
+e,Letra Tamar TEM M30A7,Soberano,Tesoro Nacional,ARS,3.26,3065845051,5.72,-2.46,Titulos de Deuda en Peso Argentina,106
+e,Letra Tamar TEM M10Y7,Soberano,Tesoro Nacional,ARS,2.7,2539196821,,2.7,Titulos de Deuda en Peso Argentina,52
+e,FCI Allaria Ahorro - Clase C,FCI,Allaria Ahorro,,2.54,2388725898,0.29,2.25,Certificados de Participacion Argentina,112
+e,Bono Boncer TZX28,Soberano,Tesoro Nacional,ARS,2.53,2379321466,2.69,-0.16,Titulos de Deuda en Peso Argentina,113
+e,Lecap S16F7,Soberano,Tesoro Nacional,ARS,2.15,2021953024,,2.15,Titulos de Deuda en Peso Argentina,109
+e,FCI MEGAQM Pesos - Clase B,FCI,MEGAQM Pesos,,0.82,771163479,0.21,0.61,Certificados de Participacion Argentina,81
+e,FCI Adcap Ahorro Pesos - Clase I,FCI,Adcap Ahorro Pesos,,0.02,18808865,0.02,0,Certificados de Participacion Argentina,60
+b,Lecer X30N6,4.48,Soberano,,,,,,,
+b,Lecer X29E7,3.02,Soberano,,,,,,,
+b,Bono del Tesoro Nacional T15E7,2.66,Soberano,,,,,,,
+b,Lecap S30N6,1.47,Soberano,,,,,,,
+p,Bull Market Ahorro Balanceado II,Bull Market,RF MULT Disc,53.1277,0.6872,9,,,,
+p,CMA Estrategia Pesos,Capital Mark..,RF MULT Disc,51.5297,0.6792,9,,,,
+p,Pellegrini Renta Fija II,Pellegrini,T+1,46.849,0.6449,10,,,,
+p,Crecer Renta Plus,Ciudad,RF ARS Disc,45.6235,0.5642,10,,,,
+p,Toronto Trust Estrategico,Investis,RF ARS Disc,44.2821,0.6431,7,,,,
+p,Balanz Performance XI,Balanz,RF ARS Disc,44.1389,0.5443,8,,,,
+p,Lombard Dinámico I,Patagonia,RF ARS Lecap,43.6656,0.5948,8,,,,
+p,Alpha Planeamiento Conservador,ICBC,RF ARS Disc,43.1798,0.5846,13,,,,

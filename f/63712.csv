@@ -1,0 +1,65 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Delta Performance,,,,,,,,
+m,gerente,Delta Asset Management S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,T+1,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-11,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-27,,,,,,,,
+m,pn,27625695145,,,,,,,,
+m,aum_planilla,27625695145,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-26 16:00,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63712,,,,,,,,
+m,n_especies,13,,,,,,,,
+m,activos_pn,100.22,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.06,,,,,,,,
+m,top1,31.59,,,,,,,,
+m,top5,88.22,,,,,,,,
+m,top10,97.11,,,,,,,,
+m,hhi_especies,2220.8226,,,,,,,,
+m,n_emisores,4,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,78.86,,,,,,,,
+m,hhi_emisores,6413.9208,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,78.86,3,,,,,,,
+t,Fideicomiso financiero,11.94,8,,,,,,,
+t,Subsoberano,6.76,1,,,,,,,
+t,FCI,2.6,1,,,,,,,
+c,ARS,85.62,,,,,,,,
+c,sin dato,14.54,,,,,,,,
+r,Disponibilidades,0.06,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,85.62,,,,,,,,
+r,Certificados de Participacion Argentina,14.54,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.22,,,,,,,,
+e,Letra Tamar TEM M30A7,Soberano,Tesoro Nacional,ARS,31.59,8726957096,24.49,7.1,Titulos de Deuda en Peso Argentina,106
+e,Boncer TZXY7,Soberano,Tesoro Nacional,ARS,27.74,7663367833,17.83,9.91,Titulos de Deuda en Peso Argentina,111
+e,Letra Tamar TEM TMF27,Soberano,Tesoro Nacional,ARS,19.53,5395298262,29.96,-10.43,Titulos de Deuda en Peso Argentina,148
+e,Bono Prov Mendoza TAMAR C2,Subsoberano,Prov. Mendoza TAMAR,ARS,6.76,1867496992,6.68,0.08,Titulos de Deuda en Peso Argentina,25
+e,FCI Pionero Pesos Plus - Clase B,FCI,Pionero Pesos Plus,,2.6,718268074,4.93,-2.33,Certificados de Participacion Argentina,42
+e,FF Mercado Credito 54 CA,Fideicomiso financiero,Mercado Credito,,2.17,599477585,2.16,0.01,Certificados de Participacion Argentina,28
+e,FF Mercado Credito 49 CA,Fideicomiso financiero,Mercado Credito,,1.92,530413347,1.92,0,Certificados de Participacion Argentina,25
+e,FF Mercado Credito 48 CA,Fideicomiso financiero,Mercado Credito,,1.84,508312791,1.83,0.01,Certificados de Participacion Argentina,27
+e,FF Mercado Credito 53 CA,Fideicomiso financiero,Mercado Credito,,1.81,500025082,1.8,0.01,Certificados de Participacion Argentina,25
+e,FF Mercado Credito 47 CA,Fideicomiso financiero,Mercado Credito,,1.15,317695494,1.14,0.01,Certificados de Participacion Argentina,35
+e,FF Mercado Credito 52 CA,Fideicomiso financiero,Mercado Credito,,1.09,301120077,1.09,0,Certificados de Participacion Argentina,21
+e,FF Mercado Credito 55 CA,Fideicomiso financiero,Mercado Credito,,1.08,298357508,1.07,0.01,Certificados de Participacion Argentina,30
+e,FF Mercado Credito 56 CA,Fideicomiso financiero,Mercado Credito,,0.88,243106117,0.87,0.01,Certificados de Participacion Argentina,49
+p,Argenfunds Renta Flexible,Argenfunds,RF ARS Lecap,48.083,0.6288,2,,,,
+p,MEGAQM Estrategia 4,MegaQM,RM y Otros ARS,47.1945,0.5629,2,,,,
+p,Galileo Ahorro Plus,Delta,T+1,45.7687,0.6755,4,,,,
+p,Argenfunds Financiamiento Pesos,Argenfunds,RF ARS Disc,44.3931,0.5776,2,,,,
+p,MEGAQM Balanceado,MegaQM,RF ARS Lecap,39.6167,0.5786,2,,,,
+p,MEGAQM Acciones Latam,MegaQM,RF ARS Disc,36.282,0.4179,2,,,,
+p,Stonex Capital II,StoneX,RF ARS Disc,35.8293,0.559,2,,,,
+p,Toronto Trust Special Opportunities,Investis,RF MULT Disc,35.2544,0.4196,2,,,,

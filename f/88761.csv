@@ -1,0 +1,81 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Quiron Pesos Estrategia,,,,,,,,
+m,gerente,Quiron Asset Management S.A.,,,,,,,,
+m,depositaria,Banco Comafi S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,T+1,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-11,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-27,,,,,,,,
+m,pn,2482253381,,,,,,,,
+m,aum_planilla,2482253381,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-26 09:25,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/88761,,,,,,,,
+m,n_especies,22,,,,,,,,
+m,activos_pn,99.97,,,,,,,,
+m,pasivos_cnv,0.03,,,,,,,,
+m,liquidez,0,,,,,,,,
+m,top1,16.78,,,,,,,,
+m,top5,61.46,,,,,,,,
+m,top10,93.79,,,,,,,,
+m,hhi_especies,1015.8183,,,,,,,,
+m,n_emisores,2,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,93.79,,,,,,,,
+m,hhi_emisores,8810.1802,,,,,,,,
+m,sin_emisor_pct,2.51,,,,,,,,
+t,Soberano,93.79,10,,,,,,,
+t,FCI,3.69,1,,,,,,,
+t,Cheque,2.51,11,,,,,,,
+c,ARS,99.99,,,,,,,,
+r,Disponibilidades,,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,96.28,,,,,,,,
+r,Certificados de Participacion Argentina,3.69,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,0.03,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),-0.03,,,,,,,,
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,16.78,416522117,19.41,-2.63,Titulos de Deuda en Peso Argentina,255
+e,Bono Boncer TZXD6,Soberano,Tesoro Nacional,ARS,13.57,336841784,15.2,-1.63,Titulos de Deuda en Peso Argentina,151
+e,Lecap S26F7,Soberano,Tesoro Nacional,ARS,10.79,267835140,8.16,2.63,Titulos de Deuda en Peso Argentina,80
+e,Bono del Tesoro Nacional TMG27,Soberano,Tesoro Nacional,ARS,10.52,261133056,7.94,2.58,Titulos de Deuda en Peso Argentina,61
+e,Letra Tesoro Nac D15E7,Soberano,Tesoro Nacional,ARS,9.8,243260831,7.33,2.47,Titulos de Deuda en Peso Argentina,125
+e,Bono Boncer 2027 TZXM7,Soberano,Tesoro Nacional,ARS,7.27,180459821,5.51,1.76,Titulos de Deuda en Peso Argentina,176
+e,Bono del Tesoro Nacional TML27,Soberano,Tesoro Nacional,ARS,6.97,173013061,5.26,1.71,Titulos de Deuda en Peso Argentina,124
+e,Boncer TZXY7,Soberano,Tesoro Nacional,ARS,6.8,168793230,9.95,-3.15,Titulos de Deuda en Peso Argentina,111
+e,Bono del Tesoro Nacional T31Y7,Soberano,Tesoro Nacional,ARS,5.9,146452950,4.46,1.44,Titulos de Deuda en Peso Argentina,69
+e,Bono Capitalizable T30J7,Soberano,Tesoro Nacional,ARS,5.39,133793457,4.06,1.33,Titulos de Deuda en Peso Argentina,17
+e,FCI Premier Renta CP $ CC,FCI,Premier Renta CP $ CC,ARS,3.69,91595150,0.67,3.02,Certificados de Participacion Argentina,29
+e,Cheque E *CUY101200045,Cheque,,ARS,0.94,23333182,0.71,0.23,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *SOL101200010,Cheque,,ARS,0.68,16879323,0.52,0.16,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *SOL171200005,Cheque,,ARS,0.68,16879323,0.51,0.17,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV270100058,Cheque,,ARS,0.08,1985803,0.06,0.02,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV271200063,Cheque,,ARS,0.05,1241127,0.04,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV191200057,Cheque,,ARS,0.02,496450.6763,0.01,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV151200125,Cheque,,ARS,0.02,496450.6763,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV010100022,Cheque,,ARS,0.01,248225.3381,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV151200124,Cheque,,ARS,0.01,248225.3381,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV040100045,Cheque,,ARS,0.01,248225.3381,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV221200079,Cheque,,ARS,0.01,248225.3381,0.01,0,Titulos de Deuda en Peso Argentina,1
+b,Lelink D30N6,7.41,Soberano,,,,,,,
+b,Cheque E *CUY071200022,1.4,Cheque,,,,,,,
+b,Cheque E *CUY301100054,0.71,Cheque,,,,,,,
+b,Cheque E *SOL031200003,0.52,Cheque,,,,,,,
+b,Cheque E *AFD031200019,0.2,Cheque,,,,,,,
+b,Cheque E *MOV271100069,0.07,Cheque,,,,,,,
+b,Cheque E *MOV081200049,0.01,Cheque,,,,,,,
+b,Cheque E *MOV011200066,0.01,Cheque,,,,,,,
+b,Cheque E *MOV291100069,0.01,Cheque,,,,,,,
+p,Schroder Crecimiento,Schroder,RF MULT Disc,50.8779,0.6298,5,,,,
+p,Fima Retorno Total,Galicia,RF ARS Disc,44.9137,0.6698,5,,,,
+p,BM Active Renta Fija Argentina,Bull Market,RF ARS CER,44.6525,0.5298,6,,,,
+p,Schroder Retorno Absoluto,Schroder,RF ARS Disc,40.154,0.5642,3,,,,
+p,Adcap Cobertura,Adcap,RF ARS CER,38.9038,0.5392,5,,,,
+p,Toronto Trust Estrategico,Investis,RF ARS Disc,38.739,0.4755,5,,,,
+p,Schroder Crecimiento Dos,Schroder,RF MULT Disc,38.6391,0.5789,4,,,,
+p,Champaquí Renta Futura,Bancor,RF MULT Disc,38.3688,0.4741,5,,,,

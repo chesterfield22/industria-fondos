@@ -1,0 +1,124 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,SBS Renta Fija Total,,,,,,,,
+m,gerente,SBS Asset Management S.A.S.G.F.C.I.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Variable,,,,,,,,
+m,subtipo,RF MULT Corp,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-11,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-27,,,,,,,,
+m,pn,175473725998,,,,,,,,
+m,aum_planilla,175473725998,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-23 20:50,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/81191,,,,,,,,
+m,n_especies,52,,,,,,,,
+m,activos_pn,100.53,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,1.78,,,,,,,,
+m,top1,13.73,,,,,,,,
+m,top5,45.36,,,,,,,,
+m,top10,58.69,,,,,,,,
+m,hhi_especies,586.4815,,,,,,,,
+m,n_emisores,29,,,,,,,,
+m,emisor_top,Aluar,,,,,,,,
+m,emisor_top_pct,16.08,,,,,,,,
+m,hhi_emisores,705.8533,,,,,,,,
+m,sin_emisor_pct,16.52,,,,,,,,
+t,ON,48.29,25,,,,,,,
+t,Soberano,15.05,3,,,,,,,
+t,Soberano exterior,10.5,1,,,,,,,
+t,Cheque,8.73,8,,,,,,,
+t,Pagaré,7.79,6,,,,,,,
+t,FCI,4.64,4,,,,,,,
+t,Subsoberano,1.93,1,,,,,,,
+t,Corporativo exterior,1.81,3,,,,,,,
+t,Caución,1.63,1,,,,,,,
+c,ARS,82.14,,,,,,,,
+c,USD,13.84,,,,,,,,
+c,sin dato,4.39,,,,,,,,
+r,Disponibilidades,0.15,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,80.52,,,,,,,,
+r,Operaciones a Plazo en Peso Argentina,1.63,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,13.59,,,,,,,,
+r,Certificados de Participacion Argentina,4.64,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.53,,,,,,,,
+e,Lelink D29E7,Soberano,Tesoro Nacional,ARS,13.73,24092542580,16.15,-2.42,Titulos de Deuda en Peso Argentina,134
+e,ON Aluar Serie 6,ON,Aluar,ARS,12.66,22214973711,12.23,0.43,Titulos de Deuda en Peso Argentina,29
+e,US Treasury Bill 180227,Soberano exterior,Tesoro EE.UU.,USD,10.5,18424741230,,10.5,Titulos de Deuda en Dolar Estadounidense,10
+e,ON CGC C 39,ON,CGC,ARS,5.05,8861423163,4.92,0.13,Titulos de Deuda en Peso Argentina,34
+e,ON Aluar Serie 7,ON,Aluar,ARS,3.42,6001201429,3.44,-0.02,Titulos de Deuda en Peso Argentina,14
+e,ON BBVA Frances Cl 45,ON,BBVA Frances,ARS,2.94,5158927544,2.97,-0.03,Titulos de Deuda en Peso Argentina,11
+e,Pagare $MAV020270034,Pagaré,,ARS,2.74,4807980092,,2.74,Titulos de Deuda en Peso Argentina,1
+e,ON Telecom C12 TLCDO,ON,Telecom,ARS,2.64,4632506366,2.58,0.06,Titulos de Deuda en Peso Argentina,26
+e,ON Vista Gas y Oil Arg C18,ON,Vista Gas y Oil Arg,ARS,2.59,4544769503,2.53,0.06,Titulos de Deuda en Peso Argentina,40
+e,ON Santander Rio S 32,ON,Santander Rio,ARS,2.42,4246464169,2.37,0.05,Titulos de Deuda en Peso Argentina,42
+e,FCI Adcap Ahorro Pesos - Clase I,FCI,Adcap Ahorro Pesos,,2.39,4193822051,0.03,2.36,Certificados de Participacion Argentina,60
+e,Bono Ciudad Bs As 130536,Subsoberano,Prov. Ciudad Bs As,ARS,1.93,3386642912,1.89,0.04,Titulos de Deuda en Peso Argentina,5
+e,Pagare $UMV100270026,Pagaré,,ARS,1.83,3211169186,1.78,0.05,Titulos de Deuda en Peso Argentina,1
+e,FCI Allaria Ahorro - Clase C,FCI,Allaria Ahorro,,1.71,3000600715,,1.71,Certificados de Participacion Argentina,112
+e,Pagare $MAV020270029,Pagaré,,ARS,1.65,2895316479,,1.65,Titulos de Deuda en Peso Argentina,1
+e,ON Tecpetrol C10,ON,Tecpetrol,ARS,1.64,2877769106,1.62,0.02,Titulos de Deuda en Peso Argentina,35
+e,Caucion Colocadora $ Merval,Caución,Caución Merval,ARS,1.63,2860221734,,1.63,Operaciones a Plazo en Peso Argentina,160
+e,ON Pampa Energia C13,ON,Pampa Energia,ARS,1.58,2772484871,1.51,0.07,Titulos de Deuda en Peso Argentina,30
+e,ON Genneia Clase 39,ON,Genneia,ARS,1.53,2684748008,1.48,0.05,Titulos de Deuda en Peso Argentina,12
+e,ON Pan American C26,ON,Pan American,ARS,1.52,2667200635,1.46,0.06,Titulos de Deuda en Peso Argentina,38
+e,ON Vista Gas y Oil Arg C25,ON,Vista Gas y Oil Arg,ARS,1.5,2632105890,1.46,0.04,Titulos de Deuda en Peso Argentina,20
+e,ON Oldelval Clase 3,ON,Oldelval,ARS,1.44,2526821654,1.39,0.05,Titulos de Deuda en Peso Argentina,40
+e,ON Tarj Naranja C67 S2,ON,Tarj Naranja,ARS,1.35,2368895301,1.36,-0.01,Titulos de Deuda en Peso Argentina,21
+e,Pagare $MAV050170120,Pagaré,,ARS,1.12,1965305731,,1.12,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV110101310,Cheque,,ARS,1.11,1947758359,1.09,0.02,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV110101311,Cheque,,ARS,1.11,1947758359,1.09,0.02,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV110101312,Cheque,,ARS,1.11,1947758359,1.09,0.02,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV100202099,Cheque,,ARS,1.08,1895116241,,1.08,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV100202100,Cheque,,ARS,1.08,1895116241,,1.08,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV100202101,Cheque,,ARS,1.08,1895116241,,1.08,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV100202102,Cheque,,ARS,1.08,1895116241,,1.08,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV100202103,Cheque,,ARS,1.08,1895116241,,1.08,Titulos de Deuda en Peso Argentina,1
+e,ON Pan American C33,ON,Pan American,ARS,1.03,1807379378,1,0.03,Titulos de Deuda en Peso Argentina,35
+e,ON Genneia Clase 42,ON,Genneia,ARS,0.93,1631905652,0.91,0.02,Titulos de Deuda en Peso Argentina,14
+e,ON Telecom C14 TLCFO,ON,Telecom,ARS,0.91,1596810907,0.87,0.04,Titulos de Deuda en Peso Argentina,22
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,0.86,1509074044,0.84,0.02,Titulos de Deuda en Peso Argentina,255
+e,ON Mastellone Clase 3,ON,Mastellone,ARS,0.83,1456431926,0.81,0.02,Titulos de Deuda en Peso Argentina,8
+e,BC Rakuten 2029,Corporativo exterior,Rakuten,USD,0.68,1193221337,0.67,0.01,Titulos de Deuda en Dolar Estadounidense,3
+e,BC Puma 7.75% 250429,Corporativo exterior,Puma,USD,0.66,1158126592,0.65,0.01,Titulos de Deuda en Dolar Estadounidense,2
+e,ON YPF Energia Electrica C21,ON,YPF Energia Electrica,ARS,0.5,877368630,0.5,0,Titulos de Deuda en Peso Argentina,17
+e,BC Goldman Sachs 6.15% 160631,Corporativo exterior,Goldman Sachs,USD,0.47,824726512,0.46,0.01,Titulos de Deuda en Dolar Estadounidense,2
+e,Letra Tesoro Nac D15E7,Soberano,Tesoro Nacional,ARS,0.46,807179140,0.99,-0.53,Titulos de Deuda en Peso Argentina,125
+e,ON Apollo 5.7% 230131,ON,Apollo,USD,0.46,807179140,0.9,-0.44,Titulos de Deuda en Dolar Estadounidense,1
+e,ON Apollo 5.7% 230131,ON,Apollo,USD,0.46,807179140,0.9,-0.44,Titulos de Deuda en Dolar Estadounidense,1
+e,ON Jaguar Land Rover 150729,ON,Jaguar Land Rover,USD,0.36,631705414,0.36,0,Titulos de Deuda en Dolar Estadounidense,1
+e,ON GEMSA y CTR C49,ON,GEMSA y CTR,ARS,0.34,596610668,0.33,0.01,Titulos de Deuda en Peso Argentina,4
+e,FCI Schroder Liquidez - Clase B,FCI,Schroder Liquidez,,0.29,508873805,0.25,0.04,Certificados de Participacion Argentina,47
+e,FCI Adcap Ahorro Dólares - Clase E,FCI,Adcap Ahorro Dólares,USD,0.25,438684315,0.25,0,Certificados de Participacion Argentina,37
+e,Pagare $UMV140370003,Pagaré,,ARS,0.23,403589570,0.22,0.01,Titulos de Deuda en Peso Argentina,1
+e,Pagare $UMV310570073,Pagaré,,ARS,0.22,386042197,0.22,0,Titulos de Deuda en Peso Argentina,1
+e,ON Vista Gas y Oil Arg C19,ON,Vista Gas y Oil Arg,ARS,0.15,263210589,0.15,0,Titulos de Deuda en Peso Argentina,10
+e,ON Agrofina Clase 12,ON,Agrofina,ARS,0.04,70189490,0.04,0,Titulos de Deuda en Peso Argentina,10
+b,US Treasury Bill 101226,11.44,Soberano exterior,,,,,,,
+b,Pagare $MAV011260032,2.82,Pagaré,,,,,,,
+b,Pagare $MAV101260050,2.8,Pagaré,,,,,,,
+b,Pagare $UMV101260026,1.8,Pagaré,,,,,,,
+b,Cheque E *MAV091202021,1.4,Cheque,,,,,,,
+b,Cheque E *MAV091201767,1.12,Cheque,,,,,,,
+b,Cheque E *MAV091201766,1.12,Cheque,,,,,,,
+b,Cheque E *MAV091201768,1.12,Cheque,,,,,,,
+b,ON Vista Gas y Oil Arg C17,0.91,ON,,,,,,,
+b,ON PCR Clase K,0.45,ON,,,,,,,
+b,ON GEMSA y CTR C43,0.17,ON,,,,,,,
+b,Lelink D30N6,0.01,Soberano,,,,,,,
+p,Galileo Multimercado V,Delta,RF MULT Corp,46.1641,0.8034,16,,,,
+p,SBS Renta Capital,SBS,RF MULT Disc,32.5025,0.5414,9,,,,
+p,SBS Patrimonio IX,SBS,RF MULT Disc,30.8707,0.5307,11,,,,
+p,Galileo Premium,Delta,RF USD Linked,27.6776,0.4056,9,,,,
+p,Super Bonos,Santander,RF USD Linked,27.1648,0.3616,14,,,,
+p,SBS Patrimonio IV,SBS,RM y Otros ARS,25.8426,0.4986,3,,,,
+p,Pellegrini Desarrollo Arg. Infraest.,Pellegrini,INFRA,25.7894,0.3741,16,,,,
+p,Optimum Global Balanced,Santander,RM y Otros ARS,25.4783,0.3913,6,,,,

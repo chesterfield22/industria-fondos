@@ -1,0 +1,72 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Allaria Renta Balanceada I,,,,,,,,
+m,gerente,Allaria Fondos Administrados S.G.F.C.I.S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,RM y Otros ARS,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-11,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-27,,,,,,,,
+m,pn,14023709589,,,,,,,,
+m,aum_planilla,14023709589,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-26 15:30,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63665,,,,,,,,
+m,n_especies,16,,,,,,,,
+m,activos_pn,100.06,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,2.94,,,,,,,,
+m,top1,26.73,,,,,,,,
+m,top5,79.76,,,,,,,,
+m,top10,94.91,,,,,,,,
+m,hhi_especies,1715.6874,,,,,,,,
+m,n_emisores,11,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,72.18,,,,,,,,
+m,hhi_emisores,5432.3114,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,72.18,6,,,,,,,
+t,BCRA,10.9,1,,,,,,,
+t,ON,10.04,1,,,,,,,
+t,Acción,2.86,4,,,,,,,
+t,Cedear,0.71,1,,,,,,,
+t,FCI,0.03,3,,,,,,,
+c,ARS,96.69,,,,,,,,
+c,sin dato,0.03,,,,,,,,
+r,Disponibilidades,2.94,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,93.12,,,,,,,,
+r,Participaciones Accionarias Argentina,3.57,,,,,,,,
+r,Certificados de Participacion Argentina,0.03,,,,,,,,
+r,Otros Activos,0.4,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.06,,,,,,,,
+e,Bono Boncer TZXD6,Soberano,Tesoro Nacional,ARS,26.73,3748537573,26.78,-0.05,Titulos de Deuda en Peso Argentina,151
+e,Bono Boncer TZXD7,Soberano,Tesoro Nacional,ARS,25.94,3637750267,26.19,-0.25,Titulos de Deuda en Peso Argentina,165
+e,Bono Bopreal 2027 Serie 1 Clase D BPOD7,BCRA,BCRA,ARS,10.9,1528584345,10.93,-0.03,Titulos de Deuda en Peso Argentina,20
+e,ON Vista Gas y Oil Arg C29,ON,Vista Gas y Oil Arg,ARS,10.04,1407980443,10.33,-0.29,Titulos de Deuda en Peso Argentina,52
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,6.15,862458140,6.1,0.05,Titulos de Deuda en Peso Argentina,255
+e,Boncer TZXY7,Soberano,Tesoro Nacional,ARS,6.07,851239172,6.11,-0.04,Titulos de Deuda en Peso Argentina,111
+e,Bono Boncer TZXS7,Soberano,Tesoro Nacional,ARS,5.18,726428157,5.23,-0.05,Titulos de Deuda en Peso Argentina,163
+e,Bono Disc ARS Ley AR DICP,Soberano,Tesoro Nacional,ARS,2.11,295900272,2.1,0.01,Titulos de Deuda en Peso Argentina,59
+e,Transportadora Gas del Sur S.A.,Acción,Transportadora Gas del Sur,ARS,1.08,151456064,1.07,0.01,Participaciones Accionarias Argentina,106
+e,YPF S.A.,Acción,YPF,ARS,0.71,99568338,0.72,-0.01,Participaciones Accionarias Argentina,126
+e,Cedear Mercado Libre,Cedear,Mercado Libre,ARS,0.71,99568338,0.76,-0.05,Participaciones Accionarias Argentina,43
+e,Transener S.A.,Acción,Transener,ARS,0.54,75728032,0.46,0.08,Participaciones Accionarias Argentina,74
+e,Grupo Financiero Galicia S.A.,Acción,Grupo Financiero Galicia,ARS,0.53,74325661,0.54,-0.01,Participaciones Accionarias Argentina,121
+e,FCI Adcap Ahorro Pesos - Clase C,FCI,Adcap Ahorro Pesos,,0.01,1402371,0.01,0,Certificados de Participacion Argentina,20
+e,FCI SBS Ahorro Pesos Cl B,FCI,SBS Ahorro Pesos Cl B,,0.01,1402371,0.01,0,Certificados de Participacion Argentina,39
+e,FCI ST Zero - Clase B,FCI,ST Zero,,0.01,1402371,0.01,0,Certificados de Participacion Argentina,20
+b,Lecer X30N6,12.21,Soberano,,,,,,,
+p,Optimum Multi Asset Fund,SAM Arg,RF ARS CER,54.288,0.7456,3,,,,
+p,MEGAQM Retorno Absoluto,MegaQM,RF ARS CER,48.2982,0.649,5,,,,
+p,Parakeet Multimercado III,Parakeet,RM y Otros ARS,47.9761,0.653,6,,,,
+p,MAF Ahorro Pesos,Mariva,RF ARS CER,42.1595,0.527,4,,,,
+p,Consultatio Renta Dolares,Consultatio,RM y Otros ARS,40.7654,0.5814,8,,,,
+p,Consultatio Global,Consultatio,RF MULT Disc,40.4863,0.5034,4,,,,
+p,Consultatio Tactico,Consultatio,RF MULT Disc,39.6995,0.5007,4,,,,
+p,Delta Multimercado II,Delta,RF ARS Disc,39.0382,0.5641,2,,,,

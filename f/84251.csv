@@ -1,0 +1,84 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,1822 Raices Infraestructura,,,,,,,,
+m,gerente,Provinfondos S.A.S.G.F.C.I.,,,,,,,,
+m,depositaria,Banco Provincia de Buenos Aires,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,INFRA,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-11,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-27,,,,,,,,
+m,pn,13938770012,,,,,,,,
+m,aum_planilla,13938770012,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-26 15:30,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/84251,,,,,,,,
+m,n_especies,29,,,,,,,,
+m,activos_pn,99.91,,,,,,,,
+m,pasivos_cnv,0.09,,,,,,,,
+m,liquidez,7.71,,,,,,,,
+m,top1,7.75,,,,,,,,
+m,top5,33.18,,,,,,,,
+m,top10,61.64,,,,,,,,
+m,hhi_especies,488.4082,,,,,,,,
+m,n_emisores,23,,,,,,,,
+m,emisor_top,Prov. Buenos Aires,,,,,,,,
+m,emisor_top_pct,13.28,,,,,,,,
+m,hhi_emisores,730.7042,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,ON,40.49,12,,,,,,,
+t,Subsoberano,31.54,10,,,,,,,
+t,Soberano,11.89,2,,,,,,,
+t,Fideicomiso financiero,7.94,3,,,,,,,
+t,Caución,5.42,1,,,,,,,
+t,FCI,0.36,1,,,,,,,
+c,ARS,89.34,,,,,,,,
+c,sin dato,8.3,,,,,,,,
+r,Disponibilidades,2.29,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,83.9,,,,,,,,
+r,Operaciones a Plazo en Peso Argentina,5.42,,,,,,,,
+r,Certificados de Participacion Argentina,8.3,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,0.09,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),-0.09,,,,,,,,
+e,ON Vista Gas y Oil Arg C21,ON,Vista Gas y Oil Arg,ARS,7.75,1080254676,8.04,-0.29,Titulos de Deuda en Peso Argentina,29
+e,Letra Prov Bs As PBA28,Subsoberano,Prov. Buenos Aires,ARS,6.93,965956762,7.21,-0.28,Titulos de Deuda en Peso Argentina,29
+e,Letra Prov Bs As PBA27,Subsoberano,Prov. Buenos Aires,ARS,6.35,885111896,6.61,-0.26,Titulos de Deuda en Peso Argentina,37
+e,Letra Tamar TEM TMF27,Soberano,Tesoro Nacional,ARS,6.09,848871094,6.35,-0.26,Titulos de Deuda en Peso Argentina,148
+e,FF Infraestructura Elec 14,Fideicomiso financiero,Infraestructura Elec,,6.06,844689463,6.28,-0.22,Certificados de Participacion Argentina,9
+e,Bono Muni San Isidro,Subsoberano,Muni. San Isidro,ARS,5.86,816811923,6.11,-0.25,Titulos de Deuda en Peso Argentina,10
+e,Lecap S16F7,Soberano,Tesoro Nacional,ARS,5.8,808448661,,5.8,Titulos de Deuda en Peso Argentina,109
+e,ON Capex C10,ON,Capex,ARS,5.69,793116014,5.9,-0.21,Titulos de Deuda en Peso Argentina,18
+e,ON Pan American C33,ON,Pan American,ARS,5.69,793116014,5.9,-0.21,Titulos de Deuda en Peso Argentina,35
+e,Caucion Colocadora $ BYMA,Caución,Caución BYMA,ARS,5.42,755481335,7.57,-2.15,Operaciones a Plazo en Peso Argentina,64
+e,ON Mega C1,ON,Mega,ARS,5.36,747118073,5.5,-0.14,Titulos de Deuda en Peso Argentina,14
+e,ON Oiltanking S3,ON,Oiltanking,ARS,4.27,595185480,4.5,-0.23,Titulos de Deuda en Peso Argentina,15
+e,ON Capex C4,ON,Capex,ARS,3.47,483675319,3.6,-0.13,Titulos de Deuda en Peso Argentina,7
+e,ON YPF C 20,ON,YPF,ARS,2.65,369377405,2.75,-0.1,Titulos de Deuda en Peso Argentina,6
+e,Bono Prov Cordoba Clase 4,Subsoberano,Prov. Cordoba,ARS,2.55,355438635,2.79,-0.24,Titulos de Deuda en Peso Argentina,38
+e,Bono CABA 2028 BDC28,Subsoberano,Prov. CABA,ARS,2.49,347075373,2.59,-0.1,Titulos de Deuda en Peso Argentina,20
+e,ON Vista Gas y Oil Arg C24,ON,Vista Gas y Oil Arg,ARS,2.48,345681496,2.61,-0.13,Titulos de Deuda en Peso Argentina,10
+e,Bonos de Infra.Vial Prov. de Santa Fe,Subsoberano,Prov. Santa Fe,ARS,2.42,337318234,2.53,-0.11,Titulos de Deuda en Peso Argentina,21
+e,Bono Neuquen 2030,Subsoberano,Prov. Neuquen,ARS,2,278775400,2.08,-0.08,Titulos de Deuda en Peso Argentina,3
+e,FF Sion Conecta Infraestructura Privada S1,Fideicomiso financiero,Sion Conecta Infraestructura Privada,,1.68,234171336,1.76,-0.08,Certificados de Participacion Argentina,16
+e,Bono Prov Mendoza 2029,Subsoberano,Prov. Mendoza,ARS,1.61,224414197,1.66,-0.05,Titulos de Deuda en Peso Argentina,16
+e,ON P. Aconcagua Energia C19,ON,P. Aconcagua Energia,ARS,1.25,174234625,1.29,-0.04,Titulos de Deuda en Peso Argentina,54
+e,Bono Prov Santa Fe 2027 SF27D,Subsoberano,Prov. Santa Fe,ARS,0.86,119873422,0.89,-0.03,Titulos de Deuda en Peso Argentina,19
+e,ON GEMSA y CTR C43,ON,GEMSA y CTR,ARS,0.8,111510160,0.83,-0.03,Titulos de Deuda en Peso Argentina,50
+e,ON P. Aconcagua Energia C21,ON,P. Aconcagua Energia,ARS,0.62,86420374,0.64,-0.02,Titulos de Deuda en Peso Argentina,65
+e,Bono Prov Salta SA24D,Subsoberano,Prov. Salta,ARS,0.47,65512219,0.76,-0.29,Titulos de Deuda en Peso Argentina,3
+e,ON Pan Amer. Energy C 12,ON,Pan Amer. Energy,ARS,0.46,64118342,0.48,-0.02,Titulos de Deuda en Peso Argentina,33
+e,FCI Fima Premium Clase B,FCI,Fima Premium,,0.36,50179572,1.51,-1.15,Certificados de Participacion Argentina,82
+e,FF Nasa Clase 4,Fideicomiso financiero,Nasa,,0.2,27877540,0.21,-0.01,Certificados de Participacion Argentina,5
+p,Fima Infraestructura II,Galicia,INFRA,21.126,0.2836,6,,,,
+p,Alpha Infraestructura,ICBC,INFRA,20.9188,0.2583,9,,,,
+p,Adcap Desarrollo e Infraestructura,Adcap,INFRA,19.9233,0.2766,5,,,,
+p,CYC Pesos Renta Fija,CYC,RF ARS Disc,18.6172,0.2966,3,,,,
+p,1822 Raices Ahorro Plus,Provinfondos,RF ARS Lecap,18.0971,0.2912,4,,,,
+p,Delta Patrimonio I,Delta,RV Global,16.6496,0.2289,3,,,,
+p,Chaco FCI Abierto Infraestructura,Chaco,INFRA,16.2406,0.2862,4,,,,
+p,Pellegrini Renta Publica Federal,Pellegrini,RF ARS Disc,15.6976,0.1891,4,,,,

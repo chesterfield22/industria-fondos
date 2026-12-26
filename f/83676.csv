@@ -1,0 +1,63 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Consultatio Multimercado I,,,,,,,,
+m,gerente,Consultatio Asset Management S.G.F.C.I.S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF MULT Disc,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-11,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-27,,,,,,,,
+m,pn,17403807145,,,,,,,,
+m,aum_planilla,17403807145,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-26 16:00,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/83676,,,,,,,,
+m,n_especies,12,,,,,,,,
+m,activos_pn,100.01,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.43,,,,,,,,
+m,top1,29.8,,,,,,,,
+m,top5,89.3,,,,,,,,
+m,top10,99.42,,,,,,,,
+m,hhi_especies,2109.758,,,,,,,,
+m,n_emisores,7,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,93.49,,,,,,,,
+m,hhi_emisores,8753.2562,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,93.49,6,,,,,,,
+t,ON,5.34,3,,,,,,,
+t,FCI,0.75,3,,,,,,,
+c,ARS,98.83,,,,,,,,
+c,sin dato,0.75,,,,,,,,
+r,Disponibilidades,0.43,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,98.83,,,,,,,,
+r,Certificados de Participacion Argentina,0.75,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.01,,,,,,,,
+e,Bono Boncer TZXD7,Soberano,Tesoro Nacional,ARS,29.8,5186334529,30.13,-0.33,Titulos de Deuda en Peso Argentina,165
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,29.57,5146305773,29.36,0.21,Titulos de Deuda en Peso Argentina,255
+e,Bonos Rep Argentina 2030,Soberano,Tesoro Nacional,ARS,13.2,2297302543,13.05,0.15,Titulos de Deuda en Peso Argentina,70
+e,Bono Dual TXMD9,Soberano,Tesoro Nacional,ARS,9.53,1658582821,9.52,0.01,Titulos de Deuda en Peso Argentina,39
+e,Bono Dual TXMJ0,Soberano,Tesoro Nacional,ARS,7.2,1253074114,7.14,0.06,Titulos de Deuda en Peso Argentina,20
+e,Bono del Tesoro Nacional TZXO7,Soberano,Tesoro Nacional,ARS,4.19,729219519,4.24,-0.05,Titulos de Deuda en Peso Argentina,96
+e,ON Arcor C8,ON,Arcor,ARS,3.03,527335356,3.03,0,Titulos de Deuda en Peso Argentina,21
+e,ON Banco de Galicia 32 BYY1O,ON,Banco de Galicia,ARS,1.73,301085864,1.86,-0.13,Titulos de Deuda en Peso Argentina,44
+e,FCI MAF Money Market - Clase B,FCI,MAF Money Market,,0.59,102682462,0.66,-0.07,Certificados de Participacion Argentina,45
+e,ON Toyota Clase 34,ON,Toyota,ARS,0.58,100942081,0.58,0,Titulos de Deuda en Peso Argentina,22
+e,FCI Argenfunds Liquidez - Clase B,FCI,Argenfunds Liquidez,,0.13,22624949,0.01,0.12,Certificados de Participacion Argentina,51
+e,FCI Allaria Ahorro - Clase C,FCI,Allaria Ahorro,,0.03,5221142,0.03,0,Certificados de Participacion Argentina,112
+p,IAM Renta Plus,BIND,T+1,65.5167,0.8729,3,,,,
+p,IAM Renta Mixta,BIND,RM y Otros ARS,56.9374,0.7666,3,,,,
+p,Consultatio Retorno Total,Consultatio,RM y Otros ARS,55.7678,0.704,4,,,,
+p,Galileo Renta Fija,Delta,RF MULT Disc,51.1454,0.8345,3,,,,
+p,Consultatio Tactico,Consultatio,RF MULT Disc,47.1534,0.7036,4,,,,
+p,Lombard Dinámico I,Patagonia,RF ARS Lecap,44.2505,0.7145,4,,,,
+p,Superfondo Renta $,Santander,RF ARS Disc,43.0077,0.6657,4,,,,
+p,Novus Retorno Total,Novus,RF MULT Disc,42.9504,0.5675,2,,,,

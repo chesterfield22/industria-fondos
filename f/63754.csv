@@ -1,0 +1,121 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Consultatio Renta Pesos,,,,,,,,
+m,gerente,Consultatio Asset Management S.G.F.C.I.S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF MULT Disc,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-11,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-27,,,,,,,,
+m,pn,36479508107,,,,,,,,
+m,aum_planilla,36479508107,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-23 20:20,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63754,,,,,,,,
+m,n_especies,67,,,,,,,,
+m,activos_pn,100.2,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.27,,,,,,,,
+m,top1,17.09,,,,,,,,
+m,top5,48.74,,,,,,,,
+m,top10,60.6,,,,,,,,
+m,hhi_especies,620.9313,,,,,,,,
+m,n_emisores,37,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,56.79,,,,,,,,
+m,hhi_emisores,3314.7163,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,56.79,11,,,,,,,
+t,ON,27.14,35,,,,,,,
+t,Subsoberano,14.35,15,,,,,,,
+t,Fideicomiso financiero,1.1,3,,,,,,,
+t,FCI,0.53,3,,,,,,,
+c,ARS,98.28,,,,,,,,
+c,sin dato,1.63,,,,,,,,
+r,Disponibilidades,0.27,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,98.3,,,,,,,,
+r,Certificados de Participacion Argentina,1.63,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.2,,,,,,,,
+e,Bono Boncer TZXD7,Soberano,Tesoro Nacional,ARS,17.09,6234347936,17.28,-0.19,Titulos de Deuda en Peso Argentina,165
+e,Bono Boncer TZX28,Soberano,Tesoro Nacional,ARS,10.05,3666190565,10.12,-0.07,Titulos de Deuda en Peso Argentina,113
+e,Bono Boncer TZXS7,Soberano,Tesoro Nacional,ARS,7.96,2903768845,8.05,-0.09,Titulos de Deuda en Peso Argentina,163
+e,Bonos Rep Argentina 2030,Soberano,Tesoro Nacional,ARS,7.62,2779738518,7.54,0.08,Titulos de Deuda en Peso Argentina,70
+e,Bono Disc ARS Ley AR DICP,Soberano,Tesoro Nacional,ARS,6.02,2196066388,6.04,-0.02,Titulos de Deuda en Peso Argentina,59
+e,Bono Prov San Juan SJO35,Subsoberano,Prov. San Juan,ARS,2.62,955763112,2.58,0.04,Titulos de Deuda en Peso Argentina,35
+e,ON YPF Clase 31,ON,YPF,ARS,2.48,904691801,2.44,0.04,Titulos de Deuda en Peso Argentina,46
+e,Bono Ciudad Bs As 261133,Subsoberano,Prov. Ciudad Bs As,ARS,2.4,875508195,2.35,0.05,Titulos de Deuda en Peso Argentina,15
+e,ON Capex C7,ON,Capex,ARS,2.19,798901228,2.18,0.01,Titulos de Deuda en Peso Argentina,20
+e,Bonos Rep Argentina GD30,Soberano,Tesoro Nacional,ARS,2.17,791605326,2.13,0.04,Titulos de Deuda en Peso Argentina,37
+e,ON YPF 2029,ON,YPF,ARS,1.94,707702457,1.94,0,Titulos de Deuda en Peso Argentina,15
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,1.74,634743441,1.73,0.01,Titulos de Deuda en Peso Argentina,255
+e,Bono Prov Cordoba Clase 6,Subsoberano,Prov. Cordoba,ARS,1.7,620151638,1.79,-0.09,Titulos de Deuda en Peso Argentina,37
+e,Bono del Tesoro Nacional AO27,Soberano,Tesoro Nacional,ARS,1.67,609207785,0.73,0.94,Titulos de Deuda en Peso Argentina,92
+e,Boncer Mendoza C1,Soberano,Tesoro Nacional,ARS,1.54,561784425,1.54,0,Titulos de Deuda en Peso Argentina,46
+e,Bono Prov Mendoza TAMAR C2,Subsoberano,Prov. Mendoza TAMAR,ARS,1.53,558136474,1.53,0,Titulos de Deuda en Peso Argentina,25
+e,ON P. Aconcagua Energia C21,ON,P. Aconcagua Energia,ARS,1.46,532600818,1.48,-0.02,Titulos de Deuda en Peso Argentina,65
+e,Bono Prov Cordoba Clase 4,Subsoberano,Prov. Cordoba,ARS,1.37,499769261,1.44,-0.07,Titulos de Deuda en Peso Argentina,38
+e,ON Banco Prov Clase 6,ON,Banco Provincia,ARS,1.37,499769261,1.47,-0.1,Titulos de Deuda en Peso Argentina,40
+e,Bono Neuquen NDG34,Subsoberano,Prov. Neuquen,ARS,1.34,488825409,1.34,0,Titulos de Deuda en Peso Argentina,15
+e,ON Genneia Clase 49,ON,Genneia,ARS,1.14,415866392,1.18,-0.04,Titulos de Deuda en Peso Argentina,21
+e,ON Tarj Naranja C67 S1,ON,Tarj Naranja,ARS,1.12,408570491,1.12,0,Titulos de Deuda en Peso Argentina,37
+e,ON BBVA Frances Cl 46,ON,BBVA Frances,ARS,1.11,404922540,1.12,-0.01,Titulos de Deuda en Peso Argentina,34
+e,ON BBVA Frances Cl 47,ON,BBVA Frances,ARS,1.1,401274589,1.18,-0.08,Titulos de Deuda en Peso Argentina,42
+e,ON Arcor C6,ON,Arcor,ARS,1.03,375738934,1.04,-0.01,Titulos de Deuda en Peso Argentina,30
+e,ON CGC C 38,ON,CGC,ARS,0.93,339259425,0.92,0.01,Titulos de Deuda en Peso Argentina,20
+e,ON Bco Ciudad C24,ON,Banco Ciudad,ARS,0.93,339259425,0.95,-0.02,Titulos de Deuda en Peso Argentina,5
+e,ON Bco Ciudad C23,ON,Banco Ciudad,ARS,0.93,339259425,0.94,-0.01,Titulos de Deuda en Peso Argentina,16
+e,ON Petroqui C Rivadavia Clase Q,ON,Petroqui C Rivadavia,ARS,0.91,331963524,0.9,0.01,Titulos de Deuda en Peso Argentina,12
+e,ON Vaca Muerta C1,ON,Vaca Muerta,ARS,0.9,328315573,0.91,-0.01,Titulos de Deuda en Peso Argentina,45
+e,ON Arcor C8,ON,Arcor,ARS,0.87,317371721,0.87,0,Titulos de Deuda en Peso Argentina,21
+e,ON YPF Luz C18 YFCJO,ON,YPF Luz,ARS,0.82,299131966,0.81,0.01,Titulos de Deuda en Peso Argentina,42
+e,ON P. Aconcagua Energia C19,ON,P. Aconcagua Energia,ARS,0.7,255356557,0.71,-0.01,Titulos de Deuda en Peso Argentina,54
+e,Boncer Mendoza C2,Soberano,Tesoro Nacional,ARS,0.65,237116803,0.65,0,Titulos de Deuda en Peso Argentina,13
+e,Letra Prov Bs As PBA28,Subsoberano,Prov. Buenos Aires,ARS,0.63,229820901,0.64,-0.01,Titulos de Deuda en Peso Argentina,29
+e,Bono Prov Santa Fe 8.1% 111234,Subsoberano,Prov. Santa Fe,ARS,0.63,229820901,0.67,-0.04,Titulos de Deuda en Peso Argentina,33
+e,ON Banco Nacion Argentina Clase 3,ON,Banco Nacion Argentina,ARS,0.61,222524999,0.61,0,Titulos de Deuda en Peso Argentina,37
+e,ON Banco de Galicia 32 BYY1O,ON,Banco de Galicia,ARS,0.55,200637295,0.59,-0.04,Titulos de Deuda en Peso Argentina,44
+e,ON Credicuotas Consumo S20,ON,Credicuotas Consumo,ARS,0.55,200637295,0.55,0,Titulos de Deuda en Peso Argentina,19
+e,FF Mercado Credito 53 CA,Fideicomiso financiero,Mercado Credito,,0.55,200637295,0.55,0,Certificados de Participacion Argentina,25
+e,Letra Prov Bs As BPA63,Subsoberano,Prov. Buenos Aires,ARS,0.53,193341393,0.54,-0.01,Titulos de Deuda en Peso Argentina,6
+e,FF Mercado Credito 56 CA,Fideicomiso financiero,Mercado Credito,,0.53,193341393,0.53,0,Certificados de Participacion Argentina,49
+e,Bono Prov Cordoba 2032,Subsoberano,Prov. Cordoba,ARS,0.47,171453688,0.47,0,Titulos de Deuda en Peso Argentina,17
+e,ON CGC C 39,ON,CGC,ARS,0.44,160509836,0.44,0,Titulos de Deuda en Peso Argentina,34
+e,FCI Fima Premium Clase B,FCI,Fima Premium,,0.42,153213934,0.36,0.06,Certificados de Participacion Argentina,82
+e,ON San Miguel Serie 13 CA,ON,San Miguel,ARS,0.34,124030328,0.34,0,Titulos de Deuda en Peso Argentina,19
+e,ON Vista Gas y Oil Arg C28,ON,Vista Gas y Oil Arg,ARS,0.3,109438524,0.3,0,Titulos de Deuda en Peso Argentina,20
+e,ON ICBC Clase 7 170627,ON,ICBC,ARS,0.29,105790574,0.29,0,Titulos de Deuda en Peso Argentina,23
+e,ON Arcor C3,ON,Arcor,ARS,0.29,105790574,0.29,0,Titulos de Deuda en Peso Argentina,34
+e,Bono Prov de Buenos Aires PBM27,Subsoberano,Prov. Buenos Aires,ARS,0.29,105790574,0.29,0,Titulos de Deuda en Peso Argentina,19
+e,ON GEMSA y CTR C43,ON,GEMSA y CTR,ARS,0.29,105790574,0.29,0,Titulos de Deuda en Peso Argentina,50
+e,ON Santander Rio S 32,ON,Santander Rio,ARS,0.29,105790574,0.29,0,Titulos de Deuda en Peso Argentina,42
+e,Bono del Tesoro Nacional TZXO7,Soberano,Tesoro Nacional,ARS,0.28,102142623,0.29,-0.01,Titulos de Deuda en Peso Argentina,96
+e,ON ICBC Clase 10 261127,ON,ICBC,ARS,0.28,102142623,0.28,0,Titulos de Deuda en Peso Argentina,26
+e,Letra Muni Cordoba S54,Subsoberano,Muni. Cordoba,ARS,0.28,102142623,,0.28,Titulos de Deuda en Peso Argentina,25
+e,Bono Prov Cordoba Clase 5,Subsoberano,Prov. Cordoba,ARS,0.28,102142623,0.3,-0.02,Titulos de Deuda en Peso Argentina,22
+e,ON Arcor C9,ON,Arcor,ARS,0.27,98494672,,0.27,Titulos de Deuda en Peso Argentina,11
+e,ON Mercado Pago C9,ON,Mercado Pago,ARS,0.27,98494672,,0.27,Titulos de Deuda en Peso Argentina,36
+e,Bono Muni Cordoba S2 13022027,Subsoberano,Muni. Cordoba,ARS,0.21,76606967,0.28,-0.07,Titulos de Deuda en Peso Argentina,26
+e,ON ICBC Clase 5 110327,ON,ICBC,ARS,0.14,51071311,0.15,-0.01,Titulos de Deuda en Peso Argentina,35
+e,ON Santander Rio S 31,ON,Santander Rio,ARS,0.14,51071311,0.14,0,Titulos de Deuda en Peso Argentina,39
+e,ON Toyota Clase 34,ON,Toyota,ARS,0.09,32831557,0.09,0,Titulos de Deuda en Peso Argentina,22
+e,ON Red Surcos S13,ON,Red Surcos,ARS,0.07,25535656,0.07,0,Titulos de Deuda en Peso Argentina,11
+e,Bono Muni Cordoba S1 26032027,Subsoberano,Muni. Cordoba,ARS,0.07,25535656,0.07,0,Titulos de Deuda en Peso Argentina,20
+e,FCI MEGAQM Pesos - Clase A,FCI,MEGAQM Pesos,,0.06,21887705,0.3,-0.24,Certificados de Participacion Argentina,4
+e,FCI Argenfunds Liquidez - Clase B,FCI,Argenfunds Liquidez,,0.05,18239754,0.05,0,Certificados de Participacion Argentina,51
+e,FF Mercado Credito 47 CA,Fideicomiso financiero,Mercado Credito,,0.02,7295902,0.02,0,Certificados de Participacion Argentina,35
+b,Bono Prov Santa Fe 2027 SF27D,0.56,Subsoberano,,,,,,,
+p,Consultatio Renta Plus,Consultatio,RM y Otros ARS,60.5388,0.8029,64,,,,
+p,Consultatio Balance Fund,Consultatio,RF MULT Disc,52.4084,0.8292,29,,,,
+p,Consultatio Deuda Argentina,Consultatio,RF ARS CER,46.9315,0.8132,11,,,,
+p,Consultatio Estrategico,Consultatio,RF MULT Disc,44.2008,0.6649,16,,,,
+p,Consultatio One Ahorro,Consultatio,RF ARS CER,42.1325,0.7255,7,,,,
+p,Consultatio Tactico,Consultatio,RF MULT Disc,41.6697,0.6871,7,,,,
+p,Consultatio Renta Dolares,Consultatio,RM y Otros ARS,40.9869,0.753,18,,,,
+p,Consultatio Global,Consultatio,RF MULT Disc,40.1735,0.7008,9,,,,

@@ -1,0 +1,74 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,SBS Patrimonio II,,,,,,,,
+m,gerente,SBS Asset Management S.A.S.G.F.C.I.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,RF MULT Disc,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Global,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-11,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-27,,,,,,,,
+m,pn,11916858627,,,,,,,,
+m,aum_planilla,11916858627,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-26 15:30,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/81192,,,,,,,,
+m,n_especies,21,,,,,,,,
+m,activos_pn,100.2,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.77,,,,,,,,
+m,top1,25.43,,,,,,,,
+m,top5,75.36,,,,,,,,
+m,top10,89.73,,,,,,,,
+m,hhi_especies,1471.5054,,,,,,,,
+m,n_emisores,14,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,73.77,,,,,,,,
+m,hhi_emisores,5504.4788,,,,,,,,
+m,sin_emisor_pct,1.8,,,,,,,,
+t,Soberano,73.77,5,,,,,,,
+t,ON,23.26,12,,,,,,,
+t,Pagaré,1.8,2,,,,,,,
+t,FCI,0.59,2,,,,,,,
+c,ARS,98.83,,,,,,,,
+c,sin dato,0.59,,,,,,,,
+r,Disponibilidades,0.77,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,98.84,,,,,,,,
+r,Certificados de Participacion Argentina,0.59,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.2,,,,,,,,
+e,Lelink D29E7,Soberano,Tesoro Nacional,ARS,25.43,3030457149,25.07,0.36,Titulos de Deuda en Peso Argentina,134
+e,Letra Tesoro Nac D15E7,Soberano,Tesoro Nacional,ARS,21.43,2553782804,19.45,1.98,Titulos de Deuda en Peso Argentina,125
+e,Bono Boncer 2027 TZXM7,Soberano,Tesoro Nacional,ARS,12.51,1490799014,12.52,-0.01,Titulos de Deuda en Peso Argentina,176
+e,Bono Boncer TZXS7,Soberano,Tesoro Nacional,ARS,11.78,1403805946,11.83,-0.05,Titulos de Deuda en Peso Argentina,163
+e,ON Otamerica S7,ON,Otamerica,ARS,4.21,501699748,4.37,-0.16,Titulos de Deuda en Peso Argentina,22
+e,ON Tecpetrol C10,ON,Tecpetrol,ARS,3.36,400406450,3.37,-0.01,Titulos de Deuda en Peso Argentina,35
+e,ON Vaca Muerta C1,ON,Vaca Muerta,ARS,2.86,340822157,2.91,-0.05,Titulos de Deuda en Peso Argentina,45
+e,ON Central Puerto Clase F,ON,Central Puerto,ARS,2.78,331288670,2.93,-0.15,Titulos de Deuda en Peso Argentina,16
+e,ON Vista Gas y Oil Arg C24,ON,Vista Gas y Oil Arg,ARS,2.75,327713612,2.81,-0.06,Titulos de Deuda en Peso Argentina,10
+e,Bono del Tesoro Nacional T15E7,Soberano,Tesoro Nacional,ARS,2.62,312221696,2.61,0.01,Titulos de Deuda en Peso Argentina,118
+e,ON Oldelval Clase 7,ON,Oldelval,ARS,1.97,234762115,2.04,-0.07,Titulos de Deuda en Peso Argentina,42
+e,ON Pyme Gar Rafaela Alimentos S1 C2,ON,Pyme Gar Rafaela Alimentos,ARS,1.26,150152419,1.27,-0.01,Titulos de Deuda en Peso Argentina,6
+e,ON YPF Clase 32,ON,YPF,ARS,1.23,146577361,1.25,-0.02,Titulos de Deuda en Peso Argentina,16
+e,ON Telecom 9.5% 2031,ON,Telecom,ARS,1.02,121551958,1.02,0,Titulos de Deuda en Peso Argentina,34
+e,Pagare $UPO030570004,Pagaré,,ARS,0.9,107251728,0.89,0.01,Titulos de Deuda en Peso Argentina,1
+e,Pagare $UPO030570005,Pagaré,,ARS,0.9,107251728,0.89,0.01,Titulos de Deuda en Peso Argentina,1
+e,ON Pan American C36,ON,Pan American,ARS,0.67,79842953,0.68,-0.01,Titulos de Deuda en Peso Argentina,9
+e,ON Pecom C1,ON,Pecom,ARS,0.67,79842953,0.69,-0.02,Titulos de Deuda en Peso Argentina,7
+e,ON Pecom C3,ON,Pecom,ARS,0.48,57200921,0.49,-0.01,Titulos de Deuda en Peso Argentina,25
+e,FCI Adcap Ahorro Pesos - Clase I,FCI,Adcap Ahorro Pesos,,0.38,45284063,0.37,0.01,Certificados de Participacion Argentina,60
+e,FCI Allaria Ahorro - Clase C,FCI,Allaria Ahorro,,0.21,25025403,1.84,-1.63,Certificados de Participacion Argentina,112
+b,Lelink D30N6,0.19,Soberano,,,,,,,
+p,FBA Horizonte,BBVA,RF USD Linked,61.2685,0.88,4,,,,
+p,Optimum Renta Mixta Flexible Argentina,Santander,RF USD Linked,57.6741,0.8159,3,,,,
+p,Champaquí Ahorro Mixto,Bancor,RF ARS CER,55.2839,0.7646,4,,,,
+p,Champaquí Estratégico,Bancor,RF USD Linked,54.6872,0.84,3,,,,
+p,Pellegrini Agro FCI,Pellegrini,RM y Otros ARS,51.6759,0.7661,5,,,,
+p,Allaria Patrimonio IV,Allaria,RF MULT Disc,49.7687,0.7551,3,,,,
+p,Superfondo Multirenta,Santander,RF MULT Disc,49.7687,0.7425,3,,,,
+p,Schroder Patrimonio Dos,Schroder,RF MULT Disc,47.7268,0.6845,4,,,,

@@ -1,0 +1,77 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Adcap Desarrollo e Infraestructura,,,,,,,,
+m,gerente,Adcap Asset Management S.G.F.C.I.S.A.,,,,,,,,
+m,depositaria,Banco Comafi S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,INFRA,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-11,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-27,,,,,,,,
+m,pn,11546501084,,,,,,,,
+m,aum_planilla,11546501084,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-26 14:59,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/85452,,,,,,,,
+m,n_especies,22,,,,,,,,
+m,activos_pn,100.07,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,2.01,,,,,,,,
+m,top1,11.71,,,,,,,,
+m,top5,42.42,,,,,,,,
+m,top10,68.54,,,,,,,,
+m,hhi_especies,601.6967,,,,,,,,
+m,n_emisores,18,,,,,,,,
+m,emisor_top,Prov. Cordoba,,,,,,,,
+m,emisor_top_pct,15.86,,,,,,,,
+m,hhi_emisores,827.7803,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,ON,64.7,15,,,,,,,
+t,Subsoberano,21,4,,,,,,,
+t,FCI,11.14,2,,,,,,,
+t,Acción,1.21,1,,,,,,,
+c,ARS,86.91,,,,,,,,
+c,sin dato,11.14,,,,,,,,
+r,Disponibilidades,2.01,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,85.71,,,,,,,,
+r,Participaciones Accionarias Argentina,1.21,,,,,,,,
+r,Certificados de Participacion Argentina,11.14,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.07,,,,,,,,
+e,Bono Prov Cordoba Clase 4,Subsoberano,Prov. Cordoba,ARS,11.71,1352095277,12.04,-0.33,Titulos de Deuda en Peso Argentina,38
+e,FCI Balanz Capital Money Market - Clase B,FCI,Balanz Capital Money Market,,8.4,969906091,2.77,5.63,Certificados de Participacion Argentina,11
+e,ON Pan American C33,ON,Pan American,ARS,8.37,966442141,8.29,0.08,Titulos de Deuda en Peso Argentina,35
+e,ON Genneia Clase 42,ON,Genneia,ARS,7.06,815182977,,7.06,Titulos de Deuda en Peso Argentina,14
+e,ON Vista Gas y Oil Arg C21,ON,Vista Gas y Oil Arg,ARS,6.88,794399275,6.79,0.09,Titulos de Deuda en Peso Argentina,29
+e,ON Petroqui C Rivadavia Clase Q,ON,Petroqui C Rivadavia,ARS,6.85,790935324,6.78,0.07,Titulos de Deuda en Peso Argentina,12
+e,ON Epec C2,ON,Epec,ARS,5.38,621201758,5.48,-0.1,Titulos de Deuda en Peso Argentina,12
+e,ON 360 Energy Solar C5,ON,360 Energy Solar,ARS,5.22,602727357,5.38,-0.16,Titulos de Deuda en Peso Argentina,7
+e,ON Vista Gas y Oil Arg C29,ON,Vista Gas y Oil Arg,ARS,4.52,521901849,4.74,-0.22,Titulos de Deuda en Peso Argentina,52
+e,Bono Prov Cordoba Clase 6,Subsoberano,Prov. Cordoba,ARS,4.15,479179795,4.38,-0.23,Titulos de Deuda en Peso Argentina,37
+e,ON Pampa Energia C13,ON,Pampa Energia,ARS,4.14,478025145,4.08,0.06,Titulos de Deuda en Peso Argentina,30
+e,ON Pampa Energia C27,ON,Pampa Energia,ARS,3.87,446849592,3.94,-0.07,Titulos de Deuda en Peso Argentina,31
+e,ON Oldelval Clase 6,ON,Oldelval,ARS,3.6,415674039,3.84,-0.24,Titulos de Deuda en Peso Argentina,43
+e,Bonos de Infra.Vial Prov. de Santa Fe,Subsoberano,Prov. Santa Fe,ARS,3.19,368333385,3.19,0,Titulos de Deuda en Peso Argentina,21
+e,ON Profertil C2,ON,Profertil,ARS,2.91,336003182,2.93,-0.02,Titulos de Deuda en Peso Argentina,18
+e,FCI SBS Ahorro Pesos Cl B,FCI,SBS Ahorro Pesos Cl B,,2.74,316374130,4.66,-1.92,Certificados de Participacion Argentina,39
+e,ON Pan American C26,ON,Pan American,ARS,2.07,239012572,2.02,0.05,Titulos de Deuda en Peso Argentina,38
+e,Bono Muni San Isidro,Subsoberano,Muni. San Isidro,ARS,1.95,225156771,1.95,0,Titulos de Deuda en Peso Argentina,10
+e,ON Generacion Litoral C1,ON,Generacion Litoral,ARS,1.74,200909119,1.78,-0.04,Titulos de Deuda en Peso Argentina,12
+e,YPF S.A.,Acción,YPF,ARS,1.21,139712663,1.23,-0.02,Participaciones Accionarias Argentina,126
+e,ON P. Aconcagua Energia C22,ON,P. Aconcagua Energia,ARS,1.14,131630112,1.16,-0.02,Titulos de Deuda en Peso Argentina,7
+e,ON Irsa USD TF 8.75%,ON,Irsa USD TF,ARS,0.95,109691760,0.95,0,Titulos de Deuda en Peso Argentina,7
+b,ON Telecom C12 TLCDO,7.01,ON,,,,,,,
+b,ON Vista Gas y Oil Arg C17,3.2,ON,,,,,,,
+p,Fima Infraestructura II,Galicia,INFRA,22.2132,0.4569,3,,,,
+p,1822 Raices Infraestructura,Provinfondos,INFRA,19.9233,0.2766,5,,,,
+p,Delta Federal I,Delta,RF ARS Disc,19.4289,0.3047,3,,,,
+p,Toronto Trust Infraestructura,Investis,INFRA,16.0989,0.1881,6,,,,
+p,Zofingen Infraestructura,Zofingen Inv.,INFRA,14.9885,0.2443,4,,,,
+p,GSS Cobertura,Grupo SS,RF USD Linked,14.4658,0.1327,3,,,,
+p,SBS Tavelli Renta,SBS,RF MULT Disc,14.1411,0.2053,4,,,,
+p,Adcap Verde y Sustentable ASG,Adcap,ASG,13.319,0.1408,4,,,,

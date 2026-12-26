@@ -1,0 +1,74 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Balanz Performance XIII,,,,,,,,
+m,gerente,Balanz S.G.F.C.I.S.A.U.,,,,,,,,
+m,depositaria,Banco Comafi S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF ARS Disc,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-11,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-27,,,,,,,,
+m,pn,50110252307,,,,,,,,
+m,aum_planilla,50110252307,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-23 20:20,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/85311,,,,,,,,
+m,n_especies,19,,,,,,,,
+m,activos_pn,99.94,,,,,,,,
+m,pasivos_cnv,0.06,,,,,,,,
+m,liquidez,2.84,,,,,,,,
+m,top1,19.02,,,,,,,,
+m,top5,50.68,,,,,,,,
+m,top10,73.7,,,,,,,,
+m,hhi_especies,822.142,,,,,,,,
+m,n_emisores,10,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,70.82,,,,,,,,
+m,hhi_emisores,5126.6474,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,70.82,10,,,,,,,
+t,ON,16.33,5,,,,,,,
+t,Subsoberano,9.35,2,,,,,,,
+t,Caución,2.22,1,,,,,,,
+t,Fideicomiso financiero,0.6,1,,,,,,,
+c,ARS,98.72,,,,,,,,
+c,sin dato,0.6,,,,,,,,
+r,Disponibilidades,0.62,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,96.5,,,,,,,,
+r,Operaciones a Plazo en Peso Argentina,2.22,,,,,,,,
+r,Certificados de Participacion Argentina,0.6,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,0.06,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),-0.06,,,,,,,,
+e,Bono Boncer TZX28,Soberano,Tesoro Nacional,ARS,19.02,9530969989,18.62,0.4,Titulos de Deuda en Peso Argentina,113
+e,Lecer X29E7,Soberano,Tesoro Nacional,ARS,10.63,5326719820,10.37,0.26,Titulos de Deuda en Peso Argentina,106
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,8.91,4464823481,8.6,0.31,Titulos de Deuda en Peso Argentina,255
+e,Bono Boncer 2028 TZXM8,Soberano,Tesoro Nacional,ARS,6.27,3141912820,6.15,0.12,Titulos de Deuda en Peso Argentina,73
+e,Bono Boncer TZXD7,Soberano,Tesoro Nacional,ARS,5.85,2931449760,5.76,0.09,Titulos de Deuda en Peso Argentina,165
+e,Letra Prov Bs As 070527,Subsoberano,Prov. Buenos Aires,ARS,4.69,2350170833,4.56,0.13,Titulos de Deuda en Peso Argentina,2
+e,Bono Ciudad Bs As 130536,Subsoberano,Prov. Ciudad Bs As,ARS,4.66,2335137758,4.59,0.07,Titulos de Deuda en Peso Argentina,5
+e,Bono Boncer TZXS8,Soberano,Tesoro Nacional,ARS,4.65,2330126732,4.55,0.1,Titulos de Deuda en Peso Argentina,67
+e,ON Pecom C3,ON,Pecom,ARS,4.53,2269994430,4.51,0.02,Titulos de Deuda en Peso Argentina,25
+e,ON Banco Nacion Argentina Clase 3,ON,Banco Nacion Argentina,ARS,4.49,2249950329,4.37,0.12,Titulos de Deuda en Peso Argentina,37
+e,Letra Tamar TEM TMF28,Soberano,Tesoro Nacional,ARS,4.38,2194829051,4.17,0.21,Titulos de Deuda en Peso Argentina,14
+e,Bono Dual TXMJ8,Soberano,Tesoro Nacional,ARS,4.19,2099619572,4.09,0.1,Titulos de Deuda en Peso Argentina,44
+e,Bono Dual TXMD9,Soberano,Tesoro Nacional,ARS,4.16,2084586496,4.02,0.14,Titulos de Deuda en Peso Argentina,39
+e,ON Capex C13,ON,Capex,ARS,3.23,1618561150,3.16,0.07,Titulos de Deuda en Peso Argentina,12
+e,ON Bco Ciudad C23,ON,Banco Ciudad,ARS,3.21,1608539099,3.23,-0.02,Titulos de Deuda en Peso Argentina,16
+e,Bonos Rep Argentina 2030,Soberano,Tesoro Nacional,ARS,2.76,1383042964,2.66,0.1,Titulos de Deuda en Peso Argentina,70
+e,Caucion Colocadora $ Merval,Caución,Caución Merval,ARS,2.22,1112447601,,2.22,Operaciones a Plazo en Peso Argentina,160
+e,ON GEMSA y CTR C43,ON,GEMSA y CTR,ARS,0.87,435959195,0.84,0.03,Titulos de Deuda en Peso Argentina,50
+e,FF Coppel S1 CA,Fideicomiso financiero,Coppel,,0.6,300661514,0.59,0.01,Certificados de Participacion Argentina,8
+b,FCI Schroder Liquidez - Clase B,4.61,FCI,,,,,,,
+p,Axis Estrategia 15,Axis,RF MULT Disc,46.7378,0.7322,5,,,,
+p,Chaco Fondos Renta Fija I,Chaco,RF ARS Disc,40.3242,0.6902,4,,,,
+p,Pellegrini Retorno Total,Pellegrini,RF MULT Disc,40.3242,0.6813,4,,,,
+p,Consultatio Retorno Total,Consultatio,RM y Otros ARS,38.4213,0.6989,4,,,,
+p,GSS Retorno Total,Grupo SS,RF MULT Disc,36.9835,0.5087,5,,,,
+p,Balanz Performance XI,Balanz,RF ARS Disc,34.5561,0.4737,7,,,,
+p,Balanz Institucional,Balanz,RF ARS CER,34.4857,0.6472,4,,,,
+p,GMC Retorno Total V,GMC,RF MULT Disc,34.1083,0.5132,5,,,,

@@ -1,0 +1,67 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Adcap Gestion Estrategica VIII,,,,,,,,
+m,gerente,Adcap Asset Management S.G.F.C.I.S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RM y Otros ARS,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-11,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-27,,,,,,,,
+m,pn,19866583437,,,,,,,,
+m,aum_planilla,19866583437,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-26 16:00,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/81088,,,,,,,,
+m,n_especies,15,,,,,,,,
+m,activos_pn,100.07,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.01,,,,,,,,
+m,top1,20.68,,,,,,,,
+m,top5,69.96,,,,,,,,
+m,top10,94.52,,,,,,,,
+m,hhi_especies,1187.2313,,,,,,,,
+m,n_emisores,7,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,92.02,,,,,,,,
+m,hhi_emisores,8481.4421,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,92.02,9,,,,,,,
+t,ON,7.93,5,,,,,,,
+t,FCI,0.1,1,,,,,,,
+c,ARS,99.95,,,,,,,,
+c,sin dato,0.1,,,,,,,,
+r,Disponibilidades,0.01,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,99.96,,,,,,,,
+r,Certificados de Participacion Argentina,0.1,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.07,,,,,,,,
+e,Bono Boncer TZXD6,Soberano,Tesoro Nacional,ARS,20.68,4108409455,20.68,0,Titulos de Deuda en Peso Argentina,151
+e,Lecer X29E7,Soberano,Tesoro Nacional,ARS,15.57,3093227041,25.88,-10.31,Titulos de Deuda en Peso Argentina,106
+e,Letra Tesoro Nac T30A7,Soberano,Tesoro Nacional,ARS,12.15,2413789888,12.1,0.05,Titulos de Deuda en Peso Argentina,106
+e,Lecap S29E7,Soberano,Tesoro Nacional,ARS,11.36,2256843878,11.37,-0.01,Titulos de Deuda en Peso Argentina,143
+e,Lelink D29E7,Soberano,Tesoro Nacional,ARS,10.2,2026391511,,10.2,Titulos de Deuda en Peso Argentina,134
+e,Letra Tamar TEM M10Y7,Soberano,Tesoro Nacional,ARS,6.36,1263514707,,6.36,Titulos de Deuda en Peso Argentina,52
+e,Bono Boncer 2027 TZXM7,Soberano,Tesoro Nacional,ARS,5.42,1076768822,5.44,-0.02,Titulos de Deuda en Peso Argentina,176
+e,Lecap S26F7,Soberano,Tesoro Nacional,ARS,5.19,1031075680,5.18,0.01,Titulos de Deuda en Peso Argentina,80
+e,Lecap S16F7,Soberano,Tesoro Nacional,ARS,5.09,1011209097,,5.09,Titulos de Deuda en Peso Argentina,109
+e,ON Pampa Energia C29,ON,Pampa Energia,ARS,2.5,496664586,2.52,-0.02,Titulos de Deuda en Peso Argentina,30
+e,ON Arcor C7,ON,Arcor,ARS,1.67,331771943,1.68,-0.01,Titulos de Deuda en Peso Argentina,8
+e,ON Loma Negra C7,ON,Loma Negra,ARS,1.26,250318951,1.25,0.01,Titulos de Deuda en Peso Argentina,32
+e,ON YPF Clase 43,ON,YPF,ARS,1.26,250318951,1.24,0.02,Titulos de Deuda en Peso Argentina,34
+e,ON Vaca Muerta C1,ON,Vaca Muerta,ARS,1.24,246345635,1.25,-0.01,Titulos de Deuda en Peso Argentina,45
+e,FCI MEGAQM Pesos - Clase B,FCI,MEGAQM Pesos,,0.1,19866583,,0.1,Certificados de Participacion Argentina,81
+b,Lecer X30N6,11.58,Soberano,,,,,,,
+p,Adcap Gestion Estrategica VI,Adcap,RM y Otros ARS,62.2231,0.8134,6,,,,
+p,Compass Ahorro,Investis,T+1,53.8884,0.7324,5,,,,
+p,Consultatio Renta Local,Consultatio,RF ARS Lecap,49.7671,0.6751,5,,,,
+p,Max Ahorro Pesos,Max Capital,T+1,48.7123,0.5932,4,,,,
+p,Blacktoro Gestion Calificado I,BlackToro,RF ARS Disc,48.3882,0.6073,6,,,,
+p,Tango Ahorro Plus,Tango,T+1,48.2826,0.6803,4,,,,
+p,Schroder Renta Fija,Schroder,RF MULT Disc,47.5862,0.6629,3,,,,
+p,Argenfunds Ahorro Pesos,Argenfunds,T+1,46.57,0.5674,6,,,,

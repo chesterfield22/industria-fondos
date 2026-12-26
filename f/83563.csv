@@ -1,0 +1,85 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,First Renta Mixta VIII,,,,,,,,
+m,gerente,First Capital Markets S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF MULT Disc,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-11,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-27,,,,,,,,
+m,pn,47196725793,,,,,,,,
+m,aum_planilla,47196725793,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-23 20:20,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/83563,,,,,,,,
+m,n_especies,27,,,,,,,,
+m,activos_pn,103.46,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,13.32,,,,,,,,
+m,top1,13.47,,,,,,,,
+m,top5,55.65,,,,,,,,
+m,top10,88.52,,,,,,,,
+m,hhi_especies,863.0965,,,,,,,,
+m,n_emisores,14,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,74.7,,,,,,,,
+m,hhi_emisores,5771.3749,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,74.7,8,,,,,,,
+t,Soberano exterior,13.82,2,,,,,,,
+t,Fideicomiso financiero,1.6,16,,,,,,,
+t,FCI,0.03,1,,,,,,,
+c,ARS,74.7,,,,,,,,
+c,USD,13.82,,,,,,,,
+c,sin dato,1.63,,,,,,,,
+r,Disponibilidades,13.32,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,74.69,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,13.82,,,,,,,,
+r,Certificados de Participacion Argentina,1.63,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),3.46,,,,,,,,
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,13.47,6357398964,12.61,0.86,Titulos de Deuda en Peso Argentina,255
+e,Letra Tamar TEM TMF27,Soberano,Tesoro Nacional,ARS,12.26,5786318582,11.56,0.7,Titulos de Deuda en Peso Argentina,148
+e,Letra Tesoro Nac D15E7,Soberano,Tesoro Nacional,ARS,10.66,5031170969,9.95,0.71,Titulos de Deuda en Peso Argentina,125
+e,US Treasury Bill 140127,Soberano exterior,Tesoro EE.UU.,USD,10.37,4894300465,,10.37,Titulos de Deuda en Dolar Estadounidense,9
+e,Lecer X29E7,Soberano,Tesoro Nacional,ARS,8.89,4195788923,8.41,0.48,Titulos de Deuda en Peso Argentina,106
+e,Lecap S16F7,Soberano,Tesoro Nacional,ARS,8.45,3988123329,,8.45,Titulos de Deuda en Peso Argentina,109
+e,Bono del Tesoro Nacional T15E7,Soberano,Tesoro Nacional,ARS,7.69,3629428213,7.27,0.42,Titulos de Deuda en Peso Argentina,118
+e,Bono Boncer TZXD6,Soberano,Tesoro Nacional,ARS,7.04,3322649496,6.65,0.39,Titulos de Deuda en Peso Argentina,151
+e,Bono Dual TTD26,Soberano,Tesoro Nacional,ARS,6.24,2945075689,9.17,-2.93,Titulos de Deuda en Peso Argentina,90
+e,US Treasury Bill 210127,Soberano exterior,Tesoro EE.UU.,USD,3.45,1628287040,,3.45,Titulos de Deuda en Dolar Estadounidense,6
+e,FF Waynimovil S14 CA,Fideicomiso financiero,Waynimovil,,0.18,84954106,0.17,0.01,Certificados de Participacion Argentina,9
+e,FF Mercado Credito 49 CA,Fideicomiso financiero,Mercado Credito,,0.16,75514761,0.15,0.01,Certificados de Participacion Argentina,25
+e,FF Mercado Credito 51 CA,Fideicomiso financiero,Mercado Credito,,0.16,75514761,0.15,0.01,Certificados de Participacion Argentina,34
+e,FF Elebar XVII Clase A,Fideicomiso financiero,Elebar XVII,,0.15,70795089,0.14,0.01,Certificados de Participacion Argentina,10
+e,FF Fiducar 34 Clase A,Fideicomiso financiero,Fiducar,,0.15,70795089,0.14,0.01,Certificados de Participacion Argentina,11
+e,FF Gocreditos S1 Clase A,Fideicomiso financiero,Gocreditos,,0.14,66075416,,0.14,Certificados de Participacion Argentina,10
+e,FF Creditech S7 CA,Fideicomiso financiero,Creditech,,0.11,51916398,0.13,-0.02,Certificados de Participacion Argentina,10
+e,FF Consubond S202 Clase A,Fideicomiso financiero,Consubond,,0.1,47196726,0.1,0,Certificados de Participacion Argentina,8
+e,FF San Cristobal S2 CA,Fideicomiso financiero,San Cristobal,,0.1,47196726,0.09,0.01,Certificados de Participacion Argentina,12
+e,FF Megabono 351 Clase A,Fideicomiso financiero,Megabono,,0.08,37757381,0.07,0.01,Certificados de Participacion Argentina,13
+e,FF Moni Mobile 18 A,Fideicomiso financiero,Moni Mobile,,0.08,37757381,0.08,0,Certificados de Participacion Argentina,10
+e,FF Megabono 348 Clase A,Fideicomiso financiero,Megabono,,0.07,33037708,0.07,0,Certificados de Participacion Argentina,11
+e,FF Megabono 344 Clase A,Fideicomiso financiero,Megabono,,0.05,23598363,0.05,0,Certificados de Participacion Argentina,13
+e,FCI Tango Money Market Dinámico - Clase B,FCI,Tango Money Market Dinámico,,0.03,14159018,0.47,-0.44,Certificados de Participacion Argentina,12
+e,FF Confibono S86 Clase A,Fideicomiso financiero,Confibono,,0.03,14159018,0.03,0,Certificados de Participacion Argentina,9
+e,FF Consubond S200 Clase A,Fideicomiso financiero,Consubond,,0.02,9439345,0.02,0,Certificados de Participacion Argentina,7
+e,FF Megabono 333 Clase A,Fideicomiso financiero,Megabono,,0.02,9439345,0.02,0,Certificados de Participacion Argentina,14
+b,US Treasury Bill 101226,13.61,Soberano exterior,,,,,,,
+b,Lelink D30N6,10.04,Soberano,,,,,,,
+b,Lecap S30N6,9.02,Soberano,,,,,,,
+b,Lecer X30N6,7.23,Soberano,,,,,,,
+p,FBA Renta Fija Pesos II,BBVA,T+1,43.9066,0.5524,6,,,,
+p,Argenfunds Renta Mixta,Argenfunds,RF ARS Lecap,43.021,0.5488,5,,,,
+p,First Renta Pesos,First Cap Mkts,T+1,40.9457,0.5384,22,,,,
+p,Argenfunds Ahorro Pesos,Argenfunds,T+1,40.7505,0.4769,5,,,,
+p,Max Ahorro Pesos,Max Capital,T+1,39.7179,0.5622,4,,,,
+p,Adcap Moneda,Adcap,RF USD Linked,37.5065,0.5143,4,,,,
+p,Crecer Renta Plus,Ciudad,RF ARS Disc,37.3832,0.4632,6,,,,
+p,Schroder Corto Plazo,Schroder,RF MULT Disc,37.0698,0.585,4,,,,

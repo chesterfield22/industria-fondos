@@ -1,0 +1,66 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,SBS Renta Mixta III,,,,,,,,
+m,gerente,SBS Asset Management S.A.S.G.F.C.I.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,RF USD GL Inc ARG,,,,,,,,
+m,moneda_fondo,Dolar Estadounidense,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-11,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-27,,,,,,,,
+m,pn,9509906,,,,,,,,
+m,aum_planilla,9509906,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-26 16:00,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/84068,,,,,,,,
+m,n_especies,13,,,,,,,,
+m,activos_pn,100.04,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,4.05,,,,,,,,
+m,top1,21.59,,,,,,,,
+m,top5,62.28,,,,,,,,
+m,top10,87.96,,,,,,,,
+m,hhi_especies,1083.8249,,,,,,,,
+m,n_emisores,10,,,,,,,,
+m,emisor_top,Tesoro EE.UU.,,,,,,,,
+m,emisor_top_pct,24.57,,,,,,,,
+m,hhi_emisores,1445.8759,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano exterior,51.45,4,,,,,,,
+t,ON,27.58,6,,,,,,,
+t,Corporativo exterior,13.2,2,,,,,,,
+t,FCI,3.76,1,,,,,,,
+c,USD,95.99,,,,,,,,
+r,Disponibilidades,4.05,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,92.23,,,,,,,,
+r,Certificados de Participacion Argentina,3.76,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.04,,,,,,,,
+e,BR Bono Global 2027 10.12%,Soberano exterior,Brasil (soberano),USD,21.59,2053189,21.65,-0.06,Titulos de Deuda en Dolar Estadounidense,11
+e,US Treasury Bill 210127,Soberano exterior,Tesoro EE.UU.,USD,16.12,1532997,16.12,0,Titulos de Deuda en Dolar Estadounidense,6
+e,US Treasury Bill 180227,Soberano exterior,Tesoro EE.UU.,USD,8.45,803587.0393,,8.45,Titulos de Deuda en Dolar Estadounidense,10
+e,ON Pan American C38,ON,Pan American,USD,8.21,780763.2654,8.15,0.06,Titulos de Deuda en Dolar Estadounidense,13
+e,BC Corporacion Nacional del Cobre 3.625% 010827,Corporativo exterior,Corporacion Nacional del Cobre,USD,7.91,752233.548,,7.91,Titulos de Deuda en Dolar Estadounidense,26
+e,ON Pampa Energia C25,ON,Pampa Energia,USD,5.45,518289.8656,5.44,0.01,Titulos de Deuda en Dolar Estadounidense,17
+e,ON YPF Clase 42,ON,YPF,USD,5.3,504025.0069,5.47,-0.17,Titulos de Deuda en Dolar Estadounidense,48
+e,BC Inversiones CMPC 2027,Corporativo exterior,Inversiones CMPC,USD,5.29,503074.0163,5.29,0,Titulos de Deuda en Dolar Estadounidense,8
+e,CL Rep Chile 2027,Soberano exterior,Chile (soberano),USD,5.29,503074.0163,5.29,0,Titulos de Deuda en Dolar Estadounidense,23
+e,ON YPF Clase 38,ON,YPF,USD,4.35,413680.9019,4.33,0.02,Titulos de Deuda en Dolar Estadounidense,27
+e,FCI Adcap Ahorro Dólares - Clase E,FCI,Adcap Ahorro Dólares,USD,3.76,357572.4577,3.77,-0.01,Certificados de Participacion Argentina,37
+e,ON Pan American C37,ON,Pan American,USD,2.65,252012.5034,2.69,-0.04,Titulos de Deuda en Dolar Estadounidense,16
+e,ON Oldelval Clase 5,ON,Oldelval,USD,1.62,154060.4738,1.68,-0.06,Titulos de Deuda en Dolar Estadounidense,34
+b,US Treasury Bill 101226,8.45,Soberano exterior,,,,,,,
+b,Bono Corporativo 3.625% 010827,7.9,Otro título de deuda,,,,,,,
+p,Consultatio Gestion III,Consultatio,RF USD GL Ex ARG,43.9741,0.6165,4,,,,
+p,Fima Renta Fija Internacional,Galicia,RF USD GL Ex ARG,36.2434,0.5045,3,,,,
+p,Consultatio Gestion II,Consultatio,RM y Otros ARS,30.9345,0.485,3,,,,
+p,SBS Renta Dólar Latam,SBS,RF USD GL Inc ARG,27.8967,0.4161,5,,,,
+p,Stonex Estrategia IV,StoneX,RF USD GL Inc ARG,24.7484,0.3473,2,,,,
+p,Balanz Capital Sudamericano,Balanz,RF USD GL Ex ARG,19.3874,0.2379,3,,,,
+p,Lombard Renta Fija en Dolares,Patagonia,RF USD GL Ex ARG,17.2632,0.1854,4,,,,
+p,MEGAQM Renta Fija LATAM,MegaQM,RF USD GL Ex ARG,17.0915,0.1586,4,,,,

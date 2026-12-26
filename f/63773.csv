@@ -1,0 +1,90 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Delta Gestion V,,,,,,,,
+m,gerente,Delta Asset Management S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,RM y Otros ARS,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-11,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-27,,,,,,,,
+m,pn,26626540977,,,,,,,,
+m,aum_planilla,26626540977,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-26 16:00,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63773,,,,,,,,
+m,n_especies,33,,,,,,,,
+m,activos_pn,100.19,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.17,,,,,,,,
+m,top1,29.15,,,,,,,,
+m,top5,58.72,,,,,,,,
+m,top10,81.78,,,,,,,,
+m,hhi_especies,1207.5002,,,,,,,,
+m,n_emisores,23,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,68.12,,,,,,,,
+m,hhi_emisores,4775.7954,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,68.12,11,,,,,,,
+t,ON,11.52,4,,,,,,,
+t,Acción,10.4,15,,,,,,,
+t,Subsoberano,8.18,1,,,,,,,
+t,Fideicomiso financiero,1.2,1,,,,,,,
+t,FCI,0.46,1,,,,,,,
+c,ARS,98.22,,,,,,,,
+c,sin dato,1.66,,,,,,,,
+r,Disponibilidades,0.17,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,87.85,,,,,,,,
+r,Participaciones Accionarias Argentina,10.4,,,,,,,,
+r,Certificados de Participacion Argentina,1.66,,,,,,,,
+r,Otros Activos,0.11,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.19,,,,,,,,
+e,Bono Boncer TZXD7,Soberano,Tesoro Nacional,ARS,29.15,7761636695,29.29,-0.14,Titulos de Deuda en Peso Argentina,165
+e,Bono Boncer 2028 TZXM8,Soberano,Tesoro Nacional,ARS,8.71,2319171719,,8.71,Titulos de Deuda en Peso Argentina,73
+e,Bono Prov de Buenos Aires TZV28,Subsoberano,Prov. Buenos Aires,ARS,8.18,2178051052,8.15,0.03,Titulos de Deuda en Peso Argentina,43
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,6.37,1696110660,4.23,2.14,Titulos de Deuda en Peso Argentina,255
+e,ON Banco Nacion Argentina Clase 3,ON,Banco Nacion Argentina,ARS,6.31,1680134736,,6.31,Titulos de Deuda en Peso Argentina,37
+e,Bono del Tesoro Nacional TZXO7,Soberano,Tesoro Nacional,ARS,5.93,1578953880,5.97,-0.04,Titulos de Deuda en Peso Argentina,96
+e,Boncer Mendoza C1,Soberano,Tesoro Nacional,ARS,5.33,1419194634,5.35,-0.02,Titulos de Deuda en Peso Argentina,46
+e,Bonos Rep Argentina AE38,Soberano,Tesoro Nacional,ARS,4.83,1286061929,4.82,0.01,Titulos de Deuda en Peso Argentina,64
+e,Bono del Tesoro Nacional TZVD8,Soberano,Tesoro Nacional,ARS,3.58,953230167,3.52,0.06,Titulos de Deuda en Peso Argentina,56
+e,ON P. Aconcagua Energia C21,ON,P. Aconcagua Energia,ARS,3.39,902639739,3.35,0.04,Titulos de Deuda en Peso Argentina,65
+e,YPF S.A.,Acción,YPF,ARS,2.2,585783901,2.22,-0.02,Participaciones Accionarias Argentina,126
+e,Boncer TZXY7,Soberano,Tesoro Nacional,ARS,2.07,551169398,2.07,0,Titulos de Deuda en Peso Argentina,111
+e,Pampa Energia S.A.,Acción,Pampa Energia,ARS,1.99,529868165,2.02,-0.03,Participaciones Accionarias Argentina,125
+e,Grupo Financiero Galicia S.A.,Acción,Grupo Financiero Galicia,ARS,1.4,372771574,1.42,-0.02,Participaciones Accionarias Argentina,121
+e,FF Cites I,Fideicomiso financiero,Cites I,,1.2,319518492,1.21,-0.01,Certificados de Participacion Argentina,7
+e,Bono Disc ARS Ley AR DICP,Soberano,Tesoro Nacional,ARS,1.1,292891951,0.73,0.37,Titulos de Deuda en Peso Argentina,59
+e,Banco Macro S.A.,Acción,Banco Macro,ARS,1.04,276916026,0.99,0.05,Participaciones Accionarias Argentina,90
+e,ON San Miguel Serie 13 CA,ON,San Miguel,ARS,0.98,260940102,0.96,0.02,Titulos de Deuda en Peso Argentina,19
+e,ON Rombo Cia Fciera S60,ON,Rombo Cia Fciera,ARS,0.84,223662944,0.84,0,Titulos de Deuda en Peso Argentina,3
+e,Cablevision Holding S.A.,Acción,Cablevision Holding,ARS,0.8,213012328,0.8,0,Participaciones Accionarias Argentina,9
+e,Bono Boncer TZXS7,Soberano,Tesoro Nacional,ARS,0.76,202361711,,0.76,Titulos de Deuda en Peso Argentina,163
+e,BBVA Argentina S.A.,Acción,BBVA Argentina,ARS,0.71,189048441,0.73,-0.02,Participaciones Accionarias Argentina,85
+e,Transportadora Gas del Sur S.A.,Acción,Transportadora Gas del Sur,ARS,0.6,159759246,0.6,0,Participaciones Accionarias Argentina,106
+e,Central Puerto S.A.,Acción,Central Puerto,ARS,0.59,157096592,0.59,0,Participaciones Accionarias Argentina,100
+e,FCI Pionero Pesos Plus - Clase B,FCI,Pionero Pesos Plus,,0.46,122482088,1.1,-0.64,Certificados de Participacion Argentina,42
+e,Bono Boncer TZX28,Soberano,Tesoro Nacional,ARS,0.29,77216969,7.82,-7.53,Titulos de Deuda en Peso Argentina,113
+e,Ternium Argentina S.A.,Acción,Ternium Argentina,ARS,0.29,77216969,0.29,0,Participaciones Accionarias Argentina,84
+e,Bolsas y Mercados Argentinos S.A.,Acción,Bolsas y Mercados Argentinos,ARS,0.23,61241044,0.2,0.03,Participaciones Accionarias Argentina,74
+e,Loma Negra S.A.,Acción,Loma Negra,ARS,0.21,55915736,0.2,0.01,Participaciones Accionarias Argentina,81
+e,Grimoldi S.A.,Acción,Grimoldi,ARS,0.2,53253082,0.21,-0.01,Participaciones Accionarias Argentina,6
+e,Capex S.A.,Acción,Capex,ARS,0.07,18638579,0.08,-0.01,Participaciones Accionarias Argentina,8
+e,Distribuidora de Gas del Centro S.A.,Acción,Distribuidora de Gas del Centro,ARS,0.05,13313270,0.04,0.01,Participaciones Accionarias Argentina,75
+e,Inversora Juramento S.A.,Acción,Inversora Juramento,ARS,0.02,5325308,0.01,0.01,Participaciones Accionarias Argentina,6
+b,Bono Boncer TZXD8,8.05,Soberano,,,,,,,
+b,Bono Boncer TXMJ9,2.06,Soberano,,,,,,,
+p,Delta Gestion VI,Delta,RF MULT Disc,72.9552,0.8947,26,,,,
+p,Delta Renta,Delta,RF MULT Disc,69.6228,0.917,13,,,,
+p,Delta Multimercado I,Delta,RM y Otros ARS,64.8894,0.8215,25,,,,
+p,Galileo Renta Fija,Delta,RF MULT Disc,60.0248,0.8218,12,,,,
+p,Delta Retorno Real,Delta,RF ARS CER,58.039,0.8312,9,,,,
+p,Consultatio Renta Dolares,Consultatio,RM y Otros ARS,45.0226,0.7159,14,,,,
+p,Consultatio Global,Consultatio,RF MULT Disc,44.3853,0.7241,7,,,,
+p,Delta Gestion VII,Delta,RM y Otros ARS,44.0681,0.574,15,,,,

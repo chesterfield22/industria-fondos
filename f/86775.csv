@@ -1,0 +1,97 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,SBS Patrimonio X,,,,,,,,
+m,gerente,SBS Asset Management S.A.S.G.F.C.I.,,,,,,,,
+m,depositaria,Banco Comafi S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,RM y Otros ARS,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-11,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-27,,,,,,,,
+m,pn,10000631135,,,,,,,,
+m,aum_planilla,10000631135,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-26 13:27,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/86775,,,,,,,,
+m,n_especies,40,,,,,,,,
+m,activos_pn,98.36,,,,,,,,
+m,pasivos_cnv,1.65,,,,,,,,
+m,liquidez,0,,,,,,,,
+m,top1,22.48,,,,,,,,
+m,top5,60.02,,,,,,,,
+m,top10,85.54,,,,,,,,
+m,hhi_especies,1007.4267,,,,,,,,
+m,n_emisores,5,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,51.72,,,,,,,,
+m,hhi_emisores,2804.287,,,,,,,,
+m,sin_emisor_pct,31.11,,,,,,,,
+t,Soberano,51.72,4,,,,,,,
+t,Cheque,26.15,30,,,,,,,
+t,Subsoberano,15.11,3,,,,,,,
+t,Pagaré,4.96,1,,,,,,,
+t,FCI,0.39,2,,,,,,,
+c,ARS,97.94,,,,,,,,
+c,sin dato,0.39,,,,,,,,
+r,Disponibilidades,,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,97.97,,,,,,,,
+r,Certificados de Participacion Argentina,0.39,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,1.65,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),-1.64,,,,,,,,
+e,Lecap S26F7,Soberano,Tesoro Nacional,ARS,22.48,2248141879,17.26,5.22,Titulos de Deuda en Peso Argentina,80
+e,Lecap S16F7,Soberano,Tesoro Nacional,ARS,11.77,1177074285,,11.77,Titulos de Deuda en Peso Argentina,109
+e,Lecap S29E7,Soberano,Tesoro Nacional,ARS,9.05,905057118,15.34,-6.29,Titulos de Deuda en Peso Argentina,143
+e,Bono del Tesoro Nacional TY30P,Soberano,Tesoro Nacional,ARS,8.42,842053142,,8.42,Titulos de Deuda en Peso Argentina,39
+e,Cheque E *MAV241200796,Cheque,,ARS,8.3,830052384,8.21,0.09,Titulos de Deuda en Peso Argentina,1
+e,Letra Prov Bs As PBA27,Subsoberano,Prov. Buenos Aires,ARS,5.47,547034523,5.41,0.06,Titulos de Deuda en Peso Argentina,37
+e,Cheque E *MAV260101683,Cheque,,ARS,5.45,545034397,,5.45,Titulos de Deuda en Peso Argentina,1
+e,Pagare $MAV181260032,Pagaré,,ARS,4.96,496031304,4.91,0.05,Titulos de Deuda en Peso Argentina,1
+e,Bono Prov de Buenos Aires PBM27,Subsoberano,Prov. Buenos Aires,ARS,4.83,483030484,4.78,0.05,Titulos de Deuda en Peso Argentina,19
+e,Bono Muni Cordoba S2 13022027,Subsoberano,Muni. Cordoba,ARS,4.81,481030358,6.5,-1.69,Titulos de Deuda en Peso Argentina,26
+e,Cheque E *MAV080101524,Cheque,,ARS,2.54,254016031,2.51,0.03,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV140101716,Cheque,,ARS,0.88,88005554,,0.88,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV050101829,Cheque,,ARS,0.73,73004607,,0.73,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV290101531,Cheque,,ARS,0.7,70004418,,0.7,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV180101414,Cheque,,ARS,0.6,60003787,,0.6,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV150102168,Cheque,,ARS,0.48,48003029,0.48,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV150102169,Cheque,,ARS,0.48,48003029,0.48,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV150102170,Cheque,,ARS,0.48,48003029,0.48,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV200102124,Cheque,,ARS,0.48,48003029,0.48,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV200102125,Cheque,,ARS,0.48,48003029,0.48,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV200102126,Cheque,,ARS,0.48,48003029,0.48,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV010100671,Cheque,,ARS,0.38,38002398,0.37,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV190101640,Cheque,,ARS,0.35,35002209,,0.35,Titulos de Deuda en Peso Argentina,1
+e,FCI Allaria Ahorro - Clase C,FCI,Allaria Ahorro,,0.31,31001957,,0.31,Certificados de Participacion Argentina,112
+e,Cheque E *MAV170101372,Cheque,,ARS,0.3,30001893,,0.3,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV020101332,Cheque,,ARS,0.3,30001893,,0.3,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV020201413,Cheque,,ARS,0.3,30001893,,0.3,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV060101734,Cheque,,ARS,0.27,27001704,,0.27,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV090101397,Cheque,,ARS,0.27,27001704,,0.27,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV020101222,Cheque,,ARS,0.25,25001578,0.24,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV190101638,Cheque,,ARS,0.24,24001515,,0.24,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV130101731,Cheque,,ARS,0.24,24001515,,0.24,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV140101717,Cheque,,ARS,0.23,23001452,,0.23,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV130101730,Cheque,,ARS,0.19,19001199,,0.19,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV110101599,Cheque,,ARS,0.19,19001199,,0.19,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV120102216,Cheque,,ARS,0.17,17001073,,0.17,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV190101639,Cheque,,ARS,0.17,17001073,,0.17,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV140101718,Cheque,,ARS,0.15,15000947,,0.15,Titulos de Deuda en Peso Argentina,1
+e,FCI Adcap Ahorro Pesos - Clase I,FCI,Adcap Ahorro Pesos,,0.08,8000505,0.77,-0.69,Certificados de Participacion Argentina,60
+e,Cheque E *MAV010100672,Cheque,,ARS,0.07,7000442,0.07,0,Titulos de Deuda en Peso Argentina,1
+b,Lecap S30N6,12.9,Soberano,,,,,,,
+b,Bono del Tesoro Nacional T15E7,10.15,Soberano,,,,,,,
+b,Bono Boncer TZXD7,7.69,Soberano,,,,,,,
+b,Cheque E *MAV281101766,0.77,Cheque,,,,,,,
+p,Alpha Renta Fija Serie 6,ICBC,RF ARS Lecap,44.1654,0.7,4,,,,
+p,Allaria Dinámico III,Allaria,RF ARS Lecap,44.0354,0.7497,3,,,,
+p,Pionero Patrimonio I,Macro,RF ARS Lecap,44.0354,0.746,3,,,,
+p,Galileo Ahorro,Delta,RF ARS Lecap,44.0354,0.7245,3,,,,
+p,BM Smart Corto Plazo,Bull Market,RF ARS Lecap,41.5271,0.6437,4,,,,
+p,Balanz Lecaps,Balanz,RF ARS Lecap,40.0986,0.6092,4,,,,
+p,Alpha Renta Fija Serie 1,ICBC,RF MULT Disc,38.1979,0.584,4,,,,
+p,Consultatio Ahorro Plus Argentina F.C.I.,Consultatio,RF ARS Lecap,37.0635,0.6465,3,,,,

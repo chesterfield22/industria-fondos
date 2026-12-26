@@ -1,0 +1,66 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Argenfunds Infraestructura,,,,,,,,
+m,gerente,Argenfunds S.A.,,,,,,,,
+m,depositaria,Banco Macro S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,INFRA,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-11,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-27,,,,,,,,
+m,pn,7878259421,,,,,,,,
+m,aum_planilla,7878259421,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-26 11:26,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/83966,,,,,,,,
+m,n_especies,12,,,,,,,,
+m,activos_pn,100,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,1.76,,,,,,,,
+m,top1,18.92,,,,,,,,
+m,top5,68.74,,,,,,,,
+m,top10,95.58,,,,,,,,
+m,hhi_especies,1185.6688,,,,,,,,
+m,n_emisores,10,,,,,,,,
+m,emisor_top,Aluar,,,,,,,,
+m,emisor_top_pct,18.92,,,,,,,,
+m,hhi_emisores,1284.3676,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,ON,58.68,4,,,,,,,
+t,Subsoberano,21.89,3,,,,,,,
+t,Soberano,12.69,3,,,,,,,
+t,FCI,4.98,1,,,,,,,
+t,Caución,1.74,1,,,,,,,
+c,ARS,95,,,,,,,,
+c,sin dato,4.98,,,,,,,,
+r,Disponibilidades,0.02,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,93.26,,,,,,,,
+r,Operaciones a Plazo en Peso Argentina,1.74,,,,,,,,
+r,Certificados de Participacion Argentina,4.98,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0,,,,,,,,
+e,ON Aluar Serie 6,ON,Aluar,ARS,18.92,1490566682,18.76,0.16,Titulos de Deuda en Peso Argentina,29
+e,ON P. Aconcagua Energia C21,ON,P. Aconcagua Energia,ARS,17.61,1387361484,16.98,0.63,Titulos de Deuda en Peso Argentina,65
+e,ON CGC C 39,ON,CGC,ARS,13.41,1056474588,13.49,-0.08,Titulos de Deuda en Peso Argentina,34
+e,Bonos de Infra.Vial Prov. de Santa Fe,Subsoberano,Prov. Santa Fe,ARS,10.06,792552898,10.19,-0.13,Titulos de Deuda en Peso Argentina,21
+e,ON Telecom C14 TLCFO,ON,Telecom,ARS,8.74,688559873,8.7,0.04,Titulos de Deuda en Peso Argentina,22
+e,Bono del Tesoro Nacional TML27,Soberano,Tesoro Nacional,ARS,6.59,519177296,6.68,-0.09,Titulos de Deuda en Peso Argentina,124
+e,Bono CABA 2028 BDC28,Subsoberano,Prov. CABA,ARS,6.04,475846869,6.11,-0.07,Titulos de Deuda en Peso Argentina,20
+e,Letra Prov Bs As PBA28,Subsoberano,Prov. Buenos Aires,ARS,5.79,456151220,5.97,-0.18,Titulos de Deuda en Peso Argentina,29
+e,FCI 1822 Raices Ahorro Pesos,FCI,1822 Raices Ahorro Pesos,,4.98,392337319,5,-0.02,Certificados de Participacion Argentina,7
+e,Bono Dual TTD26,Soberano,Tesoro Nacional,ARS,3.44,271012124,3.49,-0.05,Titulos de Deuda en Peso Argentina,90
+e,Bono Boncer 2028 TZXM8,Soberano,Tesoro Nacional,ARS,2.66,209561701,2.72,-0.06,Titulos de Deuda en Peso Argentina,73
+e,Caucion Colocadora $ BYMA,Caución,Caución BYMA,ARS,1.74,137081714,1.96,-0.22,Operaciones a Plazo en Peso Argentina,64
+p,Galileo Premium,Delta,RF USD Linked,29.7549,0.4378,3,,,,
+p,Galileo Multimercado V,Delta,RF MULT Corp,25.8493,0.4291,2,,,,
+p,Ciclo Nova Estructurado II,Ciclo Nova,RM y Otros ARS,24.479,0.3645,3,,,,
+p,Argenfunds Abierto Pymes II,Argenfunds,PYME,21.2222,0.428,5,,,,
+p,Fima Infraestructura II,Galicia,INFRA,18.73,0.13,4,,,,
+p,SBS Renta Fija Total,SBS,RF MULT Corp,18.5514,0.3779,3,,,,
+p,Delta Gestion IX,Delta,RF USD Linked,18.0029,0.2837,5,,,,
+p,Compass Renta Fija III,Investis,RF USD Linked,16.4437,0.2188,2,,,,

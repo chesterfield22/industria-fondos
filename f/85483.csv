@@ -1,0 +1,103 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Dracma Renta Ahorro,,,,,,,,
+m,gerente,Dracma Asset Management S.A.,,,,,,,,
+m,depositaria,Banco Comafi S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF ARS Disc,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-11,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-11-27,,,,,,,,
+m,pn,13510451632,,,,,,,,
+m,aum_planilla,13510451632,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-26 15:30,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/85483,,,,,,,,
+m,n_especies,40,,,,,,,,
+m,activos_pn,93.15,,,,,,,,
+m,pasivos_cnv,6.85,,,,,,,,
+m,liquidez,0,,,,,,,,
+m,top1,18.22,,,,,,,,
+m,top5,51.28,,,,,,,,
+m,top10,76.82,,,,,,,,
+m,hhi_especies,797.6305,,,,,,,,
+m,n_emisores,4,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,79.63,,,,,,,,
+m,hhi_emisores,6359.9565,,,,,,,,
+m,sin_emisor_pct,7.32,,,,,,,,
+t,Soberano,79.63,11,,,,,,,
+t,Cheque,3.96,22,,,,,,,
+t,ON,3.4,2,,,,,,,
+t,Pagaré,3.36,4,,,,,,,
+t,FCI,2.78,1,,,,,,,
+c,ARS,90.35,,,,,,,,
+c,sin dato,2.78,,,,,,,,
+r,Disponibilidades,,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,90.37,,,,,,,,
+r,Certificados de Participacion Argentina,2.78,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,6.85,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),-6.85,,,,,,,,
+e,Bono del Tesoro Nacional TML27,Soberano,Tesoro Nacional,ARS,18.22,2461604287,18.26,-0.04,Titulos de Deuda en Peso Argentina,124
+e,Bono Boncer TZXS7,Soberano,Tesoro Nacional,ARS,11.51,1555052983,11.65,-0.14,Titulos de Deuda en Peso Argentina,163
+e,Letra Tesoro Nac T30A7,Soberano,Tesoro Nacional,ARS,9.2,1242961550,9.2,0,Titulos de Deuda en Peso Argentina,106
+e,Lelink D29E7,Soberano,Tesoro Nacional,ARS,6.19,836296956,6.14,0.05,Titulos de Deuda en Peso Argentina,134
+e,Bono del Tesoro Nacional TZXO7,Soberano,Tesoro Nacional,ARS,6.16,832243821,6.24,-0.08,Titulos de Deuda en Peso Argentina,96
+e,Bono del Tesoro Nacional TMG27,Soberano,Tesoro Nacional,ARS,6.13,828190685,5.96,0.17,Titulos de Deuda en Peso Argentina,61
+e,Letra Tamar TEM M30A7,Soberano,Tesoro Nacional,ARS,6.05,817382324,6.06,-0.01,Titulos de Deuda en Peso Argentina,106
+e,Lecap S26F7,Soberano,Tesoro Nacional,ARS,5.34,721458117,7.65,-2.31,Titulos de Deuda en Peso Argentina,80
+e,Lecap S16L7,Soberano,Tesoro Nacional,ARS,4.66,629587046,,4.66,Titulos de Deuda en Peso Argentina,22
+e,ON PyME Sion Serie 6,ON,PyME Sion,ARS,3.36,453951175,3.44,-0.08,Titulos de Deuda en Peso Argentina,8
+e,Lecap S29E7,Soberano,Tesoro Nacional,ARS,3.2,432334452,3.22,-0.02,Titulos de Deuda en Peso Argentina,143
+e,Bono Capitalizable T30J7,Soberano,Tesoro Nacional,ARS,2.97,401260413,2.97,0,Titulos de Deuda en Peso Argentina,17
+e,FCI BM Smart Money Market - Clase B,FCI,BM Smart Money Market,,2.78,375590555,0.2,2.58,Certificados de Participacion Argentina,34
+e,Cheque E *MAV171201471,Cheque,,ARS,2.2,297229936,2.2,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV180170054,Pagaré,,ARS,1.68,226975587,1.68,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque #MAV250370013,Cheque,,ARS,1.02,137806607,1.02,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV020170008,Pagaré,,ARS,0.75,101328387,0.75,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV020170009,Pagaré,,ARS,0.56,75658529,0.56,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV020170007,Pagaré,,ARS,0.37,49988671,0.37,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *RES211200008,Cheque,,ARS,0.18,24318813,0.18,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *RES281200020,Cheque,,ARS,0.18,24318813,0.18,0,Titulos de Deuda en Peso Argentina,1
+e,ON Los Nogales S1 CA,ON,Los Nogales,ARS,0.04,5404181,0.04,0,Titulos de Deuda en Peso Argentina,6
+e,Cheque E *MAV161201285,Cheque,,ARS,0.03,4053135,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV161201286,Cheque,,ARS,0.03,4053135,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ACE101200076,Cheque,,ARS,0.03,4053135,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ACE251200040,Cheque,,ARS,0.03,4053135,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ACE100200086,Cheque,,ARS,0.02,2702090,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ACE100100065,Cheque,,ARS,0.02,2702090,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ACE250100050,Cheque,,ARS,0.02,2702090,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ACE250200073,Cheque,,ARS,0.02,2702090,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ACE250300069,Cheque,,ARS,0.02,2702090,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ACE250400066,Cheque,,ARS,0.02,2702090,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ACE100300060,Cheque,,ARS,0.02,2702090,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ACE100400072,Cheque,,ARS,0.02,2702090,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV230101211,Cheque,,ARS,0.02,2702090,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ACE100500065,Cheque,,ARS,0.02,2702090,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV160101274,Cheque,,ARS,0.02,2702090,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV300101400,Cheque,,ARS,0.02,2702090,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV020101086,Cheque,,ARS,0.01,1351045,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV090101180,Cheque,,ARS,0.01,1351045,0.01,0,Titulos de Deuda en Peso Argentina,1
+b,Boncer TZXY7,2.42,Soberano,,,,,,,
+b,Cheque E *MAV091201983,2.18,Cheque,,,,,,,
+b,Cheque E *MAV091201982,2.18,Cheque,,,,,,,
+b,Cheque E *MAV091201984,2.18,Cheque,,,,,,,
+b,Cheque E *MAV091201985,2.18,Cheque,,,,,,,
+b,Cheque E *MAV091201986,0.66,Cheque,,,,,,,
+b,Cheque E *RES281100020,0.22,Cheque,,,,,,,
+b,Cheque E *MAV301101771,0.03,Cheque,,,,,,,
+b,Cheque E *MAV081200703,0.03,Cheque,,,,,,,
+b,Cheque E *ARG281100001,0.01,Cheque,,,,,,,
+p,Adcap Cima Renta Fija Nacional,Adcap,RF ARS Disc,39.016,0.5969,3,,,,
+p,Fundcorp Performance,CMF,T+1,38.8224,0.4666,8,,,,
+p,Toronto Trust Retorno Total,Investis,RF ARS CER,38.2078,0.6613,5,,,,
+p,Toronto Trust Renta Fija,Investis,T+1,37.8255,0.6623,8,,,,
+p,Pellegrini Renta Fija III,Pellegrini,T+1,37.3323,0.5821,6,,,,
+p,Allaria Renta Mixta,Allaria,RM y Otros ARS,37.2016,0.4449,3,,,,
+p,Toronto Trust Estrategico,Investis,RF ARS Disc,36.9595,0.5774,4,,,,
+p,Pionero Capital,Macro,T+1,35.939,0.5866,3,,,,
