@@ -3,6 +3,8 @@
 salida/
   meta.csv            fecha de corte, cobertura, tipos de cambio
   segmentos.csv       AUM, suscripciones y rendimientos por tipo/subtipo (esquema 1816)
+  segmentos_moneda.csv  idem, una fila por segmento y moneda: clases ARS en ARS M y clases USD en USD M, sin convertir
+  diario_moneda.csv   AUM y suscripciones netas diarias de la industria por moneda (ARS M y USD M), último año
   gerentes.csv        AUM, suscripciones, share por sociedad gerente (+ tipo bancaria/independiente)
   gerentes_tipo.csv   AUM por gerente x tipo de FCI;  gerentes_subtipo.csv  AUM por gerente x subtipo
   gerentes_segmento.csv  gerente x segmento (Total / tipo / subtipo): AUM, share en el segmento, suscripciones
@@ -46,7 +48,8 @@ def fuente_fondos(base_dir):
 def serie_fondos(allr, mon, cmeta, out, arrastre=5):
     """serie_fondo/<fondo_id>.csv: el fondo completo (todas sus clases) por día.
     aum_ars: suma de clases (USD al A3500 del día); una clase sin dato arrastra su último AUM hasta `arrastre` ruedas
-    (mismo criterio que la foto al corte). aum_usd / susc_usd: sólo clases USD, en USD. n_clases: clases con AUM > 0."""
+    (mismo criterio que la foto al corte). aum_usd / susc_usd: sólo clases USD, en USD. n_clases: clases con AUM > 0.
+    aum_solo_ars / susc_solo_ars: sólo clases ARS (sin convertir clases USD)."""
     sd = os.path.join(out, 'serie_fondo'); shutil.rmtree(sd, ignore_errors=True); os.makedirs(sd)
     x = allr[['clase_id', 'fecha', 'aum', 'flujo', 'aum_ars', 'susc_ars']].copy()
     x['fondo_id'] = x.clase_id.map(cmeta.fondo_id)
@@ -62,19 +65,23 @@ def serie_fondos(allr, mon, cmeta, out, arrastre=5):
     aum = A.T.groupby(f_cls.reindex(A.columns).values).sum(min_count=1).T
     ncl = (A > 0).T.groupby(f_cls.reindex(A.columns).values).sum().T
     usd = U.T.groupby(f_cls.reindex(U.columns).values).sum(min_count=1).T
+    B = panel('aum', x.aum.notna() & ~x.usd)
+    solo = B.T.groupby(f_cls.reindex(B.columns).values).sum(min_count=1).T
+    sua = x[~x.usd].groupby(['fecha', 'fondo_id']).flujo.sum(min_count=1).unstack()
     sus = x.groupby(['fecha', 'fondo_id']).susc_ars.sum(min_count=1).unstack()
     suu = x[x.usd].groupby(['fecha', 'fondo_id']).flujo.sum(min_count=1).unstack()
     n = 0
     for f in aum.columns:
         g = pd.DataFrame({'aum_ars': aum[f], 'susc_ars': sus[f] if f in sus else np.nan,
                           'aum_usd': usd[f] if f in usd else np.nan, 'susc_usd': suu[f] if f in suu else np.nan,
-                          'n_clases': ncl[f]}, index=cal)
+                          'n_clases': ncl[f], 'aum_solo_ars': solo[f] if f in solo else np.nan,
+                          'susc_solo_ars': sua[f] if f in sua else np.nan}, index=cal)
         g = g[g.aum_ars.notna() | g.susc_ars.notna()]
         if g.empty or not (g.aum_ars > 0).any():
             continue
         g = g.loc[g.index[(g.aum_ars > 0).values.argmax()]:]          # desde el primer día con AUM
         g.index.name = 'fecha'
-        g.reset_index().round({'aum_ars': 2, 'susc_ars': 2, 'aum_usd': 2, 'susc_usd': 2}).to_csv(
+        g.reset_index().round({'aum_ars': 2, 'susc_ars': 2, 'aum_usd': 2, 'susc_usd': 2, 'aum_solo_ars': 2, 'susc_solo_ars': 2}).to_csv(
             os.path.join(sd, f'{f}.csv'), index=False, date_format='%Y-%m-%d')
         n += 1
     return n
@@ -104,6 +111,8 @@ def publish(base_dir, out, T=None):
            [f'susc_usd_{h}_m' for h in HZ] + ['susc_usd_YTD_pct_aum', 'susc_usd_365d_pct_aum'] + [f'rend_usd_{h}' for h in HZ] + \
            ['n_fondos_usd']   # vista en dólares (sólo clases USD, sin tipo de cambio); nuevas al final
     w(S[cols], os.path.join(out, 'segmentos.csv'))
+    w(r['seg_mon'], os.path.join(out, 'segmentos_moneda.csv'))
+    w(r['diario_mon'].rename_axis('fecha').reset_index(), os.path.join(out, 'diario_moneda.csv'), 4)
     G = r['ger'].copy()
     w(G[['gerente', 'tipo_gerente', 'aum_total_m', 'share', 'aum_ars_m', 'aum_usd_m'] + [f'susc_{h}_m' for h in HZ] + ['n_fondos'] +
         [f'susc_usd_{h}_m' for h in HZ]],
@@ -127,7 +136,28 @@ def publish(base_dir, out, T=None):
               [f'aum0_{h}_m' for h in HZ] + [f'susc_{h}_pct' for h in HZ] + \
               ['aum_clase_usd_m', 'aum_fondo_usd_m'] + \
               [f'susc_usd_{h}_m' for h in HZ] + [f'aum0_usd_{h}_m' for h in HZ] + [f'susc_usd_{h}_pct' for h in HZ] + \
-              ['fondo_id']   # nuevas al final
+              ['fondo_id'] + \
+              ['aum_clase_mon_m', 'aum_fondo_mon_m'] + [f'susc_mon_{h}_m' for h in HZ] + [f'aum0_mon_{h}_m' for h in HZ] + \
+              [f'susc_mon_{h}_pct' for h in HZ] + ['moneda_otra', 'aum_fondo_otra_m'] + [f'susc_otra_{h}_m' for h in HZ]   # nuevas al final
+    # moneda del fondo = la de su clase de referencia. *_mon: sólo las clases de esa moneda, en esa moneda (sin tipo de cambio).
+    # *_otra: las clases en la otra moneda, en la suya (sólo fondos con clases en ambas monedas)
+    es_u = RK.moneda.eq('USD')
+    aum_a = RK.fondo_id.map(r['snap'].loc[r['snap'].moneda != 'USD'].groupby('fondo_id').aum.sum() / 1e6)
+    RK['aum_clase_mon_m'] = RK.aum / 1e6
+    RK['aum_fondo_mon_m'] = np.where(es_u, RK.aum_fondo_usd_m, aum_a)
+    RK['aum_fondo_otra_m'] = np.where(es_u, aum_a, RK.aum_fondo_usd_m)
+    hay = pd.Series(False, index=RK.index)
+    for h in HZ:
+        propio = lambda pre: np.where(es_u, RK[f'{pre}_usd_{h}'], RK[f'{pre}_ars_{h}'])
+        fl, a0 = pd.Series(propio('ffondo'), index=RK.index), pd.Series(propio('aum0fondo'), index=RK.index)
+        RK[f'susc_mon_{h}_m'], RK[f'aum0_mon_{h}_m'] = fl / 1e6, a0 / 1e6
+        RK[f'susc_mon_{h}_pct'] = (fl / a0).where(a0 >= np.where(es_u, 1e4, 1e6))
+        otra = pd.Series(np.where(es_u, RK[f'ffondo_ars_{h}'], RK[f'ffondo_usd_{h}']), index=RK.index)
+        RK[f'susc_otra_{h}_m'] = otra / 1e6
+        hay |= otra.fillna(0).ne(0)
+    hay |= RK.aum_fondo_otra_m.fillna(0).gt(0)
+    RK['moneda_otra'] = np.where(hay, np.where(es_u, 'ARS', 'USD'), '')
+    RK.loc[~hay, ['aum_fondo_otra_m'] + [f'susc_otra_{h}_m' for h in HZ]] = np.nan
     for h in HZ:
         RK[f'susc_{h}_m'] = RK[f'ffondo_{h}'] / 1e6   # suscripciones netas del fondo (todas las clases)
         RK[f'aum0_{h}_m'] = RK[f'aum0fondo_{h}'] / 1e6  # AUM del fondo en la fecha base del plazo (ARS al tipo de cambio de esa fecha)
@@ -141,6 +171,7 @@ def publish(base_dir, out, T=None):
     rnd = {'aum_clase_m': 2, 'aum_fondo_m': 2, 'aum_clase_usd_m': 4, 'aum_fondo_usd_m': 4, 'vol_90d': 6, 'rend_vol': 4, 'hon_gd': 4, 'hon_gerente': 4, 'hon_depositaria': 4}
     rnd.update({f'r_{h}': 8 for h in HZ}); rnd.update({f'susc_{h}_m': 2 for h in HZ}); rnd.update({f'aum0_{h}_m': 2 for h in HZ}); rnd.update({f'susc_{h}_pct': 6 for h in HZ})
     rnd.update({f'susc_usd_{h}_m': 4 for h in HZ}); rnd.update({f'aum0_usd_{h}_m': 4 for h in HZ}); rnd.update({f'susc_usd_{h}_pct': 6 for h in HZ})
+    rnd.update({c: 4 for c in rk_cols if ('_mon_' in c or '_otra_' in c) and c.endswith('_m')}); rnd.update({f'susc_mon_{h}_pct': 6 for h in HZ})
     RK = RK.round(rnd)
     for h in HZ:
         RK[f'pos_{h}'] = RK[f'pos_{h}'].astype('Int64')

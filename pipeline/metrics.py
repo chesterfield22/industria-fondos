@@ -73,6 +73,8 @@ def corte(base_dir):
 
 SUSC = [f'susc_{h}_m' for h in HZ]
 SUSC_U = [f'susc_usd_{h}_m' for h in HZ]   # vista en dólares: sólo clases USD, en USD
+SUSC_A = [f'susc_ars_{h}_m' for h in HZ]   # vista en pesos: sólo clases ARS (sin convertir clases USD)
+MOSTRAR_MIN = 1000.0   # segmentos_moneda: la moneda secundaria de un segmento se muestra desde ARS 1.000 M (USD al A3500)
 
 
 def es_iol(df):
@@ -92,21 +94,26 @@ def ger_seg(snap):
     """gerente x segmento en formato largo (Total / tipo / subtipo): AUM, share y posición en el segmento, suscripciones."""
     gl = []
     for nivel, key in (('Total', None), ('Tipo', 'tipo'), ('Subtipo', 'subtipo')):
-        x = snap.assign(segmento='Total' if key is None else snap[key], aum_usd_cls=np.where(snap.moneda == 'USD', snap.aum, 0.0))
+        x = snap.assign(segmento='Total' if key is None else snap[key], aum_usd_cls=np.where(snap.moneda == 'USD', snap.aum, 0.0),
+                        aum_ars_cls=np.where(snap.moneda == 'USD', 0.0, snap.aum))
         if key == 'subtipo':
             x = x[x.segmento != x.tipo]          # T+1 / Sin clasificar: subtipo == tipo, ya están como Tipo
         g = x.groupby(['segmento', 'gerente', 'tipo_gerente']).agg(
-            aum_m=('aum_ars', 'sum'), aum_usd_m=('aum_usd_cls', 'sum'), n_fondos=('fondo_act', 'nunique'),
+            aum_m=('aum_ars', 'sum'), aum_usd_m=('aum_usd_cls', 'sum'), aum_ars_m=('aum_ars_cls', 'sum'), n_fondos=('fondo_act', 'nunique'),
             **{f'susc_{h}_m': (f'f_{h}', 'sum') for h in HZ},
             **{f'aum0_{h}_m': (f'aum0_{h}', 'sum') for h in HZ},
             **{f'susc_usd_{h}_m': (f'fu_{h}', 'sum') for h in HZ},
-            **{f'aum0_usd_{h}_m': (f'aum0u_{h}', 'sum') for h in HZ}).reset_index()
-        for c in ['aum_m', 'aum_usd_m'] + SUSC + [f'aum0_{h}_m' for h in HZ] + SUSC_U + [f'aum0_usd_{h}_m' for h in HZ]:
+            **{f'aum0_usd_{h}_m': (f'aum0u_{h}', 'sum') for h in HZ},
+            **{f'susc_ars_{h}_m': (f'fa_{h}', 'sum') for h in HZ},
+            **{f'aum0_ars_{h}_m': (f'aum0a_{h}', 'sum') for h in HZ}).reset_index()
+        for c in ['aum_m', 'aum_usd_m', 'aum_ars_m'] + SUSC + [f'aum0_{h}_m' for h in HZ] + SUSC_U + [f'aum0_usd_{h}_m' for h in HZ] + \
+                SUSC_A + [f'aum0_ars_{h}_m' for h in HZ]:
             g[c] = g[c] / 1e6
         for h in HZ:                               # suscripciones como % del AUM al inicio del plazo (vacío si < ARS 1 M)
             g[f'susc_{h}_pct'] = (g[f'susc_{h}_m'] / g[f'aum0_{h}_m']).where(g[f'aum0_{h}_m'] >= 1)
             # vista en dólares: sólo clases USD (vacío si el AUM inicial en USD < 10 mil)
             g[f'susc_usd_{h}_pct'] = (g[f'susc_usd_{h}_m'] / g[f'aum0_usd_{h}_m']).where(g[f'aum0_usd_{h}_m'] >= 0.01)
+            g[f'susc_ars_{h}_pct'] = (g[f'susc_ars_{h}_m'] / g[f'aum0_ars_{h}_m']).where(g[f'aum0_ars_{h}_m'] >= 1)
         g = g[g.aum_m > 0]
         g['share'] = g.aum_m / g.groupby('segmento').aum_m.transform('sum')
         g['pos'] = g.groupby('segmento').aum_m.rank(ascending=False, method='min').astype(int)
@@ -115,8 +122,45 @@ def ger_seg(snap):
     GL = pd.concat(gl, ignore_index=True).sort_values(['nivel', 'segmento', 'aum_m'], ascending=[True, True, False])
     return GL[['nivel', 'segmento', 'pos', 'gerente', 'tipo_gerente', 'aum_m', 'share'] + SUSC + ['n_fondos'] +
               [f'aum0_{h}_m' for h in HZ] + [f'susc_{h}_pct' for h in HZ] + ['aum_usd_m'] +
-              SUSC_U + [f'aum0_usd_{h}_m' for h in HZ] + [f'susc_usd_{h}_pct' for h in HZ]]
+              SUSC_U + [f'aum0_usd_{h}_m' for h in HZ] + [f'susc_usd_{h}_pct' for h in HZ] + ['aum_ars_m'] +
+              SUSC_A + [f'aum0_ars_{h}_m' for h in HZ] + [f'susc_ars_{h}_pct' for h in HZ]]
     # columnas nuevas siempre al final (el Sheet ubica por nombre). aum_usd_m: AUM de las clases USD en dólares, sin TC
+
+
+def seg_moneda(snap, S, tc):
+    """segmento x moneda (una fila por segmento y moneda, cada una en su moneda, sin tipo de cambio): AUM, suscripciones y
+    rendimiento de las clases ARS (ARS M) y de las clases USD (USD M) por separado. Mismo orden que segmentos.
+    pct_total usa el A3500 sólo para la participación. mostrar=1: AUM >= ARS 1.000 M (o la moneda principal del segmento)."""
+    out = []
+    tot = snap.aum_ars.sum()
+    for _, r in S.iterrows():
+        g = snap if r.tipo == 'Total' else snap[snap.tipo == r.tipo] if r.subtipo == 'Total' else snap[(snap.tipo == r.tipo) & (snap.subtipo == r.subtipo)]
+        nivel = 'total' if r.tipo == 'Total' else 'tipo' if r.subtipo == 'Total' or r.subtipo == r.tipo else 'subtipo'
+        if nivel == 'tipo' and r.subtipo == r.tipo:
+            continue                                  # T+1 / Sin clasificar: el subtipo repite al tipo
+        partes = []
+        for mon, f, a0 in (('ARS', 'fa', 'aum0a'), ('USD', 'fu', 'aum0u')):
+            x = g[g.moneda == mon]
+            o = dict(nivel=nivel, tipo=r.tipo, subtipo=r.subtipo, etiqueta='Total industria' if nivel == 'total' else r.tipo if nivel == 'tipo' else r.subtipo,
+                     moneda=mon, aum_m=x.aum.sum() / 1e6, pct_total=x.aum_ars.sum() / tot, n_fondos=x.fondo_act.nunique())
+            w = x.aum.where(x.aum > 0)
+            for h in HZ:
+                o[f'susc_{h}_m'] = x[f'{f}_{h}'].sum() / 1e6
+                y = x[f'r_{h}']; ok = y.notna() & w.notna()
+                o[f'rend_{h}'] = np.average(y[ok], weights=w[ok]) if ok.any() else np.nan
+            for h in ('YTD', '365d'):
+                i = np.nansum(x[f'{a0}_{h}'])
+                o[f'susc_{h}_pct'] = x[f'{f}_{h}'].sum() / i if i > 0 and i >= 0.05 * x.aum.sum() else np.nan
+            o['aum_stale_pct'] = x.loc[x.stale, 'aum'].sum() / x.aum.sum() if x.aum.sum() else np.nan
+            o['eq'] = x.aum_ars.sum() / 1e6
+            partes.append(o)
+        m = max(p['eq'] for p in partes)
+        for p in partes:
+            p['mostrar'] = int(p['eq'] > 0 and (p['eq'] >= MOSTRAR_MIN or p['eq'] == m))
+        out += partes
+    c = ['nivel', 'tipo', 'subtipo', 'etiqueta', 'moneda', 'mostrar', 'aum_m', 'pct_total', 'n_fondos'] + SUSC + \
+        ['susc_YTD_pct', 'susc_365d_pct'] + [f'rend_{h}' for h in HZ] + ['aum_stale_pct']
+    return pd.DataFrame(out)[c]
 
 
 def gerentes_con_mm(snap):
@@ -185,6 +229,9 @@ def compute(base_dir, out_dir, T=None, fx_col='a3500'):
         fc = d[(d.fecha > b) & (d.fecha <= T)].groupby('clase_id').flujo.sum().reindex(S0.index)
         rows[f'fu_{h}'] = fc.where(is_usd)
         rows[f'aum0u_{h}'] = ab.where(is_usd)
+        # vista en pesos: sólo clases ARS
+        rows[f'fa_{h}'] = fc.where(~is_usd)
+        rows[f'aum0a_{h}'] = ab.where(~is_usd)
     R = pd.DataFrame(rows, index=S0.index)
     snap = snap.merge(R, left_on='clase_id', right_index=True, how='left')
     # volatilidad 90d anualizada y rend/vol (como 1816)
@@ -229,6 +276,7 @@ def compute(base_dir, out_dir, T=None, fx_col='a3500'):
     S['ord_t'] = S.tipo.map({t: i for i, t in enumerate(['Total'] + TIPOS)}).fillna(99)
     S['ord_s'] = S.subtipo.map({s: i for i, s in enumerate(['Total'] + ORDEN)}).fillna(99)
     S = S.sort_values(['ord_t', 'ord_s']).drop(columns=['ord_t', 'ord_s'])
+    SM = seg_moneda(snap, S, float(fxT[fx_col]))
     # ---------------- gerentes
     G = snap.groupby(['gerente', 'tipo_gerente']).apply(agg).reset_index().sort_values('aum_total_m', ascending=False)
     G['share'] = G.aum_total_m / G.aum_total_m.sum()
@@ -248,6 +296,8 @@ def compute(base_dir, out_dir, T=None, fx_col='a3500'):
         snap[f'aum0fondo_{h}'] = snap.groupby('fondo_id')[f'aum0_{h}'].transform(lambda x: x.sum(min_count=1))
         snap[f'ffondo_usd_{h}'] = snap.groupby('fondo_id')[f'fu_{h}'].transform(lambda x: x.sum(min_count=1))
         snap[f'aum0fondo_usd_{h}'] = snap.groupby('fondo_id')[f'aum0u_{h}'].transform(lambda x: x.sum(min_count=1))
+        snap[f'ffondo_ars_{h}'] = snap.groupby('fondo_id')[f'fa_{h}'].transform(lambda x: x.sum(min_count=1))
+        snap[f'aum0fondo_ars_{h}'] = snap.groupby('fondo_id')[f'aum0a_{h}'].transform(lambda x: x.sum(min_count=1))
     act = snap.aum > 0
     ref = snap.loc[act & (snap.clase_id == snap.ref_clase)].drop_duplicates('fondo_id').set_index('fondo_id').clase_id
     sin = snap.loc[act & ~snap.fondo_id.isin(ref.index)]  # la clase de referencia no tiene dato a T: regla sobre las activas
@@ -271,10 +321,16 @@ def compute(base_dir, out_dir, T=None, fx_col='a3500'):
     aum_tipo['Total'] = aum_tipo.sum(axis=1)
     fl_tipo = dd.groupby(['fecha', 'tipo']).flujo_ars.sum().unstack(fill_value=0); fl_tipo['Total'] = fl_tipo.sum(axis=1)
     bd = aum_tipo.index[aum_tipo.index.dayofweek < 5]
+    # por moneda, cada una en la suya (clases ARS en ARS M, clases USD en USD M)
+    fulm = dd.pivot_table(index='fecha', columns='clase_id', values='aum').ffill(limit=5)
+    am = fulm.T.groupby(fulm.columns.map(mon)).sum().T
+    fm = dd.groupby(['fecha', dd.clase_id.map(mon)]).flujo.sum().unstack(fill_value=0)
+    dm = pd.DataFrame({'aum_ars_m': am['ARS'], 'aum_usd_m': am['USD'], 'susc_ars_m': fm['ARS'], 'susc_usd_m': fm['USD']}).reindex(bd)
+    dm[['susc_ars_m', 'susc_usd_m']] = dm[['susc_ars_m', 'susc_usd_m']].fillna(0)
     meta_out = dict(fecha_corte=str(T.date()), ultima_fecha_datos=str(ult.date()), ultima_fecha_completa=str(completa.date()),
                     clases_con_dato_T=int(ncl.get(T, 0)), estado_corte=estado, cobertura_aum_T=float(cov.get(T, np.nan)), aum_stale_pct=float(snap.loc[snap.stale, 'aum_ars'].sum() / snap.aum_ars.sum()),
                     gerentes_con_mm=len(con_mm), fx=fx_col, fx_T={c: float(fxT[c]) for c in ('a3500', 'mep', 'ccl')})
-    return dict(seg=S, ger=G, ger_tipo=GT, ger_sub=GS, ger_seg=GL, ger_iol=GLI, ger_iol_sin_mm=GLM, tipo_ger=TG, ranking=RK, snap=snap,
+    return dict(seg=S, seg_mon=SM, diario_mon=dm / 1e6, ger=G, ger_tipo=GT, ger_sub=GS, ger_seg=GL, ger_iol=GLI, ger_iol_sin_mm=GLM, tipo_ger=TG, ranking=RK, snap=snap,
                 aum_diario=aum_tipo.loc[bd] / 1e6, flujo_diario=fl_tipo.reindex(bd).fillna(0) / 1e6, meta=meta_out)
 
 

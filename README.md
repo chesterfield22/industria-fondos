@@ -10,6 +10,8 @@ Base: `https://raw.githubusercontent.com/chesterfield22/industria-fondos/data/`
 |---|---|
 | `meta.csv` | fecha de corte, cobertura, tipos de cambio, fuentes |
 | `segmentos.csv` | AUM, suscripciones netas (1d, 7d, MTD, 30d, 90d, YTD, 365d) y rendimientos por tipo/subtipo (esquema 1816) |
+| `segmentos_moneda.csv` | ídem, una fila por segmento y moneda: clases ARS en ARS M y clases USD en USD M, sin convertir (`mostrar` = 1: AUM ≥ ARS 1.000 M o moneda principal). El A3500 sólo interviene en `pct_total` |
+| `diario_moneda.csv` | AUM y suscripciones netas diarias de la industria por moneda (ARS M y USD M), último año |
 | `gerentes.csv`, `gerentes_tipo.csv`, `gerentes_subtipo.csv`, `tipo_gerente.csv` | sociedades gerentes, bancarias vs independientes |
 | `gerentes_segmento.csv` | gerente × segmento (Total / tipo / subtipo): posición, AUM, share, suscripciones |
 | `gerentes_iol.csv` | idem con IOL como gerente separado de Adcap (`IOL`, `Adcap ex IOL`) |
@@ -46,7 +48,9 @@ SELECT * FROM read_parquet('https://raw.githubusercontent.com/chesterfield22/ind
 WHERE clase_id = '3697' ORDER BY fecha DESC LIMIT 10;
 ```
 
-**Vista en dólares** (sólo clases USD, en su moneda, sin tipo de cambio): `segmentos.csv` (`susc_usd_*_m`, `susc_usd_YTD/365d_pct_aum`, `rend_usd_*`, `n_fondos_usd`), `gerentes_segmento.csv` / `gerentes_iol*.csv` (`susc_usd_*_m`, `aum0_usd_*_m`, `susc_usd_*_pct`), `ranking.csv` (ídem por fondo) y `gerentes.csv` (`susc_usd_*_m`). En el Sheet se elige con el selector "Moneda" de cada hoja.
+**Vista en dólares** (sólo clases USD, en su moneda, sin tipo de cambio): `segmentos.csv` (`susc_usd_*_m`, `susc_usd_YTD/365d_pct_aum`, `rend_usd_*`, `n_fondos_usd`), `gerentes_segmento.csv` / `gerentes_iol*.csv` (`susc_usd_*_m`, `aum0_usd_*_m`, `susc_usd_*_pct`), `ranking.csv` (ídem por fondo) y `gerentes.csv` (`susc_usd_*_m`).
+
+**Cada fondo en su moneda** (lo que muestra el Sheet desde el 28/12/2026): `ranking.csv` `*_mon_*` = clases en la moneda de la clase de referencia, en esa moneda; `moneda_otra`, `*_otra_*` = clases del fondo en la otra moneda, en la suya. `gerentes_segmento.csv` / `gerentes_iol*.csv`: `aum_ars_m`, `susc_ars_*` (sólo clases ARS) junto a las `usd`. `serie_fondo/*.csv`: `aum_solo_ars`, `susc_solo_ars`.
 
 Fuentes:
 - **Fondos (principal):** planilla diaria de cuotapartes descargada directo de la CNV (`pipeline/cnv.py`): últimas 10 fechas, la versión más reciente de cada una. La CNV recibe la planilla del día D ~20:20 (incompleta) y la revisada el día hábil siguiente entre las 13 y las 16; las corridas de 15:30, 17:00 y 18:30 ART la toman el mismo día. `meta.csv` informa `fuente_fondos`, `cnv_ultima_planilla` y `cnv_recibida`.
