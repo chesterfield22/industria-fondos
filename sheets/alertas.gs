@@ -421,6 +421,8 @@ function contexto_() {
   }
   var pf = bajar_(base, 'bench_pf_usd.csv', true);
   ctx.pfUsd = pf ? pfUsdResumen_(tabla_(pf)) : null;
+  var cal = bajar_(base, 'alertas_calendario.csv', true);
+  ctx.calendario = cal ? tabla_(cal) : null;
   ctx.bench = construirBench_(ctx);
   return { ctx: ctx, cfg: c };
 }
@@ -443,6 +445,7 @@ function alertasProbar() {
  * sugerido) o '' (nada).
  */
 function decidirEnvio_(o) {
+  if (o.hoy && o.hoy < (o.desde || sumarDias_(o.corte, 1))) return '';     // el corte se manda recién el día hábil siguiente
   var d = String(o.dias_envio || '1-5').split('-').map(Number);
   if (o.dia < d[0] || o.dia > (d[1] || d[0])) return '';
   if (String(o.hora) < String(o.hora_envio || '09:30')) return '';
@@ -451,13 +454,19 @@ function decidirEnvio_(o) {
   return '';
 }
 
+/** Primer día en que se puede mandar un corte: el próximo hábil de los FCI (alertas_calendario.csv); si falta, el día siguiente. */
+function diaEnvio_(corte, calendario) {
+  var x = (calendario || []).filter(function (r) { return aFecha_(r.fecha) === aFecha_(corte); })[0];
+  return x && aFecha_(x.proximo_habil) ? aFecha_(x.proximo_habil) : sumarDias_(aFecha_(corte), 1);
+}
+
 function postSlack_(url, msg) {
   var r = UrlFetchApp.fetch(url, { method: 'post', contentType: 'application/json', payload: JSON.stringify({ text: msg.text, blocks: msg.blocks }), muteHttpExceptions: true });
   if (r.getResponseCode() !== 200) throw new Error('Slack respondió ' + r.getResponseCode() + ': ' + r.getContentText());
 }
 
 /**
- * Lo que corre el disparador. Días hábiles (dias_envio) desde hora_envio: manda una vez el último corte publicado
+ * Lo que corre el disparador. Desde hora_envio del día hábil siguiente al corte: manda una vez el último corte publicado
  * (a la mañana es el preliminar de la noche anterior). Si después la CNV publica la planilla revisada y cambia lo
  * sugerido para canales, manda una corrección (correccion_definitivo = si). forzar = true manda igual (para probar).
  */
@@ -472,9 +481,9 @@ function alertasEnviar(forzar) {
     if (!url) throw new Error('Falta la propiedad del script SLACK_WEBHOOK_URL');
     var corte = ctx.filas[0].fecha_corte, estado = ctx.filas[0].estado_corte;
     var msg = armarMensaje_(ctx);
-    var ahora = Utilities.formatDate(new Date(), String(c.zona_horaria || 'America/Argentina/Buenos_Aires'), 'u HH:mm').split(' ');
+    var ahora = Utilities.formatDate(new Date(), String(c.zona_horaria || 'America/Argentina/Buenos_Aires'), 'u HH:mm yyyy-MM-dd').split(' ');
     var accion = forzar === true ? 'enviar' : decidirEnvio_({
-      corte: corte, estado: estado, dia: Number(ahora[0]), hora: ahora[1], hora_envio: horaTxt_(c.hora_envio),
+      corte: corte, estado: estado, hoy: ahora[2], desde: diaEnvio_(corte, ctx.calendario), dia: Number(ahora[0]), hora: ahora[1], hora_envio: horaTxt_(c.hora_envio),
       dias_envio: c.dias_envio, correccion: c.correccion_definitivo, enviado: props.getProperty('alertas_ultimo'),
       sugeridoPrev: props.getProperty('alertas_sugerido'), corregido: props.getProperty('alertas_corregido'), sugerido: ctx.sugerido
     });
@@ -540,5 +549,5 @@ function alertasInstalar() {
 if (typeof module !== 'undefined') module.exports = {
   parseCsv_: parseCsv_, tabla_: tabla_, aNum_: aNum_, aFecha_: aFecha_, sumarDias_: sumarDias_, difDias_: difDias_, valorAl_: valorAl_,
   serieDeHoja_: serieDeHoja_, costosAnuales_: costosAnuales_, caucionVentana_: caucionVentana_, promedioTasa_: promedioTasa_,
-  decidirEnvio_: decidirEnvio_, horaTxt_: horaTxt_, rendIndice_: rendIndice_, marcarQuiebres_: marcarQuiebres_, pfUsdResumen_: pfUsdResumen_, evaluar_: evaluar_, construirBench_: construirBench_, armarMensaje_: armarMensaje_
+  decidirEnvio_: decidirEnvio_, diaEnvio_: diaEnvio_, horaTxt_: horaTxt_, rendIndice_: rendIndice_, marcarQuiebres_: marcarQuiebres_, pfUsdResumen_: pfUsdResumen_, evaluar_: evaluar_, construirBench_: construirBench_, armarMensaje_: armarMensaje_
 };

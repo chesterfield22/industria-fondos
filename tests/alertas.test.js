@@ -111,6 +111,19 @@ t('envío: 9:30 hábil con el preliminar; corrección sólo si la revisada cambi
   assert.strictEqual(A.decidirEnvio_({ ...ya, estado: 'definitivo', sugerido: 'c', correccion: 'no' }), '');
   assert.strictEqual(A.horaTxt_('9:30'), '09:30');
 });
+t('envío: la noche del corte no se manda; sale a las 9:30 del día hábil siguiente de los FCI', () => {
+  const cal = [['2026-12-23', '2026-12-28'], ['2026-12-28', '2026-12-29'], ['2026-12-30', '2027-01-04']].map((x) => ({ fecha: x[0], proximo_habil: x[1] }));
+  const o = (corte, hoy, dia, hora) => A.decidirEnvio_({ corte, estado: 'preliminar', hoy, desde: A.diaEnvio_(corte, cal), dia, hora, hora_envio: '09:30',
+    dias_envio: '1-5', correccion: 'si', enviado: '2026-12-22', sugeridoPrev: 'a', corregido: '', sugerido: 'b' });
+  assert.strictEqual(o('2026-12-28', '2026-12-28', 1, '21:13'), '', 'misma noche');
+  assert.strictEqual(o('2026-12-28', '2026-12-29', 2, '09:15'), '', 'antes de hora');
+  assert.strictEqual(o('2026-12-28', '2026-12-29', 2, '09:30'), 'enviar');
+  assert.strictEqual(o('2026-12-23', '2026-12-24', 4, '10:00'), '', '24/12: los FCI no operan');
+  assert.strictEqual(o('2026-12-23', '2026-12-28', 1, '09:30'), 'enviar');
+  assert.strictEqual(o('2026-12-30', '2027-01-04', 1, '09:30'), 'enviar');
+  assert.strictEqual(A.diaEnvio_('2026-12-29', null), '2026-12-30', 'sin calendario: el día siguiente');
+  assert.strictEqual(A.diaEnvio_('2026-12-29', cal), '2026-12-30');
+});
 t('bloques dentro de los límites de Slack', () => {
   const B = M.blocks;
   assert(B.length <= 50, 'bloques: ' + B.length);
