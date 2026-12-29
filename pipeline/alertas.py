@@ -72,6 +72,22 @@ def feriados(ad_dir):
     return fs
 
 
+def dias_sin_operatoria(ref):
+    """Días hábiles bancarios en que los FCI no operan (p. ej. 24 y 31/12), cargados en ref/alertas_dias_sin_operatoria.csv."""
+    f = os.path.join(ref, 'alertas_dias_sin_operatoria.csv')
+    return set(pd.to_datetime(pd.read_csv(f).fecha)) if os.path.exists(f) else set()
+
+
+def dias_sin_dato(obs, frac):
+    """Días de lunes a viernes ya pasados en que informó menos de frac de las clases habituales (mediana): los FCI no operaron.
+    obs: Series fecha -> cantidad de clases. Sólo mira días anteriores al último con cobertura normal."""
+    normal = obs[obs >= frac * obs.median()].index
+    if not len(normal):
+        return set()
+    dias = pd.bdate_range(normal.min(), normal.max())
+    return set(dias) - set(normal)
+
+
 def calendario(fechas_obs, fer, desde, hasta):
     """Días hábiles = lunes a viernes sin feriado bancario. Si no hay lista de feriados, días con dato de la CNV hasta el
     último observado y lunes a viernes después (se marca la fuente)."""
@@ -201,8 +217,13 @@ def calcular(base_dir, ref, r, ad_dir=None):
     obs = duckdb.sql(f"""select fecha, count(*) n from read_parquet('{base_dir}/clases_diario_*.parquet')
                          where fecha >= '{desde.date()}' and vcp > 0 group by fecha""").df()
     obs['fecha'] = pd.to_datetime(obs.fecha)
-    obs = obs[obs.n >= 0.5 * obs.n.median()].fecha.tolist()
+    no_op = dias_sin_dato(obs.set_index('fecha').n, p['cal_min_clases'])
+    obs = obs[obs.n >= p['cal_min_clases'] * obs.n.median()].fecha.tolist()
     fer = feriados(ad_dir)
+    if fer:
+        extra = sorted((no_op | dias_sin_operatoria(ref)) - fer)
+        log('días sin operatoria de FCI que no son feriado bancario:', [str(x.date()) for x in extra])
+        fer = fer | set(extra)
     hab, fuente_cal = calendario(obs, fer, T - pd.Timedelta(days=p['cal_ventana_dias']), T + pd.Timedelta(days=p['cal_adelante_dias']))
     raros = sorted(set(pd.DatetimeIndex(obs)) - set(hab))
     if raros:

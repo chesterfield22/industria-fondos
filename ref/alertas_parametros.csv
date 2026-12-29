@@ -10,6 +10,7 @@ conv_ventana_dias,180,Días corridos de historia para inferir la convención de 
 conv_min_obs,40,Mínimo de rendimientos diarios positivos para inferir la convención
 conv_umbral,1.5,"Cociente de dispersiones (MAD) que tiene que superar una convención sobre la otra para elegirla; si no, queda 'indeterminada' y se usan días corridos"
 cal_ventana_dias,400,Días hacia atrás del calendario hábil que se publica
+cal_min_clases,0.5,"Un día de semana ya pasado en que informó menos de esta fracción de las clases habituales se toma como día sin operatoria de FCI"
 cal_adelante_dias,20,Días hacia adelante del calendario hábil que se publica (para el próximo hábil del corte)
 merval_fuentes,iol:MERVAL|iolaj:MERVAL|iol:IMV|byma:MERVAL|byma:M|byma:I.MERVAL|byma:MERV|byma:IMV,"Fuentes del Merval, en orden de prioridad (iol:<símbolo> = API de IOL, serie histórica bCBA sin ajustar; iolaj: = ajustada; byma:<símbolo> = serie histórica de BYMA). Se usa la primera que devuelve datos y se registra cuál"
 merval_dias,800,Días de historia del Merval que se publican
