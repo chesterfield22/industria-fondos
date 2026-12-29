@@ -94,3 +94,10 @@ cp sheets/alertas.gs sheets/alertas.gs.js && node tests/alertas.test.js; rm shee
 ```
 
 Las pruebas de `node` usan datos reales del 18/12/2026 (`tests/fixtures`) e imprimen el mensaje completo.
+
+## Días sin operatoria de FCI
+
+El calendario hábil es lunes a viernes, sin feriados bancarios (ArgentinaDatos) y sin los días en que los FCI no operan aunque
+haya bancos (24 y 31/12). Estos últimos salen de dos lugares: `ref/alertas_dias_sin_operatoria.csv` (se cargan de antemano,
+porque el VCP del día previo ya devenga hasta el siguiente hábil) y, para días pasados, de la propia CNV: si informó menos de
+`cal_min_clases` de las clases habituales, no fue hábil. **Hay que cargar las fechas de cada fin de año.**

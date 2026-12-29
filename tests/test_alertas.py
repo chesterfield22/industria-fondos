@@ -57,6 +57,25 @@ def test_ventanas_tna():
     assert 0.25 < w['7d']['tna'] < 0.2505 and w['MTD']['dias_dev'] == 20 and 0.25 < w['MTD']['tna'] < 0.252
 
 
+def test_dias_sin_operatoria_de_fci():
+    # 24 y 31/12/2026: los bancos abren (o tienen asueto) pero los FCI no operan; el VCP del 23/12 devenga hasta el 28/12
+    hab, _ = A.calendario([], FER | A.dias_sin_operatoria(REF), '2026-12-01', '2027-01-15')
+    assert A.dias_dev('proximo_habil', '2026-12-22', '2026-12-23', hab)[0] == 5
+    assert A.dias_dev('proximo_habil', '2026-12-23', '2026-12-28', hab)[0] == 1
+    assert A.dias_dev('proximo_habil', '2026-12-29', '2026-12-30', hab)[0] == 5      # 30/12 -> 04/01
+    # VCP reales de IOL Cash Management A: 12.935,207 (22/12), 12.980,049 (23/12), 12.992,189 (28/12)
+    s = pd.DataFrame({'fecha': pd.to_datetime(['2026-12-22', '2026-12-23', '2026-12-28']), 'vcp': [12935.207, 12980.049, 12992.189]})
+    w = A.ventanas({'x': s}, 'x', pd.Timestamp('2026-12-28'), ['1d'], 'proximo_habil', hab)['1d']
+    assert w['dias_dev'] == 1 and abs(w['tna'] - 0.3414) < 1e-3
+
+
+def test_dia_con_pocas_clases_no_es_habil():
+    obs = pd.Series({pd.Timestamp('2026-12-22'): 3968, pd.Timestamp('2026-12-23'): 3978, pd.Timestamp('2026-12-24'): 322,
+                     pd.Timestamp('2026-12-28'): 3900, pd.Timestamp('2026-12-29'): 300})
+    d = A.dias_sin_dato(obs, 0.5)
+    assert d == {pd.Timestamp('2026-12-24'), pd.Timestamp('2026-12-25')}       # el 29, todavía incompleto, no se descarta
+
+
 if __name__ == '__main__':
     for k, f in list(globals().items()):
         if k.startswith('test_'):
