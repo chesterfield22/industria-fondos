@@ -77,7 +77,7 @@ base 100.000, desde el 19/10/2026) se detectan solos.
 5. Ejecutá **alertasEnviarAhora** para probar el webhook (manda el corte publicado aunque ya se haya mandado; no cambia
    lo que se registró como enviado).
 
-Desde ahí, el disparador (cada 15 minutos) manda la alerta los días hábiles desde las **9:30** con el último corte
+Desde ahí, el disparador (cada 15 minutos) manda la alerta desde las **9:30** del día hábil siguiente al corte (según `alertas_calendario.csv`), con el último corte
 publicado: el **preliminar** de la noche anterior (~85-90% del AUM con dato del día; lo dice el mensaje). Cuando la CNV
 publica la planilla revisada (13 a 16 hs), si cambió lo que se sugiere para canales, manda **una corrección**; si no
 cambió, no manda nada. Todo se ajusta en `_alertas_cfg`: `hora_envio`, `dias_envio`, `correccion_definitivo`,
