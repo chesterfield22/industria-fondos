@@ -1,0 +1,73 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Consultatio Infraestructura,,,,,,,,
+m,gerente,Consultatio Asset Management S.G.F.C.I.S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,INFRA,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-18,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-12-11,,,,,,,,
+m,pn,1289549102,,,,,,,,
+m,aum_planilla,1289549102,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2027-01-02 00:37,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/81659,,,,,,,,
+m,n_especies,17,,,,,,,,
+m,activos_pn,100.31,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,1.09,,,,,,,,
+m,top1,18.13,,,,,,,,
+m,top5,64.14,,,,,,,,
+m,top10,96.72,,,,,,,,
+m,hhi_especies,1100.9062,,,,,,,,
+m,n_emisores,14,,,,,,,,
+m,emisor_top,Pampa Energia,,,,,,,,
+m,emisor_top_pct,21.36,,,,,,,,
+m,hhi_emisores,1467.3696,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,ON,80.76,10,,,,,,,
+t,Soberano,16.98,2,,,,,,,
+t,FCI,1.48,5,,,,,,,
+c,ARS,97.74,,,,,,,,
+c,sin dato,1.48,,,,,,,,
+r,Disponibilidades,1.09,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,97.74,,,,,,,,
+r,Certificados de Participacion Argentina,1.48,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.31,,,,,,,,
+e,ON YPF Clase 31,ON,YPF,ARS,18.13,233795252,5.29,12.84,Titulos de Deuda en Peso Argentina,43
+e,ON Telecom C12 TLCDO,ON,Telecom,ARS,12.56,161967367,,12.56,Titulos de Deuda en Peso Argentina,25
+e,ON Pampa Energia C21,ON,Pampa Energia,ARS,12.38,159646179,7.4,4.98,Titulos de Deuda en Peso Argentina,31
+e,ON Vista Gas y Oil Arg C19,ON,Vista Gas y Oil Arg,ARS,12.09,155906486,,12.09,Titulos de Deuda en Peso Argentina,10
+e,ON Pampa Energia C27,ON,Pampa Energia,ARS,8.98,115801509,,8.98,Titulos de Deuda en Peso Argentina,31
+e,Bono del Tesoro Nacional TY30P,Soberano,Tesoro Nacional,ARS,8.94,115285690,5.2,3.74,Titulos de Deuda en Peso Argentina,40
+e,Lecap S26F7,Soberano,Tesoro Nacional,ARS,8.04,103679748,11.78,-3.74,Titulos de Deuda en Peso Argentina,79
+e,ON Vaca Muerta C1,ON,Vaca Muerta,ARS,6.35,81886368,3.76,2.59,Titulos de Deuda en Peso Argentina,42
+e,ON San Miguel Serie 13 CA,ON,San Miguel,ARS,6.17,79565180,3.64,2.53,Titulos de Deuda en Peso Argentina,16
+e,ON Pan Amer. Energy C 12,ON,Pan Amer. Energy,ARS,3.08,39718112,1.83,1.25,Titulos de Deuda en Peso Argentina,32
+e,FCI Argenfunds Liquidez - Clase B,FCI,Argenfunds Liquidez,,1.05,13540266,1.98,-0.93,Certificados de Participacion Argentina,52
+e,ON Red Surcos S11,ON,Red Surcos,ARS,0.79,10187438,0.47,0.32,Titulos de Deuda en Peso Argentina,6
+e,FCI Allaria Ahorro - Clase C,FCI,Allaria Ahorro,,0.4,5158196,26.66,-26.26,Certificados de Participacion Argentina,110
+e,ON Red Surcos S9 Clase A,ON,Red Surcos,ARS,0.23,2965963,0.14,0.09,Titulos de Deuda en Peso Argentina,8
+e,FCI Ciclo Nova Ahorro - Clase E,FCI,Ciclo Nova Ahorro,,0.01,128954.9102,17.08,-17.07,Certificados de Participacion Argentina,37
+e,FCI GMC Money Market - Clase C,FCI,GMC Money Market,,0.01,128954.9102,,0.01,Certificados de Participacion Argentina,17
+e,FCI MEGAQM Pesos - Clase A,FCI,MEGAQM Pesos,,0.01,128954.9102,,0.01,Certificados de Participacion Argentina,5
+b,Bono del Tesoro Nacional TMVE8,12,Soberano,,,,,,,
+b,Letra Tesoro Nac T30A7,11.69,Soberano,,,,,,,
+b,ON Pampa Energia C28,5.77,ON,,,,,,,
+b,ON Pan American C43,4.22,ON,,,,,,,
+b,Bono Boncer TZXD6,1.63,Soberano,,,,,,,
+p,Balanz Desarrollo FCI Ab para Financ Infra y Econ Real,Balanz,INFRA,21.3767,0.285,2,,,,
+p,Stonex Infraestructura FCI Abierto,StoneX,INFRA,19.6607,0.1858,2,,,,
+p,Consultatio Estrategia IV,Consultatio,RF USD Disc,19.4997,0.2916,2,,,,
+p,MEGAQM Gestión Dólares I,MegaQM,RF USD GL Inc ARG,18.6613,0.2896,2,,,,
+p,Consultatio Renta y Capital,Consultatio,RM y Otros ARS,17.1335,0.2395,3,,,,
+p,Balanz Lecaps,Balanz,RF ARS Lecap,17.1135,0.1802,2,,,,
+p,SBS Patrimonio X,SBS,RM y Otros ARS,16.9815,0.2432,3,,,,
+p,Consultatio Renta Nacional,Consultatio,T+1,14.897,0.2045,3,,,,

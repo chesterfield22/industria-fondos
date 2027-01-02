@@ -1,0 +1,76 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Blacktoro Ahorro,,,,,,,,
+m,gerente,Blacktoro Asset Management S.A.,,,,,,,,
+m,depositaria,Banco Comafi S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,T+1,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-18,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-12-11,,,,,,,,
+m,pn,6970922243,,,,,,,,
+m,aum_planilla,6970922243,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-31 00:27,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63266,,,,,,,,
+m,n_especies,20,,,,,,,,
+m,activos_pn,100.12,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,1.87,,,,,,,,
+m,top1,23.2,,,,,,,,
+m,top5,70.86,,,,,,,,
+m,top10,90.47,,,,,,,,
+m,hhi_especies,1293.3633,,,,,,,,
+m,n_emisores,11,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,72.51,,,,,,,,
+m,hhi_emisores,5442.8037,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,72.51,7,,,,,,,
+t,Plazo fijo,17.96,3,,,,,,,
+t,ON,4.87,4,,,,,,,
+t,Fideicomiso financiero,2.85,4,,,,,,,
+t,Caución,1.87,1,,,,,,,
+t,FCI,0.05,1,,,,,,,
+c,ARS,97.21,,,,,,,,
+c,sin dato,2.9,,,,,,,,
+r,Disponibilidades,,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,77.38,,,,,,,,
+r,Operaciones a Plazo en Peso Argentina,19.84,,,,,,,,
+r,Certificados de Participacion Argentina,2.9,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.12,,,,,,,,
+e,Lecap S26F7,Soberano,Tesoro Nacional,ARS,23.2,1617253960,20.17,3.03,Titulos de Deuda en Peso Argentina,79
+e,Lecap S16F7,Soberano,Tesoro Nacional,ARS,19.09,1330749056,,19.09,Titulos de Deuda en Peso Argentina,112
+e,Pzo Fi $ Bco Mariva,Plazo fijo,Banco Mariva,ARS,12.21,851149606,14.61,-2.4,Operaciones a Plazo en Peso Argentina,29
+e,Lecap S29E7,Soberano,Tesoro Nacional,ARS,10.18,709639884,13.71,-3.53,Titulos de Deuda en Peso Argentina,139
+e,Letra Tesoro Nac T30A7,Soberano,Tesoro Nacional,ARS,6.18,430802995,8.28,-2.1,Titulos de Deuda en Peso Argentina,98
+e,Lecap S16A7,Soberano,Tesoro Nacional,ARS,5.81,405010582,,5.81,Titulos de Deuda en Peso Argentina,54
+e,Lecer X29E7,Soberano,Tesoro Nacional,ARS,5.26,366670510,7.1,-1.84,Titulos de Deuda en Peso Argentina,104
+e,Pzo Fi $ Bco Supervielle,Plazo fijo,Banco Supervielle,ARS,2.88,200762561,,2.88,Operaciones a Plazo en Peso Argentina,45
+e,Pzo Fi $ Bco Nacion,Plazo fijo,Banco Nacion,ARS,2.87,200065468,,2.87,Operaciones a Plazo en Peso Argentina,77
+e,Lecap S16L7,Soberano,Tesoro Nacional,ARS,2.79,194488731,13.81,-11.02,Titulos de Deuda en Peso Argentina,23
+e,ON Banco Nacion Argentina Clase 1,ON,Banco Nacion Argentina,ARS,2.22,154754474,2.98,-0.76,Titulos de Deuda en Peso Argentina,56
+e,Caucion Colocadora $ Merval,Caución,Caución Merval,ARS,1.87,130356246,,1.87,Operaciones a Plazo en Peso Argentina,150
+e,ON Pyme Urbano Express Argentina S1,ON,Pyme Urbano Express Argentina,ARS,1.49,103866741,2.03,-0.54,Titulos de Deuda en Peso Argentina,19
+e,FF Mercado Credito 57 CA,Fideicomiso financiero,Mercado Credito,,1.37,95501635,,1.37,Certificados de Participacion Argentina,10
+e,ON Arcor C4,ON,Arcor,ARS,0.73,50887732,0.98,-0.25,Titulos de Deuda en Peso Argentina,26
+e,FF Mercado Credito 55 CA,Fideicomiso financiero,Mercado Credito,,0.71,49493548,0.97,-0.26,Certificados de Participacion Argentina,30
+e,ON Credicuotas Consumo S20,ON,Credicuotas Consumo,ARS,0.43,29974966,0.59,-0.16,Titulos de Deuda en Peso Argentina,19
+e,FF Mercado Credito 51 CA,Fideicomiso financiero,Mercado Credito,,0.43,29974966,0.59,-0.16,Certificados de Participacion Argentina,32
+e,FF Mercado Credito 47 CA,Fideicomiso financiero,Mercado Credito,,0.34,23701136,0.74,-0.4,Certificados de Participacion Argentina,34
+e,FCI Pionero Pesos Plus - Clase B,FCI,Pionero Pesos Plus,,0.05,3485461,0.94,-0.89,Certificados de Participacion Argentina,39
+b,Bono Boncer TZXD6,12.58,Soberano,,,,,,,
+p,BM Smart Corto Plazo,Bull Market,RF ARS Lecap,57.8495,0.828,5,,,,
+p,Pionero Patrimonio I,Macro,RF ARS Lecap,55.2792,0.7981,4,,,,
+p,Galileo Ahorro,Delta,RF ARS Lecap,54.9302,0.7759,5,,,,
+p,Allaria Dinámico III,Allaria,RF ARS Lecap,52.4123,0.8085,3,,,,
+p,Alpha Renta Fija Serie 6,ICBC,RF ARS Lecap,52.4123,0.7402,3,,,,
+p,Alpha Renta Fija Serie 1,ICBC,RF MULT Disc,49.9404,0.6891,4,,,,
+p,Consultatio Estrategia,Consultatio,RF ARS Disc,47.4977,0.7204,3,,,,
+p,Consultatio Retorno Absoluto,Consultatio,RM y Otros ARS,47.4977,0.6849,3,,,,

@@ -1,0 +1,63 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,BAVSA Retorno Total,,,,,,,,
+m,gerente,BAVSA Fondos S.A.,,,,,,,,
+m,depositaria,Banco Comafi S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,RM y Otros ARS,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-18,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-12-11,,,,,,,,
+m,pn,1575924070,,,,,,,,
+m,aum_planilla,1575924070,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-31 06:06,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/86732,,,,,,,,
+m,n_especies,11,,,,,,,,
+m,activos_pn,100.22,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,13.59,,,,,,,,
+m,top1,17.37,,,,,,,,
+m,top5,58.72,,,,,,,,
+m,top10,84.25,,,,,,,,
+m,hhi_especies,929.6375,,,,,,,,
+m,n_emisores,9,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,45.75,,,,,,,,
+m,hhi_emisores,2318.2701,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,45.75,3,,,,,,,
+t,Cedear,29.39,6,,,,,,,
+t,ETF,11.49,2,,,,,,,
+c,ARS,75.14,,,,,,,,
+c,sin dato,11.49,,,,,,,,
+r,Disponibilidades,13.59,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,45.75,,,,,,,,
+r,Participaciones Accionarias Argentina,40.88,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.22,,,,,,,,
+e,Lecap S31G7,Soberano,Tesoro Nacional,ARS,17.37,273738011,,17.37,Titulos de Deuda en Peso Argentina,26
+e,Letra Tamar TEM M30A7,Soberano,Tesoro Nacional,ARS,14.21,223938810,11.87,2.34,Titulos de Deuda en Peso Argentina,102
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,14.17,223308441,27.19,-13.02,Titulos de Deuda en Peso Argentina,238
+e,Cedear Google,Cedear,Google,ARS,6.76,106532467,5.4,1.36,Participaciones Accionarias Argentina,30
+e,Cedear Mercado Libre,Cedear,Mercado Libre,ARS,6.21,97864885,5.21,1,Participaciones Accionarias Argentina,42
+e,Cedear Arista Networks Inc,Cedear,Arista Networks Inc,ARS,6.16,97076923,4.32,1.84,Participaciones Accionarias Argentina,1
+e,Cedear Utilities Select Sectar SPDR Fund,ETF,Cedear Utilities Select Sectar SPDR Fund,,5.98,94240259,8.53,-2.55,Participaciones Accionarias Argentina,8
+e,Cedear Shares MSCI Brazil ETF,ETF,Cedear Shares MSCI Brazil ETF,,5.51,86833416,4.72,0.79,Participaciones Accionarias Argentina,21
+e,Cedear Nvidia Corp.,Cedear,Nvidia Corp.,ARS,4.23,66661588,3.23,1,Participaciones Accionarias Argentina,25
+e,Cedear Novo Nordisk A/S,Cedear,Novo Nordisk A/S,ARS,3.65,57521229,3.24,0.41,Participaciones Accionarias Argentina,1
+e,Cedear Banco Bradesco,Cedear,Banco Bradesco,ARS,2.38,37506993,1.94,0.44,Participaciones Accionarias Argentina,10
+b,Caucion Colocadora U$S Merval,23.67,Caución,,,,,,,
+p,IAM Renta Balanceada,BIND,RF USD Linked,34.3139,0.6412,2,,,,
+p,Axis Estrategia 25,Axis,RM y Otros ARS,33.3364,0.4147,4,,,,
+p,Blacktoro Total Return,BlackToro,RF ARS Disc,28.4659,0.4754,3,,,,
+p,Mills Renta Fija Crecimiento Pesos,Mills Capital,RF ARS Disc,27.508,0.4471,2,,,,
+p,Novus Renta Mixta,Novus,RM y Otros ARS,27.1034,0.3597,4,,,,
+p,Pionero Moneda,Macro,RF ARS Disc,26.4649,0.3437,2,,,,
+p,Consultatio SMSV Renta en Pesos,Consultatio,RF MULT Disc,25.9656,0.332,2,,,,
+p,MEGAQM Estrategia 7,MegaQM,RF ARS Disc,25.8593,0.4339,2,,,,

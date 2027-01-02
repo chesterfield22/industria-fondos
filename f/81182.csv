@@ -1,0 +1,91 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Ciclo Nova Value,,,,,,,,
+m,gerente,Ciclo Nova Asset Management S.A.,,,,,,,,
+m,depositaria,Banco Comafi S.A.,,,,,,,,
+m,clasificacion,Renta Variable,,,,,,,,
+m,subtipo,RV ARG Rofex 20,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-18,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-12-11,,,,,,,,
+m,pn,4328518039,,,,,,,,
+m,aum_planilla,4328518039,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2027-01-02 00:37,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/81182,,,,,,,,
+m,n_especies,32,,,,,,,,
+m,activos_pn,106.93,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.1,,,,,,,,
+m,top1,15.11,,,,,,,,
+m,top5,52.25,,,,,,,,
+m,top10,70.58,,,,,,,,
+m,hhi_especies,738.9245,,,,,,,,
+m,n_emisores,31,,,,,,,,
+m,emisor_top,Pampa Energia,,,,,,,,
+m,emisor_top_pct,15.11,,,,,,,,
+m,hhi_emisores,738.9641,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Acción,80.58,19,,,,,,,
+t,Cedear,10.61,6,,,,,,,
+t,ETF,4.97,4,,,,,,,
+t,FCI,4.04,1,,,,,,,
+t,Soberano,0.29,2,,,,,,,
+c,ARS,89.58,,,,,,,,
+c,sin dato,10.91,,,,,,,,
+r,Disponibilidades,0.1,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,0.3,,,,,,,,
+r,Participaciones Accionarias Argentina,93.32,,,,,,,,
+r,Participaciones Accionarias Estados Unidos,2.84,,,,,,,,
+r,Certificados de Participacion Argentina,4.04,,,,,,,,
+r,Otros Activos,6.33,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),6.93,,,,,,,,
+e,Pampa Energia S.A.,Acción,Pampa Energia,ARS,15.11,654039076,14.96,0.15,Participaciones Accionarias Argentina,120
+e,YPF S.A.,Acción,YPF,ARS,13.67,591708416,13.13,0.54,Participaciones Accionarias Argentina,120
+e,Grupo Financiero Galicia S.A.,Acción,Grupo Financiero Galicia,ARS,9.85,426359027,12.68,-2.83,Participaciones Accionarias Argentina,117
+e,Banco Macro S.A.,Acción,Banco Macro,ARS,8.91,385670957,7.85,1.06,Participaciones Accionarias Argentina,87
+e,Metrogas S.A.,Acción,Metrogas,ARS,4.71,203873200,6.76,-2.05,Participaciones Accionarias Argentina,52
+e,Central Puerto S.A.,Acción,Central Puerto,ARS,4.68,202574644,5.13,-0.45,Participaciones Accionarias Argentina,97
+e,FCI IAM Ahorro Pesos C B,FCI,IAM Ahorro Pesos C B,,4.04,174872129,,4.04,Certificados de Participacion Argentina,11
+e,Transportadora Gas del Sur S.A.,Acción,Transportadora Gas del Sur,ARS,3.63,157125205,3.67,-0.04,Participaciones Accionarias Argentina,100
+e,Transportadora de Gas del Norte S.A.,Acción,Transportadora de Gas del Norte,ARS,3.12,135049763,3.62,-0.5,Participaciones Accionarias Argentina,74
+e,Bolsas y Mercados Argentinos S.A.,Acción,Bolsas y Mercados Argentinos,ARS,2.86,123795616,3.87,-1.01,Participaciones Accionarias Argentina,70
+e,Aluar Aluminio Argentino S.A.I.C.,Acción,Aluar Aluminio Argentino S.A.I.C,ARS,2.71,117302839,3.03,-0.32,Participaciones Accionarias Argentina,51
+e,Ternium Argentina S.A.,Acción,Ternium Argentina,ARS,2.59,112108617,3.85,-1.26,Participaciones Accionarias Argentina,78
+e,Distribuidora de Gas del Centro S.A.,Acción,Distribuidora de Gas del Centro,ARS,2.56,110810062,2.74,-0.18,Participaciones Accionarias Argentina,73
+e,Cedear Vale R Doce ON ADR,Cedear,Vale R Doce ON ADR,ARS,2.39,103451581,,2.39,Participaciones Accionarias Argentina,10
+e,Cedear Google,Cedear,Google,ARS,2.26,97824508,1.36,0.9,Participaciones Accionarias Argentina,30
+e,Cedear Vista Oil Gas,Cedear,Vista Oil Gas,ARS,2.21,95660249,1.27,0.94,Participaciones Accionarias Argentina,49
+e,Cedear Berkshire Hath Inc,Cedear,Berkshire Hath Inc,ARS,1.93,83540398,,1.93,Participaciones Accionarias Argentina,4
+e,Cedear Spdr SyP 500 ETF,ETF,Cedear Spdr SyP 500 ETF,,1.91,82674695,,1.91,Participaciones Accionarias Argentina,14
+e,Telecom Argentina S.A.,Acción,Telecom Argentina,ARS,1.91,82674695,,1.91,Participaciones Accionarias Argentina,39
+e,ADR YPF - D,Acción,ADR YPF - D,,1.21,52375068,1.23,-0.02,Participaciones Accionarias Estados Unidos,2
+e,Cedear Health Care Select Sector SPDR Fund,ETF,Cedear Health Care Select Sector SPDR Fund,,1.16,50210809,1.28,-0.12,Participaciones Accionarias Argentina,3
+e,Matba Rofex S.A.,Acción,Matba Rofex,ARS,1,43285180,1.12,-0.12,Participaciones Accionarias Argentina,7
+e,Cedear Utilities Select Sectar SPDR Fund,ETF,Cedear Utilities Select Sectar SPDR Fund,,0.96,41553773,1.03,-0.07,Participaciones Accionarias Argentina,8
+e,Cedear Microsoft,Cedear,Microsoft,ARS,0.96,41553773,,0.96,Participaciones Accionarias Argentina,13
+e,Cedear Invesco QQQ,ETF,Cedear Invesco QQQ,,0.94,40688070,1.11,-0.17,Participaciones Accionarias Estados Unidos,12
+e,Cedear Netflix,Cedear,Netflix,ARS,0.86,37225255,0.96,-0.1,Participaciones Accionarias Argentina,3
+e,ADR Grupo Fciero Galicia,Acción,ADR Grupo Fciero Galicia,,0.69,29866774,0.68,0.01,Participaciones Accionarias Estados Unidos,3
+e,Dycasa S.A.,Acción,Dycasa,ARS,0.68,29433923,0.67,0.01,Participaciones Accionarias Argentina,3
+e,Edenor S.A.,Acción,Edenor,ARS,0.4,17314072,0.38,0.02,Participaciones Accionarias Argentina,50
+e,Inversiones y Representaciones S.A. (IRSA),Acción,Inversiones y Representaciones S.A. (IRSA),ARS,0.29,12552702,0.3,-0.01,Participaciones Accionarias Argentina,36
+e,Bonos Rep Argentina GD38,Soberano,Tesoro Nacional,ARS,0.18,7791332,,0.18,Titulos de Deuda en Peso Argentina,37
+e,Bonos Rep Argentina GD30,Soberano,Tesoro Nacional,ARS,0.11,4761370,,0.11,Titulos de Deuda en Peso Argentina,40
+b,FCI Max Money Market - Clase B,3.28,FCI,,,,,,,
+b,Cedear Invesco S&P 500 Equal Weight ETF,3.01,ETF,,,,,,,
+b,Loma Negra S.A.,1.58,Acción,,,,,,,
+b,Cedear JP Morgan,1.41,Cedear,,,,,,,
+p,Alpha Acciones,ICBC,RV ARG Merval,69.2143,0.9127,15,,,,
+p,Novus Renta Variable,Novus,RV ARG Merval,68.7747,0.8887,14,,,,
+p,Allaria Acciones,Allaria,RV ARG Merval,68.2761,0.9011,13,,,,
+p,Argenfunds Renta Variable,Argenfunds,RV ARG Rofex 20,68.2441,0.9059,14,,,,
+p,Pellegrini Acciones,Pellegrini,RV ARG Merval,67.5431,0.9228,14,,,,
+p,Alpha Mega,ICBC,RV ARG Merval,67.5177,0.9128,14,,,,
+p,Champaquí Renta Variable,Bancor,RV ARG Rofex 20,67.4741,0.8991,14,,,,
+p,Delta Acciones,Delta,RV ARG Merval,67.4491,0.8997,14,,,,

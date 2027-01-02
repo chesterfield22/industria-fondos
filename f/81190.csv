@@ -1,0 +1,72 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,SBS Patrimonio III,,,,,,,,
+m,gerente,SBS Asset Management S.A.S.G.F.C.I.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,RF ARS Disc,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-18,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-12-11,,,,,,,,
+m,pn,25243055180,,,,,,,,
+m,aum_planilla,25243055180,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-30 21:40,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/81190,,,,,,,,
+m,n_especies,16,,,,,,,,
+m,activos_pn,107.34,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.01,,,,,,,,
+m,top1,15.02,,,,,,,,
+m,top5,62.43,,,,,,,,
+m,top10,92.2,,,,,,,,
+m,hhi_especies,1052.7823,,,,,,,,
+m,n_emisores,8,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,68.29,,,,,,,,
+m,hhi_emisores,4887.0661,,,,,,,,
+m,sin_emisor_pct,7.56,,,,,,,,
+t,Soberano,68.29,7,,,,,,,
+t,Subsoberano,18.72,3,,,,,,,
+t,ON,11.21,3,,,,,,,
+t,Cheque,7.56,1,,,,,,,
+t,Fideicomiso financiero,0.79,1,,,,,,,
+t,FCI,0.74,1,,,,,,,
+c,ARS,105.78,,,,,,,,
+c,sin dato,1.53,,,,,,,,
+r,Disponibilidades,0.01,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,105.8,,,,,,,,
+r,Certificados de Participacion Argentina,1.53,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),7.34,,,,,,,,
+e,Bono del Tesoro Nacional T15E7,Soberano,Tesoro Nacional,ARS,15.02,3791506888,21.95,-6.93,Titulos de Deuda en Peso Argentina,113
+e,Bono Boncer TZXS7,Soberano,Tesoro Nacional,ARS,14.43,3642572863,13.8,0.63,Titulos de Deuda en Peso Argentina,150
+e,Bono Boncer TZXD7,Soberano,Tesoro Nacional,ARS,14.37,3627427029,13.66,0.71,Titulos de Deuda en Peso Argentina,155
+e,Bono Prov Cordoba Clase 4,Subsoberano,Prov. Cordoba,ARS,10.61,2678288155,10.16,0.45,Titulos de Deuda en Peso Argentina,37
+e,Boncer TZXY7,Soberano,Tesoro Nacional,ARS,8,2019444414,7.63,0.37,Titulos de Deuda en Peso Argentina,120
+e,Cheque E *MAV100202143,Cheque,,ARS,7.56,1908374972,7.21,0.35,Titulos de Deuda en Peso Argentina,1
+e,Boncer Mendoza C1,Soberano,Tesoro Nacional,ARS,7.12,1797305529,6.78,0.34,Titulos de Deuda en Peso Argentina,43
+e,Lecap S29E7,Soberano,Tesoro Nacional,ARS,6.44,1625652754,6.15,0.29,Titulos de Deuda en Peso Argentina,139
+e,ON Rombo Cia Fciera S66,ON,Rombo Cia Fciera,ARS,4.5,1135937483,4.41,0.09,Titulos de Deuda en Peso Argentina,15
+e,ON FCA Comp. Finac CL 22 S1,ON,FCA Comp. Finac,ARS,4.15,1047586790,3.96,0.19,Titulos de Deuda en Peso Argentina,7
+e,Letra Prov Bs As XBM27,Subsoberano,Prov. Buenos Aires,ARS,4.14,1045062484,3.95,0.19,Titulos de Deuda en Peso Argentina,9
+e,Letra Prov Bs As LBE27,Subsoberano,Prov. Buenos Aires,ARS,3.97,1002149291,,3.97,Titulos de Deuda en Peso Argentina,10
+e,Bono CER TZX27,Soberano,Tesoro Nacional,ARS,2.91,734572906,2.79,0.12,Titulos de Deuda en Peso Argentina,33
+e,ON Arcor C9,ON,Arcor,ARS,2.56,646222213,,2.56,Titulos de Deuda en Peso Argentina,18
+e,FF Mercado Credito 47 CA,Fideicomiso financiero,Mercado Credito,,0.79,199420136,1.2,-0.41,Certificados de Participacion Argentina,34
+e,FCI Allaria Ahorro - Clase C,FCI,Allaria Ahorro,,0.74,186798608,,0.74,Certificados de Participacion Argentina,110
+b,ON Arcor C3,2.43,ON,,,,,,,
+b,FCI Adcap Ahorro Pesos - Clase I,0.89,FCI,,,,,,,
+p,Fundcorp Long Performance,CMF,RF ARS CER,39.0842,0.5589,5,,,,
+p,FBA Renta Mixta,BBVA,RM y Otros ARS,36.2421,0.4463,4,,,,
+p,Delta Multimercado II,Delta,RF ARS Disc,36.1712,0.4289,4,,,,
+p,Consultatio Renta Mixta,Consultatio,RF MULT Disc,35.8468,0.5039,4,,,,
+p,Schroder Renta Performance,Schroder,RF ARS CER,34.9828,0.5473,4,,,,
+p,Pellegrini Renta Fija II,Pellegrini,T+1,34.8125,0.5347,4,,,,
+p,Adcap Cobertura,Adcap,RF ARS CER,34.467,0.4344,5,,,,
+p,SBS Renta Pesos,SBS,RF ARS Disc,33.9238,0.4925,6,,,,

@@ -1,0 +1,73 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Alpha Retorno Total,,,,,,,,
+m,gerente,ICBC Investments Argentina S.A.U.S.G.F.C.I.,,,,,,,,
+m,depositaria,ICBC (Arg) S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,RM y Otros ARS,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-18,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-12-11,,,,,,,,
+m,pn,15392267158,,,,,,,,
+m,aum_planilla,15391305809,,,,,,,,
+m,dif_pn_aum,0.0001,,,,,,,,
+m,relevado,2026-12-30 20:30,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63339,,,,,,,,
+m,n_especies,18,,,,,,,,
+m,activos_pn,110.09,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.63,,,,,,,,
+m,top1,20.65,,,,,,,,
+m,top5,61.91,,,,,,,,
+m,top10,88.28,,,,,,,,
+m,hhi_especies,1055.16,,,,,,,,
+m,n_emisores,11,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,72.28,,,,,,,,
+m,hhi_emisores,5376.5952,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,72.28,8,,,,,,,
+t,Acción,17.55,7,,,,,,,
+t,Cedear,6.12,1,,,,,,,
+t,ETF,1.7,1,,,,,,,
+t,FCI,1.29,1,,,,,,,
+c,ARS,95.95,,,,,,,,
+c,sin dato,2.99,,,,,,,,
+r,Disponibilidades,0.63,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,72.27,,,,,,,,
+r,Participaciones Accionarias Argentina,25.37,,,,,,,,
+r,Certificados de Participacion Argentina,1.29,,,,,,,,
+r,Otros Activos,10.53,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),10.09,,,,,,,,
+e,Bono del Tesoro Nacional AO27,Soberano,Tesoro Nacional,ARS,20.65,3178503168,20.41,0.24,Titulos de Deuda en Peso Argentina,85
+e,Letra Tamar TEM TMF27,Soberano,Tesoro Nacional,ARS,15.41,2371948369,15.12,0.29,Titulos de Deuda en Peso Argentina,139
+e,Galicia Asset Management S.A.U.,Acción,Galicia Asset Management,ARS,9.88,1520755995,,9.88,Participaciones Accionarias Argentina,2
+e,Bono Boncer 2027 TZXM7,Soberano,Tesoro Nacional,ARS,8.23,1266783587,8.1,0.13,Titulos de Deuda en Peso Argentina,165
+e,Bono CER TZX27,Soberano,Tesoro Nacional,ARS,7.74,1191361478,7.63,0.11,Titulos de Deuda en Peso Argentina,33
+e,Bono del Tesoro Nacional TML27,Soberano,Tesoro Nacional,ARS,6.77,1042056487,6.66,0.11,Titulos de Deuda en Peso Argentina,113
+e,Cedear Amazon,Cedear,Amazon,ARS,6.12,942006750,5.8,0.32,Participaciones Accionarias Argentina,15
+e,Bono del Tesoro 2.5% 2031,Soberano,Tesoro Nacional,ARS,5.62,865045414,5.59,0.03,Titulos de Deuda en Peso Argentina,23
+e,Letra Tamar TEM M30A7,Soberano,Tesoro Nacional,ARS,5.18,797319439,5.09,0.09,Titulos de Deuda en Peso Argentina,102
+e,Bono Boncer 2028 TZXM8,Soberano,Tesoro Nacional,ARS,2.68,412512760,5.31,-2.63,Titulos de Deuda en Peso Argentina,68
+e,Transener S.A.,Acción,Transener,ARS,2.3,354022145,2.01,0.29,Participaciones Accionarias Argentina,68
+e,Transportadora Gas del Sur S.A.,Acción,Transportadora Gas del Sur,ARS,1.96,301688436,1.79,0.17,Participaciones Accionarias Argentina,100
+e,Cedear Shares MSCI Brazil ETF,ETF,Cedear Shares MSCI Brazil ETF,,1.7,261668542,4.1,-2.4,Participaciones Accionarias Argentina,21
+e,FCI Pionero Pesos Plus - Clase B,FCI,Pionero Pesos Plus,,1.29,198560246,1.24,0.05,Certificados de Participacion Argentina,39
+e,Distribuidora de Gas del Centro S.A.,Acción,Distribuidora de Gas del Centro,ARS,1.25,192403339,1.21,0.04,Participaciones Accionarias Argentina,73
+e,Edenor S.A.,Acción,Edenor,ARS,1.18,181628752,1.01,0.17,Participaciones Accionarias Argentina,50
+e,Metrogas S.A.,Acción,Metrogas,ARS,0.55,84657469,0.5,0.05,Participaciones Accionarias Argentina,52
+e,BBVA Argentina S.A.,Acción,BBVA Argentina,ARS,0.43,66186749,0.39,0.04,Participaciones Accionarias Argentina,82
+b,Letra Tesoro Nac T30A7,7.61,Soberano,,,,,,,
+p,MEGAQM Estrategia 2,MegaQM,RF MULT Disc,45.6395,0.6564,4,,,,
+p,Adcap Gestión Estratégica III,Adcap,RF MULT Disc,38.0047,0.6063,4,,,,
+p,Stonex Global VIII,StoneX,RM y Otros ARS,32.3611,0.4396,4,,,,
+p,MEGAQM Estrategia 7,MegaQM,RF ARS Disc,31.0004,0.3409,4,,,,
+p,Argenfunds Financiamiento Pesos,Argenfunds,RF ARS Disc,29.1288,0.5056,3,,,,
+p,Argenfunds Renta Mixta,Argenfunds,RF ARS Lecap,29.1288,0.4216,3,,,,
+p,Gainvest Renta Fija,StoneX,T+1,29.1288,0.4201,3,,,,
+p,Supergestion Mix VI,Santander,T+1,28.8725,0.3616,4,,,,

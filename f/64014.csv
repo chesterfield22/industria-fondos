@@ -1,0 +1,69 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,MEGAQM Estrategia 1,,,,,,,,
+m,gerente,MEGA QM S.A.,,,,,,,,
+m,depositaria,Banco Comafi S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF MULT Disc,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-18,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-12-11,,,,,,,,
+m,pn,3224250921,,,,,,,,
+m,aum_planilla,3224250921,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2027-01-02 00:37,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/64014,,,,,,,,
+m,n_especies,13,,,,,,,,
+m,activos_pn,100.1,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,1.18,,,,,,,,
+m,top1,26.79,,,,,,,,
+m,top5,87.45,,,,,,,,
+m,top10,94.32,,,,,,,,
+m,hhi_especies,1758.2081,,,,,,,,
+m,n_emisores,8,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,26.79,,,,,,,,
+m,hhi_emisores,1749.9837,,,,,,,,
+m,sin_emisor_pct,4.04,,,,,,,,
+t,Subsoberano,38.27,3,,,,,,,
+t,Soberano,26.79,1,,,,,,,
+t,Cedear,17.63,1,,,,,,,
+t,ETF,6.79,1,,,,,,,
+t,Cheque,4.04,5,,,,,,,
+t,FCI,1.73,2,,,,,,,
+c,ARS,86.73,,,,,,,,
+c,sin dato,8.52,,,,,,,,
+r,Disponibilidades,1.18,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,69.1,,,,,,,,
+r,Participaciones Accionarias Argentina,17.63,,,,,,,,
+r,Certificados de Participacion Estados Unidos,6.79,,,,,,,,
+r,Certificados de Participacion Argentina,1.73,,,,,,,,
+r,Otros Activos,3.67,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.1,,,,,,,,
+e,Bono Cuasipar ARS CUAP,Soberano,Tesoro Nacional,ARS,26.79,863776822,26.02,0.77,Titulos de Deuda en Peso Argentina,6
+e,Bono Prov Entre R 2025 ERF25,Subsoberano,Prov. Entre R,ARS,20.62,664840540,21.07,-0.45,Titulos de Deuda en Peso Argentina,2
+e,Cedear Berkshire Hathaway,Cedear,Berkshire Hathaway,ARS,17.63,568435437,17.4,0.23,Participaciones Accionarias Argentina,1
+e,Bono Prov La Rioja 2025 RIF25,Subsoberano,Prov. La Rioja,ARS,15.62,503627994,15.75,-0.13,Titulos de Deuda en Peso Argentina,1
+e,Ishares Silver Trust,ETF,Ishares Silver Trust,,6.79,218926638,7.06,-0.27,Certificados de Participacion Estados Unidos,1
+e,Cheque E *MAV251200828,Cheque,,ARS,2.8,90279026,2.81,-0.01,Titulos de Deuda en Peso Argentina,1
+e,Bono Prov Salta SA24D,Subsoberano,Prov. Salta,ARS,2.03,65452294,2.07,-0.04,Titulos de Deuda en Peso Argentina,3
+e,FCI Cocos Ahorro - Clase C,FCI,Cocos Ahorro,,1.4,45139513,1.4,0,Certificados de Participacion Argentina,30
+e,FCI MAF Money Market - Clase B,FCI,MAF Money Market,,0.33,10640028,0.33,0,Certificados de Participacion Argentina,50
+e,Cheque E *CRE261200162,Cheque,,ARS,0.31,9995178,0.31,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *CRE231200152,Cheque,,ARS,0.31,9995178,0.31,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *CRE201200219,Cheque,,ARS,0.31,9995178,0.31,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *CRE171200140,Cheque,,ARS,0.31,9995178,0.31,0,Titulos de Deuda en Peso Argentina,1
+p,Alpha Renta Fija Serie 7,ICBC,RF ARS Disc,2.9821,0.0573,1,,,,
+p,Arpenta (ex Mercosur),Mercofond,RM y Otros ARS,2.2303,0.0528,1,,,,
+p,Compass Argentina Abierto PyMes,Investis,PYME,1.4698,0.0183,1,,,,
+p,Allaria Principal,Allaria,RF ARS Disc,1.4698,0.0092,1,,,,
+p,Alamerica Abierto Pymes,Allaria,PYME,1.4698,0.0091,1,,,,
+p,SBS Abierto Pymes,SBS,PYME,1.4698,0.0071,1,,,,
+p,Desarrollo Argentino II FCI Abierto para el Fin. de la Infra. y la Econ. Real,Investis,INFRA,1.4698,0.0044,1,,,,
+p,Compass Opportunity,Investis,RF MULT Disc,1.4698,0.0035,1,,,,

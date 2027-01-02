@@ -1,0 +1,70 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Fundcorp Capital Abierto Pymes,,,,,,,,
+m,gerente,CMF Asset Management S.A.U.,,,,,,,,
+m,depositaria,Banco C.M.F. S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,PYME,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-18,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-12-11,,,,,,,,
+m,pn,1866423598,,,,,,,,
+m,aum_planilla,1866423598,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-31 06:06,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/83583,,,,,,,,
+m,n_especies,18,,,,,,,,
+m,activos_pn,100.14,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.84,,,,,,,,
+m,top1,17.25,,,,,,,,
+m,top5,52.55,,,,,,,,
+m,top10,80.03,,,,,,,,
+m,hhi_especies,830.9649,,,,,,,,
+m,n_emisores,18,,,,,,,,
+m,emisor_top,Sion Conecta Infraestructura Privada,,,,,,,,
+m,emisor_top_pct,17.25,,,,,,,,
+m,hhi_emisores,830.9649,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,ON,70.39,15,,,,,,,
+t,Fideicomiso financiero,17.25,1,,,,,,,
+t,Soberano,8.17,1,,,,,,,
+t,FCI,3.48,1,,,,,,,
+c,ARS,82.04,,,,,,,,
+c,sin dato,17.25,,,,,,,,
+r,Disponibilidades,0.84,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,78.57,,,,,,,,
+r,Certificados de Participacion Argentina,20.73,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.14,,,,,,,,
+e,FF Sion Conecta Infraestructura Privada S1,Fideicomiso financiero,Sion Conecta Infraestructura Privada,,17.25,321958071,17.18,0.07,Certificados de Participacion Argentina,15
+e,ON Automotores Pampeanos Clase 1,ON,Automotores Pampeanos,ARS,10.39,193921412,10.35,0.04,Titulos de Deuda en Peso Argentina,10
+e,ON PyMe Gar Agropecuaria Sur S1,ON,PyMe Gar Agropecuaria Sur,ARS,9.22,172084256,9.19,0.03,Titulos de Deuda en Peso Argentina,10
+e,Lecap S16F7,Soberano,Tesoro Nacional,ARS,8.17,152486808,8.13,0.04,Titulos de Deuda en Peso Argentina,112
+e,ON Madero Harbour S1 C2 161027,ON,Madero Harbour,ARS,7.52,140355055,7.45,0.07,Titulos de Deuda en Peso Argentina,4
+e,ON Pyme RDA Renting S3 C1,ON,Pyme RDA Renting,ARS,6.35,118517898,6.35,0,Titulos de Deuda en Peso Argentina,6
+e,ON Tecnovax S1 C1,ON,Tecnovax,ARS,5.46,101906728,5.44,0.02,Titulos de Deuda en Peso Argentina,6
+e,ON Sumatoria C9,ON,Sumatoria,ARS,5.42,101160159,5.41,0.01,Titulos de Deuda en Peso Argentina,6
+e,ON Pyme Gar Demagro S1 C1,ON,Pyme Gar Demagro,ARS,5.13,95747531,5.13,0,Titulos de Deuda en Peso Argentina,5
+e,ON Pyme Gar ENTRE S1,ON,Pyme Gar ENTRE,ARS,5.12,95560888,5.11,0.01,Titulos de Deuda en Peso Argentina,4
+e,ON Pyme Gar Rafaela Alimentos S1 C2,ON,Pyme Gar Rafaela Alimentos,ARS,4.47,83429135,4.48,-0.01,Titulos de Deuda en Peso Argentina,6
+e,ON Hogar y Tecnología S1 131027,ON,Hogar y Tecnología,ARS,3.8,70924097,3.78,0.02,Titulos de Deuda en Peso Argentina,5
+e,ON Pyme Spazios Inmuebles S1 C1,ON,Pyme Spazios Inmuebles,ARS,3.63,67751177,5.76,-2.13,Titulos de Deuda en Peso Argentina,12
+e,FCI Lombard Renta en $,FCI,Lombard Renta en $,ARS,3.48,64951541,1.64,1.84,Certificados de Participacion Argentina,28
+e,ON Pyme Edisur S1,ON,Pyme Edisur,ARS,1.99,37141830,1.99,0,Titulos de Deuda en Peso Argentina,3
+e,ON BLM Desarrollos S1,ON,BLM Desarrollos,ARS,0.95,17731024,0.95,0,Titulos de Deuda en Peso Argentina,8
+e,ON Maximia S1,ON,Maximia,ARS,0.68,12691680,0.68,0,Titulos de Deuda en Peso Argentina,8
+e,ON Ratto Hnos S1 C1 110228,ON,Ratto Hnos,ARS,0.26,4852701,0.26,0,Titulos de Deuda en Peso Argentina,9
+p,Fundcorp Performance,CMF,T+1,9.2729,0.1549,3,,,,
+p,Pionero Renta Pesos,Macro,RF ARS Lecap,8.5181,0.1648,2,,,,
+p,Premier Abierto Pymes,Supervielle,PYME,8.3227,0.0958,7,,,,
+p,Pionero Patrimonio I,Macro,RF ARS Lecap,8.2481,0.1318,2,,,,
+p,Consultatio Multimercado IV,Consultatio,RF MULT Disc,8.2284,0.1989,1,,,,
+p,Schroder Balanceado,Schroder,RM y Otros ARS,8.2284,0.1688,1,,,,
+p,Consultatio Estrategia,Consultatio,RF ARS Disc,8.2284,0.1681,1,,,,
+p,Delta Patrimonio I,Delta,RV Global,8.2284,0.1679,1,,,,

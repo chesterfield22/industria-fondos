@@ -1,0 +1,73 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Allaria Desarrollo e Infraestructura,,,,,,,,
+m,gerente,Allaria Fondos Administrados S.G.F.C.I.S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,INFRA,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-18,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-12-11,,,,,,,,
+m,pn,9153779324,,,,,,,,
+m,aum_planilla,9153779324,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-30 20:30,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63569,,,,,,,,
+m,n_especies,18,,,,,,,,
+m,activos_pn,100.16,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.9,,,,,,,,
+m,top1,20.29,,,,,,,,
+m,top5,65.14,,,,,,,,
+m,top10,91.85,,,,,,,,
+m,hhi_especies,1114.5622,,,,,,,,
+m,n_emisores,14,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,20.29,,,,,,,,
+m,hhi_emisores,1528.7806,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,ON,73.61,10,,,,,,,
+t,Soberano,20.29,1,,,,,,,
+t,Subsoberano,3.69,1,,,,,,,
+t,FCI,1.37,5,,,,,,,
+t,Fideicomiso financiero,0.3,1,,,,,,,
+c,ARS,97.59,,,,,,,,
+c,sin dato,1.67,,,,,,,,
+r,Disponibilidades,0.9,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,97.59,,,,,,,,
+r,Participaciones Accionarias Argentina,,,,,,,,,
+r,Certificados de Participacion Argentina,1.67,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.16,,,,,,,,
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,20.29,1857301825,18.51,1.78,Titulos de Deuda en Peso Argentina,238
+e,ON Genneia Clase 50,ON,Genneia,ARS,15.35,1405105126,15.66,-0.31,Titulos de Deuda en Peso Argentina,19
+e,ON Pan Amer. Energy C 17,ON,Pan Amer. Energy,ARS,11.25,1029800174,11.51,-0.26,Titulos de Deuda en Peso Argentina,14
+e,ON Vista Gas y Oil Arg C21,ON,Vista Gas y Oil Arg,ARS,10.93,1000508080,11.19,-0.26,Titulos de Deuda en Peso Argentina,30
+e,ON YPF Clase XXVI,ON,YPF,ARS,7.32,670056647,7.5,-0.18,Titulos de Deuda en Peso Argentina,4
+e,ON YPF C 20,ON,YPF,ARS,6.53,597741790,6.68,-0.15,Titulos de Deuda en Peso Argentina,6
+e,ON Vista Gas y Oil Arg C25,ON,Vista Gas y Oil Arg,ARS,6.17,564788184,6.32,-0.15,Titulos de Deuda en Peso Argentina,20
+e,ON YPF Luz Cl10,ON,YPF Luz,ARS,6.01,550142137,6.15,-0.14,Titulos de Deuda en Peso Argentina,12
+e,ON Telecom C14 TLCFO,ON,Telecom,ARS,4.31,394527889,4.42,-0.11,Titulos de Deuda en Peso Argentina,21
+e,Bono CABA 2028 BDC28,Subsoberano,Prov. CABA,ARS,3.69,337774457,3.7,-0.01,Titulos de Deuda en Peso Argentina,20
+e,ON Genneia Clase 38,ON,Genneia,ARS,3.59,328620678,3.67,-0.08,Titulos de Deuda en Peso Argentina,2
+e,ON Vista Gas y Oil Arg C19,ON,Vista Gas y Oil Arg,ARS,2.15,196806255,2.2,-0.05,Titulos de Deuda en Peso Argentina,10
+e,FCI Argenfunds Liquidez - Clase B,FCI,Argenfunds Liquidez,,0.92,84214770,0.95,-0.03,Certificados de Participacion Argentina,52
+e,FCI Pellegrini I FCIC - Clase U,FCI,Pellegrini I FCIC,,0.42,38445873,0.43,-0.01,Certificados de Participacion Argentina,11
+e,FF Proyecto VIDA CP,Fideicomiso financiero,Proyecto VIDA CP,,0.3,27461338,0.31,-0.01,Certificados de Participacion Argentina,9
+e,FCI Schroder Liquidez - Clase B,FCI,Schroder Liquidez,,0.01,915377.9324,0.01,0,Certificados de Participacion Argentina,47
+e,FCI Ciclo Nova Ahorro - Clase E,FCI,Ciclo Nova Ahorro,,0.01,915377.9324,0.01,0,Certificados de Participacion Argentina,37
+e,FCI Max Money Market - Clase B,FCI,Max Money Market,,0.01,915377.9324,0.01,0,Certificados de Participacion Argentina,16
+b,FCI SBS Ahorro Pesos Cl B,0.01,FCI,,,,,,,
+p,Alpha Renta Cobertura,ICBC,RF USD Linked,23.9273,0.4188,3,,,,
+p,Allaria Diversificado,Allaria,RM y Otros ARS,21.3681,0.4312,2,,,,
+p,Allaria Renta Mixta,Allaria,RM y Otros ARS,21.3681,0.3916,2,,,,
+p,Consultatio Multimercado I,Consultatio,RF MULT Disc,20.7422,0.3891,2,,,,
+p,Ciclo Nova Multiestrategia II,Ciclo Nova,RF MULT Disc,20.5902,0.4298,2,,,,
+p,IAM Renta Balanceada,BIND,RF USD Linked,20.4513,0.4904,2,,,,
+p,IAM Renta Plus,BIND,T+1,20.4513,0.4063,2,,,,
+p,IAM Renta Mixta,BIND,RM y Otros ARS,20.4513,0.3901,2,,,,

@@ -1,0 +1,65 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Pellegrini Integral,,,,,,,,
+m,gerente,Pellegrini S.A.S.G.F.C.I.,,,,,,,,
+m,depositaria,Banco de La Nacion Argentina,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,RM y Otros ARS,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-18,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-12-11,,,,,,,,
+m,pn,13188413950,,,,,,,,
+m,aum_planilla,13188413950,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2027-01-02 00:37,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63309,,,,,,,,
+m,n_especies,11,,,,,,,,
+m,activos_pn,100.15,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,1.52,,,,,,,,
+m,top1,28.94,,,,,,,,
+m,top5,80.3,,,,,,,,
+m,top10,98.6,,,,,,,,
+m,hhi_especies,1661.1863,,,,,,,,
+m,n_emisores,5,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,81.04,,,,,,,,
+m,hhi_emisores,6845.0857,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,81.04,7,,,,,,,
+t,Acción,16.64,1,,,,,,,
+t,FCI,0.97,3,,,,,,,
+c,ARS,74.8,,,,,,,,
+c,USD,22.88,,,,,,,,
+c,sin dato,0.97,,,,,,,,
+r,Disponibilidades,1.52,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,58.14,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,22.88,,,,,,,,
+r,Participaciones Accionarias Argentina,16.64,,,,,,,,
+r,Certificados de Participacion Argentina,0.97,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.15,,,,,,,,
+e,Bono Boncer TZX28,Soberano,Tesoro Nacional,ARS,28.94,3816726997,29.64,-0.7,Titulos de Deuda en Peso Argentina,105
+e,YPF S.A.,Acción,YPF,ARS,16.64,2194552081,15.74,0.9,Participaciones Accionarias Argentina,120
+e,Bonos Rep Argentina AL35,Soberano,Tesoro Nacional,USD,16.08,2120696963,15.61,0.47,Titulos de Deuda en Dolar Estadounidense,32
+e,Bono Dual TXMD9,Soberano,Tesoro Nacional,ARS,11.84,1561508212,12.03,-0.19,Titulos de Deuda en Peso Argentina,39
+e,Bonos Rep Argentina 2030,Soberano,Tesoro Nacional,USD,6.8,896812149,6.81,-0.01,Titulos de Deuda en Dolar Estadounidense,67
+e,Lecap S26F7,Soberano,Tesoro Nacional,ARS,6.29,829551237,6.44,-0.15,Titulos de Deuda en Peso Argentina,79
+e,Bono Boncer TZXD7,Soberano,Tesoro Nacional,ARS,5.61,739870023,5.73,-0.12,Titulos de Deuda en Peso Argentina,155
+e,Bono Boncer 2027 TZXM7,Soberano,Tesoro Nacional,ARS,5.48,722725084,5.63,-0.15,Titulos de Deuda en Peso Argentina,165
+e,FCI Adcap Ahorro Pesos - Clase I,FCI,Adcap Ahorro Pesos,,0.84,110782677,0.9,-0.06,Certificados de Participacion Argentina,54
+e,FCI MEGAQM Pesos - Clase B,FCI,MEGAQM Pesos,,0.08,10550731,0.14,-0.06,Certificados de Participacion Argentina,80
+e,FCI Allaria Ahorro - Clase C,FCI,Allaria Ahorro,,0.05,6594207,0.06,-0.01,Certificados de Participacion Argentina,110
+p,Balanz Performance I,Balanz,RF MULT Disc,40.5778,0.5819,3,,,,
+p,Pellegrini Renta Fija Plus,Pellegrini,RF MULT Disc,38.1254,0.4754,7,,,,
+p,Delta Gestion VII,Delta,RM y Otros ARS,36.8046,0.5858,3,,,,
+p,Consultatio Retorno Total,Consultatio,RM y Otros ARS,35.0631,0.4905,3,,,,
+p,Balanz Institucional,Balanz,RF ARS CER,35.0228,0.5422,2,,,,
+p,Consultatio Renta Balanceada,Consultatio,RF ARS Disc,35.0228,0.4802,2,,,,
+p,Ualintec Renta Fija Pesos,Ualá,RF ARS Disc,34.0851,0.4864,3,,,,
+p,Axis Estrategia 13,Axis,RM y Otros ARS,33.2688,0.6222,3,,,,

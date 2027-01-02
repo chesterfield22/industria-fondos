@@ -1,0 +1,83 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,IAM Renta Balanceada,,,,,,,,
+m,gerente,Industrial Asset Management S.G.F.C.I.S.A.,,,,,,,,
+m,depositaria,Banco Industrial S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF USD Linked,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-18,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-12-11,,,,,,,,
+m,pn,17125218204,,,,,,,,
+m,aum_planilla,17125218204,,,,,,,,
+m,dif_pn_aum,-0,,,,,,,,
+m,relevado,2026-12-30 20:30,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/81670,,,,,,,,
+m,n_especies,23,,,,,,,,
+m,activos_pn,100.06,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.21,,,,,,,,
+m,top1,30.96,,,,,,,,
+m,top5,66.19,,,,,,,,
+m,top10,83.27,,,,,,,,
+m,hhi_especies,1472.2823,,,,,,,,
+m,n_emisores,13,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,59.28,,,,,,,,
+m,hhi_emisores,3657.5308,,,,,,,,
+m,sin_emisor_pct,5.13,,,,,,,,
+t,Soberano,59.28,4,,,,,,,
+t,ON,27.76,11,,,,,,,
+t,Fideicomiso financiero,5.66,2,,,,,,,
+t,Pagaré,5.13,5,,,,,,,
+t,FCI,2.02,1,,,,,,,
+c,ARS,87.04,,,,,,,,
+c,sin dato,7.68,,,,,,,,
+c,USD,5.13,,,,,,,,
+r,Disponibilidades,0.21,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,87.05,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,5.12,,,,,,,,
+r,Certificados de Participacion Argentina,7.68,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.06,,,,,,,,
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,30.96,5301967556,29.86,1.1,Titulos de Deuda en Peso Argentina,238
+e,Lecap S31G7,Soberano,Tesoro Nacional,ARS,17.93,3070551624,,17.93,Titulos de Deuda en Peso Argentina,26
+e,Bono Bocon 2029 PR17,Soberano,Tesoro Nacional,ARS,6.94,1188490143,6.6,0.34,Titulos de Deuda en Peso Argentina,18
+e,ON Oldelval Clase 5,ON,Oldelval,ARS,5.5,941887001,5.32,0.18,Titulos de Deuda en Peso Argentina,33
+e,ON BBVA Frances Cl 44,ON,BBVA Frances,ARS,4.86,832285605,4.7,0.16,Titulos de Deuda en Peso Argentina,23
+e,ON Telecom C12 TLCDO,ON,Telecom,ARS,4.73,810022821,4.6,0.13,Titulos de Deuda en Peso Argentina,25
+e,Bono Boncer TZXD7,Soberano,Tesoro Nacional,ARS,3.45,590820028,6.61,-3.16,Titulos de Deuda en Peso Argentina,155
+e,ON Pan American C26,ON,Pan American,ARS,3.24,554857070,,3.24,Titulos de Deuda en Peso Argentina,37
+e,FF Mercado Credito 56 CA,Fideicomiso financiero,Mercado Credito,,2.86,489781241,2.74,0.12,Certificados de Participacion Argentina,48
+e,FF Mercado Credito 57 CA,Fideicomiso financiero,Mercado Credito,,2.8,479506110,,2.8,Certificados de Participacion Argentina,10
+e,Pagare #UBS300970002,Pagaré,,USD,2.72,465805935,2.64,0.08,Titulos de Deuda en Dolar Estadounidense,1
+e,ON CGC C 39,ON,CGC,ARS,2.53,433268021,1.21,1.32,Titulos de Deuda en Peso Argentina,31
+e,FCI Ciclo Nova Ahorro - Clase E,FCI,Ciclo Nova Ahorro,,2.02,345929408,5.64,-3.62,Certificados de Participacion Argentina,37
+e,ON Tarj Naranja C68 S2,ON,Tarj Naranja,ARS,1.73,296266275,1.7,0.03,Titulos de Deuda en Peso Argentina,11
+e,ON Havanna S1,ON,Havanna,ARS,1.49,255165751,1.46,0.03,Titulos de Deuda en Peso Argentina,6
+e,ON Credicuotas Consumo S26,ON,Credicuotas Consumo,ARS,1.43,244890620,1.4,0.03,Titulos de Deuda en Peso Argentina,5
+e,Pagare #UPO220570001,Pagaré,,USD,1.38,236328011,1.33,0.05,Titulos de Deuda en Dolar Estadounidense,1
+e,ON Petroqui C Rivadavia PQCOO,ON,Petroqui C Rivadavia PQCOO,ARS,1.15,196940009,1.12,0.03,Titulos de Deuda en Peso Argentina,14
+e,ON Inversora Juramento C6 JNC6O,ON,Inversora Juramento,ARS,0.65,111313918,0.63,0.02,Titulos de Deuda en Peso Argentina,11
+e,Pagare #UAV100470002,Pagaré,,USD,0.56,95901222,0.54,0.02,Titulos de Deuda en Dolar Estadounidense,1
+e,ON Oldelval Clase 3,ON,Oldelval,ARS,0.45,77063482,0.44,0.01,Titulos de Deuda en Peso Argentina,36
+e,Pagare #UPO120470001,Pagaré,,USD,0.37,63363307,0.36,0.01,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UPO150470001,Pagaré,,USD,0.1,17125218,0.1,0,Titulos de Deuda en Dolar Estadounidense,1
+b,Bono Boncer 2027 TZXM7,6.77,Soberano,,,,,,,
+b,FCI MAF Money Market - Clase B,6.48,FCI,,,,,,,
+b,FCI Adcap Ahorro Pesos - Clase B,5.64,FCI,,,,,,,
+b,Bono Boncer TZXS8,1.96,Soberano,,,,,,,
+b,Pagare #UPO171260001,0.1,Pagaré,,,,,,,
+p,IAM Renta Plus,BIND,T+1,41.6374,0.6179,4,,,,
+p,IAM Renta Mixta,BIND,RM y Otros ARS,35.1425,0.5771,3,,,,
+p,Consultatio Renta Fija Argentina F.C.I.,Consultatio,RF USD Linked,34.4293,0.5643,4,,,,
+p,Mills Renta Fija Crecimiento Pesos,Mills Capital,RF ARS Disc,34.4204,0.6368,3,,,,
+p,BAVSA Retorno Total,BAVSA,RM y Otros ARS,34.3139,0.6412,2,,,,
+p,Novus Gestion,Novus,RF ARS Disc,33.4684,0.5681,3,,,,
+p,MEGAQM Estrategia 7,MegaQM,RF ARS Disc,33.1814,0.5941,2,,,,
+p,1810 Renta Fija Argentina,Proahorro,RF MULT Disc,33.0867,0.6385,2,,,,

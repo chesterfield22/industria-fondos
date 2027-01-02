@@ -1,0 +1,72 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Champaquí Renta Pesos,,,,,,,,
+m,gerente,Bancor Fondos S.G.F.C.I.S.A.U.,,,,,,,,
+m,depositaria,Banco de Cordoba S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,T+1,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-18,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-12-11,,,,,,,,
+m,pn,20164264545,,,,,,,,
+m,aum_planilla,20164264545,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-30 20:30,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/86526,,,,,,,,
+m,n_especies,19,,,,,,,,
+m,activos_pn,100.3,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0,,,,,,,,
+m,top1,23.87,,,,,,,,
+m,top5,51.36,,,,,,,,
+m,top10,76.6,,,,,,,,
+m,hhi_especies,976.4638,,,,,,,,
+m,n_emisores,10,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,41.59,,,,,,,,
+m,hhi_emisores,2278.8672,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,ON,55.09,12,,,,,,,
+t,Soberano,41.59,6,,,,,,,
+t,FCI,3.62,1,,,,,,,
+c,ARS,96.68,,,,,,,,
+c,sin dato,3.62,,,,,,,,
+r,Disponibilidades,,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,96.68,,,,,,,,
+r,Certificados de Participacion Argentina,3.62,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.3,,,,,,,,
+e,Bono Boncer 2027 TZXM7,Soberano,Tesoro Nacional,ARS,23.87,4813209947,25.94,-2.07,Titulos de Deuda en Peso Argentina,165
+e,ON ICBC Clase 10 261127,ON,ICBC,ARS,10.06,2028525013,10.16,-0.1,Titulos de Deuda en Peso Argentina,26
+e,ON Santander Rio S 32,ON,Santander Rio,ARS,6.34,1278414372,6.39,-0.05,Titulos de Deuda en Peso Argentina,42
+e,Boncer TZXY7,Soberano,Tesoro Nacional,ARS,5.82,1173560197,,5.82,Titulos de Deuda en Peso Argentina,120
+e,ON Arcor C8,ON,Arcor,ARS,5.27,1062656742,5.31,-0.04,Titulos de Deuda en Peso Argentina,21
+e,ON Santander Rio S 31,ON,Santander Rio,ARS,5.15,1038459624,5.19,-0.04,Titulos de Deuda en Peso Argentina,39
+e,ON Mercado Pago C8,ON,Mercado Pago,ARS,5.06,1020311786,5.1,-0.04,Titulos de Deuda en Peso Argentina,16
+e,ON Mercado Pago C9,ON,Mercado Pago,ARS,5.02,1012246080,5.07,-0.05,Titulos de Deuda en Peso Argentina,36
+e,Lecap S16A7,Soberano,Tesoro Nacional,ARS,5.02,1012246080,,5.02,Titulos de Deuda en Peso Argentina,54
+e,ON Banco Prov Clase 6,ON,Banco Provincia,ARS,4.99,1006196801,5.05,-0.06,Titulos de Deuda en Peso Argentina,40
+e,ON Arcor C9,ON,Arcor,ARS,4.98,1004180374,,4.98,Titulos de Deuda en Peso Argentina,18
+e,FCI Argenfunds Liquidez - Clase B,FCI,Argenfunds Liquidez,,3.62,729946377,,3.62,Certificados de Participacion Argentina,52
+e,Letra Tamar TEM TMF27,Soberano,Tesoro Nacional,ARS,3.26,657355024,3.28,-0.02,Titulos de Deuda en Peso Argentina,139
+e,ON Banco Comafi C22,ON,Banco Comafi,ARS,2.6,524270878,2.62,-0.02,Titulos de Deuda en Peso Argentina,27
+e,ON Banco Nacion Argentina Clase 1,ON,Banco Nacion Argentina,ARS,2.56,516205172,2.58,-0.02,Titulos de Deuda en Peso Argentina,56
+e,Letra Tamar TEM M30A7,Soberano,Tesoro Nacional,ARS,2.55,514188746,2.57,-0.02,Titulos de Deuda en Peso Argentina,102
+e,ON Mercado Pago C6,ON,Mercado Pago,ARS,2.54,512172319,2.56,-0.02,Titulos de Deuda en Peso Argentina,19
+e,Lecer X29E7,Soberano,Tesoro Nacional,ARS,1.07,215757631,1.08,-0.01,Titulos de Deuda en Peso Argentina,104
+e,ON Pyme Urbano Express Argentina S1,ON,Pyme Urbano Express Argentina,ARS,0.52,104854176,0.53,-0.01,Titulos de Deuda en Peso Argentina,19
+b,Bono Boncer TZXD6,10.56,Soberano,,,,,,,
+b,FCI ST Zero - Clase C,2.16,FCI,,,,,,,
+p,Balanz Capital Ahorro,Balanz,T+1,36.0798,0.6939,7,,,,
+p,Pionero Renta Balanceado,Macro,RF ARS CER,35.2937,0.5712,5,,,,
+p,Consultatio Renta Nacional,Consultatio,T+1,33.4112,0.5668,8,,,,
+p,MEGAQM Acciones Latam,MegaQM,RF ARS Disc,32.8514,0.5717,3,,,,
+p,MAF Ahorro Pesos,Mariva,RF ARS CER,30.668,0.5656,3,,,,
+p,FBA Cobertura Pesos,BBVA,RF ARS CER,30.668,0.5308,3,,,,
+p,Argenfunds Financiamiento Pesos,Argenfunds,RF ARS Disc,29.5912,0.5473,3,,,,
+p,Stonex Crecimiento III,StoneX,RM y Otros ARS,28.571,0.6281,3,,,,

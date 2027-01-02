@@ -1,0 +1,83 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Chimpay Ahorro en Dólares,,,,,,,,
+m,gerente,Chimpay S.A.,,,,,,,,
+m,depositaria,Banco Industrial S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF USD Disc,,,,,,,,
+m,moneda_fondo,Dolar Estadounidense,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-18,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-12-11,,,,,,,,
+m,pn,4302255,,,,,,,,
+m,aum_planilla,4302255,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-31 11:24,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/88831,,,,,,,,
+m,n_especies,26,,,,,,,,
+m,activos_pn,88.85,,,,,,,,
+m,pasivos_cnv,11.15,,,,,,,,
+m,liquidez,2.91,,,,,,,,
+m,top1,8.25,,,,,,,,
+m,top5,28.52,,,,,,,,
+m,top10,50.3,,,,,,,,
+m,hhi_especies,372.8186,,,,,,,,
+m,n_emisores,19,,,,,,,,
+m,emisor_top,Pampa Energia,,,,,,,,
+m,emisor_top_pct,11.16,,,,,,,,
+m,hhi_emisores,533.5237,,,,,,,,
+m,sin_emisor_pct,0.49,,,,,,,,
+t,ON,70.62,19,,,,,,,
+t,FCI,6.22,2,,,,,,,
+t,Subsoberano,5.82,2,,,,,,,
+t,Caución,2.91,1,,,,,,,
+t,Soberano,2.8,1,,,,,,,
+t,Pagaré,0.49,1,,,,,,,
+c,sin dato,79.24,,,,,,,,
+c,USD,9.13,,,,,,,,
+c,ARS,0.49,,,,,,,,
+r,Disponibilidades,,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense MEP,79.23,,,,,,,,
+r,Operaciones a Plazo en Dolar Estadounidense MEP,2.91,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,0.49,,,,,,,,
+r,Certificados de Participacion Argentina,6.22,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,11.15,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),-11.15,,,,,,,,
+e,ON Pampa Energia C29,ON,Pampa Energia,,8.25,354936.0655,8.45,-0.2,Titulos de Deuda en Dolar Estadounidense MEP,28
+e,ON Tecpetrol C10,ON,Tecpetrol,,5.63,242216.9756,5.77,-0.14,Titulos de Deuda en Dolar Estadounidense MEP,34
+e,ON Telecom C24,ON,Telecom,,5.03,216403.4436,5.16,-0.13,Titulos de Deuda en Dolar Estadounidense MEP,30
+e,ON YPF Luz C18 YFCJO,ON,YPF Luz,,4.88,209950.0606,5,-0.12,Titulos de Deuda en Dolar Estadounidense MEP,41
+e,ON Banco de Galicia 33 BYZ2O,ON,Banco de Galicia,,4.73,203496.6776,4.85,-0.12,Titulos de Deuda en Dolar Estadounidense MEP,17
+e,ON YPF Clase 44,ON,YPF,,4.71,202636.2265,4.83,-0.12,Titulos de Deuda en Dolar Estadounidense MEP,12
+e,ON YPF Clase 43,ON,YPF,,4.7,202206.001,4.82,-0.12,Titulos de Deuda en Dolar Estadounidense MEP,31
+e,ON Supervielle Clase W,ON,Supervielle,,4.69,201775.7754,4.81,-0.12,Titulos de Deuda en Dolar Estadounidense MEP,19
+e,ON Oldelval Clase 7,ON,Oldelval,,3.93,169078.6349,4.03,-0.1,Titulos de Deuda en Dolar Estadounidense MEP,41
+e,FCI IAM Liquidez en Dólares - Clase B,FCI,IAM Liquidez en Dólares,USD,3.75,161334.5752,8.86,-5.11,Certificados de Participacion Argentina,13
+e,ON Central Puerto Clase F,ON,Central Puerto,,3.52,151439.388,3.61,-0.09,Titulos de Deuda en Dolar Estadounidense MEP,16
+e,ON Tarj Naranja C68 S2,ON,Tarj Naranja,,3.52,151439.388,3.61,-0.09,Titulos de Deuda en Dolar Estadounidense MEP,11
+e,ON Banco de Galicia 34 BY34O,ON,Banco de Galicia,,3.07,132079.2389,3.14,-0.07,Titulos de Deuda en Dolar Estadounidense MEP,11
+e,Bono Prov San Juan SJO35,Subsoberano,Prov. San Juan,,2.95,126916.5325,3.02,-0.07,Titulos de Deuda en Dolar Estadounidense MEP,35
+e,Caucion Colocadora U$S MEP,Caución,Caución MEP,USD,2.91,125195.6304,,2.91,Operaciones a Plazo en Dolar Estadounidense MEP,1
+e,ON Pampa Energia C27,ON,Pampa Energia,,2.91,125195.6304,2.98,-0.07,Titulos de Deuda en Dolar Estadounidense MEP,31
+e,Bono Prov Cordoba 030235,Subsoberano,Prov. Cordoba,,2.87,123474.7283,2.94,-0.07,Titulos de Deuda en Dolar Estadounidense MEP,29
+e,Bono del Tesoro Nacional AO28,Soberano,Tesoro Nacional,,2.8,120463.1495,2.79,0.01,Titulos de Deuda en Dolar Estadounidense MEP,71
+e,FCI Adcap Ahorro Dólares - Clase E,FCI,Adcap Ahorro Dólares,USD,2.47,106265.7069,2.54,-0.07,Certificados de Participacion Argentina,38
+e,ON Vista Energy 31,ON,Vista Energy,,2.46,105835.4814,2.52,-0.06,Titulos de Deuda en Dolar Estadounidense MEP,10
+e,ON Loma Negra C7,ON,Loma Negra,,2.43,104544.8048,2.49,-0.06,Titulos de Deuda en Dolar Estadounidense MEP,30
+e,ON Oldelval Clase 8,ON,Oldelval,,2.38,102393.6771,,2.38,Titulos de Deuda en Dolar Estadounidense MEP,6
+e,ON Banco Comafi C28,ON,Banco Comafi,,1.98,85184.6557,,1.98,Titulos de Deuda en Dolar Estadounidense MEP,3
+e,ON Tecpetrol C13,ON,Tecpetrol,,1.33,57219.996,1.36,-0.03,Titulos de Deuda en Dolar Estadounidense MEP,18
+e,Pagare #UAG310370006,Pagaré,,ARS,0.49,21081.0512,0.51,-0.02,Titulos de Deuda en Peso Argentina,1
+e,ON Oldelval Clase 6,ON,Oldelval,,0.47,20220.6001,0.49,-0.02,Titulos de Deuda en Dolar Estadounidense MEP,40
+p,Consultatio Multimercado III,Consultatio,RF USD corp loc,30.7872,0.3632,10,,,,
+p,Galileo Multi Strategy,Delta,RF USD corp loc,28.2434,0.3816,9,,,,
+p,ConoSur Renta Fija Corporativa,Cono Sur,RF USD corp loc,25.4225,0.3978,9,,,,
+p,MAF Mix II,Mariva,RF USD corp loc,22.4961,0.3256,5,,,,
+p,Axis Rosental USD Strategic Income,Axis,RF USD Disc,21.2127,0.3008,8,,,,
+p,Balanz Capital Estrategia VII USD,Balanz,RM y Otros USD,21.1716,0.2873,6,,,,
+p,Allaria Dólar Dinámico,Allaria,RF USD corp loc,19.2064,0.2399,6,,,,
+p,Consultatio Multimercado V,Consultatio,RF USD Disc,17.1856,0.1458,4,,,,

@@ -1,0 +1,71 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,MAF Renta Balanceada 2,,,,,,,,
+m,gerente,Mariva Asset Management S.A.U.S.G.F.C.I.,,,,,,,,
+m,depositaria,Banco Mariva S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,RM y Otros ARS,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-18,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-12-11,,,,,,,,
+m,pn,4941537192,,,,,,,,
+m,aum_planilla,4941537188,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2027-01-02 00:37,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63629,,,,,,,,
+m,n_especies,13,,,,,,,,
+m,activos_pn,100.1,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.01,,,,,,,,
+m,top1,19.62,,,,,,,,
+m,top5,60.19,,,,,,,,
+m,top10,92.96,,,,,,,,
+m,hhi_especies,1044.3588,,,,,,,,
+m,n_emisores,3,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,67.54,,,,,,,,
+m,hhi_emisores,4656.7512,,,,,,,,
+m,sin_emisor_pct,20,,,,,,,,
+t,Soberano,67.54,9,,,,,,,
+t,Cheque,10.08,1,,,,,,,
+t,Pagaré,9.92,1,,,,,,,
+t,Subsoberano,9.14,1,,,,,,,
+t,FCI,3.4,1,,,,,,,
+c,ARS,96.67,,,,,,,,
+c,sin dato,3.4,,,,,,,,
+c,USD,0.01,,,,,,,,
+r,Disponibilidades,0.01,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,96.68,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,0.01,,,,,,,,
+r,Certificados de Participacion Argentina,3.4,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.1,,,,,,,,
+e,Letra Tesoro Nac D15E7,Soberano,Tesoro Nacional,ARS,19.62,969529597,19.76,-0.14,Titulos de Deuda en Peso Argentina,114
+e,Lelink D29E7,Soberano,Tesoro Nacional,ARS,11.43,564817701,11.52,-0.09,Titulos de Deuda en Peso Argentina,128
+e,Cheque E *MAV211202028,Cheque,,ARS,10.08,498106949,10.07,0.01,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV140170074,Pagaré,,ARS,9.92,490200489,,9.92,Titulos de Deuda en Peso Argentina,1
+e,Bono Prov Cordoba 2027 COY27,Subsoberano,Prov. Cordoba,ARS,9.14,451656499,9.13,0.01,Titulos de Deuda en Peso Argentina,23
+e,Lecap S16A7,Soberano,Tesoro Nacional,ARS,7.17,354308217,,7.17,Titulos de Deuda en Peso Argentina,54
+e,Boncer TZXY7,Soberano,Tesoro Nacional,ARS,7.12,351837448,,7.12,Titulos de Deuda en Peso Argentina,120
+e,Bono Boncer 2027 TZXM7,Soberano,Tesoro Nacional,ARS,7.06,348872526,7.07,-0.01,Titulos de Deuda en Peso Argentina,165
+e,Bono Boncer TXMJ9,Soberano,Tesoro Nacional,ARS,6.88,339977759,6.83,0.05,Titulos de Deuda en Peso Argentina,41
+e,Bono Dual TXMD8,Soberano,Tesoro Nacional,ARS,4.54,224345789,4.52,0.02,Titulos de Deuda en Peso Argentina,69
+e,Lecap S16F7,Soberano,Tesoro Nacional,ARS,3.71,183331030,3.68,0.03,Titulos de Deuda en Peso Argentina,112
+e,FCI Toronto T Ahorro B,FCI,Toronto T Ahorro B,,3.4,168012265,,3.4,Certificados de Participacion Argentina,14
+e,Bonos Rep Argentina 2030,Soberano,Tesoro Nacional,USD,0.01,494153.7192,0.01,0,Titulos de Deuda en Dolar Estadounidense,67
+b,Bono Dual TTD26,13.75,Soberano,,,,,,,
+b,Bono Boncer TZXD6,12.16,Soberano,,,,,,,
+b,FCI IAM Ahorro Pesos C B,4.58,FCI,,,,,,,
+p,Pellegrini Agro FCI,Pellegrini,RM y Otros ARS,45.1929,0.7112,4,,,,
+p,MEGAQM Retorno Total,MegaQM,RF ARS Disc,44.8384,0.6098,4,,,,
+p,Champaquí Ahorro Mixto,Bancor,RF ARS CER,43.6252,0.5645,4,,,,
+p,Pionero Integral,Macro,RF MULT Disc,42.1671,0.6254,4,,,,
+p,Champaquí Renta Futura,Bancor,RF MULT Disc,39.2489,0.5202,4,,,,
+p,Pionero Abierto,Macro,RF MULT Disc,38.1894,0.6082,3,,,,
+p,FBA Horizonte,BBVA,RF USD Linked,38.0795,0.6747,3,,,,
+p,Champaquí Estratégico,Bancor,RF USD Linked,38.0795,0.6462,3,,,,

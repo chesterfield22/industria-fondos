@@ -1,0 +1,915 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Axis Producir FCIA Pymes,,,,,,,,
+m,gerente,Axis S.G.F.C.I.S.A.,,,,,,,,
+m,depositaria,Banco Comafi S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,PYME,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-18,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-12-11,,,,,,,,
+m,pn,10931304645,,,,,,,,
+m,aum_planilla,10931304645,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-30 20:30,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/86703,,,,,,,,
+m,n_especies,792,,,,,,,,
+m,activos_pn,99.55,,,,,,,,
+m,pasivos_cnv,0.45,,,,,,,,
+m,liquidez,0,,,,,,,,
+m,top1,6.4,,,,,,,,
+m,top5,18.62,,,,,,,,
+m,top10,26.16,,,,,,,,
+m,hhi_especies,111.4479,,,,,,,,
+m,n_emisores,2,,,,,,,,
+m,emisor_top,Pyme Norvex,,,,,,,,
+m,emisor_top_pct,6.4,,,,,,,,
+m,hhi_emisores,44.2361,,,,,,,,
+m,sin_emisor_pct,91.16,,,,,,,,
+t,Cheque,71.01,739,,,,,,,
+t,Pagaré,16.19,46,,,,,,,
+t,ON,6.4,1,,,,,,,
+t,FCE,3.96,5,,,,,,,
+t,FCI,1.81,1,,,,,,,
+c,ARS,97.56,,,,,,,,
+c,sin dato,1.81,,,,,,,,
+r,Disponibilidades,,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,97.74,,,,,,,,
+r,Certificados de Participacion Argentina,1.81,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,0.45,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),-0.45,,,,,,,,
+e,ON Pyme Norvex 200528,ON,Pyme Norvex,ARS,6.4,699603497,6.42,-0.02,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV150870005,Pagaré,,ARS,3.92,428507142,3.92,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV250870009,Pagaré,,ARS,3.9,426320881,3.9,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *TRD181200036,Cheque,,ARS,2.33,254699398,2.32,0.01,Titulos de Deuda en Peso Argentina,1
+e,Factura E %YFP271200084,FCE,,ARS,2.07,226278006,2.06,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *CUY090200022,Cheque,,ARS,1.92,209881049,1.92,0,Titulos de Deuda en Peso Argentina,1
+e,FCI MEGAQM Pesos - Clase B,FCI,MEGAQM Pesos,,1.81,197856614,,1.81,Certificados de Participacion Argentina,80
+e,Cheque E *ARG200600005,Cheque,,ARS,1.57,171621483,1.57,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UMO010670001,Pagaré,,ARS,1.43,156317656,,1.43,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARG280500005,Cheque,,ARS,0.81,88543568,0.8,0.01,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV300870015,Pagaré,,ARS,0.78,85264176,0.78,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UMO110370001,Pagaré,,ARS,0.74,80891654,0.74,0,Titulos de Deuda en Peso Argentina,1
+e,Factura E %UQQ110500002,FCE,,ARS,0.74,80891654,,0.74,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UGC150670004,Pagaré,,ARS,0.71,77612263,,0.71,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UPT050770001,Pagaré,,ARS,0.71,77612263,,0.71,Titulos de Deuda en Peso Argentina,1
+e,Factura E %UQQ110500003,FCE,,ARS,0.7,76519133,,0.7,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV010300051,Cheque,,ARS,0.68,74332872,0.68,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV150102301,Cheque,,ARS,0.64,69960350,0.64,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV290101412,Cheque,,ARS,0.64,69960350,0.63,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV120201491,Cheque,,ARS,0.63,68867219,0.63,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV100301740,Cheque,,ARS,0.62,67774089,0.61,0.01,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UAB270170001,Pagaré,,ARS,0.6,65587828,0.6,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UAB050270001,Pagaré,,ARS,0.59,64494697,0.6,-0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV280100067,Cheque,,ARS,0.53,57935915,0.53,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV280101107,Cheque,,ARS,0.48,52470262,0.48,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV191201484,Cheque,,ARS,0.46,50284001,0.45,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV290100064,Cheque,,ARS,0.46,50284001,0.46,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *POT290300097,Cheque,,ARS,0.45,49190871,0.45,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV311200088,Cheque,,ARS,0.45,49190871,0.45,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV150101995,Cheque,,ARS,0.44,48097740,0.44,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV310101679,Cheque,,ARS,0.44,48097740,0.44,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV240101258,Cheque,,ARS,0.44,48097740,0.44,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV210101302,Cheque,,ARS,0.44,48097740,0.44,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV050201183,Cheque,,ARS,0.43,47004610,0.43,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FED130300030,Cheque,,ARS,0.43,47004610,0.43,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV120201346,Cheque,,ARS,0.43,47004610,0.43,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV170300059,Cheque,,ARS,0.43,47004610,0.43,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UAB140670001,Pagaré,,ARS,0.43,47004610,,0.43,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARG290300001,Cheque,,ARS,0.42,45911480,0.42,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FED200300053,Cheque,,ARS,0.42,45911480,0.42,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN230300036,Cheque,,ARS,0.39,42632088,0.39,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARG270100005,Cheque,,ARS,0.38,41538958,0.38,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV220100068,Cheque,,ARS,0.36,39352697,0.35,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV250100085,Cheque,,ARS,0.36,39352697,0.35,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV270100076,Cheque,,ARS,0.35,38259566,0.35,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV260100089,Cheque,,ARS,0.35,38259566,0.35,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV010200052,Cheque,,ARS,0.34,37166436,0.34,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARG250200006,Cheque,,ARS,0.34,37166436,0.34,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB290100007,Cheque,,ARS,0.33,36073305,0.33,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARG080300007,Cheque,,ARS,0.32,34980175,0.32,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV290101379,Cheque,,ARS,0.32,34980175,0.32,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB300100011,Cheque,,ARS,0.31,33887044,0.31,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV170200070,Cheque,,ARS,0.31,33887044,0.3,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB290100009,Cheque,,ARS,0.31,33887044,0.31,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV020200077,Cheque,,ARS,0.31,33887044,0.31,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UAB250270003,Pagaré,,ARS,0.3,32793914,0.3,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UAB250270002,Pagaré,,ARS,0.3,32793914,0.3,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARG120300002,Cheque,,ARS,0.3,32793914,0.29,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV040300064,Cheque,,ARS,0.3,32793914,0.3,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV290100055,Cheque,,ARS,0.3,32793914,0.3,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB290100005,Cheque,,ARS,0.29,31700783,0.29,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV250101286,Cheque,,ARS,0.29,31700783,0.29,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV270101534,Cheque,,ARS,0.29,31700783,0.29,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV280100061,Cheque,,ARS,0.28,30607653,0.28,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV270100061,Cheque,,ARS,0.28,30607653,0.28,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *POT010400080,Cheque,,ARS,0.28,30607653,,0.28,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV210101343,Cheque,,ARS,0.28,30607653,0.28,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV080101517,Cheque,,ARS,0.28,30607653,0.28,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV030301249,Cheque,,ARS,0.27,29514523,0.27,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV130301515,Cheque,,ARS,0.27,29514523,0.27,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *POT290300096,Cheque,,ARS,0.27,29514523,0.27,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV200201494,Cheque,,ARS,0.27,29514523,0.27,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV140201290,Cheque,,ARS,0.27,29514523,0.27,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB020300004,Cheque,,ARS,0.26,28421392,0.25,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB190200006,Cheque,,ARS,0.26,28421392,0.26,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB170200004,Cheque,,ARS,0.26,28421392,0.26,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV240200087,Cheque,,ARS,0.26,28421392,0.26,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV160200065,Cheque,,ARS,0.26,28421392,0.26,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV230300895,Cheque,,ARS,0.26,28421392,0.26,0,Titulos de Deuda en Peso Argentina,1
+e,Factura E %UQQ060500001,FCE,,ARS,0.26,28421392,,0.26,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV180200058,Cheque,,ARS,0.26,28421392,0.26,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARP300300325,Cheque,,ARS,0.25,27328262,0.25,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB080300004,Cheque,,ARS,0.25,27328262,0.25,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB110300007,Cheque,,ARS,0.25,27328262,0.25,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB050300007,Cheque,,ARS,0.25,27328262,0.25,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB140300002,Cheque,,ARS,0.25,27328262,0.25,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV210100062,Cheque,,ARS,0.25,27328262,0.25,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV120100083,Cheque,,ARS,0.25,27328262,0.25,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB171200010,Cheque,,ARS,0.23,25142001,0.23,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB231200007,Cheque,,ARS,0.23,25142001,0.23,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV030200062,Cheque,,ARS,0.22,24048870,0.22,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN220100034,Cheque,,ARS,0.22,24048870,0.22,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB200100007,Cheque,,ARS,0.22,24048870,0.22,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB290100014,Cheque,,ARS,0.22,24048870,,0.22,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV180100082,Cheque,,ARS,0.22,24048870,0.22,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV160200067,Cheque,,ARS,0.22,24048870,0.22,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV150200085,Cheque,,ARS,0.22,24048870,0.22,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARG030300002,Cheque,,ARS,0.22,24048870,0.22,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB150100022,Cheque,,ARS,0.22,24048870,0.22,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV180300093,Cheque,,ARS,0.21,22955740,0.21,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV210300080,Cheque,,ARS,0.21,22955740,0.21,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV200300087,Cheque,,ARS,0.21,22955740,0.21,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB250300007,Cheque,,ARS,0.21,22955740,,0.21,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *NEU210100027,Cheque,,ARS,0.21,22955740,0.21,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *NEU140100025,Cheque,,ARS,0.21,22955740,0.21,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB280300002,Cheque,,ARS,0.21,22955740,,0.21,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB230300010,Cheque,,ARS,0.21,22955740,,0.21,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB260300010,Cheque,,ARS,0.21,22955740,,0.21,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV190300061,Cheque,,ARS,0.21,22955740,0.21,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV180100075,Cheque,,ARS,0.21,22955740,0.21,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB130100006,Cheque,,ARS,0.2,21862609,0.19,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV310300079,Cheque,,ARS,0.2,21862609,0.2,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV010200051,Cheque,,ARS,0.2,21862609,0.2,0,Titulos de Deuda en Peso Argentina,1
+e,Factura E %UQQ060500002,FCE,,ARS,0.19,20769479,,0.19,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN020300047,Cheque,,ARS,0.19,20769479,0.19,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV220100057,Cheque,,ARS,0.19,20769479,0.19,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB010200003,Cheque,,ARS,0.19,20769479,0.18,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV220100060,Cheque,,ARS,0.19,20769479,0.19,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV030200064,Cheque,,ARS,0.19,20769479,0.19,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB140100008,Cheque,,ARS,0.19,20769479,0.19,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV231201758,Cheque,,ARS,0.18,19676348,0.18,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *PAT260100005,Cheque,,ARS,0.18,19676348,0.18,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV311200079,Cheque,,ARS,0.18,19676348,0.18,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB210100009,Cheque,,ARS,0.18,19676348,0.18,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV220100052,Cheque,,ARS,0.18,19676348,0.18,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN030200032,Cheque,,ARS,0.18,19676348,0.18,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *PAT120200005,Cheque,,ARS,0.17,18583218,0.17,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN180300059,Cheque,,ARS,0.17,18583218,0.17,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV120200084,Cheque,,ARS,0.17,18583218,,0.17,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV230200073,Cheque,,ARS,0.17,18583218,0.17,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV140101654,Cheque,,ARS,0.17,18583218,0.17,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV120200066,Cheque,,ARS,0.17,18583218,0.17,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *NEU250300034,Cheque,,ARS,0.17,18583218,0.17,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB030300006,Cheque,,ARS,0.17,18583218,0.17,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB070100007,Cheque,,ARS,0.17,18583218,0.17,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV180100076,Cheque,,ARS,0.17,18583218,0.16,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB270100004,Cheque,,ARS,0.17,18583218,0.17,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB210100018,Cheque,,ARS,0.17,18583218,0.17,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV120300052,Cheque,,ARS,0.17,18583218,,0.17,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *NEU260400012,Cheque,,ARS,0.16,17490087,0.16,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB190100008,Cheque,,ARS,0.16,17490087,0.16,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARG010300002,Cheque,,ARS,0.16,17490087,0.16,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV210100060,Cheque,,ARS,0.16,17490087,0.16,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV010200053,Cheque,,ARS,0.16,17490087,0.16,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARG150300005,Cheque,,ARS,0.16,17490087,0.16,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB200100010,Cheque,,ARS,0.16,17490087,0.16,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN050400018,Cheque,,ARS,0.15,16396957,,0.15,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *RES080100017,Cheque,,ARS,0.15,16396957,0.15,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV231200075,Cheque,,ARS,0.15,16396957,0.14,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARG100300003,Cheque,,ARS,0.15,16396957,0.15,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *RES251200016,Cheque,,ARS,0.15,16396957,0.15,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB150100010,Cheque,,ARS,0.15,16396957,0.15,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV250100072,Cheque,,ARS,0.15,16396957,0.15,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV150100103,Cheque,,ARS,0.14,15303827,0.14,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB110100007,Cheque,,ARS,0.14,15303827,0.14,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB060400012,Cheque,,ARS,0.14,15303827,,0.14,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV190100074,Cheque,,ARS,0.14,15303827,0.14,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB040400003,Cheque,,ARS,0.14,15303827,,0.14,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB020400007,Cheque,,ARS,0.14,15303827,,0.14,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV010200055,Cheque,,ARS,0.14,15303827,0.14,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV181200071,Cheque,,ARS,0.14,15303827,0.14,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV201200088,Cheque,,ARS,0.14,15303827,0.14,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB180100007,Cheque,,ARS,0.13,14210696,0.13,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV240100064,Cheque,,ARS,0.13,14210696,0.13,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB040100006,Cheque,,ARS,0.13,14210696,0.13,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN010200024,Cheque,,ARS,0.13,14210696,0.13,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARG230200004,Cheque,,ARS,0.13,14210696,0.13,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *POT300300190,Cheque,,ARS,0.13,14210696,0.13,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN220300038,Cheque,,ARS,0.13,14210696,0.13,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV280100066,Cheque,,ARS,0.13,14210696,0.13,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN050200027,Cheque,,ARS,0.13,14210696,0.13,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV250100074,Cheque,,ARS,0.13,14210696,0.13,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV210100053,Cheque,,ARS,0.13,14210696,0.13,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV150100130,Cheque,,ARS,0.13,14210696,0.13,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV250100081,Cheque,,ARS,0.13,14210696,0.13,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV290100072,Cheque,,ARS,0.13,14210696,0.13,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV181202293,Cheque,,ARS,0.12,13117566,0.12,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB240400005,Cheque,,ARS,0.12,13117566,0.12,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARG010300003,Cheque,,ARS,0.12,13117566,0.12,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN080300042,Cheque,,ARS,0.12,13117566,0.12,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARG260200006,Cheque,,ARS,0.12,13117566,0.12,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB150100007,Cheque,,ARS,0.12,13117566,0.12,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB280200006,Cheque,,ARS,0.12,13117566,0.12,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB301200011,Cheque,,ARS,0.12,13117566,0.12,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARG080300006,Cheque,,ARS,0.12,13117566,0.12,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB220100007,Cheque,,ARS,0.12,13117566,0.12,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV290100059,Cheque,,ARS,0.12,13117566,0.12,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV080100080,Cheque,,ARS,0.11,12024435,0.11,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV020200084,Cheque,,ARS,0.11,12024435,,0.11,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV030200073,Cheque,,ARS,0.11,12024435,,0.11,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV050200073,Cheque,,ARS,0.11,12024435,,0.11,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN290300033,Cheque,,ARS,0.11,12024435,0.11,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV010200070,Cheque,,ARS,0.11,12024435,,0.11,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARG220200002,Cheque,,ARS,0.11,12024435,0.11,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV221200095,Cheque,,ARS,0.11,12024435,0.11,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UMO300870001,Pagaré,,ARS,0.11,12024435,0.11,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV221200080,Cheque,,ARS,0.11,12024435,0.11,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UMO300770003,Pagaré,,ARS,0.11,12024435,0.11,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB210100012,Cheque,,ARS,0.11,12024435,0.11,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV220100056,Cheque,,ARS,0.11,12024435,0.11,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB210100013,Cheque,,ARS,0.11,12024435,0.11,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV290100061,Cheque,,ARS,0.11,12024435,0.11,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARG150300002,Cheque,,ARS,0.11,12024435,0.11,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARG300300003,Cheque,,ARS,0.11,12024435,0.11,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV190100091,Cheque,,ARS,0.11,12024435,0.11,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV250100088,Cheque,,ARS,0.11,12024435,0.11,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV050100091,Cheque,,ARS,0.11,12024435,0.11,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ACI250300329,Cheque,,ARS,0.11,12024435,0.11,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV040200059,Cheque,,ARS,0.11,12024435,,0.11,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV120100088,Cheque,,ARS,0.11,12024435,0.11,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UMO301070001,Pagaré,,ARS,0.1,10931305,0.1,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UMO300970002,Pagaré,,ARS,0.1,10931305,0.11,-0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV030300048,Cheque,,ARS,0.1,10931305,0.1,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV030200067,Cheque,,ARS,0.1,10931305,0.1,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV290100076,Cheque,,ARS,0.1,10931305,0.1,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV260100091,Cheque,,ARS,0.1,10931305,0.1,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV110100049,Cheque,,ARS,0.1,10931305,0.1,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV220100069,Cheque,,ARS,0.1,10931305,0.1,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV130100058,Cheque,,ARS,0.1,10931305,0.1,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV250100064,Cheque,,ARS,0.1,10931305,0.1,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *POT310300240,Cheque,,ARS,0.1,10931305,,0.1,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARG180200005,Cheque,,ARS,0.1,10931305,0.1,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARG160200001,Cheque,,ARS,0.1,10931305,0.1,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARG190200004,Cheque,,ARS,0.1,10931305,0.1,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV150200101,Cheque,,ARS,0.09,9838174,,0.09,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV070200056,Cheque,,ARS,0.09,9838174,0.09,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV010200068,Cheque,,ARS,0.09,9838174,0.09,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *NEU100300033,Cheque,,ARS,0.09,9838174,,0.09,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *POT290300095,Cheque,,ARS,0.09,9838174,0.09,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV120200080,Cheque,,ARS,0.09,9838174,,0.09,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV120200081,Cheque,,ARS,0.09,9838174,,0.09,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN300300029,Cheque,,ARS,0.09,9838174,0.09,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV090400054,Cheque,,ARS,0.09,9838174,,0.09,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV070200057,Cheque,,ARS,0.09,9838174,,0.09,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB100200009,Cheque,,ARS,0.09,9838174,0.09,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *NEU100300032,Cheque,,ARS,0.09,9838174,,0.09,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV231200070,Cheque,,ARS,0.09,9838174,0.09,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV221200081,Cheque,,ARS,0.09,9838174,0.09,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV010200066,Cheque,,ARS,0.09,9838174,0.09,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV250200078,Cheque,,ARS,0.09,9838174,0.09,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV260200089,Cheque,,ARS,0.09,9838174,0.09,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UMO300670005,Pagaré,,ARS,0.09,9838174,0.09,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARG170200001,Cheque,,ARS,0.09,9838174,0.09,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARG210100002,Cheque,,ARS,0.09,9838174,0.09,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *BIN290300080,Cheque,,ARS,0.09,9838174,0.09,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV211200061,Cheque,,ARS,0.09,9838174,0.09,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV060100038,Cheque,,ARS,0.09,9838174,0.09,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB210100008,Cheque,,ARS,0.09,9838174,0.09,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB180200010,Cheque,,ARS,0.09,9838174,0.09,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *INP281200043,Cheque,,ARS,0.09,9838174,0.09,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB260100009,Cheque,,ARS,0.09,9838174,0.09,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB260100008,Cheque,,ARS,0.09,9838174,0.09,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV291200096,Cheque,,ARS,0.09,9838174,0.09,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV150100110,Cheque,,ARS,0.09,9838174,0.09,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARP270100281,Cheque,,ARS,0.09,9838174,0.09,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARP050200244,Cheque,,ARS,0.09,9838174,0.09,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARP130100215,Cheque,,ARS,0.09,9838174,0.09,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV050200060,Cheque,,ARS,0.09,9838174,0.09,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV110100056,Cheque,,ARS,0.09,9838174,0.09,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV080100071,Cheque,,ARS,0.09,9838174,0.09,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV280100062,Cheque,,ARS,0.09,9838174,0.09,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *PAT201200005,Cheque,,ARS,0.09,9838174,0.09,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARG130100001,Cheque,,ARS,0.09,9838174,0.09,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV301200123,Cheque,,ARS,0.09,9838174,0.09,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARP080200189,Cheque,,ARS,0.09,9838174,0.09,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARP150200319,Cheque,,ARS,0.09,9838174,0.09,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV291200101,Cheque,,ARS,0.09,9838174,0.09,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *NEU240200027,Cheque,,ARS,0.09,9838174,0.09,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARG220200001,Cheque,,ARS,0.09,9838174,0.09,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB270100008,Cheque,,ARS,0.09,9838174,0.09,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB280200008,Cheque,,ARS,0.09,9838174,0.09,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV010100030,Cheque,,ARS,0.09,9838174,0.09,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB301200019,Cheque,,ARS,0.09,9838174,0.09,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV120200079,Cheque,,ARS,0.09,9838174,,0.09,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV240200088,Cheque,,ARS,0.09,9838174,0.09,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB230200007,Cheque,,ARS,0.09,9838174,0.09,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *NEU100300031,Cheque,,ARS,0.09,9838174,,0.09,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB200200011,Cheque,,ARS,0.09,9838174,0.09,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV170300058,Cheque,,ARS,0.09,9838174,0.08,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN250300055,Cheque,,ARS,0.08,8745044,,0.08,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARG110200003,Cheque,,ARS,0.08,8745044,0.08,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV170100071,Cheque,,ARS,0.08,8745044,0.08,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ACI020400141,Cheque,,ARS,0.08,8745044,0.08,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB210300005,Cheque,,ARS,0.08,8745044,0.08,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV250300067,Cheque,,ARS,0.08,8745044,0.08,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB030200004,Cheque,,ARS,0.08,8745044,0.08,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV250100071,Cheque,,ARS,0.08,8745044,0.08,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB110100004,Cheque,,ARS,0.08,8745044,0.08,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV270100064,Cheque,,ARS,0.08,8745044,0.07,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV200100089,Cheque,,ARS,0.08,8745044,0.08,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB290300007,Cheque,,ARS,0.08,8745044,0.08,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN310300065,Cheque,,ARS,0.08,8745044,0.08,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ACI260300283,Cheque,,ARS,0.08,8745044,0.08,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV160300064,Cheque,,ARS,0.08,8745044,0.08,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN290300024,Cheque,,ARS,0.07,7651913,0.07,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARG240200005,Cheque,,ARS,0.07,7651913,0.07,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV150100136,Cheque,,ARS,0.07,7651913,0.07,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV190100093,Cheque,,ARS,0.07,7651913,0.07,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARP210500258,Cheque,,ARS,0.07,7651913,0.07,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARG040200004,Cheque,,ARS,0.07,7651913,0.07,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARG040100002,Cheque,,ARS,0.07,7651913,0.07,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN220300040,Cheque,,ARS,0.07,7651913,0.07,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV120100092,Cheque,,ARS,0.07,7651913,0.06,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV040100065,Cheque,,ARS,0.07,7651913,0.07,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN290300027,Cheque,,ARS,0.07,7651913,0.07,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARG050200004,Cheque,,ARS,0.07,7651913,0.07,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB130100009,Cheque,,ARS,0.07,7651913,0.07,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV281200067,Cheque,,ARS,0.07,7651913,0.07,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB130100010,Cheque,,ARS,0.07,7651913,0.07,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN280100032,Cheque,,ARS,0.07,7651913,0.07,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV280100064,Cheque,,ARS,0.07,7651913,0.07,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV260100081,Cheque,,ARS,0.07,7651913,0.07,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV210100061,Cheque,,ARS,0.07,7651913,0.07,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV190100077,Cheque,,ARS,0.07,7651913,0.07,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB040200005,Cheque,,ARS,0.07,7651913,0.07,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB020200005,Cheque,,ARS,0.07,7651913,0.07,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV110100055,Cheque,,ARS,0.07,7651913,0.07,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *BIN290300081,Cheque,,ARS,0.07,7651913,0.07,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV190300062,Cheque,,ARS,0.07,7651913,0.07,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB130100007,Cheque,,ARS,0.07,7651913,0.07,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB110100006,Cheque,,ARS,0.07,7651913,0.07,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV080200047,Cheque,,ARS,0.07,7651913,0.07,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB210100020,Cheque,,ARS,0.07,7651913,0.07,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB220100011,Cheque,,ARS,0.07,7651913,0.07,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV251200049,Cheque,,ARS,0.07,7651913,0.07,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UGC150670001,Pagaré,,ARS,0.06,6558783,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARG010200001,Cheque,,ARS,0.06,6558783,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARP260400214,Cheque,,ARS,0.06,6558783,,0.06,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV281201942,Cheque,,ARS,0.06,6558783,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UGC150570001,Pagaré,,ARS,0.06,6558783,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UGC150470002,Pagaré,,ARS,0.06,6558783,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UGC150370001,Pagaré,,ARS,0.06,6558783,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV020101147,Cheque,,ARS,0.06,6558783,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARG220200004,Cheque,,ARS,0.06,6558783,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARG150300006,Cheque,,ARS,0.06,6558783,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV150301483,Cheque,,ARS,0.06,6558783,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV140101655,Cheque,,ARS,0.06,6558783,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UGC300770002,Pagaré,,ARS,0.06,6558783,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UGC150870001,Pagaré,,ARS,0.06,6558783,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UGC300670003,Pagaré,,ARS,0.06,6558783,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UGC300570001,Pagaré,,ARS,0.06,6558783,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UGC300470003,Pagaré,,ARS,0.06,6558783,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UGC300370001,Pagaré,,ARS,0.06,6558783,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UGC150770002,Pagaré,,ARS,0.06,6558783,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV100200115,Cheque,,ARS,0.06,6558783,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV170200071,Cheque,,ARS,0.06,6558783,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV050201211,Cheque,,ARS,0.06,6558783,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UMO150470002,Pagaré,,ARS,0.06,6558783,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UMO150570001,Pagaré,,ARS,0.06,6558783,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UMO300470003,Pagaré,,ARS,0.06,6558783,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UMO300570001,Pagaré,,ARS,0.06,6558783,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN290300028,Cheque,,ARS,0.06,6558783,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV260100095,Cheque,,ARS,0.06,6558783,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV030200070,Cheque,,ARS,0.06,6558783,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV190100097,Cheque,,ARS,0.06,6558783,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV220100075,Cheque,,ARS,0.06,6558783,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB270100009,Cheque,,ARS,0.06,6558783,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB150100008,Cheque,,ARS,0.06,6558783,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB260100007,Cheque,,ARS,0.06,6558783,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB250200003,Cheque,,ARS,0.06,6558783,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB271200003,Cheque,,ARS,0.06,6558783,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV050100070,Cheque,,ARS,0.06,6558783,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB210100014,Cheque,,ARS,0.06,6558783,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB250100013,Cheque,,ARS,0.06,6558783,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV220100058,Cheque,,ARS,0.06,6558783,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV210100058,Cheque,,ARS,0.06,6558783,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN270100033,Cheque,,ARS,0.06,6558783,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV301201817,Cheque,,ARS,0.06,6558783,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB100200010,Cheque,,ARS,0.06,6558783,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV020200064,Cheque,,ARS,0.06,6558783,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN040200024,Cheque,,ARS,0.06,6558783,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV210100055,Cheque,,ARS,0.06,6558783,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB190100006,Cheque,,ARS,0.06,6558783,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV200100087,Cheque,,ARS,0.06,6558783,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN290300034,Cheque,,ARS,0.06,6558783,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV270100065,Cheque,,ARS,0.05,5465652,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARG170200002,Cheque,,ARS,0.05,5465652,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARG150200003,Cheque,,ARS,0.05,5465652,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV140101656,Cheque,,ARS,0.05,5465652,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *BIN220300093,Cheque,,ARS,0.05,5465652,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARG120300001,Cheque,,ARS,0.05,5465652,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV281201896,Cheque,,ARS,0.05,5465652,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *POT290300094,Cheque,,ARS,0.05,5465652,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV190100080,Cheque,,ARS,0.05,5465652,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV260100084,Cheque,,ARS,0.05,5465652,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UPT150970001,Pagaré,,ARS,0.05,5465652,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UPT300870001,Pagaré,,ARS,0.05,5465652,0.06,-0.01,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UPT300970001,Pagaré,,ARS,0.05,5465652,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB150200008,Cheque,,ARS,0.05,5465652,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARG150200001,Cheque,,ARS,0.05,5465652,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV291200106,Cheque,,ARS,0.05,5465652,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV210100054,Cheque,,ARS,0.05,5465652,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *INP110500047,Cheque,,ARS,0.05,5465652,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB171200018,Cheque,,ARS,0.05,5465652,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB211200009,Cheque,,ARS,0.05,5465652,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB200100009,Cheque,,ARS,0.05,5465652,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV180100077,Cheque,,ARS,0.05,5465652,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB250100011,Cheque,,ARS,0.05,5465652,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV010200050,Cheque,,ARS,0.05,5465652,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV260101252,Cheque,,ARS,0.05,5465652,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARP291200363,Cheque,,ARS,0.05,5465652,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV290100062,Cheque,,ARS,0.05,5465652,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN020200021,Cheque,,ARS,0.05,5465652,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB020200006,Cheque,,ARS,0.05,5465652,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARP261200271,Cheque,,ARS,0.05,5465652,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV010200054,Cheque,,ARS,0.05,5465652,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV210100057,Cheque,,ARS,0.05,5465652,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB120200014,Cheque,,ARS,0.05,5465652,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV260301214,Cheque,,ARS,0.05,5465652,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV261201550,Cheque,,ARS,0.05,5465652,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB181200013,Cheque,,ARS,0.05,5465652,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV241200046,Cheque,,ARS,0.05,5465652,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB281200005,Cheque,,ARS,0.05,5465652,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV210100063,Cheque,,ARS,0.05,5465652,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV120100076,Cheque,,ARS,0.05,5465652,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV260201096,Cheque,,ARS,0.05,5465652,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB210100011,Cheque,,ARS,0.05,5465652,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB190100007,Cheque,,ARS,0.05,5465652,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV310100090,Cheque,,ARS,0.05,5465652,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB140100007,Cheque,,ARS,0.05,5465652,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB150100009,Cheque,,ARS,0.05,5465652,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN190300051,Cheque,,ARS,0.05,5465652,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN310300063,Cheque,,ARS,0.05,5465652,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB291200010,Cheque,,ARS,0.05,5465652,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV180100084,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB120200010,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV301200120,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV281200077,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV181200078,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV040100056,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV120102098,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV120102099,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV140100078,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV150100112,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV200100088,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV190100081,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV130100061,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN281200032,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARG130100002,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV070100076,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV120200062,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB220100010,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV180300091,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV290100056,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB160200005,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV180100079,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV280200115,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB230200006,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB200100006,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB210100021,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB200100011,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB190100011,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB280200007,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB280100007,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV160200064,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB250100009,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN030200029,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV020200060,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV180100101,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV080100079,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV200100096,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARG150200002,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV120102095,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV110100063,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV120102096,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN290300030,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN290300032,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV160200075,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV120200078,Cheque,,ARS,0.04,4372522,,0.04,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV040300059,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV250200075,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV120102097,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB140100010,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB130100008,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB060100006,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB110100008,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV140100074,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV070100056,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB200100005,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARG240200004,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARG250200004,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN040200025,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *INP170100084,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *INP110100052,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *INP140100070,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *INP160100071,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ACE130200064,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB260200004,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB260300008,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB290100011,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV070100068,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV140100079,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARP270500266,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARG240200003,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARG250200003,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB120300009,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB150100015,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB050200019,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB050300008,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB080100011,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB190200005,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB190300009,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB220100016,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ACE160200048,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV250100070,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB290100010,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV080200046,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV260100083,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV181200072,Cheque,,ARS,0.04,4372522,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV140400065,Cheque,,ARS,0.03,3279391,,0.03,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV130100082,Cheque,,ARS,0.03,3279391,,0.03,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV020201267,Cheque,,ARS,0.03,3279391,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *POT220300085,Cheque,,ARS,0.03,3279391,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV100300081,Cheque,,ARS,0.03,3279391,,0.03,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV100200116,Cheque,,ARS,0.03,3279391,,0.03,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN010400038,Cheque,,ARS,0.03,3279391,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *POT010300091,Cheque,,ARS,0.03,3279391,,0.03,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV140101729,Cheque,,ARS,0.03,3279391,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV250401498,Cheque,,ARS,0.03,3279391,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV160301265,Cheque,,ARS,0.03,3279391,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV310301633,Cheque,,ARS,0.03,3279391,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV300402090,Cheque,,ARS,0.03,3279391,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV160201279,Cheque,,ARS,0.03,3279391,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV150401653,Cheque,,ARS,0.03,3279391,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV060101498,Cheque,,ARS,0.03,3279391,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV150102098,Cheque,,ARS,0.03,3279391,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV020301148,Cheque,,ARS,0.03,3279391,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV220100059,Cheque,,ARS,0.03,3279391,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB270100006,Cheque,,ARS,0.03,3279391,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB220100014,Cheque,,ARS,0.03,3279391,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV250100067,Cheque,,ARS,0.03,3279391,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB290100006,Cheque,,ARS,0.03,3279391,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB210100023,Cheque,,ARS,0.03,3279391,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB250100007,Cheque,,ARS,0.03,3279391,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB210100019,Cheque,,ARS,0.03,3279391,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB290100008,Cheque,,ARS,0.03,3279391,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB280100008,Cheque,,ARS,0.03,3279391,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV181201677,Cheque,,ARS,0.03,3279391,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV240200090,Cheque,,ARS,0.03,3279391,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV230200083,Cheque,,ARS,0.03,3279391,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV150301490,Cheque,,ARS,0.03,3279391,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN220300034,Cheque,,ARS,0.03,3279391,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV211201895,Cheque,,ARS,0.03,3279391,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV150200097,Cheque,,ARS,0.03,3279391,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB171200011,Cheque,,ARS,0.03,3279391,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB170200003,Cheque,,ARS,0.03,3279391,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB170100006,Cheque,,ARS,0.03,3279391,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB140100009,Cheque,,ARS,0.03,3279391,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB210100010,Cheque,,ARS,0.03,3279391,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV181201531,Cheque,,ARS,0.03,3279391,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ACE120200076,Cheque,,ARS,0.03,3279391,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV251200046,Cheque,,ARS,0.03,3279391,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV220100049,Cheque,,ARS,0.03,3279391,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV070100053,Cheque,,ARS,0.03,3279391,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV210100049,Cheque,,ARS,0.03,3279391,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV250100061,Cheque,,ARS,0.03,3279391,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB211200006,Cheque,,ARS,0.03,3279391,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB221200007,Cheque,,ARS,0.03,3279391,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB231200011,Cheque,,ARS,0.03,3279391,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV180100067,Cheque,,ARS,0.03,3279391,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV260100080,Cheque,,ARS,0.03,3279391,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV280100063,Cheque,,ARS,0.03,3279391,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV290100060,Cheque,,ARS,0.03,3279391,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB270100007,Cheque,,ARS,0.03,3279391,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV311200077,Cheque,,ARS,0.03,3279391,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV190100069,Cheque,,ARS,0.03,3279391,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV150100098,Cheque,,ARS,0.03,3279391,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV120100069,Cheque,,ARS,0.03,3279391,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV040100066,Cheque,,ARS,0.02,2186261,,0.02,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV250101450,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV060301405,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV140201315,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV260301294,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV040301292,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV090201422,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV180201359,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV210201220,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV220201104,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV250201404,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN290300035,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN180300058,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN190300049,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN220300037,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV230101419,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV240201413,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV250401507,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV010301077,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV040201127,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV050401052,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV150102472,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV160201427,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV160301348,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV080200898,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV230201320,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV240201412,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV160101535,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV230201321,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV250101454,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV250500798,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV030200071,Cheque,,ARS,0.02,2186261,,0.02,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV260301293,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB231200008,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB080100006,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB060100003,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB040100002,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB010100007,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV211200053,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV171200052,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN271200040,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN271200039,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN270100029,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN171200035,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB180100008,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV040100046,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV050101376,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *POT240300091,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN020200022,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV130101370,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV191201387,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB210100025,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV050101428,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV300301235,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV150301372,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV150201241,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV150101883,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV050401018,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB181200015,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB150100017,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV241200678,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV300101510,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV280201863,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV290100074,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV100200112,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV140101653,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV150301485,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV150301484,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN290300023,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV150301492,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV150301481,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV050100088,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV010100031,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV260100087,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV220100067,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UPT150470001,Pagaré,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UPT300570001,Pagaré,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UPT150570002,Pagaré,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UPT301260001,Pagaré,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UPT300470003,Pagaré,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UPT300370001,Pagaré,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UPT300170001,Pagaré,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UPT280270001,Pagaré,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UPT150370001,Pagaré,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UPT150270001,Pagaré,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UPT150170001,Pagaré,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *POT170300119,Cheque,,ARS,0.02,2186261,,0.02,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *POT040300093,Cheque,,ARS,0.02,2186261,,0.02,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ACI030400226,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ACI030300254,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ACI180200299,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ACI030200271,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV040301293,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV040201128,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV030201374,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV300101725,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB281200003,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB291200005,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB301200006,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB311200004,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB050100005,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB070100006,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB200400011,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB210400007,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB220400007,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB230400006,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB190400003,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB080100009,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB130100012,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB291200009,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB301200015,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB120100008,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB180100012,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB220100012,Cheque,,ARS,0.02,2186261,0.01,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV210100056,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV250100069,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB251200005,Cheque,,ARS,0.02,2186261,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN160400053,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN181200053,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN160700053,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV120102091,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *PAT190100005,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *PAT120100003,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *PAT260100003,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV160100070,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV120102092,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV171200065,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN180600026,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *NEU080100027,Cheque,,ARS,0.01,1093130,,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ACI180300327,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN180300056,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV020200079,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV020300050,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV020301222,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV060201324,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV070201133,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV250101452,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV250201402,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV250101449,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV090201419,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV150102471,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV180201358,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV190101652,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV200102319,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV070201131,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV080200897,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV030201373,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN160300054,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN160300055,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN170300055,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN190300050,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN220300039,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN300300028,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN290300031,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV250101453,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV250201401,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV250201403,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV280101467,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV100300080,Cheque,,ARS,0.01,1093130,,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV251200042,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV060101346,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV010200048,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB110100009,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV020200061,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB040100005,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARG140300001,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARG150300003,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB040100007,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARG210200001,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARG210300001,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARG230200002,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARG230300003,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARG260200003,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARG260300005,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV291201404,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARG180300004,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN190200055,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN190300040,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN150100074,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN210500027,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB190100013,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB200100013,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB210100022,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB260100011,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB140100014,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV250100065,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB130100011,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN130100042,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN140100043,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV150100108,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV150200081,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV280200116,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV300100083,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV301200116,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB250100014,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV250100073,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB260100012,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB210100007,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB241200006,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV171200051,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV181200058,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV211200052,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV221200077,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV231200069,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV241200035,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV171201644,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV120102093,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV120102094,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV120102100,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV140101662,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV150301486,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV150301487,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV150301489,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV150301491,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV030100051,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV130100071,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV201200092,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV271200070,Cheque,,ARS,0.01,1093130,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN290300045,Cheque,,ARS,0.01,1093130,,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *NEU100100029,Cheque,,ARS,0.01,1093130,,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *NEU120100030,Cheque,,ARS,0.01,1093130,,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *NEU120100031,Cheque,,ARS,0.01,1093130,,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *NEU140100027,Cheque,,ARS,0.01,1093130,,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *NEU080100026,Cheque,,ARS,0.01,1093130,,0.01,Titulos de Deuda en Peso Argentina,1
+b,Caucion Colocadora $ Merval,5.04,Caución,,,,,,,
+b,Cheque E *MAV111202264,0.71,Cheque,,,,,,,
+b,Cheque E *FID111200028,0.46,Cheque,,,,,,,
+b,Cheque E *MAV121201843,0.46,Cheque,,,,,,,
+b,Cheque E *FID101200042,0.46,Cheque,,,,,,,
+b,Pagare #UAB141260001,0.45,Pagaré,,,,,,,
+b,Cheque E *ARG141200002,0.31,Cheque,,,,,,,
+b,Cheque E *MAV121201928,0.29,Cheque,,,,,,,
+b,Cheque E *ARG111200005,0.23,Cheque,,,,,,,
+b,Cheque E *ARG101200002,0.23,Cheque,,,,,,,
+b,Cheque E *AFB131200002,0.23,Cheque,,,,,,,
+b,Cheque E *AFB151200017,0.18,Cheque,,,,,,,
+b,Cheque E *ARG111200001,0.18,Cheque,,,,,,,
+b,Cheque E *AFB101200012,0.14,Cheque,,,,,,,
+b,Cheque E *MOV131200053,0.14,Cheque,,,,,,,
+b,Cheque E *ARG141200001,0.1,Cheque,,,,,,,
+b,Cheque E *AFB101200021,0.09,Cheque,,,,,,,
+b,Cheque E *ARG161200006,0.09,Cheque,,,,,,,
+b,Cheque E *AFB111200003,0.07,Cheque,,,,,,,
+b,Cheque E *MOV111200073,0.07,Cheque,,,,,,,
+b,Cheque E *MOV141200069,0.06,Cheque,,,,,,,
+b,Cheque E *AFB111200004,0.06,Cheque,,,,,,,
+b,Cheque E *MOV101200088,0.05,Cheque,,,,,,,
+b,Cheque E *AFB101200013,0.05,Cheque,,,,,,,
+b,Cheque E *AFB121200007,0.05,Cheque,,,,,,,
+b,Cheque E *AFB141200004,0.05,Cheque,,,,,,,
+b,Cheque E *AFB161200013,0.05,Cheque,,,,,,,
+b,Cheque E *MOV161200088,0.05,Cheque,,,,,,,
+b,Cheque E *MAV161201535,0.05,Cheque,,,,,,,
+b,Cheque E *AFB151200016,0.05,Cheque,,,,,,,
+b,Cheque E *MAV141202217,0.05,Cheque,,,,,,,
+b,Cheque E *AFB101200018,0.05,Cheque,,,,,,,
+b,Cheque E *MOV111200078,0.04,Cheque,,,,,,,
+b,Cheque E *AFB111200009,0.04,Cheque,,,,,,,
+b,Cheque E *MOV151200147,0.04,Cheque,,,,,,,
+b,Cheque E *MOV151200138,0.03,Cheque,,,,,,,
+b,Cheque E *AFB111200005,0.03,Cheque,,,,,,,
+b,Cheque E *AFB101200014,0.03,Cheque,,,,,,,
+b,Cheque E *MOV101200080,0.03,Cheque,,,,,,,
+b,Cheque E *MOV161200072,0.03,Cheque,,,,,,,
+b,Cheque E *MAV151202483,0.03,Cheque,,,,,,,
+b,Cheque E *MOV131200050,0.03,Cheque,,,,,,,
+b,Cheque E *MAV141202219,0.03,Cheque,,,,,,,
+b,Cheque E *MAV101202034,0.03,Cheque,,,,,,,
+b,Cheque E *MAV121201750,0.02,Cheque,,,,,,,
+b,Cheque E *MAV111201565,0.02,Cheque,,,,,,,
+b,Cheque E *MOV161200085,0.02,Cheque,,,,,,,
+b,Cheque E *MAV151202285,0.02,Cheque,,,,,,,
+b,Cheque E *AFB101200023,0.02,Cheque,,,,,,,
+b,Cheque E *AFB141200012,0.02,Cheque,,,,,,,
+b,Pagare #UPT151260001,0.02,Pagaré,,,,,,,
+b,Cheque E *MOV151200117,0.02,Cheque,,,,,,,
+b,Cheque E *FIN101200050,0.02,Cheque,,,,,,,
+b,Cheque E *MAV151202162,0.02,Cheque,,,,,,,
+b,Cheque E *MOV151200139,0.01,Cheque,,,,,,,
+b,Cheque E *MOV101200076,0.01,Cheque,,,,,,,
+b,Cheque E *MOV141200060,0.01,Cheque,,,,,,,
+b,Cheque E *MOV111200064,0.01,Cheque,,,,,,,
+b,Cheque E *MOV161200071,0.01,Cheque,,,,,,,
+b,Cheque E *MOV131200057,0.01,Cheque,,,,,,,
+b,Cheque E *MAV111201861,0.01,Cheque,,,,,,,
+b,Cheque E *MOV151200116,0.01,Cheque,,,,,,,
+b,Cheque E *MOV141200075,0.01,Cheque,,,,,,,
+b,Cheque E *MAV101201909,0.01,Cheque,,,,,,,
+b,Cheque E *MAV141202220,0.01,Cheque,,,,,,,
+b,Cheque E *MAV141202218,0.01,Cheque,,,,,,,
+b,Cheque E *MAV141202222,0.01,Cheque,,,,,,,
+b,Cheque E *MAV141202223,0.01,Cheque,,,,,,,
+b,Cheque E *MAV141202224,0.01,Cheque,,,,,,,
+b,Cheque E *MAV141202225,0.01,Cheque,,,,,,,
+p,Axis Rosental FCI Abierto Pymes,Axis,PYME,1.8215,0.0889,1,,,,
+p,Axis Estrategia 11,Axis,RF ARS Disc,1.8215,0.0565,1,,,,
+p,BAVSA Renta Balanceado V,BAVSA,RF MULT Disc,1.8215,0.0496,1,,,,
+p,Compass Crecimiento II,Investis,RM y Otros ARS,1.8215,0.0488,1,,,,
+p,Axis Estrategia 12,Axis,RF ARS Disc,1.8215,0.0477,1,,,,
+p,Avantia Multiestrategia,Axis,RF ARS Disc,1.8215,0.0443,1,,,,
+p,Axis Estrategia 6,Axis,RF MULT Disc,1.8215,0.0429,1,,,,
+p,Axis FCIA Pymes 1,Axis,PYME,1.8215,0.0413,1,,,,

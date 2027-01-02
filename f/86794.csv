@@ -1,0 +1,65 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Novus Gestion II,,,,,,,,
+m,gerente,Novus Asset Management S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,T+1,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-18,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-12-11,,,,,,,,
+m,pn,1759284724,,,,,,,,
+m,aum_planilla,1759284724,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-31 09:43,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/86794,,,,,,,,
+m,n_especies,12,,,,,,,,
+m,activos_pn,100.14,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0,,,,,,,,
+m,top1,20.68,,,,,,,,
+m,top5,86.17,,,,,,,,
+m,top10,99.8,,,,,,,,
+m,hhi_especies,1594.7567,,,,,,,,
+m,n_emisores,7,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,76.72,,,,,,,,
+m,hhi_emisores,6316.1207,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,76.72,6,,,,,,,
+t,Subsoberano,20.68,1,,,,,,,
+t,Fideicomiso financiero,1.43,3,,,,,,,
+t,ON,1.17,1,,,,,,,
+t,FCI,0.15,1,,,,,,,
+c,ARS,98.57,,,,,,,,
+c,sin dato,1.58,,,,,,,,
+r,Disponibilidades,,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,98.56,,,,,,,,
+r,Certificados de Participacion Argentina,1.58,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.14,,,,,,,,
+e,Letra Prov Bs As PBA27,Subsoberano,Prov. Buenos Aires,ARS,20.68,363820081,18.88,1.8,Titulos de Deuda en Peso Argentina,38
+e,Bono CER TZX27,Soberano,Tesoro Nacional,ARS,19.18,337430810,17.55,1.63,Titulos de Deuda en Peso Argentina,33
+e,Bono del Tesoro Nacional TML27,Soberano,Tesoro Nacional,ARS,18.01,316847179,16.44,1.57,Titulos de Deuda en Peso Argentina,113
+e,Bono Boncer TZXS7,Soberano,Tesoro Nacional,ARS,14.85,261253782,13.56,1.29,Titulos de Deuda en Peso Argentina,150
+e,Letra Tamar TEM TMF27,Soberano,Tesoro Nacional,ARS,13.45,236623795,21.09,-7.64,Titulos de Deuda en Peso Argentina,139
+e,Bono Bocon 2029 PR17,Soberano,Tesoro Nacional,ARS,7.6,133705639,6.86,0.74,Titulos de Deuda en Peso Argentina,18
+e,Bono del Tesoro Nacional T31Y7,Soberano,Tesoro Nacional,ARS,3.63,63862035,3.27,0.36,Titulos de Deuda en Peso Argentina,68
+e,ON Morixe C4,ON,Morixe,ARS,1.17,20583631,1.08,0.09,Titulos de Deuda en Peso Argentina,10
+e,FF Creditech S8 CA,Fideicomiso financiero,Creditech,,1.01,17768776,0.92,0.09,Certificados de Participacion Argentina,9
+e,FF Megabono 341 Clase A,Fideicomiso financiero,Megabono,,0.22,3870426,0.2,0.02,Certificados de Participacion Argentina,12
+e,FF Confibono S83 Clase A,Fideicomiso financiero,Confibono,,0.2,3518569,0.31,-0.11,Certificados de Participacion Argentina,11
+e,FCI Ciclo Nova Ahorro - Clase E,FCI,Ciclo Nova Ahorro,,0.15,2638927,0.01,0.14,Certificados de Participacion Argentina,37
+p,Toronto Trust Estrategico,Investis,RF ARS Disc,38.8554,0.4894,3,,,,
+p,Novus Liquidez Plus,Novus,T+1,37.7913,0.574,7,,,,
+p,MEGAQM Estrategia 2,MegaQM,RF MULT Disc,36.1819,0.4106,3,,,,
+p,Allaria Estrategico,Allaria,RM y Otros ARS,35.0374,0.4261,3,,,,
+p,Optimum Multi Asset Fund,SAM Arg,RF ARS CER,33.979,0.417,2,,,,
+p,Adcap Cima Renta Fija Nacional,Adcap,RF ARS Disc,32.8108,0.4645,2,,,,
+p,Dracma Lantia Pesos,Dracma,RF ARS Disc,32.7708,0.3942,3,,,,
+p,Stonex Global VIII,StoneX,RM y Otros ARS,32.7423,0.4581,4,,,,

@@ -1,0 +1,76 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Ciclo Nova Renta Fija Dólar,,,,,,,,
+m,gerente,Ciclo Nova Asset Management S.A.,,,,,,,,
+m,depositaria,Banco Comafi S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF USD GL Inc ARG,,,,,,,,
+m,moneda_fondo,Dolar Estadounidense,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-18,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-12-11,,,,,,,,
+m,pn,10243379,,,,,,,,
+m,aum_planilla,10243379,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-30 20:30,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/81184,,,,,,,,
+m,n_especies,18,,,,,,,,
+m,activos_pn,100.2,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.06,,,,,,,,
+m,top1,15.3,,,,,,,,
+m,top5,52.76,,,,,,,,
+m,top10,74.38,,,,,,,,
+m,hhi_especies,755.1875,,,,,,,,
+m,n_emisores,12,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,28.71,,,,,,,,
+m,hhi_emisores,1298.7061,,,,,,,,
+m,sin_emisor_pct,2.2,,,,,,,,
+t,Soberano,28.71,2,,,,,,,
+t,Soberano exterior,23.57,6,,,,,,,
+t,Corporativo exterior,20.45,4,,,,,,,
+t,ON,10.55,3,,,,,,,
+t,Acción,4.98,1,,,,,,,
+t,Pagaré,2.2,1,,,,,,,
+t,FCI,1.07,1,,,,,,,
+c,USD,86.55,,,,,,,,
+c,sin dato,4.98,,,,,,,,
+r,Disponibilidades,0.06,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,85.47,,,,,,,,
+r,Participaciones Accionarias Chile,4.98,,,,,,,,
+r,Certificados de Participacion Argentina,1.07,,,,,,,,
+r,Otros Activos,8.62,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.2,,,,,,,,
+e,Bonos Rep Argentina AE38,Soberano,Tesoro Nacional,USD,15.3,1567237,15.11,0.19,Titulos de Deuda en Dolar Estadounidense,62
+e,Bonos Rep Argentina AL35,Soberano,Tesoro Nacional,USD,13.41,1373637,13.12,0.29,Titulos de Deuda en Dolar Estadounidense,32
+e,Chile 4.85%,Soberano exterior,Chile (soberano),USD,10.37,1062238,10.93,-0.56,Titulos de Deuda en Dolar Estadounidense,14
+e,BC Bco Credito e Inv 2027,Corporativo exterior,Banco Credito e Inv,USD,8.17,836884.0586,8.6,-0.43,Titulos de Deuda en Dolar Estadounidense,18
+e,ON Tecpetrol C10,ON,Tecpetrol,USD,5.51,564410.179,5.76,-0.25,Titulos de Deuda en Dolar Estadounidense,34
+e,BC BTG 080429,Corporativo exterior,BTG,USD,5.19,531631.3665,5.47,-0.28,Titulos de Deuda en Dolar Estadounidense,13
+e,BC Falabella 2027,Corporativo exterior,Falabella,USD,5.04,516266.2981,5.31,-0.27,Titulos de Deuda en Dolar Estadounidense,3
+e,Telefonica Moviles Chile,Acción,Telefonica Moviles Chile,,4.98,510120.2707,5.16,-0.18,Participaciones Accionarias Chile,3
+e,US Treasury Note 310529,Soberano exterior,Tesoro EE.UU.,USD,3.44,352372.2352,3.63,-0.19,Titulos de Deuda en Dolar Estadounidense,1
+e,US Treasury Bill 281027,Soberano exterior,Tesoro EE.UU.,USD,2.97,304228.3542,3.13,-0.16,Titulos de Deuda en Dolar Estadounidense,1
+e,ON Capex C11,ON,Capex,USD,2.95,302179.6784,3.11,-0.16,Titulos de Deuda en Dolar Estadounidense,19
+e,US Treasury Note 150728,Soberano exterior,Tesoro EE.UU.,USD,2.58,264279.1764,2.72,-0.14,Titulos de Deuda en Dolar Estadounidense,1
+e,US Treasury Note 300931,Soberano exterior,Tesoro EE.UU.,USD,2.27,232524.7017,2.39,-0.12,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UMV110570017,Pagaré,,USD,2.2,225354.3365,2.3,-0.1,Titulos de Deuda en Dolar Estadounidense,1
+e,ON Loma Negra C7,ON,Loma Negra,USD,2.09,214086.6196,2.17,-0.08,Titulos de Deuda en Dolar Estadounidense,30
+e,BC BTG Pactual 2030,Corporativo exterior,BTG Pactual,USD,2.05,209989.2681,2.17,-0.12,Titulos de Deuda en Dolar Estadounidense,6
+e,US Treasury Note 300928,Soberano exterior,Tesoro EE.UU.,USD,1.94,198721.5512,2.05,-0.11,Titulos de Deuda en Dolar Estadounidense,2
+e,FCI Allaria Dólar Ahorro - Clase B,FCI,Allaria Dólar Ahorro,USD,1.07,109604.1546,1.33,-0.26,Certificados de Participacion Argentina,36
+b,Bono Bonar 2029 AO29,5.38,Soberano,,,,,,,
+b,Bonos Rep Argentina AL41,3.12,Soberano,,,,,,,
+p,Ciclo Nova Estratégico,Ciclo Nova,RF USD corp loc,34.4611,0.6182,5,,,,
+p,Pionero Renta Dólares Plus,Macro,RF USD Disc,31.3668,0.5993,2,,,,
+p,Fima Mix Dólares,Galicia,RF USD Disc,31.3668,0.565,2,,,,
+p,MEGAQM Gestión Balanceada Dólares,MegaQM,RF USD Disc,31.3668,0.4729,2,,,,
+p,Dracma Estrategia Dólar,Dracma,RF USD GL Inc ARG,24.8965,0.4812,5,,,,
+p,Dracma Estrategia Dólar I,Dracma,RF USD GL Inc ARG,22.6539,0.4762,6,,,,
+p,Consultatio Multimercado V,Consultatio,RF USD Disc,21.6913,0.3602,2,,,,
+p,Ualintec Renta Dólares,Ualá,RF USD Disc,21.0317,0.2886,3,,,,

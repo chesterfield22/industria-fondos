@@ -1,0 +1,75 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,MAF Renta Balanceada,,,,,,,,
+m,gerente,Mariva Asset Management S.A.U.S.G.F.C.I.,,,,,,,,
+m,depositaria,Banco Mariva S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,RM y Otros ARS,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-18,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-12-11,,,,,,,,
+m,pn,8758052215,,,,,,,,
+m,aum_planilla,8758052212,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-30 20:30,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63671,,,,,,,,
+m,n_especies,18,,,,,,,,
+m,activos_pn,98.23,,,,,,,,
+m,pasivos_cnv,1.77,,,,,,,,
+m,liquidez,2.15,,,,,,,,
+m,top1,16.41,,,,,,,,
+m,top5,58.55,,,,,,,,
+m,top10,85.34,,,,,,,,
+m,hhi_especies,893.4964,,,,,,,,
+m,n_emisores,10,,,,,,,,
+m,emisor_top,Prov. Cordoba,,,,,,,,
+m,emisor_top_pct,32.55,,,,,,,,
+m,hhi_emisores,2215.8502,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Subsoberano,56.08,8,,,,,,,
+t,Soberano,29.53,6,,,,,,,
+t,ON,5.57,2,,,,,,,
+t,FCI,4.91,1,,,,,,,
+t,Caución,1.49,1,,,,,,,
+c,ARS,87.1,,,,,,,,
+c,USD,5.57,,,,,,,,
+c,sin dato,4.91,,,,,,,,
+r,Disponibilidades,0.66,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,85.6,,,,,,,,
+r,Operaciones a Plazo en Peso Argentina,1.49,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,5.57,,,,,,,,
+r,Certificados de Participacion Argentina,4.91,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,1.77,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),-1.77,,,,,,,,
+e,Bono Prov Cordoba 2027 COY27,Subsoberano,Prov. Cordoba,ARS,16.41,1437196368,16.48,-0.07,Titulos de Deuda en Peso Argentina,23
+e,Bono Prov Mendoza TAMAR C2,Subsoberano,Prov. Mendoza TAMAR,ARS,11.78,1031698551,11.79,-0.01,Titulos de Deuda en Peso Argentina,23
+e,Bonos Rep Argentina GD35,Soberano,Tesoro Nacional,ARS,11.21,981777653,10.77,0.44,Titulos de Deuda en Peso Argentina,51
+e,Bono Buenos Aires 2037,Subsoberano,Prov. Buenos Aires,ARS,10.06,881060053,9.96,0.1,Titulos de Deuda en Peso Argentina,12
+e,Bono Prov Cordoba 030235,Subsoberano,Prov. Cordoba,ARS,9.09,796106946,9.29,-0.2,Titulos de Deuda en Peso Argentina,29
+e,Letra Tesoro Nac T30A7,Soberano,Tesoro Nacional,ARS,7.38,646344253,7.35,0.03,Titulos de Deuda en Peso Argentina,98
+e,Bono Prov Cordoba 2032,Subsoberano,Prov. Cordoba,ARS,5.82,509718639,5.95,-0.13,Titulos de Deuda en Peso Argentina,16
+e,Boncer TZXY7,Soberano,Tesoro Nacional,ARS,5.21,456294520,5.23,-0.02,Titulos de Deuda en Peso Argentina,120
+e,FCI Champaquí Fondo Inmediato - Clase B,FCI,Champaquí Fondo Inmediato,,4.91,430020364,4.11,0.8,Certificados de Participacion Argentina,12
+e,Lecap S16A7,Soberano,Tesoro Nacional,ARS,3.47,303904412,,3.47,Titulos de Deuda en Peso Argentina,54
+e,ON Edesa Clase 4,ON,Edesa,USD,3.03,265368982,3.06,-0.03,Titulos de Deuda en Dolar Estadounidense,9
+e,ON Edenor C11,ON,Edenor,USD,2.54,222454526,2.57,-0.03,Titulos de Deuda en Dolar Estadounidense,30
+e,Bonos de Infra.Vial Prov. de Santa Fe,Subsoberano,Prov. Santa Fe,ARS,1.54,134874004,1.54,0,Titulos de Deuda en Peso Argentina,21
+e,Caucion Colocadora $ BYMA,Caución,Caución BYMA,ARS,1.49,130494978,1.29,0.2,Operaciones a Plazo en Peso Argentina,57
+e,Bono Prov Cordoba Clase 4,Subsoberano,Prov. Cordoba,ARS,1.23,107724042,1.23,0,Titulos de Deuda en Peso Argentina,37
+e,Bono Boncer TXMJ9,Soberano,Tesoro Nacional,ARS,1.15,100717600,1.15,0,Titulos de Deuda en Peso Argentina,41
+e,Bono Dual TXMD8,Soberano,Tesoro Nacional,ARS,1.11,97214380,1.11,0,Titulos de Deuda en Peso Argentina,69
+e,Bono CABA 2028 BDC28,Subsoberano,Prov. CABA,ARS,0.15,13137078,0.15,0,Titulos de Deuda en Peso Argentina,20
+b,Bono Boncer TZXD6,5.78,Soberano,,,,,,,
+p,Pellegrini Renta Publica Federal,Pellegrini,RF ARS Disc,30.032,0.4778,5,,,,
+p,MAF Renta,Mariva,RM y Otros ARS,24.6449,0.284,9,,,,
+p,Fima Infraestructura II,Galicia,INFRA,22.9504,0.295,5,,,,
+p,MAF Renta Balanceada 2,Mariva,RM y Otros ARS,20.344,0.2328,5,,,,
+p,Compass Renta Fija II,Investis,RF MULT Disc,18.4155,0.3212,11,,,,
+p,MEGAQM Provincial,MegaQM,RF ARS Disc,18.0775,0.2893,2,,,,
+p,Consultatio Multimercado V,Consultatio,RF USD Disc,17.9786,0.206,2,,,,
+p,Toronto Trust Crecimiento,Investis,RF USD Disc,17.7128,0.2972,2,,,,

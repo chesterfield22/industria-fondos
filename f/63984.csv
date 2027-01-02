@@ -1,0 +1,67 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Consultatio Gestion II,,,,,,,,
+m,gerente,Consultatio Asset Management S.G.F.C.I.S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,RM y Otros ARS,,,,,,,,
+m,moneda_fondo,Dolar Estadounidense Billete,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-18,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-12-11,,,,,,,,
+m,pn,6905431,,,,,,,,
+m,aum_planilla,6905431,,,,,,,,
+m,dif_pn_aum,-0,,,,,,,,
+m,relevado,2026-12-30 22:16,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63984,,,,,,,,
+m,n_especies,12,,,,,,,,
+m,activos_pn,100.07,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.27,,,,,,,,
+m,top1,17.69,,,,,,,,
+m,top5,75.56,,,,,,,,
+m,top10,88.45,,,,,,,,
+m,hhi_especies,1194.361,,,,,,,,
+m,n_emisores,12,,,,,,,,
+m,emisor_top,Tesoro EE.UU.,,,,,,,,
+m,emisor_top_pct,17.69,,,,,,,,
+m,hhi_emisores,1194.361,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano exterior,47.15,3,,,,,,,
+t,ON,22.81,4,,,,,,,
+t,Soberano,13.31,1,,,,,,,
+t,ETF,6.11,3,,,,,,,
+t,Acción,1,1,,,,,,,
+c,USD,83.27,,,,,,,,
+c,sin dato,7.11,,,,,,,,
+r,Disponibilidades,0.27,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,83.27,,,,,,,,
+r,Participaciones Accionarias Estados Unidos,1,,,,,,,,
+r,Certificados de Participacion Estados Unidos,6.11,,,,,,,,
+r,Certificados de Participacion Argentina,,,,,,,,,
+r,Otros Activos,9.42,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.07,,,,,,,,
+e,US Treasury Bill 180227,Soberano exterior,Tesoro EE.UU.,USD,17.69,1221571,17.86,-0.17,Titulos de Deuda en Dolar Estadounidense,9
+e,ON Tecpetrol C12,ON,Tecpetrol,USD,15.1,1042720,15.18,-0.08,Titulos de Deuda en Dolar Estadounidense,51
+e,BR Bono Global 2027 10.12%,Soberano exterior,Brasil (soberano),USD,14.88,1027528,15,-0.12,Titulos de Deuda en Dolar Estadounidense,11
+e,CL Rep Chile 2027,Soberano exterior,Chile (soberano),USD,14.58,1006812,14.71,-0.13,Titulos de Deuda en Dolar Estadounidense,21
+e,Bonos Rep Argentina GD35,Soberano,Tesoro Nacional,USD,13.31,919112.8035,12.86,0.45,Titulos de Deuda en Dolar Estadounidense,51
+e,ON Vista Gas y Oil Arg C24,ON,Vista Gas y Oil Arg,USD,4.05,279669.9365,4.09,-0.04,Titulos de Deuda en Dolar Estadounidense,10
+e,Spy SyP 500 ETF,ETF,Spy SyP 500 ETF,,3.71,256191.4727,3.63,0.08,Certificados de Participacion Estados Unidos,2
+e,ON YPF Luz C18 YFCJO,ON,YPF Luz,USD,2.66,183684.4521,2.64,0.02,Titulos de Deuda en Dolar Estadounidense,41
+e,ETF PowerShares QQQ Trust Series,ETF,ETF PowerShares QQQ Trust Series,,1.47,101509.8288,1.4,0.07,Certificados de Participacion Estados Unidos,2
+e,ON Pan Amer. Energy C 12,ON,Pan Amer. Energy,USD,1,69054.3053,1.01,-0.01,Titulos de Deuda en Dolar Estadounidense,32
+e,ARK Innovation,Acción,ARK Innovation,,1,69054.3053,0.91,0.09,Participaciones Accionarias Estados Unidos,1
+e,Ishares MSCI Brasil,ETF,Ishares MSCI Brasil,,0.93,64220.5039,0.96,-0.03,Certificados de Participacion Estados Unidos,4
+p,Consultatio Gestion III,Consultatio,RF USD GL Ex ARG,52.1686,0.6851,3,,,,
+p,Fima Renta Fija Internacional,Galicia,RF USD GL Ex ARG,32.5957,0.4351,2,,,,
+p,SBS Renta Mixta III,SBS,RF USD GL Inc ARG,30.7733,0.4815,3,,,,
+p,SBS Renta Dólar Latam,SBS,RF USD GL Inc ARG,26.8032,0.3594,3,,,,
+p,Schroder Capital Renta Fija,Schroder,RF MULT Disc,26.7689,0.4289,3,,,,
+p,Delta Renta Dólares Plus,Delta,RF USD corp loc,19.6504,0.2634,2,,,,
+p,SBS Patrimonio IV,SBS,RM y Otros ARS,19.5729,0.2525,1,,,,
+p,Consultatio Gestion XI Dolar,Consultatio,RF USD Disc,19.2198,0.2837,2,,,,

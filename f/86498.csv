@@ -1,0 +1,63 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Argenfunds Financiamiento Pesos,,,,,,,,
+m,gerente,Argenfunds S.A.,,,,,,,,
+m,depositaria,Banco Macro S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF ARS Disc,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-18,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-12-11,,,,,,,,
+m,pn,16080469608,,,,,,,,
+m,aum_planilla,16080469608,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2027-01-02 00:37,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/86498,,,,,,,,
+m,n_especies,10,,,,,,,,
+m,activos_pn,100.1,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0,,,,,,,,
+m,top1,29.01,,,,,,,,
+m,top5,97.91,,,,,,,,
+m,top10,100.1,,,,,,,,
+m,hhi_especies,2450.4708,,,,,,,,
+m,n_emisores,2,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,85.61,,,,,,,,
+m,hhi_emisores,7330.1746,,,,,,,,
+m,sin_emisor_pct,13.44,,,,,,,,
+t,Soberano,85.61,4,,,,,,,
+t,Cheque,13.28,4,,,,,,,
+t,FCI,1.05,1,,,,,,,
+t,FCE,0.16,1,,,,,,,
+c,ARS,99.05,,,,,,,,
+c,sin dato,1.05,,,,,,,,
+r,Disponibilidades,,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,99.05,,,,,,,,
+r,Certificados de Participacion Argentina,1.05,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.1,,,,,,,,
+e,Letra Tamar TEM TMF27,Soberano,Tesoro Nacional,ARS,29.01,4664944233,28.95,0.06,Titulos de Deuda en Peso Argentina,139
+e,Bono Boncer 2027 TZXM7,Soberano,Tesoro Nacional,ARS,28.86,4640823529,28.95,-0.09,Titulos de Deuda en Peso Argentina,165
+e,Letra Tamar TEM M30A7,Soberano,Tesoro Nacional,ARS,24.78,3984740369,24.74,0.04,Titulos de Deuda en Peso Argentina,102
+e,Cheque E *MAV040101239,Cheque,,ARS,12.3,1977897762,12.29,0.01,Titulos de Deuda en Peso Argentina,1
+e,Bono Dual TXMJ8,Soberano,Tesoro Nacional,ARS,2.96,475981900,2.95,0.01,Titulos de Deuda en Peso Argentina,40
+e,FCI ST Zero - Clase B,FCI,ST Zero,,1.05,168844931,0.17,0.88,Certificados de Participacion Argentina,21
+e,Cheque E *MAV301202227,Cheque,,ARS,0.87,139900086,0.87,0,Titulos de Deuda en Peso Argentina,1
+e,Factura E %AYS2112000011,FCE,,ARS,0.16,25728751,0.16,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV130101512,Cheque,,ARS,0.06,9648282,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV040101127,Cheque,,ARS,0.05,8040235,0.05,0,Titulos de Deuda en Peso Argentina,1
+b,Factura E %AYS131200006,0.19,FCE,,,,,,,
+p,Gainvest Renta Fija,StoneX,T+1,54.4443,0.6701,3,,,,
+p,Argenfunds Renta Flexible,Argenfunds,RF ARS Lecap,53.8738,0.6295,3,,,,
+p,Pionero Renta Balanceado,Macro,RF ARS CER,48.9291,0.6278,3,,,,
+p,Argenfunds Renta Mixta,Argenfunds,RF ARS Lecap,48.4633,0.6896,4,,,,
+p,MEGAQM Acciones Latam,MegaQM,RF ARS Disc,45.2601,0.545,2,,,,
+p,Argenfunds Financiamiento Pesos II,Argenfunds,INFRA,44.9065,0.5512,3,,,,
+p,Delta Performance,Delta,T+1,44.254,0.5784,2,,,,
+p,Novus Liquidez Plus,Novus,T+1,40.4586,0.497,3,,,,

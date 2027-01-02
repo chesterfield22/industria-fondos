@@ -1,0 +1,75 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Cocos Crecimiento,,,,,,,,
+m,gerente,Cocos Asset Management S.A.,,,,,,,,
+m,depositaria,Banco Comafi S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,T+1,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-18,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-12-11,,,,,,,,
+m,pn,9845167446,,,,,,,,
+m,aum_planilla,9845167446,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-30 20:30,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/87939,,,,,,,,
+m,n_especies,21,,,,,,,,
+m,activos_pn,105.64,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,15.11,,,,,,,,
+m,top1,29.62,,,,,,,,
+m,top5,80.18,,,,,,,,
+m,top10,103.44,,,,,,,,
+m,hhi_especies,1672.8497,,,,,,,,
+m,n_emisores,3,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,86.81,,,,,,,,
+m,hhi_emisores,7764.2963,,,,,,,,
+m,sin_emisor_pct,3.62,,,,,,,,
+t,Soberano,86.81,8,,,,,,,
+t,Caución,15.11,1,,,,,,,
+t,Cheque,3.52,9,,,,,,,
+t,Pagaré,0.1,2,,,,,,,
+t,FCI,0.09,1,,,,,,,
+c,ARS,105.54,,,,,,,,
+c,sin dato,0.09,,,,,,,,
+r,Disponibilidades,,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,90.44,,,,,,,,
+r,Operaciones a Plazo en Peso Argentina,15.11,,,,,,,,
+r,Certificados de Participacion Argentina,0.09,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),5.64,,,,,,,,
+e,Bono del Tesoro Nacional T15E7,Soberano,Tesoro Nacional,ARS,29.62,2916138597,32.46,-2.84,Titulos de Deuda en Peso Argentina,113
+e,Caucion Colocadora $ Merval,Caución,Caución Merval,ARS,15.11,1487604801,10.29,4.82,Operaciones a Plazo en Peso Argentina,150
+e,Lecap S26F7,Soberano,Tesoro Nacional,ARS,12.62,1242460132,13.82,-1.2,Titulos de Deuda en Peso Argentina,79
+e,Lecap S29E7,Soberano,Tesoro Nacional,ARS,12.16,1197172361,7.26,4.9,Titulos de Deuda en Peso Argentina,139
+e,Letra Tamar TEM TMF27,Soberano,Tesoro Nacional,ARS,10.67,1050479366,11.69,-1.02,Titulos de Deuda en Peso Argentina,139
+e,Bono del Tesoro Nacional TML27,Soberano,Tesoro Nacional,ARS,9.41,926430257,14.18,-4.77,Titulos de Deuda en Peso Argentina,113
+e,Lecap S16F7,Soberano,Tesoro Nacional,ARS,5.17,508995157,5.66,-0.49,Titulos de Deuda en Peso Argentina,112
+e,Lecap S16A7,Soberano,Tesoro Nacional,ARS,4.62,454846736,,4.62,Titulos de Deuda en Peso Argentina,54
+e,Bono del Tesoro Nacional TMG27,Soberano,Tesoro Nacional,ARS,2.54,250067253,2.78,-0.24,Titulos de Deuda en Peso Argentina,62
+e,Cheque E *MAV201201861,Cheque,,ARS,1.52,149646545,1.66,-0.14,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV130101836,Cheque,,ARS,0.75,73838756,,0.75,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV130101837,Cheque,,ARS,0.29,28550986,,0.29,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV050401087,Cheque,,ARS,0.21,20674852,,0.21,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV310301789,Cheque,,ARS,0.2,19690335,,0.2,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV300301338,Cheque,,ARS,0.19,18705818,,0.19,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV010401241,Cheque,,ARS,0.17,16736785,,0.17,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV020400579,Cheque,,ARS,0.14,13783234,,0.14,Titulos de Deuda en Peso Argentina,1
+e,FCI Allaria Ahorro - Clase C,FCI,Allaria Ahorro,,0.09,8860651,0.01,0.08,Certificados de Participacion Argentina,110
+e,Cheque E *FDE250300053,Cheque,,ARS,0.05,4922584,,0.05,Titulos de Deuda en Peso Argentina,1
+e,Pagare *FDE251200011,Pagaré,,ARS,0.05,4922584,0.06,-0.01,Titulos de Deuda en Peso Argentina,1
+e,Pagare *FDE281200009,Pagaré,,ARS,0.05,4922584,0.06,-0.01,Titulos de Deuda en Peso Argentina,1
+p,Champaquí Renta Plus,Bancor,RF ARS Lecap,55.5791,0.7554,5,,,,
+p,Alpha Renta Crecimiento,ICBC,T+1,55.5178,0.7128,5,,,,
+p,Pellegrini Renta Fija Publica,Pellegrini,RF ARS Lecap,48.0759,0.5957,4,,,,
+p,Pionero Renta Pesos,Macro,RF ARS Lecap,47.9941,0.6756,4,,,,
+p,Alpha Renta Fija Serie 6,ICBC,RF ARS Lecap,47.663,0.6733,5,,,,
+p,Alpha Renta Fija Serie 4,ICBC,RF ARS Lecap,46.1154,0.6673,4,,,,
+p,Allaria Dinámico,Allaria,RM y Otros ARS,45.4772,0.6662,7,,,,
+p,Compass Renta Mixta III,Investis,RF ARS Lecap,44.4476,0.6757,3,,,,

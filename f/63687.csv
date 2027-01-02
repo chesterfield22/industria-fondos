@@ -1,0 +1,56 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Premier Capital,,,,,,,,
+m,gerente,Supervielle Asset Management S.A.,,,,,,,,
+m,depositaria,Banco Supervielle S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF ARS CER,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-11-27,,,,,,,,
+m,dias,36,,,,,,,,
+m,fecha_anterior,2026-11-20,,,,,,,,
+m,pn,34438084943,,,,,,,,
+m,aum_planilla,34438084943,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-23 00:56,,,,,,,,
+m,estado,desactualizada,,,,,,,,
+m,aviso,"Cartera desactualizada: la CNV muestra la del 27/11/2026, 21 días anterior a la más reciente del sistema (18/12/2026). Puede ser un fondo inactivo o en liquidación.",,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63687,,,,,,,,
+m,n_especies,10,,,,,,,,
+m,activos_pn,101.28,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,4.86,,,,,,,,
+m,top1,26.47,,,,,,,,
+m,top5,87.74,,,,,,,,
+m,top10,101.23,,,,,,,,
+m,hhi_especies,1794.0155,,,,,,,,
+m,n_emisores,5,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,95.91,,,,,,,,
+m,hhi_emisores,9222.1227,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,95.91,6,,,,,,,
+t,Caución,4.82,1,,,,,,,
+t,FCI,0.4,2,,,,,,,
+t,ON,0.1,1,,,,,,,
+c,ARS,101.22,,,,,,,,
+c,sin dato,0.01,,,,,,,,
+r,Disponibilidades,0.04,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,96.02,,,,,,,,
+r,Operaciones a Plazo en Peso Argentina,4.82,,,,,,,,
+r,Certificados de Participacion Argentina,0.4,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),1.28,,,,,,,,
+e,Bono Boncer TZX28,Soberano,Tesoro Nacional,ARS,26.47,9115761084,24.84,1.63,Titulos de Deuda en Peso Argentina,105
+e,Bono Boncer 2028 TZXM8,Soberano,Tesoro Nacional,ARS,21.3,7335312093,20.09,1.21,Titulos de Deuda en Peso Argentina,68
+e,Boncer TZXY7,Soberano,Tesoro Nacional,ARS,15.49,5334459358,,15.49,Titulos de Deuda en Peso Argentina,120
+e,Bono Boncer TZXD7,Soberano,Tesoro Nacional,ARS,14.47,4983190891,13.59,0.88,Titulos de Deuda en Peso Argentina,155
+e,Bono Boncer TZXS7,Soberano,Tesoro Nacional,ARS,10.01,3447252303,9.38,0.63,Titulos de Deuda en Peso Argentina,150
+e,Bono Boncer TX28,Soberano,Tesoro Nacional,ARS,8.17,2813591540,7.77,0.4,Titulos de Deuda en Peso Argentina,34
+e,Caucion Colocadora $ Merval,Caución,Caución Merval,ARS,4.82,1659915694,5.76,-0.94,Operaciones a Plazo en Peso Argentina,150
+e,FCI Lombard Renta en $,FCI,Lombard Renta en $,ARS,0.39,134308531,5.02,-4.63,Certificados de Participacion Argentina,28
+e,ON GEMSA y CTR C43,ON,GEMSA y CTR,ARS,0.1,34438085,0.1,0,Titulos de Deuda en Peso Argentina,48
+e,FCI Gainvest Pesos - Clase B,FCI,Gainvest Pesos,,0.01,3443808,0.01,0,Certificados de Participacion Argentina,40
+b,Lecer X29E7,14.57,Soberano,,,,,,,

@@ -1,0 +1,73 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Dracma Lantia Renta Latam,,,,,,,,
+m,gerente,Dracma Asset Management S.A.,,,,,,,,
+m,depositaria,Banco Comafi S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF ARS Lecap,,,,,,,,
+m,moneda_fondo,Dolar Estadounidense,,,,,,,,
+m,region,Latinoamerica,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-18,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-12-11,,,,,,,,
+m,pn,5382897,,,,,,,,
+m,aum_planilla,3314.5658,,,,,,,,
+m,dif_pn_aum,1623.0127,,,,,,,,
+m,relevado,2026-12-30 19:59,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,"El patrimonio de la CNV difiere +162.301,3% del AUM de la planilla diaria del mismo día.",,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/89141,,,,,,,,
+m,n_especies,20,,,,,,,,
+m,activos_pn,98.85,,,,,,,,
+m,pasivos_cnv,1.15,,,,,,,,
+m,liquidez,20.45,,,,,,,,
+m,top1,20.44,,,,,,,,
+m,top5,47.47,,,,,,,,
+m,top10,68.07,,,,,,,,
+m,hhi_especies,789.9734,,,,,,,,
+m,n_emisores,17,,,,,,,,
+m,emisor_top,Tesoro EE.UU.,,,,,,,,
+m,emisor_top_pct,24.59,,,,,,,,
+m,hhi_emisores,1223.6222,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Corporativo exterior,31.49,9,,,,,,,
+t,Soberano exterior,29.55,5,,,,,,,
+t,Caución,20.44,1,,,,,,,
+t,ON,12.38,4,,,,,,,
+t,Soberano,4.98,1,,,,,,,
+c,sin dato,78.4,,,,,,,,
+c,USD,20.44,,,,,,,,
+r,Disponibilidades,0.01,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense Cable,78.4,,,,,,,,
+r,Operaciones a Plazo en Dolar Estadounidense Cable,20.44,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,1.15,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),-1.15,,,,,,,,
+e,Caucion Colocadora U$S Merval,Caución,Caución Merval,USD,20.44,1100264,10.21,10.23,Operaciones a Plazo en Dolar Estadounidense Cable,46
+e,US Treasury Bill 150428,Soberano exterior,Tesoro EE.UU.,,8.04,432784.926,8.04,0,Titulos de Deuda en Dolar Estadounidense Cable,1
+e,US Treasury Bill 150431,Soberano exterior,Tesoro EE.UU.,,7.95,427940.3187,7.96,-0.01,Titulos de Deuda en Dolar Estadounidense Cable,1
+e,US Treasury Note 311028,Soberano exterior,Tesoro EE.UU.,,6.06,326203.5637,6.05,0.01,Titulos de Deuda en Dolar Estadounidense Cable,1
+e,Bono del Tesoro Nacional AO27,Soberano,Tesoro Nacional,,4.98,268068.2751,4.95,0.03,Titulos de Deuda en Dolar Estadounidense Cable,85
+e,CL Rep Chile 28,Soberano exterior,Chile (soberano),,4.96,266991.6957,,4.96,Titulos de Deuda en Dolar Estadounidense Cable,17
+e,BC Mercado Libre 2031,Corporativo exterior,Mercado Libre,,4.19,225543.3881,,4.19,Titulos de Deuda en Dolar Estadounidense Cable,6
+e,ON Transp Gas Sur Cl 3,ON,Transp Gas Sur,,3.83,206164.9585,1.9,1.93,Titulos de Deuda en Dolar Estadounidense Cable,42
+e,BC Suzano Papel 2029,Corporativo exterior,Suzano Papel,,3.82,205626.6688,,3.82,Titulos de Deuda en Dolar Estadounidense Cable,5
+e,BC Itau Unibanco 270230,Corporativo exterior,Itau Unibanco,,3.8,204550.0894,,3.8,Titulos de Deuda en Dolar Estadounidense Cable,7
+e,BC Corporacion Nacional del Cobre 3.625% 010827,Corporativo exterior,Corporacion Nacional del Cobre,,3.72,200243.7717,3.72,0,Titulos de Deuda en Dolar Estadounidense Cable,26
+e,BC Bco Credito e Inv 2027,Corporativo exterior,Banco Credito e Inv,,3.69,198628.9026,,3.69,Titulos de Deuda en Dolar Estadounidense Cable,18
+e,ON Tecpetrol C12,ON,Tecpetrol,,3.65,196475.7438,,3.65,Titulos de Deuda en Dolar Estadounidense Cable,51
+e,BC Falabella 150132,Corporativo exterior,Falabella,,3.29,177097.3143,,3.29,Titulos de Deuda en Dolar Estadounidense Cable,8
+e,BC Latam Airlines 7.875%,Corporativo exterior,Latam Airlines,,3.04,163640.0715,,3.04,Titulos de Deuda en Dolar Estadounidense Cable,15
+e,BC Vale Overseas Limited 3.75%,Corporativo exterior,Vale Overseas Limited,,3,161486.9127,3,0,Titulos de Deuda en Dolar Estadounidense Cable,7
+e,BC Embraer Netherlands Finance 110235,Corporativo exterior,Embraer Netherlands Finance,,2.94,158257.1744,2.94,0,Titulos de Deuda en Dolar Estadounidense Cable,1
+e,US Treasury Note 151136,Soberano exterior,Tesoro EE.UU.,,2.54,136725.5861,,2.54,Titulos de Deuda en Dolar Estadounidense Cable,1
+e,ON YPF C 17,ON,YPF,,2.52,135649.0067,,2.52,Titulos de Deuda en Dolar Estadounidense Cable,17
+e,ON Pampa Energia C21,ON,Pampa Energia,,2.38,128112.9507,,2.38,Titulos de Deuda en Dolar Estadounidense Cable,31
+p,Allaria Dólar Latam,Allaria,RF USD GL Ex ARG,26.2899,0.4869,3,,,,
+p,Parakeet Latam,Parakeet,RF USD GL Ex ARG,22.4439,0.4891,2,,,,
+p,Balanz Capital Estrategia III USD,Balanz,RF USD GL Inc ARG,22.1316,0.4916,5,,,,
+p,FBA Money Market Dólar,BBVA,MM USD Clásico,20.6799,0.7272,1,,,,
+p,SBS Liquidez USD,SBS,MM USD Clásico,20.6799,0.6569,1,,,,
+p,Consultatio Liquidez Dólar,Consultatio,MM USD Clásico,20.6799,0.6018,1,,,,
+p,CYC Dólares Liquidez,CYC,MM USD Clásico,20.6799,0.5996,1,,,,
+p,Alpha Dólar,ICBC,MM USD Clásico,20.6799,0.5907,1,,,,

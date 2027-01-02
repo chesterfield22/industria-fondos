@@ -1,0 +1,97 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Quiron Plus,,,,,,,,
+m,gerente,Quiron Asset Management S.A.,,,,,,,,
+m,depositaria,Banco Comafi S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF MULT Corp,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-18,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-12-11,,,,,,,,
+m,pn,4380189855,,,,,,,,
+m,aum_planilla,4380189855,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-31 17:56,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/89023,,,,,,,,
+m,n_especies,42,,,,,,,,
+m,activos_pn,100.09,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,13.73,,,,,,,,
+m,top1,13.7,,,,,,,,
+m,top5,38.14,,,,,,,,
+m,top10,51.89,,,,,,,,
+m,hhi_especies,521.3833,,,,,,,,
+m,n_emisores,10,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,30.94,,,,,,,,
+m,hhi_emisores,1165.5753,,,,,,,,
+m,sin_emisor_pct,45.82,,,,,,,,
+t,Pagaré,45.82,22,,,,,,,
+t,Soberano,30.94,10,,,,,,,
+t,Pase,13.7,1,,,,,,,
+t,ON,3.99,6,,,,,,,
+t,FCI,3.06,1,,,,,,,
+t,Subsoberano,2.58,2,,,,,,,
+c,ARS,100.09,,,,,,,,
+r,Disponibilidades,0.03,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,83.3,,,,,,,,
+r,Operaciones a Plazo en Peso Argentina,13.7,,,,,,,,
+r,Certificados de Participacion Argentina,3.06,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.09,,,,,,,,
+e,Pase Colocador ARS BYMA,Pase,Pase BYMA,ARS,13.7,600086010,15.41,-1.71,Operaciones a Plazo en Peso Argentina,15
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,12.79,560226282,11.99,0.8,Titulos de Deuda en Peso Argentina,238
+e,Bono del Tesoro Nacional AO28,Soberano,Tesoro Nacional,ARS,4.64,203240809,4.46,0.18,Titulos de Deuda en Peso Argentina,71
+e,Bono del Tesoro Nacional AN29,Soberano,Tesoro Nacional,ARS,3.95,173017499,3.91,0.04,Titulos de Deuda en Peso Argentina,24
+e,FCI Premier Renta CP $ CC,FCI,Premier Renta CP $ CC,ARS,3.06,134033810,2.74,0.32,Certificados de Participacion Argentina,26
+e,Pagare #UMV181170007,Pagaré,,ARS,2.75,120455221,2.81,-0.06,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UMV181170010,Pagaré,,ARS,2.75,120455221,2.81,-0.06,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UMV181170011,Pagaré,,ARS,2.75,120455221,2.81,-0.06,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UMV181170008,Pagaré,,ARS,2.75,120455221,2.81,-0.06,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UMV181170009,Pagaré,,ARS,2.75,120455221,2.81,-0.06,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UMV181170012,Pagaré,,ARS,2.75,120455221,2.81,-0.06,Titulos de Deuda en Peso Argentina,1
+e,Bono Prov de Buenos Aires TZV28,Subsoberano,Prov. Buenos Aires,ARS,2.43,106438613,,2.43,Titulos de Deuda en Peso Argentina,41
+e,Pagare #UMV181170005,Pagaré,,ARS,2.4,105124557,2.46,-0.06,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UMV181170006,Pagaré,,ARS,2.4,105124557,2.46,-0.06,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UMV151270069,Pagaré,,ARS,2.02,88479835,2.07,-0.05,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UMV081270003,Pagaré,,ARS,2.02,88479835,2.07,-0.05,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UMV191170005,Pagaré,,ARS,1.96,85851721,2.01,-0.05,Titulos de Deuda en Peso Argentina,1
+e,Letra Tesoro Nac D31M7,Soberano,Tesoro Nacional,ARS,1.83,80157474,1.87,-0.04,Titulos de Deuda en Peso Argentina,46
+e,Pagare #UMV181170013,Pagaré,,ARS,1.69,74025209,1.73,-0.04,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UMV161170011,Pagaré,,ARS,1.69,74025209,1.73,-0.04,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UMV231170011,Pagaré,,ARS,1.69,74025209,1.73,-0.04,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UMV291170024,Pagaré,,ARS,1.69,74025209,1.73,-0.04,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UMV301170024,Pagaré,,ARS,1.68,73587190,1.72,-0.04,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UMV301170022,Pagaré,,ARS,1.68,73587190,1.72,-0.04,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UMV301170025,Pagaré,,ARS,1.68,73587190,1.72,-0.04,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UMV301170023,Pagaré,,ARS,1.68,73587190,1.72,-0.04,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UMV301170020,Pagaré,,ARS,1.68,73587190,1.72,-0.04,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UMV301170021,Pagaré,,ARS,1.68,73587190,1.72,-0.04,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UMV301170019,Pagaré,,ARS,1.68,73587190,1.72,-0.04,Titulos de Deuda en Peso Argentina,1
+e,ON Oldelval Clase 6,ON,Oldelval,ARS,1.55,67892943,1.57,-0.02,Titulos de Deuda en Peso Argentina,40
+e,Bono del Tesoro Nacional T31Y7,Soberano,Tesoro Nacional,ARS,1.54,67454924,1.55,-0.01,Titulos de Deuda en Peso Argentina,68
+e,Bono del Tesoro Nacional TMG27,Soberano,Tesoro Nacional,ARS,1.43,62636715,1.45,-0.02,Titulos de Deuda en Peso Argentina,62
+e,Bono Dual TXMJ8,Soberano,Tesoro Nacional,ARS,1.42,62198696,1.44,-0.02,Titulos de Deuda en Peso Argentina,40
+e,Lelink D30N7,Soberano,Tesoro Nacional,ARS,1.38,60446620,,1.38,Titulos de Deuda en Peso Argentina,12
+e,Bono Dual TXMD8,Soberano,Tesoro Nacional,ARS,1.11,48620107,1.13,-0.02,Titulos de Deuda en Peso Argentina,69
+e,Bono del Tesoro Nacional TZVD8,Soberano,Tesoro Nacional,ARS,0.85,37231614,0.86,-0.01,Titulos de Deuda en Peso Argentina,52
+e,ON YPF Clase 42,ON,YPF,ARS,0.84,36793595,0.85,-0.01,Titulos de Deuda en Peso Argentina,45
+e,ON YPF C 17,ON,YPF,ARS,0.8,35041519,0.81,-0.01,Titulos de Deuda en Peso Argentina,17
+e,ON Edenor Clase 5,ON,Edenor,ARS,0.31,13578589,0.33,-0.02,Titulos de Deuda en Peso Argentina,6
+e,ON Bco Galicia Clase 16,ON,Banco Galicia,ARS,0.28,12264532,0.29,-0.01,Titulos de Deuda en Peso Argentina,21
+e,ON Irsa USD TF 8.75%,ON,Irsa USD TF,ARS,0.21,9198399,0.21,0,Titulos de Deuda en Peso Argentina,7
+e,Bono Prov Mendoza 2029,Subsoberano,Prov. Mendoza,ARS,0.15,6570285,,0.15,Titulos de Deuda en Peso Argentina,17
+b,Caucion Colocadora $ Merval,2.33,Caución,,,,,,,
+p,Quiron Pesos Estrategia,Quiron,T+1,23.072,0.3989,6,,,,
+p,Puente Renta Fija Pesos IV,Puente,RM y Otros ARS,21.421,0.4561,5,,,,
+p,Pellegrini Proteccion,Pellegrini,RF USD Linked,21.3608,0.3645,3,,,,
+p,Novus Valor,Novus,RF USD Linked,20.5944,0.4267,5,,,,
+p,Lombard Renta Fija,Patagonia,RF USD Linked,20.4254,0.4948,6,,,,
+p,First Renta Mixta V,First Cap Mkts,RF USD Linked,19.689,0.511,6,,,,
+p,Allaria Estrategico,Allaria,RM y Otros ARS,18.9529,0.3916,3,,,,
+p,Allaria Dinamico II,Allaria,RF MULT Disc,18.843,0.4816,3,,,,

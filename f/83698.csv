@@ -1,0 +1,71 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Consultatio ST Fondo Comun De Inversión ASG,,,,,,,,
+m,gerente,Consultatio Asset Management S.G.F.C.I.S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,ASG,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-18,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-12-11,,,,,,,,
+m,pn,4332343909,,,,,,,,
+m,aum_planilla,4332343909,,,,,,,,
+m,dif_pn_aum,-0,,,,,,,,
+m,relevado,2027-01-02 00:37,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/83698,,,,,,,,
+m,n_especies,19,,,,,,,,
+m,activos_pn,100.09,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,3.16,,,,,,,,
+m,top1,15.91,,,,,,,,
+m,top5,50.11,,,,,,,,
+m,top10,78.87,,,,,,,,
+m,hhi_especies,779.1514,,,,,,,,
+m,n_emisores,13,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,29.28,,,,,,,,
+m,hhi_emisores,1481.59,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,ON,67.59,14,,,,,,,
+t,Soberano,29.28,4,,,,,,,
+t,FCI,0.05,1,,,,,,,
+c,ARS,96.87,,,,,,,,
+c,sin dato,0.05,,,,,,,,
+r,Disponibilidades,3.16,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,96.88,,,,,,,,
+r,Certificados de Participacion Argentina,0.05,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.09,,,,,,,,
+e,ON Genneia Clase 39,ON,Genneia,ARS,15.91,689275916,15.99,-0.08,Titulos de Deuda en Peso Argentina,12
+e,Lecap S26F7,Soberano,Tesoro Nacional,ARS,9.57,414605312,9.54,0.03,Titulos de Deuda en Peso Argentina,79
+e,ON Banco de Galicia 32 BYY1O,ON,Banco de Galicia,ARS,8.74,378646858,8.72,0.02,Titulos de Deuda en Peso Argentina,45
+e,ON BBVA Frances Cl 47,ON,BBVA Frances,ARS,8.16,353519263,8.14,0.02,Titulos de Deuda en Peso Argentina,42
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,7.73,334890184,7.74,-0.01,Titulos de Deuda en Peso Argentina,238
+e,Lecer X29E7,Soberano,Tesoro Nacional,ARS,6.8,294599386,4.73,2.07,Titulos de Deuda en Peso Argentina,104
+e,ON Telecom C18 TLCJO,ON,Telecom,ARS,6.45,279436182,6.41,0.04,Titulos de Deuda en Peso Argentina,11
+e,ON YPF Clase 34,ON,YPF,ARS,5.8,251275947,5.73,0.07,Titulos de Deuda en Peso Argentina,41
+e,Bono del Tesoro Nacional TY30P,Soberano,Tesoro Nacional,ARS,5.18,224415414,5.12,0.06,Titulos de Deuda en Peso Argentina,40
+e,ON YPF Energia Electrica C21,ON,YPF Energia Electrica,ARS,4.53,196255179,4.55,-0.02,Titulos de Deuda en Peso Argentina,17
+e,ON Banco Hipotecario C13,ON,Banco Hipotecario,ARS,3.94,170694350,3.93,0.01,Titulos de Deuda en Peso Argentina,16
+e,ON YPF Luz C18 YFCJO,ON,YPF Luz,ARS,3.89,168528178,3.86,0.03,Titulos de Deuda en Peso Argentina,41
+e,ON Supervielle Clase X,ON,Supervielle,ARS,3.88,168094944,3.9,-0.02,Titulos de Deuda en Peso Argentina,21
+e,ON YPF Clase 43,ON,YPF,ARS,3.78,163762600,3.87,-0.09,Titulos de Deuda en Peso Argentina,31
+e,ON BBVA Frances Cl 40,ON,BBVA Frances,ARS,1.57,68017799,1.58,-0.01,Titulos de Deuda en Peso Argentina,19
+e,ON Sumatoria C7 S2,ON,Sumatoria,ARS,0.59,25560829,0.59,0,Titulos de Deuda en Peso Argentina,11
+e,ON Red Surcos S9 Clase A,ON,Red Surcos,ARS,0.2,8664688,0.2,0,Titulos de Deuda en Peso Argentina,8
+e,ON Red Surcos S14 Clase A,ON,Red Surcos,ARS,0.15,6498516,0.15,0,Titulos de Deuda en Peso Argentina,3
+e,FCI GMC Money Market - Clase C,FCI,GMC Money Market,,0.05,2166172,0.38,-0.33,Certificados de Participacion Argentina,17
+b,FCI Argenfunds Liquidez - Clase B,1.74,FCI,,,,,,,
+p,Fima Cartera Sustentable FCI ASG,Galicia,ASG,24.4371,0.3738,2,,,,
+p,Consultatio Renta y Capital,Consultatio,RM y Otros ARS,22.2348,0.4071,3,,,,
+p,Consultatio Crecimiento,Consultatio,RF MULT Disc,18.8512,0.2315,3,,,,
+p,Quiron Pesos Estrategia,Quiron,T+1,17.8498,0.2885,2,,,,
+p,Schroder Balanceado,Schroder,RM y Otros ARS,17.8498,0.2852,2,,,,
+p,GMC Retorno Total IV,GMC,RM y Otros ARS,17.4371,0.2398,2,,,,
+p,CMA Proteccion,Capital Mark..,T+1,16.9257,0.2014,5,,,,
+p,Consultatio Renta Local,Consultatio,RF ARS Lecap,16.8902,0.3102,2,,,,

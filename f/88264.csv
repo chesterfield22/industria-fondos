@@ -1,0 +1,144 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,BAVSA Renta Balanceado VII,,,,,,,,
+m,gerente,BAVSA Fondos S.A.,,,,,,,,
+m,depositaria,Banco Comafi S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF MULT Disc,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-18,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-12-11,,,,,,,,
+m,pn,6866995521,,,,,,,,
+m,aum_planilla,6866995521,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-31 00:27,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/88264,,,,,,,,
+m,n_especies,82,,,,,,,,
+m,activos_pn,100.82,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.19,,,,,,,,
+m,top1,17.52,,,,,,,,
+m,top5,44.12,,,,,,,,
+m,top10,63.31,,,,,,,,
+m,hhi_especies,640.4343,,,,,,,,
+m,n_emisores,7,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,44.02,,,,,,,,
+m,hhi_emisores,2008.7721,,,,,,,,
+m,sin_emisor_pct,39.58,,,,,,,,
+t,Soberano,44.02,6,,,,,,,
+t,Pagaré,19.88,10,,,,,,,
+t,Cheque,19.7,60,,,,,,,
+t,ETF,13.09,3,,,,,,,
+t,ON,2.18,2,,,,,,,
+t,Subsoberano,1.76,1,,,,,,,
+c,ARS,67.66,,,,,,,,
+c,USD,19.88,,,,,,,,
+c,sin dato,13.09,,,,,,,,
+r,Disponibilidades,0.19,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,67.65,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,19.89,,,,,,,,
+r,Participaciones Accionarias Argentina,8.78,,,,,,,,
+r,Participaciones Accionarias Estados Unidos,4.31,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.82,,,,,,,,
+e,Bono Boncer 2027 TZXM7,Soberano,Tesoro Nacional,ARS,17.52,1203097615,17.68,-0.16,Titulos de Deuda en Peso Argentina,165
+e,Bono Boncer TZXA7,Soberano,Tesoro Nacional,ARS,10.8,741635516,11.01,-0.21,Titulos de Deuda en Peso Argentina,27
+e,Cedear Spdr SyP 500 ETF,ETF,Cedear Spdr SyP 500 ETF,,6.17,423693624,4.57,1.6,Participaciones Accionarias Argentina,14
+e,Bono Boncer TZXS7,Soberano,Tesoro Nacional,ARS,5.04,346096574,5.08,-0.04,Titulos de Deuda en Peso Argentina,150
+e,Pagare #UMV270570023,Pagaré,,USD,4.59,315195094,4.66,-0.07,Titulos de Deuda en Dolar Estadounidense,1
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,4.41,302834502,4.45,-0.04,Titulos de Deuda en Peso Argentina,238
+e,Cedear Invesco QQQ,ETF,Cedear Invesco QQQ,,4.31,295967507,4.15,0.16,Participaciones Accionarias Estados Unidos,12
+e,Pagare #UMV150370070,Pagaré,,USD,4.22,289787211,4.29,-0.07,Titulos de Deuda en Dolar Estadounidense,1
+e,Bono Dual TXMJ8,Soberano,Tesoro Nacional,ARS,3.38,232104449,3.39,-0.01,Titulos de Deuda en Peso Argentina,40
+e,Bono CER TZX27,Soberano,Tesoro Nacional,ARS,2.87,197082771,3.13,-0.26,Titulos de Deuda en Peso Argentina,33
+e,Cheque E *MAV191201336,Cheque,,ARS,2.83,194335973,2.83,0,Titulos de Deuda en Peso Argentina,1
+e,Cedear iShares Silver Trust,ETF,Cedear iShares Silver Trust,,2.61,179228583,2.72,-0.11,Participaciones Accionarias Argentina,6
+e,Pagare #UMV300370024,Pagaré,,USD,2.34,160687695,2.38,-0.04,Titulos de Deuda en Dolar Estadounidense,1
+e,Cheque E *MAV190101364,Cheque,,ARS,2.12,145580305,2.13,-0.01,Titulos de Deuda en Peso Argentina,1
+e,ON Edenor C10 DNCAO,ON,Edenor,ARS,2.11,144893605,2.1,0.01,Titulos de Deuda en Peso Argentina,24
+e,Cheque E *MAV160301373,Cheque,,ARS,1.88,129099516,,1.88,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV160301372,Cheque,,ARS,1.81,124292619,,1.81,Titulos de Deuda en Peso Argentina,1
+e,Letra Prov Bs As PBA27,Subsoberano,Prov. Buenos Aires,ARS,1.76,120859121,1.77,-0.01,Titulos de Deuda en Peso Argentina,38
+e,Cheque E *MAV231201315,Cheque,,ARS,1.44,98884735,1.45,-0.01,Titulos de Deuda en Peso Argentina,1
+e,Pagare #UMV150570019,Pagaré,,USD,1.39,95451238,1.41,-0.02,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UMV151260096,Pagaré,,USD,1.32,90644341,1.34,-0.02,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UMV251170016,Pagaré,,USD,1.31,89957641,1.33,-0.02,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UMV110570021,Pagaré,,USD,1.27,87210843,1.29,-0.02,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UMV310570035,Pagaré,,USD,1.15,78970448,1.17,-0.02,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UMV310570036,Pagaré,,USD,1.15,78970448,1.17,-0.02,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UMV090670018,Pagaré,,USD,1.14,78283749,1.16,-0.02,Titulos de Deuda en Dolar Estadounidense,1
+e,Cheque E *MAV120301603,Cheque,,ARS,0.81,55622664,,0.81,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV310101870,Cheque,,ARS,0.76,52189166,,0.76,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV220101446,Cheque,,ARS,0.63,43262072,0.63,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV060201264,Cheque,,ARS,0.62,42575372,0.62,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV241200799,Cheque,,ARS,0.61,41888673,0.61,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV080101485,Cheque,,ARS,0.6,41201973,0.61,-0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV030900813,Cheque,,ARS,0.55,37768475,0.56,-0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV250901184,Cheque,,ARS,0.55,37768475,0.56,-0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV120901453,Cheque,,ARS,0.51,35021677,0.51,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV050801155,Cheque,,ARS,0.47,32274879,0.47,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV080901147,Cheque,,ARS,0.44,30214780,0.44,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV150901517,Cheque,,ARS,0.44,30214780,0.44,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV050301310,Cheque,,ARS,0.32,21974386,0.32,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV020101367,Cheque,,ARS,0.29,19914287,,0.29,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV160101557,Cheque,,ARS,0.25,17167489,,0.25,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV090901261,Cheque,,ARS,0.22,15107390,0.22,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV150102518,Cheque,,ARS,0.16,10987193,0.16,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV191201316,Cheque,,ARS,0.14,9613794,0.14,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV080101748,Cheque,,ARS,0.13,8927094,0.13,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV311201604,Cheque,,ARS,0.1,6866996,0.1,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV130101773,Cheque,,ARS,0.09,6180296,,0.09,Titulos de Deuda en Peso Argentina,1
+e,ON Gemsa CTR Regs 2027,ON,Gemsa CTR Regs,ARS,0.07,4806897,0.07,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV080101749,Cheque,,ARS,0.06,4120197,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV231201461,Cheque,,ARS,0.06,4120197,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV050101778,Cheque,,ARS,0.06,4120197,0.06,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV080101713,Cheque,,ARS,0.05,3433498,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV070101334,Cheque,,ARS,0.05,3433498,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV060101699,Cheque,,ARS,0.05,3433498,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV050101780,Cheque,,ARS,0.05,3433498,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV040101433,Cheque,,ARS,0.05,3433498,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV120102287,Cheque,,ARS,0.04,2746798,,0.04,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV300101461,Cheque,,ARS,0.04,2746798,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV200101830,Cheque,,ARS,0.04,2746798,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV271201527,Cheque,,ARS,0.03,2060099,,0.03,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV170201186,Cheque,,ARS,0.03,2060099,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV200201441,Cheque,,ARS,0.03,2060099,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV160301276,Cheque,,ARS,0.03,2060099,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV140101772,Cheque,,ARS,0.02,1373399,,0.02,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV120102283,Cheque,,ARS,0.02,1373399,,0.02,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV140101773,Cheque,,ARS,0.02,1373399,,0.02,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV120102284,Cheque,,ARS,0.02,1373399,,0.02,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV271201352,Cheque,,ARS,0.02,1373399,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV010200983,Cheque,,ARS,0.02,1373399,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV260201165,Cheque,,ARS,0.02,1373399,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV260101559,Cheque,,ARS,0.01,686699.5521,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV231201599,Cheque,,ARS,0.01,686699.5521,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV260201164,Cheque,,ARS,0.01,686699.5521,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV310101634,Cheque,,ARS,0.01,686699.5521,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV240101245,Cheque,,ARS,0.01,686699.5521,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV190101564,Cheque,,ARS,0.01,686699.5521,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV180101318,Cheque,,ARS,0.01,686699.5521,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV181201511,Cheque,,ARS,0.01,686699.5521,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV171201205,Cheque,,ARS,0.01,686699.5521,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV270201381,Cheque,,ARS,0.01,686699.5521,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV270101556,Cheque,,ARS,0.01,686699.5521,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV260201286,Cheque,,ARS,0.01,686699.5521,0.01,0,Titulos de Deuda en Peso Argentina,1
+b,Cedear Oracle,2.69,Cedear,,,,,,,
+b,FCI CYC Liquidez - Clase U,2.5,FCI,,,,,,,
+b,Cheque E *MAV141001473,0.51,Cheque,,,,,,,
+b,Cheque E *MAV111201858,0.22,Cheque,,,,,,,
+b,Cheque E *MAV161201508,0.01,Cheque,,,,,,,
+p,GSS III,Grupo SS,RF ARS Disc,33.9297,0.5698,5,,,,
+p,Adcap Cobertura,Adcap,RF ARS CER,33.7397,0.5155,5,,,,
+p,Stonex Crecimiento III,StoneX,RM y Otros ARS,33.4987,0.7111,5,,,,
+p,GSS Renta Fija Argentina,Grupo SS,RF ARS CER,28.1659,0.5139,3,,,,
+p,Schroder Multiactivos,Schroder,RF MULT Disc,26.8012,0.6269,3,,,,
+p,ACA Valores Retorno Total,Schroder,RF MULT Disc,26.8012,0.5266,3,,,,
+p,GSS Retorno Total,Grupo SS,RF MULT Disc,26.8012,0.5132,3,,,,
+p,Lombard Abierto Plus,Patagonia,RF ARS CER,26.6611,0.452,4,,,,

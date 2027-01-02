@@ -1,0 +1,71 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,MEGAQM Estrategia 2,,,,,,,,
+m,gerente,MEGA QM S.A.,,,,,,,,
+m,depositaria,Banco Comafi S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF MULT Disc,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-18,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-12-11,,,,,,,,
+m,pn,51304967332,,,,,,,,
+m,aum_planilla,51304967332,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2027-01-02 00:37,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/81645,,,,,,,,
+m,n_especies,19,,,,,,,,
+m,activos_pn,100.05,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.21,,,,,,,,
+m,top1,17.88,,,,,,,,
+m,top5,72.23,,,,,,,,
+m,top10,95.19,,,,,,,,
+m,hhi_especies,1225.166,,,,,,,,
+m,n_emisores,10,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,93.02,,,,,,,,
+m,hhi_emisores,8665.2696,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,93.02,9,,,,,,,
+t,ON,6.42,6,,,,,,,
+t,FCI,0.4,4,,,,,,,
+c,ARS,99.44,,,,,,,,
+c,USD,0.21,,,,,,,,
+c,sin dato,0.19,,,,,,,,
+r,Disponibilidades,0.21,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,99.44,,,,,,,,
+r,Certificados de Participacion Argentina,0.4,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.05,,,,,,,,
+e,Bono del Tesoro Nacional AO27,Soberano,Tesoro Nacional,ARS,17.88,9173328159,17.93,-0.05,Titulos de Deuda en Peso Argentina,85
+e,Bono Boncer TZXS7,Soberano,Tesoro Nacional,ARS,16.65,8542277061,16.61,0.04,Titulos de Deuda en Peso Argentina,150
+e,Bono Boncer 2027 TZXM7,Soberano,Tesoro Nacional,ARS,15.11,7752180564,19.78,-4.67,Titulos de Deuda en Peso Argentina,165
+e,Letra Tamar TEM TMF27,Soberano,Tesoro Nacional,ARS,12.55,6438773400,12.5,0.05,Titulos de Deuda en Peso Argentina,139
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,10.04,5151018720,10.05,-0.01,Titulos de Deuda en Peso Argentina,238
+e,Bono del Tesoro Nacional TML27,Soberano,Tesoro Nacional,ARS,8.77,4499445635,8.75,0.02,Titulos de Deuda en Peso Argentina,113
+e,Letra Tesoro Nac D15E7,Soberano,Tesoro Nacional,ARS,5.24,2688380288,5.27,-0.03,Titulos de Deuda en Peso Argentina,114
+e,Bono del Tesoro Nacional TY30P,Soberano,Tesoro Nacional,ARS,4.67,2395941974,,4.67,Titulos de Deuda en Peso Argentina,40
+e,ON Pluspetrol Clase 2,ON,Pluspetrol,ARS,2.17,1113317791,2.18,-0.01,Titulos de Deuda en Peso Argentina,10
+e,Lelink D29E7,Soberano,Tesoro Nacional,ARS,2.11,1082534811,2.12,-0.01,Titulos de Deuda en Peso Argentina,128
+e,ON Genneia Clase 49,ON,Genneia,ARS,2.11,1082534811,2.12,-0.01,Titulos de Deuda en Peso Argentina,21
+e,ON YPF Clase 42,ON,YPF,ARS,1.09,559224144,1.08,0.01,Titulos de Deuda en Peso Argentina,45
+e,ON YPF Clase 40,ON,YPF,ARS,0.71,364265268,0.71,0,Titulos de Deuda en Peso Argentina,10
+e,ON Banco de Galicia 34 BY34O,ON,Banco de Galicia,ARS,0.32,164175895,0.33,-0.01,Titulos de Deuda en Peso Argentina,11
+e,FCI MAF Money Market - Clase B,FCI,MAF Money Market,,0.14,71826954,0.14,0,Certificados de Participacion Argentina,50
+e,FCI Adcap Ahorro Dólares - Clase E,FCI,Adcap Ahorro Dólares,USD,0.13,66696458,0.13,0,Certificados de Participacion Argentina,38
+e,FCI Balanz Money Market USD - Clase B,FCI,Balanz Money Market USD,USD,0.08,41043974,0.08,0,Certificados de Participacion Argentina,12
+e,FCI Balanz Capital Money Market Clase C,FCI,Balanz Capital Money Market,,0.05,25652484,0.05,0,Certificados de Participacion Argentina,49
+e,ON Pyme Gar Milkynet S1,ON,Pyme Gar Milkynet,ARS,0.02,10260993,0.02,0,Titulos de Deuda en Peso Argentina,5
+p,Toronto Trust Estrategico,Investis,RF ARS Disc,57.9046,0.7411,5,,,,
+p,Fima Balanceado,Galicia,RF MULT Disc,47.9,0.5994,4,,,,
+p,Stonex Crecimiento III,StoneX,RM y Otros ARS,46.9569,0.7085,4,,,,
+p,Champaquí Renta Futura,Bancor,RF MULT Disc,45.8507,0.5365,6,,,,
+p,Alpha Retorno Total,ICBC,RM y Otros ARS,45.6395,0.6564,4,,,,
+p,Pellegrini Renta Fija II,Pellegrini,T+1,43.9918,0.5159,6,,,,
+p,Allaria Estructurado,Allaria,RF ARS Disc,43.1332,0.541,5,,,,
+p,Toronto Trust Special Opportunities,Investis,RF MULT Disc,42.1016,0.4686,5,,,,

@@ -1,0 +1,77 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Quiron Pesos Estrategia,,,,,,,,
+m,gerente,Quiron Asset Management S.A.,,,,,,,,
+m,depositaria,Banco Comafi S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,T+1,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-18,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-12-11,,,,,,,,
+m,pn,2991051916,,,,,,,,
+m,aum_planilla,2991051916,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-31 09:43,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/88761,,,,,,,,
+m,n_especies,20,,,,,,,,
+m,activos_pn,100.03,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,5.46,,,,,,,,
+m,top1,14.89,,,,,,,,
+m,top5,59.06,,,,,,,,
+m,top10,89.75,,,,,,,,
+m,hhi_especies,964.4384,,,,,,,,
+m,n_emisores,3,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,93.82,,,,,,,,
+m,hhi_emisores,8831.8974,,,,,,,,
+m,sin_emisor_pct,0.72,,,,,,,,
+t,Soberano,93.82,11,,,,,,,
+t,Pase,5.45,1,,,,,,,
+t,Cheque,0.72,7,,,,,,,
+t,FCI,0.05,1,,,,,,,
+c,ARS,100.04,,,,,,,,
+r,Disponibilidades,0.01,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,94.52,,,,,,,,
+r,Operaciones a Plazo en Peso Argentina,5.45,,,,,,,,
+r,Certificados de Participacion Argentina,0.05,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.03,,,,,,,,
+e,Lecap S26F7,Soberano,Tesoro Nacional,ARS,14.89,445367630,10.79,4.1,Titulos de Deuda en Peso Argentina,79
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,13.92,416354427,16.78,-2.86,Titulos de Deuda en Peso Argentina,238
+e,Boncer TZXY7,Soberano,Tesoro Nacional,ARS,11.77,352046810,6.8,4.97,Titulos de Deuda en Peso Argentina,120
+e,Bono del Tesoro Nacional TML27,Soberano,Tesoro Nacional,ARS,9.69,289832931,6.97,2.72,Titulos de Deuda en Peso Argentina,113
+e,Bono del Tesoro Nacional TMG27,Soberano,Tesoro Nacional,ARS,8.79,262913463,10.52,-1.73,Titulos de Deuda en Peso Argentina,62
+e,Letra Tesoro Nac D15E7,Soberano,Tesoro Nacional,ARS,8.11,242574310,9.8,-1.69,Titulos de Deuda en Peso Argentina,114
+e,Bono Boncer 2027 TZXM7,Soberano,Tesoro Nacional,ARS,6.03,180360431,7.27,-1.24,Titulos de Deuda en Peso Argentina,165
+e,Lecap S16A7,Soberano,Tesoro Nacional,ARS,5.75,171985485,,5.75,Titulos de Deuda en Peso Argentina,54
+e,Pase Colocador ARS BYMA,Pase,Pase BYMA,ARS,5.45,163012329,,5.45,Operaciones a Plazo en Peso Argentina,15
+e,Letra Tesoro Nac D31M7,Soberano,Tesoro Nacional,ARS,5.35,160021277,,5.35,Titulos de Deuda en Peso Argentina,46
+e,Bono del Tesoro Nacional T31Y7,Soberano,Tesoro Nacional,ARS,4.98,148954385,5.9,-0.92,Titulos de Deuda en Peso Argentina,68
+e,Bono Capitalizable T30J7,Soberano,Tesoro Nacional,ARS,4.54,135793757,5.39,-0.85,Titulos de Deuda en Peso Argentina,16
+e,Cheque E *SOL171200005,Cheque,,ARS,0.57,17048996,0.68,-0.11,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV270100058,Cheque,,ARS,0.07,2093736,0.08,-0.01,Titulos de Deuda en Peso Argentina,1
+e,FCI Premier Renta CP $ CC,FCI,Premier Renta CP $ CC,ARS,0.05,1495526,3.69,-3.64,Certificados de Participacion Argentina,26
+e,Cheque E *MOV271200063,Cheque,,ARS,0.04,1196421,0.05,-0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV040100045,Cheque,,ARS,0.01,299105.1916,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV221200079,Cheque,,ARS,0.01,299105.1916,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV010100022,Cheque,,ARS,0.01,299105.1916,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MOV191200057,Cheque,,ARS,0.01,299105.1916,0.02,-0.01,Titulos de Deuda en Peso Argentina,1
+b,Bono Boncer TZXD6,13.57,Soberano,,,,,,,
+b,Cheque E *CUY101200045,0.94,Cheque,,,,,,,
+b,Cheque E *SOL101200010,0.68,Cheque,,,,,,,
+b,Cheque E *MOV151200125,0.02,Cheque,,,,,,,
+b,Cheque E *MOV151200124,0.01,Cheque,,,,,,,
+p,Pionero Integral,Macro,RF MULT Disc,45.0557,0.558,6,,,,
+p,Adcap Balance Multiactivo,Adcap,RF ARS Disc,40.7288,0.4914,4,,,,
+p,Toronto Trust Estrategico,Investis,RF ARS Disc,39.9487,0.4687,5,,,,
+p,Champaquí Renta Futura,Bancor,RF MULT Disc,39.3343,0.4833,5,,,,
+p,Allaria Estructurado,Allaria,RF ARS Disc,39.3129,0.5227,5,,,,
+p,BM Active Renta Fija Argentina,Bull Market,RF ARS CER,37.7269,0.4233,5,,,,
+p,Adcap Cobertura,Adcap,RF ARS CER,37.4472,0.5237,4,,,,
+p,Valiant Renta Fija Balanceado VI,Valiant,RF ARS Lecap,36.7469,0.5202,4,,,,

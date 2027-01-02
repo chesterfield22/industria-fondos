@@ -1,0 +1,134 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Ciclo Nova Estructurado,,,,,,,,
+m,gerente,Ciclo Nova Asset Management S.A.,,,,,,,,
+m,depositaria,Banco Comafi S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,RM y Otros ARS,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-18,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-12-11,,,,,,,,
+m,pn,12941106693,,,,,,,,
+m,aum_planilla,12941106693,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-31 10:16,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/86446,,,,,,,,
+m,n_especies,69,,,,,,,,
+m,activos_pn,100.07,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.39,,,,,,,,
+m,top1,9.26,,,,,,,,
+m,top5,34.51,,,,,,,,
+m,top10,52.13,,,,,,,,
+m,hhi_especies,384.9482,,,,,,,,
+m,n_emisores,38,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,29.08,,,,,,,,
+m,hhi_emisores,1074.6889,,,,,,,,
+m,sin_emisor_pct,5.05,,,,,,,,
+t,ON,29.51,18,,,,,,,
+t,Soberano,29.08,5,,,,,,,
+t,FCI,13.04,3,,,,,,,
+t,Subsoberano,10.6,6,,,,,,,
+t,Cedear,5.07,8,,,,,,,
+t,Pagaré,4.3,9,,,,,,,
+t,Fideicomiso financiero,3.7,3,,,,,,,
+t,ETF,3.27,4,,,,,,,
+t,Cheque,0.75,13,,,,,,,
+c,ARS,75.01,,,,,,,,
+c,sin dato,19.72,,,,,,,,
+c,USD,4.59,,,,,,,,
+r,Disponibilidades,0.39,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,69.96,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,4.3,,,,,,,,
+r,Participaciones Accionarias Argentina,6.51,,,,,,,,
+r,Participaciones Accionarias Estados Unidos,1.83,,,,,,,,
+r,Certificados de Participacion Argentina,16.74,,,,,,,,
+r,Otros Activos,0.34,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.07,,,,,,,,
+e,Bono Boncer TZX28,Soberano,Tesoro Nacional,ARS,9.26,1198346480,9.28,-0.02,Titulos de Deuda en Peso Argentina,105
+e,FCI Argenfunds Liquidez - Clase B,FCI,Argenfunds Liquidez,,7.73,1000347547,12.15,-4.42,Certificados de Participacion Argentina,52
+e,Bono del Tesoro Nacional AO28,Soberano,Tesoro Nacional,ARS,7.55,977053555,7.4,0.15,Titulos de Deuda en Peso Argentina,71
+e,FCI Max Money Market - Clase B,FCI,Max Money Market,,5.02,649643556,,5.02,Certificados de Participacion Argentina,16
+e,Bono del Tesoro Nacional AN29,Soberano,Tesoro Nacional,ARS,4.95,640584781,4.85,0.1,Titulos de Deuda en Peso Argentina,24
+e,Bono del Tesoro Nacional T15E7,Soberano,Tesoro Nacional,ARS,4.53,586232133,4.55,-0.02,Titulos de Deuda en Peso Argentina,113
+e,ON Mercado Pago C3,ON,Mercado Pago,ARS,3.94,509879604,3.95,-0.01,Titulos de Deuda en Peso Argentina,19
+e,ON P. Aconcagua Energia C19,ON,P. Aconcagua Energia,ARS,3.18,411527193,3.22,-0.04,Titulos de Deuda en Peso Argentina,48
+e,ON BACS Clase 20,ON,BACS,ARS,3.18,411527193,3.2,-0.02,Titulos de Deuda en Peso Argentina,18
+e,Bono Boncer TZXD7,Soberano,Tesoro Nacional,ARS,2.79,361056877,2.79,0,Titulos de Deuda en Peso Argentina,155
+e,ON Grupo ST C18,ON,Grupo ST,ARS,2.39,309292450,2.4,-0.01,Titulos de Deuda en Peso Argentina,13
+e,FF Mercado Credito 56 CA,Fideicomiso financiero,Mercado Credito,,2.27,293763122,2.27,0,Certificados de Participacion Argentina,48
+e,Bono Prov Cordoba Clase 6,Subsoberano,Prov. Cordoba,ARS,2.08,269175019,2.07,0.01,Titulos de Deuda en Peso Argentina,36
+e,Letra Prov Chaco BL3E7,Subsoberano,Prov. Chaco,ARS,2.03,262704466,,2.03,Titulos de Deuda en Peso Argentina,2
+e,ON Grupo ST C16,ON,Grupo ST,ARS,2.02,261410355,2.03,-0.01,Titulos de Deuda en Peso Argentina,5
+e,ON Mercado Pago C6,ON,Mercado Pago,ARS,1.97,254939802,1.97,0,Titulos de Deuda en Peso Argentina,19
+e,Letra Entre Rios ERE27,Subsoberano,Prov. Entre Rios,ARS,1.95,252351581,1.96,-0.01,Titulos de Deuda en Peso Argentina,9
+e,ON AES Argentina Gen 060828,ON,AES Argentina Gen,ARS,1.94,251057470,1.97,-0.03,Titulos de Deuda en Peso Argentina,22
+e,Bono Prov de Buenos Aires PBM27,Subsoberano,Prov. Buenos Aires,ARS,1.94,251057470,2.09,-0.15,Titulos de Deuda en Peso Argentina,20
+e,ON P. Aconcagua Energia C21,ON,P. Aconcagua Energia,ARS,1.88,243292806,1.9,-0.02,Titulos de Deuda en Peso Argentina,58
+e,ON Scania Credit C4,ON,Scania Credit,ARS,1.83,236822252,1.85,-0.02,Titulos de Deuda en Peso Argentina,10
+e,Cedear Invesco QQQ,ETF,Cedear Invesco QQQ,,1.83,236822252,1.76,0.07,Participaciones Accionarias Estados Unidos,12
+e,Letra Prov Chubut S123 C1,Subsoberano,Prov. Chubut,ARS,1.79,231645810,1.79,0,Titulos de Deuda en Peso Argentina,12
+e,ON Bco Serv Transac C29,ON,Banco Serv Transac,ARS,1.73,223881146,1.76,-0.03,Titulos de Deuda en Peso Argentina,15
+e,ON Central Puerto Clase E,ON,Central Puerto,ARS,1.26,163057944,1.28,-0.02,Titulos de Deuda en Peso Argentina,33
+e,FF Sion Conecta Infraestructura Privada S1,Fideicomiso financiero,Sion Conecta Infraestructura Privada,,1.2,155293280,1.19,0.01,Certificados de Participacion Argentina,15
+e,ON Camuzzi Gas C1 USD,ON,Camuzzi Gas,ARS,1.08,139763952,1.1,-0.02,Titulos de Deuda en Peso Argentina,12
+e,Cedear The Coca Cola,Cedear,The Coca Cola,ARS,1.06,137175731,1.09,-0.03,Participaciones Accionarias Argentina,11
+e,Pagare #USO251070001,Pagaré,,USD,1.03,133293399,1.04,-0.01,Titulos de Deuda en Dolar Estadounidense,1
+e,ON NewSan Clase 23,ON,NewSan,ARS,0.86,111293518,0.86,0,Titulos de Deuda en Peso Argentina,14
+e,Letra Prov Rio Negro S1 240927,Subsoberano,Prov. Rio Negro,ARS,0.81,104822964,0.8,0.01,Titulos de Deuda en Peso Argentina,8
+e,Cedear Nvidia Corp.,Cedear,Nvidia Corp.,ARS,0.7,90587747,0.64,0.06,Participaciones Accionarias Argentina,25
+e,Cedear Facebook,Cedear,Facebook,ARS,0.69,89293636,0.68,0.01,Participaciones Accionarias Argentina,17
+e,Cedear Tesla,Cedear,Tesla,ARS,0.67,86705415,0.6,0.07,Participaciones Accionarias Argentina,4
+e,ON Credito Directo C31,ON,Credito Directo,ARS,0.62,80234861,0.9,-0.28,Titulos de Deuda en Peso Argentina,14
+e,ON TGLT Clase 16,ON,TGLT,ARS,0.59,76352529,0.59,0,Titulos de Deuda en Peso Argentina,13
+e,Cedear Berkshire Hath Inc,Cedear,Berkshire Hath Inc,ARS,0.59,76352529,0.58,0.01,Participaciones Accionarias Argentina,4
+e,ON IEB Construcciones C1,ON,IEB Construcciones,ARS,0.55,71176087,0.56,-0.01,Titulos de Deuda en Peso Argentina,3
+e,Cedear Microsoft,Cedear,Microsoft,ARS,0.54,69881976,0.54,0,Participaciones Accionarias Argentina,13
+e,Cedear Ishares Bitcoin Trust,ETF,Cedear Ishares Bitcoin Trust,,0.52,67293755,0.54,-0.02,Participaciones Accionarias Argentina,3
+e,Cedear SPDR Dow Jones Industrial,ETF,Cedear SPDR Dow Jones Industrial,,0.49,63411423,0.5,-0.01,Participaciones Accionarias Argentina,4
+e,Cedear Google,Cedear,Google,ARS,0.44,56940869,0.43,0.01,Participaciones Accionarias Argentina,30
+e,Pagare #UAC251260002,Pagaré,,USD,0.44,56940869,0.44,0,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UAC200270001,Pagaré,,USD,0.43,55646759,0.44,-0.01,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UAC100270001,Pagaré,,USD,0.43,55646759,0.44,-0.01,Titulos de Deuda en Dolar Estadounidense,1
+e,Cedear Shares MSCI Brazil ETF,ETF,Cedear Shares MSCI Brazil ETF,,0.43,55646759,0.44,-0.01,Participaciones Accionarias Argentina,21
+e,Pagare #UAC150270001,Pagaré,,USD,0.43,55646759,0.44,-0.01,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UAC100370001,Pagaré,,USD,0.43,55646759,0.43,0,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UAC200370001,Pagaré,,USD,0.43,55646759,0.43,0,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UAC050370001,Pagaré,,USD,0.43,55646759,0.43,0,Titulos de Deuda en Dolar Estadounidense,1
+e,Cedear Mercado Libre,Cedear,Mercado Libre,ARS,0.38,49176205,0.39,-0.01,Participaciones Accionarias Argentina,42
+e,Cheque E *ACI010600277,Cheque,,ARS,0.34,43999763,,0.34,Titulos de Deuda en Peso Argentina,1
+e,ON P. Aconcagua Energia C18,ON,P. Aconcagua Energia,ARS,0.3,38823320,0.31,-0.01,Titulos de Deuda en Peso Argentina,8
+e,FCI Max Money Market Dólares - Clase B,FCI,Max Money Market Dólares,USD,0.29,37529209,0.29,0,Certificados de Participacion Argentina,9
+e,Pagare #UAC150170002,Pagaré,,USD,0.25,32352767,0.25,0,Titulos de Deuda en Dolar Estadounidense,1
+e,FF Provincia Leasing S 6A,Fideicomiso financiero,Provincia Leasing,,0.23,29764545,0.29,-0.06,Certificados de Participacion Argentina,11
+e,ON P. Aconcagua Energia C20,ON,P. Aconcagua Energia,ARS,0.19,24588103,0.2,-0.01,Titulos de Deuda en Peso Argentina,9
+e,Cheque E *ACI060200272,Cheque,,ARS,0.05,6470553,,0.05,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ACI180200308,Cheque,,ARS,0.05,6470553,,0.05,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ACI070300231,Cheque,,ARS,0.04,5176443,,0.04,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ACI270200354,Cheque,,ARS,0.04,5176443,,0.04,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *SOL280800010,Cheque,,ARS,0.03,3882332,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *SOL280700005,Cheque,,ARS,0.03,3882332,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *SOL120400004,Cheque,,ARS,0.03,3882332,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *SOL300600059,Cheque,,ARS,0.03,3882332,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *SOL120500007,Cheque,,ARS,0.03,3882332,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *SOL120800004,Cheque,,ARS,0.03,3882332,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *SOL120700004,Cheque,,ARS,0.03,3882332,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ACI220300276,Cheque,,ARS,0.02,2588221,,0.02,Titulos de Deuda en Peso Argentina,1
+b,Pagare #UAC151260002,0.44,Pagaré,,,,,,,
+b,Pagare *SOL141200004,0.29,Pagaré,,,,,,,
+b,VCP Unicred S3,0.14,VCP,,,,,,,
+b,Bono Boncer TZXD6,0.08,Soberano,,,,,,,
+p,Ualintec Renta Fija Pesos,Ualá,RF ARS Disc,19.7342,0.4192,3,,,,
+p,Ualintec Retorno Total,Ualá,RM y Otros ARS,18.7676,0.3634,5,,,,
+p,Parakeet Dinámico III,Parakeet,RF MULT Disc,17.6268,0.3706,5,,,,
+p,Consultatio Renta Pesos,Consultatio,RF MULT Disc,16.8668,0.3097,8,,,,
+p,Galileo Blend,Delta,RM y Otros ARS,16.7358,0.2764,8,,,,
+p,Pellegrini Retorno Total,Pellegrini,RF MULT Disc,16.6935,0.4279,3,,,,
+p,Alpha Renta Capital,ICBC,RF MULT Disc,16.6935,0.2789,3,,,,
+p,Ualintec Renta Dólares,Ualá,RF USD Disc,15.5757,0.3596,4,,,,

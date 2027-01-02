@@ -1,0 +1,69 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Novus Retorno Total,,,,,,,,
+m,gerente,Novus Asset Management S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF MULT Disc,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-18,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-12-11,,,,,,,,
+m,pn,7272780108,,,,,,,,
+m,aum_planilla,7272780108,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2027-01-02 00:37,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/86793,,,,,,,,
+m,n_especies,15,,,,,,,,
+m,activos_pn,100.27,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.15,,,,,,,,
+m,top1,29.4,,,,,,,,
+m,top5,82.24,,,,,,,,
+m,top10,94,,,,,,,,
+m,hhi_especies,1696.3454,,,,,,,,
+m,n_emisores,11,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,73.6,,,,,,,,
+m,hhi_emisores,5564.4576,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,73.6,5,,,,,,,
+t,Subsoberano,10.67,1,,,,,,,
+t,Cedear,7.79,3,,,,,,,
+t,Acción,7.54,5,,,,,,,
+t,FCI,0.52,1,,,,,,,
+c,ARS,99.6,,,,,,,,
+c,sin dato,0.52,,,,,,,,
+r,Disponibilidades,0.15,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,84.27,,,,,,,,
+r,Participaciones Accionarias Argentina,15.33,,,,,,,,
+r,Certificados de Participacion Argentina,0.52,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.27,,,,,,,,
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,29.4,2138197352,29.82,-0.42,Titulos de Deuda en Peso Argentina,238
+e,Letra Tamar TEM TMF27,Soberano,Tesoro Nacional,ARS,19.9,1447283241,20.08,-0.18,Titulos de Deuda en Peso Argentina,139
+e,Bonos Rep Argentina 2030,Soberano,Tesoro Nacional,ARS,15.4,1120008137,15.07,0.33,Titulos de Deuda en Peso Argentina,67
+e,Letra Prov Bs As PBA27,Subsoberano,Prov. Buenos Aires,ARS,10.67,776005637,10.79,-0.12,Titulos de Deuda en Peso Argentina,38
+e,Bono del Tesoro Nacional TML27,Soberano,Tesoro Nacional,ARS,6.87,499639993,6.95,-0.08,Titulos de Deuda en Peso Argentina,113
+e,Cedear Nvidia Corp.,Cedear,Nvidia Corp.,ARS,3.22,234183519,3,0.22,Participaciones Accionarias Argentina,25
+e,Cedear NU Holdings Ltd,Cedear,NU Holdings Ltd,ARS,2.77,201456009,2.8,-0.03,Participaciones Accionarias Argentina,28
+e,Bono del Tesoro Nacional AO28,Soberano,Tesoro Nacional,ARS,2.03,147637436,2,0.03,Titulos de Deuda en Peso Argentina,71
+e,Grupo Financiero Galicia S.A.,Acción,Grupo Financiero Galicia,ARS,1.94,141091934,1.74,0.2,Participaciones Accionarias Argentina,117
+e,Cedear Mercado Libre,Cedear,Mercado Libre,ARS,1.8,130910042,1.84,-0.04,Participaciones Accionarias Argentina,42
+e,Pampa Energia S.A.,Acción,Pampa Energia,ARS,1.73,125819096,1.59,0.14,Participaciones Accionarias Argentina,120
+e,Edenor S.A.,Acción,Edenor,ARS,1.73,125819096,1.53,0.2,Participaciones Accionarias Argentina,50
+e,Central Puerto S.A.,Acción,Central Puerto,ARS,1.24,90182473,1.15,0.09,Participaciones Accionarias Argentina,97
+e,Distribuidora de Gas del Centro S.A.,Acción,Distribuidora de Gas del Centro,ARS,0.9,65455021,0.89,0.01,Participaciones Accionarias Argentina,73
+e,FCI Fima Premium Clase B,FCI,Fima Premium,,0.52,37818457,0.73,-0.21,Certificados de Participacion Argentina,79
+p,Allaria Estrategico,Allaria,RM y Otros ARS,57.3026,0.7852,4,,,,
+p,MEGAQM Estrategia 7,MegaQM,RF ARS Disc,55.9907,0.7812,3,,,,
+p,BAVSA Global II,BAVSA,RF ARS CER,49.2409,0.6518,2,,,,
+p,Novus Gestion,Novus,RF ARS Disc,46.8862,0.7188,3,,,,
+p,IAM Renta Plus,BIND,T+1,44.7463,0.6189,2,,,,
+p,Consultatio Multimercado I,Consultatio,RF MULT Disc,42.9469,0.5674,2,,,,
+p,Pionero Moneda,Macro,RF ARS Disc,42.3711,0.6407,3,,,,
+p,CMA Estrategia Pesos,Capital Mark..,RF MULT Disc,39.3443,0.6718,4,,,,

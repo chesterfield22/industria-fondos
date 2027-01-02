@@ -1,0 +1,70 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Delta Gestion X,,,,,,,,
+m,gerente,Delta Asset Management S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF ARS Disc,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-18,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-12-11,,,,,,,,
+m,pn,5623183621,,,,,,,,
+m,aum_planilla,5623183621,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-31 10:16,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/81508,,,,,,,,
+m,n_especies,13,,,,,,,,
+m,activos_pn,100.17,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.29,,,,,,,,
+m,top1,20.83,,,,,,,,
+m,top5,77.85,,,,,,,,
+m,top10,95.58,,,,,,,,
+m,hhi_especies,1428.1703,,,,,,,,
+m,n_emisores,7,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,65.74,,,,,,,,
+m,hhi_emisores,4756.6517,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,65.74,7,,,,,,,
+t,Subsoberano,19.47,1,,,,,,,
+t,ON,11.55,3,,,,,,,
+t,FCI,3.11,2,,,,,,,
+c,ARS,96.76,,,,,,,,
+c,sin dato,2.77,,,,,,,,
+c,USD,0.34,,,,,,,,
+r,Disponibilidades,0.29,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,96.77,,,,,,,,
+r,Certificados de Participacion Argentina,3.11,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.17,,,,,,,,
+e,Bono Boncer TZXD7,Soberano,Tesoro Nacional,ARS,20.83,1171309148,18.18,2.65,Titulos de Deuda en Peso Argentina,155
+e,Letra Prov Bs As LBE27,Subsoberano,Prov. Buenos Aires,ARS,19.47,1094833851,,19.47,Titulos de Deuda en Peso Argentina,10
+e,Bono del Tesoro Nacional TZXO7,Soberano,Tesoro Nacional,ARS,16.25,913767338,14.23,2.02,Titulos de Deuda en Peso Argentina,95
+e,Bono Boncer 2028 TZXM8,Soberano,Tesoro Nacional,ARS,15.6,877216645,13.59,2.01,Titulos de Deuda en Peso Argentina,68
+e,Letra Tamar TEM TMF27,Soberano,Tesoro Nacional,ARS,5.7,320521466,4.99,0.71,Titulos de Deuda en Peso Argentina,139
+e,ON Banco Nacion Argentina Clase 3,ON,Banco Nacion Argentina,ARS,5.11,287344683,4.54,0.57,Titulos de Deuda en Peso Argentina,36
+e,ON FCA Comp. Finac CL 22 S1,ON,FCA Comp. Finac,ARS,3.99,224365026,3.48,0.51,Titulos de Deuda en Peso Argentina,7
+e,Bono Boncer TZXS7,Soberano,Tesoro Nacional,ARS,3.08,173194056,2.7,0.38,Titulos de Deuda en Peso Argentina,150
+e,Boncer TZXY7,Soberano,Tesoro Nacional,ARS,2.78,156324505,2.44,0.34,Titulos de Deuda en Peso Argentina,120
+e,FCI Gainvest Pesos - Clase B,FCI,Gainvest Pesos,,2.77,155762186,3.8,-1.03,Certificados de Participacion Argentina,40
+e,ON GEMSA y CTR C35,ON,GEMSA y CTR,ARS,2.45,137767999,2.16,0.29,Titulos de Deuda en Peso Argentina,1
+e,Bono Disc ARS Ley AR DICP,Soberano,Tesoro Nacional,ARS,1.5,84347754,1.31,0.19,Titulos de Deuda en Peso Argentina,60
+e,FCI Allaria Dólar Ahorro - Clase B,FCI,Allaria Dólar Ahorro,USD,0.34,19118824,0.3,0.04,Certificados de Participacion Argentina,36
+b,Letra Prov Bs As LBD26,17.04,Subsoberano,,,,,,,
+b,FF Mercado Credito 49 CA,5.86,Fideicomiso financiero,,,,,,,
+b,FF Mercado Credito 50 CA,4.75,Fideicomiso financiero,,,,,,,
+b,FF Mercado Credito 45 CA,0.6,Fideicomiso financiero,,,,,,,
+p,Delta Retorno Real,Delta,RF ARS CER,56.261,0.7503,8,,,,
+p,Delta Gestion V,Delta,RM y Otros ARS,51.4965,0.7181,6,,,,
+p,Fundcorp Long Performance,CMF,RF ARS CER,50.8592,0.6666,6,,,,
+p,Delta Gestion VII,Delta,RM y Otros ARS,48.1316,0.566,3,,,,
+p,Delta Renta,Delta,RF MULT Disc,46.499,0.5829,6,,,,
+p,Galileo Renta Fija,Delta,RF MULT Disc,46.4223,0.6391,5,,,,
+p,Fima Renta Pesos,Galicia,RF ARS CER,45.9957,0.624,4,,,,
+p,Fima Renta Plus,Galicia,RF ARS CER,45.0682,0.5814,4,,,,

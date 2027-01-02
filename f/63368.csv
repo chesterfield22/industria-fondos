@@ -1,0 +1,65 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,SBS Tavelli Renta,,,,,,,,
+m,gerente,SBS Asset Management S.A.S.G.F.C.I.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF MULT Disc,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-18,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-12-11,,,,,,,,
+m,pn,1099238907,,,,,,,,
+m,aum_planilla,1099238907,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2027-01-02 00:37,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63368,,,,,,,,
+m,n_especies,12,,,,,,,,
+m,activos_pn,101.24,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,1.84,,,,,,,,
+m,top1,16.79,,,,,,,,
+m,top5,66.13,,,,,,,,
+m,top10,98.56,,,,,,,,
+m,hhi_especies,1131.1462,,,,,,,,
+m,n_emisores,10,,,,,,,,
+m,emisor_top,Banco Nacion,,,,,,,,
+m,emisor_top_pct,16.79,,,,,,,,
+m,hhi_emisores,1236.053,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,ON,78.02,10,,,,,,,
+t,Plazo fijo,16.79,1,,,,,,,
+t,FCI,4.59,1,,,,,,,
+c,ARS,94.81,,,,,,,,
+c,sin dato,4.59,,,,,,,,
+r,Disponibilidades,1.84,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,78.02,,,,,,,,
+r,Operaciones a Plazo en Peso Argentina,16.79,,,,,,,,
+r,Certificados de Participacion Argentina,4.59,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),1.24,,,,,,,,
+e,Pzo Fi $ Bco Nacion,Plazo fijo,Banco Nacion,ARS,16.79,184562212,16.71,0.08,Operaciones a Plazo en Peso Argentina,77
+e,ON Pan American C26,ON,Pan American,ARS,14.46,158949946,14.5,-0.04,Titulos de Deuda en Peso Argentina,37
+e,ON Vista Gas y Oil Arg C21,ON,Vista Gas y Oil Arg,ARS,12.65,139053722,12.68,-0.03,Titulos de Deuda en Peso Argentina,30
+e,ON YPF C 17,ON,YPF,ARS,11.23,123444529,11.18,0.05,Titulos de Deuda en Peso Argentina,17
+e,ON Pampa Energia C13,ON,Pampa Energia,ARS,11,120916280,11.03,-0.03,Titulos de Deuda en Peso Argentina,30
+e,ON YPF Luz C23,ON,YPF Luz,ARS,9.59,105417011,9.74,-0.15,Titulos de Deuda en Peso Argentina,15
+e,ON Telecom C12 TLCDO,ON,Telecom,ARS,7.37,81013907,7.39,-0.02,Titulos de Deuda en Peso Argentina,25
+e,ON Aluar Serie 6,ON,Aluar,ARS,7.15,78595582,7.13,0.02,Titulos de Deuda en Peso Argentina,28
+e,FCI Adcap Ahorro Pesos - Clase I,FCI,Adcap Ahorro Pesos,,4.59,50455066,4.57,0.02,Certificados de Participacion Argentina,54
+e,ON Pampa Energia C23 (RegS),ON,Pampa Energia,ARS,3.73,41001611,3.86,-0.13,Titulos de Deuda en Peso Argentina,34
+e,ON Pan American C33,ON,Pan American,ARS,0.79,8683987,0.79,0,Titulos de Deuda en Peso Argentina,33
+e,ON Impsa Clase 7 2036,ON,Impsa,ARS,0.05,549619.4534,0.05,0,Titulos de Deuda en Peso Argentina,15
+b,Caucion Colocadora $ Merval,0.27,Caución,,,,,,,
+p,Pionero Infraestructura,Macro,INFRA,29.5405,0.3245,4,,,,
+p,Chaco FCI Abierto Infraestructura,Chaco,INFRA,22.0306,0.2776,4,,,,
+p,Ciclo Nova Estructurado II,Ciclo Nova,RM y Otros ARS,21.0798,0.254,3,,,,
+p,Pellegrini Desarrollo Arg. Infraest.,Pellegrini,INFRA,20.6974,0.4119,6,,,,
+p,Balanz Infraestructura,Balanz,INFRA,20.1078,0.2643,3,,,,
+p,Delta Gestion IX,Delta,RF USD Linked,18.8871,0.2442,4,,,,
+p,Optimum Total Return,Santander,RF USD Linked,18.4809,0.2705,2,,,,
+p,Stonex Balanceado V,StoneX,RM y Otros ARS,18.2816,0.2676,2,,,,

@@ -1,0 +1,79 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Axis Efire Productivo Abierto Pymes,,,,,,,,
+m,gerente,Axis S.G.F.C.I.S.A.,,,,,,,,
+m,depositaria,Banco Comafi S.A.,,,,,,,,
+m,clasificacion,Renta Mixta,,,,,,,,
+m,subtipo,PYME,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-18,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-12-11,,,,,,,,
+m,pn,161085719,,,,,,,,
+m,aum_planilla,161085719,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2027-01-02 00:37,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/87372,,,,,,,,
+m,n_especies,26,,,,,,,,
+m,activos_pn,100.13,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,2.12,,,,,,,,
+m,top1,15.24,,,,,,,,
+m,top5,50.42,,,,,,,,
+m,top10,73.23,,,,,,,,
+m,hhi_especies,727.146,,,,,,,,
+m,n_emisores,2,,,,,,,,
+m,emisor_top,MEGAQM Pesos,,,,,,,,
+m,emisor_top_pct,4.84,,,,,,,,
+m,hhi_emisores,26.8852,,,,,,,,
+m,sin_emisor_pct,93.2,,,,,,,,
+t,Cheque,93.2,24,,,,,,,
+t,FCI,4.84,1,,,,,,,
+t,Caución,1.86,1,,,,,,,
+c,ARS,95.06,,,,,,,,
+c,sin dato,4.84,,,,,,,,
+r,Disponibilidades,0.26,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,93.17,,,,,,,,
+r,Operaciones a Plazo en Peso Argentina,1.86,,,,,,,,
+r,Certificados de Participacion Argentina,4.84,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.13,,,,,,,,
+e,Cheque E *MAV181201987,Cheque,,ARS,15.24,24549464,15.9,-0.66,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FID210100036,Cheque,,ARS,12.08,19459155,12.62,-0.54,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *AFB220100019,Cheque,,ARS,10.55,16994543,,10.55,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARP181200388,Cheque,,ARS,6.5,10470572,6.79,-0.29,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *INP190100093,Cheque,,ARS,6.05,9745686,6.32,-0.27,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARP180200306,Cheque,,ARS,5.91,9520166,6.17,-0.26,Titulos de Deuda en Peso Argentina,1
+e,FCI MEGAQM Pesos - Clase B,FCI,MEGAQM Pesos,,4.84,7796549,4.89,-0.05,Certificados de Participacion Argentina,80
+e,Cheque E *POT300300192,Cheque,,ARS,4.67,7522703,,4.67,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV100202079,Cheque,,ARS,4.37,7039446,4.57,-0.2,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *INP210100070,Cheque,,ARS,3.02,4864789,3.15,-0.13,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *RES010200011,Cheque,,ARS,3,4832572,3.13,-0.13,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *INP100200086,Cheque,,ARS,2.98,4800354,3.11,-0.13,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ACI120200321,Cheque,,ARS,2.38,3833840,2.49,-0.11,Titulos de Deuda en Peso Argentina,1
+e,Caucion Colocadora $ Merval,Caución,Caución Merval,ARS,1.86,2996194,7.73,-5.87,Operaciones a Plazo en Peso Argentina,150
+e,Cheque E *ARP160100331,Cheque,,ARS,1.67,2690132,1.74,-0.07,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *RES281200023,Cheque,,ARS,1.54,2480720,1.61,-0.07,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *RES301200039,Cheque,,ARS,1.53,2464612,1.6,-0.07,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *RES311200025,Cheque,,ARS,1.53,2464612,1.6,-0.07,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARP270200346,Cheque,,ARS,1.47,2367960,1.53,-0.06,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARP050300274,Cheque,,ARS,1.46,2351851,1.53,-0.07,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARP060300242,Cheque,,ARS,1.46,2351851,1.53,-0.07,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARP080300235,Cheque,,ARS,1.46,2351851,1.53,-0.07,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ACI120300306,Cheque,,ARS,1.39,2239091,1.46,-0.07,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *INP050100055,Cheque,,ARS,1.22,1965246,1.28,-0.06,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *RES300100035,Cheque,,ARS,1.11,1788051,1.16,-0.05,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARP180100254,Cheque,,ARS,0.61,982622.8869,0.63,-0.02,Titulos de Deuda en Peso Argentina,1
+b,Bono Boncer TZXD6,4.22,Soberano,,,,,,,
+p,Compass Crecimiento II,Investis,RM y Otros ARS,6.7067,0.0843,2,,,,
+p,Axis Estrategia 11,Axis,RF ARS Disc,6.5585,0.0704,2,,,,
+p,Axis Rosental FCI Abierto Pymes,Axis,PYME,6.3746,0.1051,2,,,,
+p,Avantia Multiestrategia,Axis,RF ARS Disc,6.3104,0.0816,2,,,,
+p,Benedit Multiestrategia,Axis,RM y Otros ARS,6.1639,0.0711,2,,,,
+p,Axis FCIA Pymes 1,Axis,PYME,5.92,0.047,2,,,,
+p,Axis Estrategia 6,Axis,RF MULT Disc,5.7464,0.0483,2,,,,
+p,BAVSA Renta Balanceado V,BAVSA,RF MULT Disc,4.8448,0.0519,1,,,,

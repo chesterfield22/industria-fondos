@@ -1,0 +1,175 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Consultatio Diamante Plus,,,,,,,,
+m,gerente,Consultatio Asset Management S.G.F.C.I.S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,T+1,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-18,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-12-11,,,,,,,,
+m,pn,18862878170,,,,,,,,
+m,aum_planilla,18862878170,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-30 21:01,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63658,,,,,,,,
+m,n_especies,103,,,,,,,,
+m,activos_pn,101.61,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.01,,,,,,,,
+m,top1,34.49,,,,,,,,
+m,top5,76.21,,,,,,,,
+m,top10,90.45,,,,,,,,
+m,hhi_especies,1759.7192,,,,,,,,
+m,n_emisores,10,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,50.92,,,,,,,,
+m,hhi_emisores,2847.1246,,,,,,,,
+m,sin_emisor_pct,20.58,,,,,,,,
+t,Soberano,50.92,2,,,,,,,
+t,Cheque,14.12,87,,,,,,,
+t,Plazo fijo,13.32,1,,,,,,,
+t,Subsoberano,7.02,2,,,,,,,
+t,Pagaré,5.8,2,,,,,,,
+t,FCI,5.75,1,,,,,,,
+t,ON,3.13,3,,,,,,,
+t,Fideicomiso financiero,0.82,2,,,,,,,
+t,FCE,0.66,3,,,,,,,
+c,ARS,94.97,,,,,,,,
+c,sin dato,6.57,,,,,,,,
+r,Disponibilidades,0.01,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,81.71,,,,,,,,
+r,Operaciones a Plazo en Peso Argentina,13.32,,,,,,,,
+r,Certificados de Participacion Argentina,6.57,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),1.61,,,,,,,,
+e,Bono del Tesoro Nacional T15E7,Soberano,Tesoro Nacional,ARS,34.49,6505806681,14.37,20.12,Titulos de Deuda en Peso Argentina,113
+e,Lecap S29E7,Soberano,Tesoro Nacional,ARS,16.43,3099170883,5.13,11.3,Titulos de Deuda en Peso Argentina,139
+e,Pzo Fi $ Bco Coinag,Plazo fijo,Banco Coinag,ARS,13.32,2512535372,14.46,-1.14,Operaciones a Plazo en Peso Argentina,10
+e,Letra Prov Bs As LBE27,Subsoberano,Prov. Buenos Aires,ARS,6.22,1173271022,,6.22,Titulos de Deuda en Peso Argentina,10
+e,FCI Allaria Ahorro - Clase C,FCI,Allaria Ahorro,,5.75,1084615495,,5.75,Certificados de Participacion Argentina,110
+e,Cheque E *MAV110101255,Cheque,,ARS,3.9,735652249,3.47,0.43,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV281260015,Pagaré,,ARS,3.16,596066950,2.81,0.35,Titulos de Deuda en Peso Argentina,1
+e,Pagare #MAV221260029,Pagaré,,ARS,2.64,497979984,2.35,0.29,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV100101470,Cheque,,ARS,2.47,465913091,2.2,0.27,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *MAV140101790,Cheque,,ARS,2.07,390461578,,2.07,Titulos de Deuda en Peso Argentina,1
+e,ON Bco Serv Transac C27,ON,Banco Serv Transac,ARS,1.67,315010065,1.49,0.18,Titulos de Deuda en Peso Argentina,11
+e,Cheque E *MAV281201321,Cheque,,ARS,1.58,298033475,1.4,0.18,Titulos de Deuda en Peso Argentina,1
+e,ON Santander Rio S 31,ON,Santander Rio,ARS,1.1,207491660,0.98,0.12,Titulos de Deuda en Peso Argentina,39
+e,Bono Muni Cordoba S2 13022027,Subsoberano,Muni. Cordoba,ARS,0.8,150903025,0.71,0.09,Titulos de Deuda en Peso Argentina,26
+e,Factura E %ASF260100009,FCE,,ARS,0.54,101859542,0.48,0.06,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI150400011,Cheque,,ARS,0.49,92428103,0.43,0.06,Titulos de Deuda en Peso Argentina,1
+e,FF Mercado Credito 47 CA,Fideicomiso financiero,Mercado Credito,,0.42,79224088,0.6,-0.18,Certificados de Participacion Argentina,34
+e,FF Grancoop Creditos S5 CA,Fideicomiso financiero,Grancoop Creditos,,0.4,75451513,0.41,-0.01,Certificados de Participacion Argentina,6
+e,ON Toyota Clase 34,ON,Toyota,ARS,0.36,67906361,0.32,0.04,Titulos de Deuda en Peso Argentina,22
+e,Cheque E *COI250300001,Cheque,,ARS,0.34,64133786,0.31,0.03,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI281200009,Cheque,,ARS,0.15,28294317,0.14,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI301200011,Cheque,,ARS,0.14,26408029,0.12,0.02,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI301200010,Cheque,,ARS,0.13,24521742,0.11,0.02,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI180200004,Cheque,,ARS,0.1,18862878,0.09,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI230200003,Cheque,,ARS,0.1,18862878,0.09,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI240200002,Cheque,,ARS,0.1,18862878,0.09,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI250200002,Cheque,,ARS,0.1,18862878,0.09,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI150100007,Cheque,,ARS,0.1,18862878,0.09,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI180100003,Cheque,,ARS,0.1,18862878,0.09,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI160200003,Cheque,,ARS,0.1,18862878,0.09,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI170200002,Cheque,,ARS,0.1,18862878,0.09,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI120100004,Cheque,,ARS,0.09,16976590,0.08,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI190200002,Cheque,,ARS,0.08,15090303,0.08,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARG160300003,Cheque,,ARS,0.07,13204015,0.07,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARG180300005,Cheque,,ARS,0.07,13204015,0.07,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN280400046,Cheque,,ARS,0.07,13204015,0.06,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FIN160500048,Cheque,,ARS,0.07,13204015,0.06,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI050100005,Cheque,,ARS,0.07,13204015,0.06,0.01,Titulos de Deuda en Peso Argentina,1
+e,Factura E %ASF221200006,FCE,,ARS,0.07,13204015,0.06,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARG220300001,Cheque,,ARS,0.07,13204015,0.07,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI181200007,Cheque,,ARS,0.06,11317727,0.05,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI181200009,Cheque,,ARS,0.06,11317727,0.05,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI181200006,Cheque,,ARS,0.06,11317727,0.05,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI200100008,Cheque,,ARS,0.06,11317727,0.05,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI200100007,Cheque,,ARS,0.05,9431439,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI261200006,Cheque,,ARS,0.05,9431439,0.04,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI250100013,Cheque,,ARS,0.05,9431439,0.04,0.01,Titulos de Deuda en Peso Argentina,1
+e,Factura E %ASF260100010,FCE,,ARS,0.05,9431439,0.05,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI250100014,Cheque,,ARS,0.05,9431439,0.04,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI250100015,Cheque,,ARS,0.05,9431439,0.04,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI250100016,Cheque,,ARS,0.05,9431439,0.04,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI261200007,Cheque,,ARS,0.05,9431439,0.04,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI311200002,Cheque,,ARS,0.04,7545151,0.03,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI191200003,Cheque,,ARS,0.04,7545151,0.04,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI160100002,Cheque,,ARS,0.03,5658863,0.02,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI050200002,Cheque,,ARS,0.03,5658863,0.02,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI250200003,Cheque,,ARS,0.03,5658863,0.02,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI030200005,Cheque,,ARS,0.03,5658863,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI221200001,Cheque,,ARS,0.03,5658863,0.02,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI150100005,Cheque,,ARS,0.03,5658863,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI240200001,Cheque,,ARS,0.03,5658863,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI150200004,Cheque,,ARS,0.03,5658863,0.03,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI210100003,Cheque,,ARS,0.03,5658863,0.02,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI060200004,Cheque,,ARS,0.03,5658863,0.02,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI181200010,Cheque,,ARS,0.02,3772576,0.01,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI281200008,Cheque,,ARS,0.02,3772576,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI181200008,Cheque,,ARS,0.02,3772576,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI150100006,Cheque,,ARS,0.02,3772576,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI150200005,Cheque,,ARS,0.02,3772576,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI260200002,Cheque,,ARS,0.02,3772576,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI210100002,Cheque,,ARS,0.02,3772576,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI211200001,Cheque,,ARS,0.02,3772576,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI060100003,Cheque,,ARS,0.02,3772576,0.01,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI241200001,Cheque,,ARS,0.02,3772576,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI060100004,Cheque,,ARS,0.01,1886288,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI060100005,Cheque,,ARS,0.01,1886288,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI070100002,Cheque,,ARS,0.01,1886288,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI070100003,Cheque,,ARS,0.01,1886288,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI080100003,Cheque,,ARS,0.01,1886288,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI110100003,Cheque,,ARS,0.01,1886288,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI271200006,Cheque,,ARS,0.01,1886288,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI140100003,Cheque,,ARS,0.01,1886288,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI200100006,Cheque,,ARS,0.01,1886288,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI080100004,Cheque,,ARS,0.01,1886288,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARP090200248,Cheque,,ARS,0.01,1886288,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI050100003,Cheque,,ARS,0.01,1886288,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI050100004,Cheque,,ARS,0.01,1886288,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI181200011,Cheque,,ARS,0.01,1886288,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI270100012,Cheque,,ARS,0.01,1886288,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI250100012,Cheque,,ARS,0.01,1886288,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI261200005,Cheque,,ARS,0.01,1886288,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI251200004,Cheque,,ARS,0.01,1886288,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI020100004,Cheque,,ARS,0.01,1886288,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI191200004,Cheque,,ARS,0.01,1886288,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI040100003,Cheque,,ARS,0.01,1886288,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI300100002,Cheque,,ARS,0.01,1886288,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI240100003,Cheque,,ARS,0.01,1886288,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI040200003,Cheque,,ARS,0.01,1886288,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI160100004,Cheque,,ARS,0.01,1886288,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI171200002,Cheque,,ARS,0.01,1886288,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI030200004,Cheque,,ARS,0.01,1886288,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI030200003,Cheque,,ARS,0.01,1886288,0.01,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *COI030200002,Cheque,,ARS,0.01,1886288,0.01,0,Titulos de Deuda en Peso Argentina,1
+b,Bono Dual TTD26,18.84,Soberano,,,,,,,
+b,Bono Boncer TZXD6,14.43,Soberano,,,,,,,
+b,Letra Prov Bs As LBD26,5.68,Subsoberano,,,,,,,
+b,ON Arcor C3,2.53,ON,,,,,,,
+b,FCI GMC Money Market - Clase C,1.52,FCI,,,,,,,
+b,Caucion Colocadora $ Merval,1.42,Caución,,,,,,,
+b,FCI MAF Money Market - Clase B,1.02,FCI,,,,,,,
+b,Cheque E *COI111200007,0.11,Cheque,,,,,,,
+b,Cheque E *COI151200007,0.04,Cheque,,,,,,,
+b,Cheque E *COI161200003,0.02,Cheque,,,,,,,
+b,Cheque E *COI151200005,0.02,Cheque,,,,,,,
+b,Cheque E *COI151200006,0.02,Cheque,,,,,,,
+b,Cheque E *COI141200002,0.01,Cheque,,,,,,,
+b,Cheque E *COI161200004,0.01,Cheque,,,,,,,
+p,Compass Renta Mixta III,Investis,RF ARS Lecap,46.9524,0.7381,2,,,,
+p,Alpha Renta Crecimiento,ICBC,T+1,46.2594,0.6715,3,,,,
+p,Adcap Balanceado I,Adcap,RF ARS Disc,45.631,0.8258,3,,,,
+p,Alpha Renta Fija Serie 4,ICBC,RF ARS Lecap,45.3429,0.6945,2,,,,
+p,Pionero Renta Pesos,Macro,RF ARS Lecap,45.2418,0.6905,2,,,,
+p,Champaquí Renta Plus,Bancor,RF ARS Lecap,40.7576,0.6565,2,,,,
+p,Adcap Balanceado XI,Adcap,RF ARS Disc,40.402,0.6913,2,,,,
+p,Cocos Crecimiento,Cocos,T+1,39.6384,0.7122,3,,,,

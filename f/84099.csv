@@ -1,0 +1,75 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Pionero Retorno,,,,,,,,
+m,gerente,Macro Fondos S.G.F.C.I.S.A.,,,,,,,,
+m,depositaria,Banco Macro S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RM y Otros ARS,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-18,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-12-11,,,,,,,,
+m,pn,27833653463,,,,,,,,
+m,aum_planilla,27833653463,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-30 21:40,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/84099,,,,,,,,
+m,n_especies,19,,,,,,,,
+m,activos_pn,100.04,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.06,,,,,,,,
+m,top1,16.23,,,,,,,,
+m,top5,54.66,,,,,,,,
+m,top10,81.43,,,,,,,,
+m,hhi_especies,860.6112,,,,,,,,
+m,n_emisores,11,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,57.59,,,,,,,,
+m,hhi_emisores,3647.3518,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,57.59,9,,,,,,,
+t,Acción,35.12,6,,,,,,,
+t,Cedear,4.28,2,,,,,,,
+t,ETF,2.87,1,,,,,,,
+t,FCI,0.12,1,,,,,,,
+c,ARS,96.99,,,,,,,,
+c,sin dato,2.99,,,,,,,,
+r,Disponibilidades,0.06,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,57.59,,,,,,,,
+r,Participaciones Accionarias Argentina,42.27,,,,,,,,
+r,Certificados de Participacion Argentina,0.12,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.04,,,,,,,,
+e,Bonos Rep Argentina AE38,Soberano,Tesoro Nacional,ARS,16.23,4517401957,16.08,0.15,Titulos de Deuda en Peso Argentina,62
+e,Grupo Financiero Galicia S.A.,Acción,Grupo Financiero Galicia,ARS,14.07,3916195042,13.08,0.99,Participaciones Accionarias Argentina,117
+e,Bono Dual TXMJ8,Soberano,Tesoro Nacional,ARS,9.49,2641413714,6.35,3.14,Titulos de Deuda en Peso Argentina,40
+e,BBVA Argentina S.A.,Acción,BBVA Argentina,ARS,7.82,2176591701,7.51,0.31,Participaciones Accionarias Argentina,82
+e,Bono del Tesoro Nacional T31Y7,Soberano,Tesoro Nacional,ARS,7.05,1962272569,7.31,-0.26,Titulos de Deuda en Peso Argentina,68
+e,Letra Tesoro Nac D15E7,Soberano,Tesoro Nacional,ARS,6.44,1792487283,6.82,-0.38,Titulos de Deuda en Peso Argentina,114
+e,Bono Boncer TZXD7,Soberano,Tesoro Nacional,ARS,6.11,1700636227,6.39,-0.28,Titulos de Deuda en Peso Argentina,155
+e,Pampa Energia S.A.,Acción,Pampa Energia,ARS,5.73,1594868343,5.47,0.26,Participaciones Accionarias Argentina,120
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,4.74,1319315174,4.99,-0.25,Titulos de Deuda en Peso Argentina,238
+e,YPF S.A.,Acción,YPF,ARS,3.75,1043762005,3.63,0.12,Participaciones Accionarias Argentina,120
+e,Letra Tamar TEM M10Y7,Soberano,Tesoro Nacional,ARS,3.67,1021495082,3.84,-0.17,Titulos de Deuda en Peso Argentina,58
+e,Lelink D30N7,Soberano,Tesoro Nacional,ARS,3.43,954694314,,3.43,Titulos de Deuda en Peso Argentina,12
+e,Cedear ETF VanEck Semiconductors,ETF,Cedear ETF VanEck Semiconductors,,2.87,798825854,2.78,0.09,Participaciones Accionarias Argentina,4
+e,Cedear Google,Cedear,Google,ARS,2.38,662440952,2.4,-0.02,Participaciones Accionarias Argentina,30
+e,Transportadora Gas del Sur S.A.,Acción,Transportadora Gas del Sur,ARS,2.17,603990280,2.11,0.06,Participaciones Accionarias Argentina,100
+e,Cedear Vista Oil Gas,Cedear,Vista Oil Gas,ARS,1.9,528839416,1.97,-0.07,Participaciones Accionarias Argentina,49
+e,Grupo Supervielle S.A.,Acción,Grupo Supervielle,ARS,1.58,439771725,1.51,0.07,Participaciones Accionarias Argentina,59
+e,Bono Dual TXMJ0,Soberano,Tesoro Nacional,ARS,0.43,119684710,0.45,-0.02,Titulos de Deuda en Peso Argentina,17
+e,FCI Fima Premium Clase B,FCI,Fima Premium,,0.12,33400384,0.42,-0.3,Certificados de Participacion Argentina,79
+b,Bono Boncer TXMJ9,3.64,Soberano,,,,,,,
+b,Caucion Colocadora $ BYMA,3.03,Caución,,,,,,,
+p,Pionero Renta Mixta I,Macro,RM y Otros ARS,64.3858,0.8172,12,,,,
+p,Pionero Recovery,Macro,RM y Otros ARS,42.4456,0.6219,8,,,,
+p,Chimpay Pesos Moderado,Chimpay,RM y Otros ARS,38.3948,0.4958,10,,,,
+p,Dracma Balanceado,Dracma,RM y Otros ARS,35.5739,0.5475,9,,,,
+p,Delta Acciones,Delta,RV ARG Merval,35.4227,0.4662,7,,,,
+p,Pionero Acciones,Macro,RV ARG Merval,35.247,0.4933,7,,,,
+p,MAF Acciones Argentina,Mariva,RV ARG Merval,35.0601,0.4318,7,,,,
+p,Compass Crecimiento,Investis,RV ARG Merval,34.9168,0.4732,6,,,,

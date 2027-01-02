@@ -1,0 +1,70 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Pionero Gestion,,,,,,,,
+m,gerente,Macro Fondos S.G.F.C.I.S.A.,,,,,,,,
+m,depositaria,Banco Macro S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF MULT Disc,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-18,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-12-11,,,,,,,,
+m,pn,124800313202,,,,,,,,
+m,aum_planilla,124800313202,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2026-12-30 22:16,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/82345,,,,,,,,
+m,n_especies,15,,,,,,,,
+m,activos_pn,100.08,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.06,,,,,,,,
+m,top1,24.33,,,,,,,,
+m,top5,65.58,,,,,,,,
+m,top10,93.34,,,,,,,,
+m,hhi_especies,1231.7097,,,,,,,,
+m,n_emisores,4,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,99.66,,,,,,,,
+m,hhi_emisores,9932.1933,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,Soberano,99.66,12,,,,,,,
+t,ON,0.26,1,,,,,,,
+t,FCI,0.11,2,,,,,,,
+c,ARS,99.93,,,,,,,,
+c,sin dato,0.1,,,,,,,,
+r,Disponibilidades,0.06,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,99.91,,,,,,,,
+r,Certificados de Participacion Argentina,0.11,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.08,,,,,,,,
+e,Bono del Tesoro Nacional TMVE8,Soberano,Tesoro Nacional,ARS,24.33,30363916202,24.52,-0.19,Titulos de Deuda en Peso Argentina,238
+e,Bonos Rep Argentina AE38,Soberano,Tesoro Nacional,ARS,15.05,18782447137,7.68,7.37,Titulos de Deuda en Peso Argentina,62
+e,Bono del Tesoro Nacional TML27,Soberano,Tesoro Nacional,ARS,10.11,12617311665,10.16,-0.05,Titulos de Deuda en Peso Argentina,113
+e,Bono Boncer TXMJ9,Soberano,Tesoro Nacional,ARS,8.17,10196185589,8.16,0.01,Titulos de Deuda en Peso Argentina,41
+e,Bono Dual TXMJ8,Soberano,Tesoro Nacional,ARS,7.92,9884184806,7.93,-0.01,Titulos de Deuda en Peso Argentina,40
+e,Letra Tamar TEM M30A7,Soberano,Tesoro Nacional,ARS,7.74,9659544242,7.76,-0.02,Titulos de Deuda en Peso Argentina,102
+e,Bonos Rep Argentina AL35,Soberano,Tesoro Nacional,ARS,5.94,7413138604,2.84,3.1,Titulos de Deuda en Peso Argentina,32
+e,Lecap S16A7,Soberano,Tesoro Nacional,ARS,4.99,6227535629,,4.99,Titulos de Deuda en Peso Argentina,54
+e,Lelink D30N7,Soberano,Tesoro Nacional,ARS,4.76,5940494908,,4.76,Titulos de Deuda en Peso Argentina,12
+e,Letra Tesoro Nac T30A7,Soberano,Tesoro Nacional,ARS,4.33,5403853562,4.32,0.01,Titulos de Deuda en Peso Argentina,98
+e,Bono del Tesoro Nacional TY30P,Soberano,Tesoro Nacional,ARS,3.27,4080970242,3.25,0.02,Titulos de Deuda en Peso Argentina,40
+e,Bono Dual TXMD8,Soberano,Tesoro Nacional,ARS,3.05,3806409553,3.05,0,Titulos de Deuda en Peso Argentina,69
+e,ON GEMSA y CTR C43,ON,GEMSA y CTR,ARS,0.26,324480814,0.27,-0.01,Titulos de Deuda en Peso Argentina,48
+e,FCI Fima Premium Clase B,FCI,Fima Premium,,0.1,124800313,0.41,-0.31,Certificados de Participacion Argentina,79
+e,FCI Lombard Renta en $,FCI,Lombard Renta en $,ARS,0.01,12480031,0.01,0,Certificados de Participacion Argentina,28
+b,Bono Dual TXMD9,8.86,Soberano,,,,,,,
+b,Letra Tesoro Nac D15E7,4.97,Soberano,,,,,,,
+b,Bono Boncer TZXD7,3.71,Soberano,,,,,,,
+b,Bono Dual TXMJ0,2.05,Soberano,,,,,,,
+p,Pionero Renta Estrategico,Macro,RM y Otros ARS,66.3826,0.8616,12,,,,
+p,First Renta Mixta II,First Cap Mkts,RV ARG Rofex 20,51.8409,0.6987,5,,,,
+p,Allaria Renta Mixta,Allaria,RM y Otros ARS,42.1674,0.63,3,,,,
+p,MEGAQM Estrategia 7,MegaQM,RF ARS Disc,42.1674,0.6253,3,,,,
+p,CMA Estrategia Pesos,Capital Mark..,RF MULT Disc,40.2746,0.6182,5,,,,
+p,Intervalores Ahorro,Allaria,RF MULT Disc,37.6987,0.5546,3,,,,
+p,Novus Gestion,Novus,RF ARS Disc,36.173,0.6701,3,,,,
+p,Allaria Gestion II,Allaria,RF ARS Disc,35.7593,0.5538,3,,,,

@@ -1,0 +1,110 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,BAVSA Ahorro Plus,,,,,,,,
+m,gerente,BAVSA Fondos S.A.,,,,,,,,
+m,depositaria,Banco Comafi S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF ARS Lecap,,,,,,,,
+m,moneda_fondo,Peso Argentina,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-18,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-12-11,,,,,,,,
+m,pn,3142653662,,,,,,,,
+m,aum_planilla,3142653662,,,,,,,,
+m,dif_pn_aum,0,,,,,,,,
+m,relevado,2027-01-02 00:37,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/86479,,,,,,,,
+m,n_especies,55,,,,,,,,
+m,activos_pn,98.94,,,,,,,,
+m,pasivos_cnv,1.06,,,,,,,,
+m,liquidez,17.52,,,,,,,,
+m,top1,21.33,,,,,,,,
+m,top5,69.84,,,,,,,,
+m,top10,79.86,,,,,,,,
+m,hhi_especies,1136.4279,,,,,,,,
+m,n_emisores,3,,,,,,,,
+m,emisor_top,Tesoro Nacional,,,,,,,,
+m,emisor_top_pct,55.61,,,,,,,,
+m,hhi_emisores,3398.313,,,,,,,,
+m,sin_emisor_pct,25.01,,,,,,,,
+t,Soberano,55.61,5,,,,,,,
+t,Cheque,25.01,48,,,,,,,
+t,Caución,17.47,1,,,,,,,
+t,FCI,0.8,1,,,,,,,
+c,ARS,98.09,,,,,,,,
+c,sin dato,0.8,,,,,,,,
+r,Disponibilidades,0.05,,,,,,,,
+r,Titulos de Deuda en Peso Argentina,80.62,,,,,,,,
+r,Operaciones a Plazo en Peso Argentina,17.47,,,,,,,,
+r,Certificados de Participacion Argentina,0.8,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,1.06,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),-1.06,,,,,,,,
+e,Letra Tamar TEM TMF27,Soberano,Tesoro Nacional,ARS,21.33,670328026,11.97,9.36,Titulos de Deuda en Peso Argentina,139
+e,Caucion Colocadora $ Merval,Caución,Caución Merval,ARS,17.47,549021595,48.62,-31.15,Operaciones a Plazo en Peso Argentina,150
+e,Lecap S29E7,Soberano,Tesoro Nacional,ARS,13.83,434629001,12.75,1.08,Titulos de Deuda en Peso Argentina,139
+e,Lecap S16A7,Soberano,Tesoro Nacional,ARS,9.63,302637548,,9.63,Titulos de Deuda en Peso Argentina,54
+e,Lecer X29E7,Soberano,Tesoro Nacional,ARS,7.58,238213148,7,0.58,Titulos de Deuda en Peso Argentina,104
+e,Letra Tamar TEM M10Y7,Soberano,Tesoro Nacional,ARS,3.24,101821979,,3.24,Titulos de Deuda en Peso Argentina,58
+e,Cheque E *MAV050101541,Cheque,,ARS,2.18,68509850,2.02,0.16,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FID260100046,Cheque,,ARS,1.54,48396866,,1.54,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FID260100045,Cheque,,ARS,1.54,48396866,,1.54,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FID110200026,Cheque,,ARS,1.52,47768336,,1.52,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FID090200031,Cheque,,ARS,1.52,47768336,,1.52,Titulos de Deuda en Peso Argentina,1
+e,FCI MEGAQM Pesos - Clase B,FCI,MEGAQM Pesos,,0.8,25141229,,0.8,Certificados de Participacion Argentina,80
+e,Cheque E *NOV110100051,Cheque,,ARS,0.78,24512699,0.72,0.06,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *NOV080100051,Cheque,,ARS,0.78,24512699,0.72,0.06,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *NOV040100047,Cheque,,ARS,0.78,24512699,0.72,0.06,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *NOV150100084,Cheque,,ARS,0.78,24512699,0.72,0.06,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *NOV280100051,Cheque,,ARS,0.77,24198433,0.71,0.06,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *NOV220100049,Cheque,,ARS,0.77,24198433,0.71,0.06,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FDE300100033,Cheque,,ARS,0.77,24198433,,0.77,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *NOV290100039,Cheque,,ARS,0.77,24198433,0.71,0.06,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *NOV210100058,Cheque,,ARS,0.77,24198433,0.71,0.06,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *NEU200200043,Cheque,,ARS,0.76,23884168,0.7,0.06,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *NEU200300057,Cheque,,ARS,0.74,23255637,0.68,0.06,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *NEU300300023,Cheque,,ARS,0.73,22941372,0.68,0.05,Titulos de Deuda en Peso Argentina,1
+e,Cheque %PLT201200005,Cheque,,ARS,0.47,14770472,0.43,0.04,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARP310300460,Cheque,,ARS,0.44,13827676,0.41,0.03,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *ARP310300461,Cheque,,ARS,0.44,13827676,0.41,0.03,Titulos de Deuda en Peso Argentina,1
+e,Cheque %PLT291200001,Cheque,,ARS,0.44,13827676,0.41,0.03,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *NOV150100085,Cheque,,ARS,0.39,12256349,,0.39,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *NOV130100046,Cheque,,ARS,0.39,12256349,,0.39,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *NOV110100053,Cheque,,ARS,0.39,12256349,,0.39,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FDE140100022,Cheque,,ARS,0.39,12256349,,0.39,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FDE180100015,Cheque,,ARS,0.39,12256349,,0.39,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FDE200100042,Cheque,,ARS,0.39,12256349,,0.39,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *FDE120100028,Cheque,,ARS,0.39,12256349,,0.39,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *NOV190100043,Cheque,,ARS,0.39,12256349,,0.39,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *CVA220400021,Cheque,,ARS,0.29,9113696,0.26,0.03,Titulos de Deuda en Peso Argentina,1
+e,Cheque %PLT201200006,Cheque,,ARS,0.28,8799430,0.26,0.02,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *TRD310300043,Cheque,,ARS,0.23,7228103,0.21,0.02,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *TRD310100052,Cheque,,ARS,0.18,5656777,0.17,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *TRD280200060,Cheque,,ARS,0.18,5656777,0.17,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *CVA120300010,Cheque,,ARS,0.18,5656777,0.16,0.02,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *TRD270200038,Cheque,,ARS,0.15,4713980,0.14,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *TRD030300041,Cheque,,ARS,0.15,4713980,0.14,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *CVA280400019,Cheque,,ARS,0.14,4399715,0.13,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *NIO280500026,Cheque,,ARS,0.14,4399715,0.13,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *NIO270500028,Cheque,,ARS,0.14,4399715,0.13,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *TRD060200032,Cheque,,ARS,0.12,3771184,0.11,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *TRD240300026,Cheque,,ARS,0.12,3771184,0.11,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *CVA070200003,Cheque,,ARS,0.09,2828388,0.08,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *CVA180100022,Cheque,,ARS,0.09,2828388,0.09,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *TRD270300052,Cheque,,ARS,0.07,2199858,0.07,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *TRD160200039,Cheque,,ARS,0.02,628530.7324,0.02,0,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *TRD170200042,Cheque,,ARS,0.02,628530.7324,0.01,0.01,Titulos de Deuda en Peso Argentina,1
+e,Cheque E *TRD180200034,Cheque,,ARS,0.01,314265.3662,0.01,0,Titulos de Deuda en Peso Argentina,1
+b,Bono Dual TTD26,3.46,Soberano,,,,,,,
+b,FCI Allaria Ahorro - Clase C,2.36,FCI,,,,,,,
+p,Compass Crecimiento II,Investis,RM y Otros ARS,46.9495,0.5562,5,,,,
+p,Schroder Crecimiento Tres,Schroder,RF ARS Lecap,44.504,0.6262,3,,,,
+p,Cocos Crecimiento,Cocos,T+1,40.2916,0.5108,4,,,,
+p,BAVSA Global III,BAVSA,RF MULT Disc,39.9627,0.5703,4,,,,
+p,Max Ahorro Pesos,Max Capital,T+1,39.9211,0.5845,3,,,,
+p,Schroder Renta Plus,Schroder,T+1,35.5547,0.5873,2,,,,
+p,Argenfunds Ahorro Pesos,Argenfunds,T+1,35.4908,0.4939,4,,,,
+p,Axis Estrategia 19,Axis,RF ARS Disc,33.6494,0.5024,3,,,,

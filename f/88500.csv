@@ -1,0 +1,63 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Tango Ahorro USD,,,,,,,,
+m,gerente,Tango Asset Management S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,RF USD corp loc,,,,,,,,
+m,moneda_fondo,Dolar Estadounidense Billete,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-18,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-12-11,,,,,,,,
+m,pn,4642450,,,,,,,,
+m,aum_planilla,4642450,,,,,,,,
+m,dif_pn_aum,-0,,,,,,,,
+m,relevado,2026-12-30 19:59,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/88500,,,,,,,,
+m,n_especies,13,,,,,,,,
+m,activos_pn,100.04,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.01,,,,,,,,
+m,top1,24.82,,,,,,,,
+m,top5,72.79,,,,,,,,
+m,top10,96.7,,,,,,,,
+m,hhi_especies,1340.8941,,,,,,,,
+m,n_emisores,11,,,,,,,,
+m,emisor_top,IEB Corto Plazo Dólar,,,,,,,,
+m,emisor_top_pct,24.82,,,,,,,,
+m,hhi_emisores,1476.1459,,,,,,,,
+m,sin_emisor_pct,0,,,,,,,,
+t,ON,75,11,,,,,,,
+t,FCI,25.03,2,,,,,,,
+c,sin dato,75,,,,,,,,
+c,USD,25.03,,,,,,,,
+r,Disponibilidades,0.01,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense MEP,75,,,,,,,,
+r,Certificados de Participacion Argentina,25.03,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.04,,,,,,,,
+e,FCI IEB Corto Plazo Dólar - Clase B,FCI,IEB Corto Plazo Dólar,USD,24.82,1152256,20,4.82,Certificados de Participacion Argentina,12
+e,ON Banco Nacion Argentina Clase 5,ON,Banco Nacion Argentina,,15.23,707045.0984,15.35,-0.12,Titulos de Deuda en Dolar Estadounidense MEP,24
+e,ON BBVA Frances Cl 44,ON,BBVA Frances,,12.97,602125.7339,13.05,-0.08,Titulos de Deuda en Dolar Estadounidense MEP,23
+e,ON Vista Energy 32,ON,Vista Energy,,11.17,518561.6382,11.22,-0.05,Titulos de Deuda en Dolar Estadounidense MEP,7
+e,ON Loma Negra C7,ON,Loma Negra,,8.6,399250.6794,8.65,-0.05,Titulos de Deuda en Dolar Estadounidense MEP,30
+e,ON Pampa Energia C29,ON,Pampa Energia,,6.44,298973.7645,10.83,-4.39,Titulos de Deuda en Dolar Estadounidense MEP,28
+e,ON YPF Clase 38,ON,YPF,,5.62,260905.6765,5.68,-0.06,Titulos de Deuda en Dolar Estadounidense MEP,24
+e,ON Supervielle Clase W,ON,Supervielle,,4.38,203339.2995,4.39,-0.01,Titulos de Deuda en Dolar Estadounidense MEP,19
+e,ON Banco Nacion Argentina Clase 7,ON,Banco Nacion Argentina,,4.29,199161.0947,4.31,-0.02,Titulos de Deuda en Dolar Estadounidense MEP,16
+e,ON Arcor C7,ON,Arcor,,3.18,147629.9024,3.2,-0.02,Titulos de Deuda en Dolar Estadounidense MEP,8
+e,ON Banco de Galicia 32 BYY2O,ON,Banco de Galicia,,1.94,90063.5253,1.95,-0.01,Titulos de Deuda en Dolar Estadounidense MEP,13
+e,ON Banco de Galicia 33 BYZ2O,ON,Banco de Galicia,,1.18,54780.9072,1.18,0,Titulos de Deuda en Dolar Estadounidense MEP,17
+e,FCI Valiant Money Market Dolares - Clase A,FCI,Valiant Money Market Dolares,USD,0.21,9749.1445,0.21,0,Certificados de Participacion Argentina,1
+p,Argenfunds Renta Mixta Plus,Argenfunds,RM y Otros USD,30.4045,0.6799,2,,,,
+p,Argenfunds Inversión Dólares,Argenfunds,RF USD Disc,15.0744,0.1855,2,,,,
+p,Chimpay Ahorro en Dólares,Chimpay,RF USD Disc,14.731,0.1416,4,,,,
+p,Allaria Dólar Dinámico,Allaria,RF USD corp loc,14.5143,0.2164,6,,,,
+p,Apolo Dólares,GMC,RF USD Disc,13.8967,0.1734,2,,,,
+p,BAVSA MG Alfa Renta Dolares Balanceado,BAVSA,RM y Otros USD,12.8589,0.3113,1,,,,
+p,1810 Renta Dólar,Proahorro,RF USD corp loc,12.2236,0.1264,6,,,,
+p,Delta Ahorro Dolares,Delta,RF USD CP,11.7636,0.1232,6,,,,

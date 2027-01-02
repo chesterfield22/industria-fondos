@@ -1,0 +1,70 @@
+s,a,b,c,d,e,f,g,h,i,j
+m,fondo,Intervalores Total Return,,,,,,,,
+m,gerente,Allaria Fondos Administrados S.G.F.C.I.S.A.,,,,,,,,
+m,depositaria,Banco de Valores S.A.,,,,,,,,
+m,clasificacion,Renta Fija,,,,,,,,
+m,subtipo,,,,,,,,,
+m,moneda_fondo,Dolar Estadounidense,,,,,,,,
+m,region,Argentina,,,,,,,,
+m,horizonte,Mediano Plazo,,,,,,,,
+m,cartera_al,2026-12-18,,,,,,,,
+m,dias,15,,,,,,,,
+m,fecha_anterior,2026-12-11,,,,,,,,
+m,pn,14522623,,,,,,,,
+m,aum_planilla,,,,,,,,,
+m,dif_pn_aum,,,,,,,,,
+m,relevado,2026-12-31 10:16,,,,,,,,
+m,estado,ok,,,,,,,,
+m,aviso,No vinculado a la planilla diaria (nombre distinto): sin subtipo ni control de patrimonio.,,,,,,,,
+m,url,https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion/DetallesFCI/63994,,,,,,,,
+m,n_especies,16,,,,,,,,
+m,activos_pn,100.24,,,,,,,,
+m,pasivos_cnv,,,,,,,,,
+m,liquidez,0.54,,,,,,,,
+m,top1,27.96,,,,,,,,
+m,top5,79.31,,,,,,,,
+m,top10,94.89,,,,,,,,
+m,hhi_especies,1571.1505,,,,,,,,
+m,n_emisores,10,,,,,,,,
+m,emisor_top,BCRA,,,,,,,,
+m,emisor_top_pct,27.96,,,,,,,,
+m,hhi_emisores,1577.9077,,,,,,,,
+m,sin_emisor_pct,3.3,,,,,,,,
+t,Soberano exterior,30.36,2,,,,,,,
+t,BCRA,27.96,1,,,,,,,
+t,Corporativo exterior,22.78,4,,,,,,,
+t,Soberano,9.76,1,,,,,,,
+t,ON,3.9,2,,,,,,,
+t,Pagaré,3.3,5,,,,,,,
+t,FCI,1.65,1,,,,,,,
+c,USD,99.71,,,,,,,,
+r,Disponibilidades,0.54,,,,,,,,
+r,Titulos de Deuda en Dolar Estadounidense,98.05,,,,,,,,
+r,Certificados de Participacion Argentina,1.65,,,,,,,,
+r,Otros Activos,,,,,,,,,
+r,Pasivos,,,,,,,,,
+r,Activos − 100% (financiamiento / pasivos netos),0.24,,,,,,,,
+e,Bono Bopreal 2027 Serie 1 Clase C BPOC7,BCRA,BCRA,USD,27.96,4060526,28.28,-0.32,Titulos de Deuda en Dolar Estadounidense,33
+e,US Treasury Note 310131,Soberano exterior,Tesoro EE.UU.,USD,18.66,2709922,19.02,-0.36,Titulos de Deuda en Dolar Estadounidense,1
+e,BR Brasil 2036,Soberano exterior,Brasil (soberano),USD,11.7,1699147,11.95,-0.25,Titulos de Deuda en Dolar Estadounidense,2
+e,BC Banco do Brasil 231031,Corporativo exterior,Banco do Brasil,USD,11.23,1630891,11.39,-0.16,Titulos de Deuda en Dolar Estadounidense,1
+e,Bono del Tesoro Nacional AO28,Soberano,Tesoro Nacional,USD,9.76,1417408,7.87,1.89,Titulos de Deuda en Dolar Estadounidense,71
+e,BC Petrobras 5.6% 2031,Corporativo exterior,Petrobras,USD,7.99,1160358,8.13,-0.14,Titulos de Deuda en Dolar Estadounidense,4
+e,ON Codelco 080134,ON,Codelco,USD,2.19,318045.4538,2.23,-0.04,Titulos de Deuda en Dolar Estadounidense,1
+e,BC Codelco 300929,Corporativo exterior,Codelco,USD,2.04,296261.5186,2.08,-0.04,Titulos de Deuda en Dolar Estadounidense,7
+e,ON Vista Gas y Oil Arg C29,ON,Vista Gas y Oil Arg,USD,1.71,248336.8612,1.73,-0.02,Titulos de Deuda en Dolar Estadounidense,49
+e,FCI Adcap Ahorro Dólares - Clase E,FCI,Adcap Ahorro Dólares,USD,1.65,239623.2871,1.98,-0.33,Certificados de Participacion Argentina,38
+e,BC Vale Overseas Limited 3.75%,Corporativo exterior,Vale Overseas Limited,USD,1.52,220743.8766,1.55,-0.03,Titulos de Deuda en Dolar Estadounidense,7
+e,Pagare #UMV070970011,Pagaré,,USD,0.66,95849.3148,0.67,-0.01,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UMV140970004,Pagaré,,USD,0.66,95849.3148,0.67,-0.01,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UMV210970008,Pagaré,,USD,0.66,95849.3148,0.67,-0.01,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UMV240970006,Pagaré,,USD,0.66,95849.3148,0.67,-0.01,Titulos de Deuda en Dolar Estadounidense,1
+e,Pagare #UMV300970008,Pagaré,,USD,0.66,95849.3148,0.66,0,Titulos de Deuda en Dolar Estadounidense,1
+p,Allaria Dólar Performance II,Allaria,RF USD Disc,38.7515,0.572,3,,,,
+p,Allaria Dólar Retorno Total,Allaria,RM y Otros USD,37.2653,0.5762,3,,,,
+p,Novus Ahorro Dólares,Novus,RF USD Disc,28.0413,0.3532,1,,,,
+p,Tandem Global III,Tandem Capi..,RF USD Disc,22.818,0.5473,1,,,,
+p,Allaria Calificado II,Allaria,RM y Otros ARS,22.262,0.2129,2,,,,
+p,Allaria Gestión Dinámica,Allaria,RF MULT Disc,20.9442,0.2932,1,,,,
+p,Allaria Dólar Global,Allaria,RF USD Disc,20.6191,0.3081,3,,,,
+p,CYC Renta Fija en Dolares,CYC,RF MULT Disc,20.5794,0.3869,1,,,,
