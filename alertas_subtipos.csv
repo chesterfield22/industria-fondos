@@ -1,0 +1,4 @@
+subtipo,metrica,criterios,horizontes_diario,nota
+T+1,tna,ranking|caucion_neta|tamar,1d|7d|MTD|30d,"TNA sobre días devengados (convención de cada fondo). Benchmarks: caución BYMA pesos próximo hábil (VWAP) neta de comisión IOL y derechos de mercado BYMA con IVA; TAMAR bancos privados promedio del período"
+RM y Otros ARS,rend,ranking|cer|merval|cer50_merval50,1d|7d|MTD|30d|YTD,"Rendimiento directo (días corridos). Se destaca si le gana a CER, a Merval o al benchmark 50% CER + 50% Merval en la misma ventana"
+RF USD Disc,rend,vol_baja|ranking|sobre_mediana|pf_usd,7d|MTD|30d|YTD|365d,"Prioridad: baja volatilidad. Se destaca si tiene vol 90d en el cuartil más bajo del subtipo, si rinde por encima de la mediana de comparables, y si su rendimiento anualizado supera la TEA de plazo fijo en dólares de los bancos (mediana y mejor tasa)"
